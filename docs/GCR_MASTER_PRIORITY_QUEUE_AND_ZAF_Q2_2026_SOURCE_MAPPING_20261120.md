@@ -2536,3 +2536,11 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 - Current portal catalogue was not readable in this retrieval surface (root 418; /DBIE/ JS shell with zero readable lines). Do not claim outage or report absence.
 - C289 remains BLOCKED/REVIEW; OHLC semantics NOT_ESTABLISHED; GCR NOT_ADMITTED. Do not repeat generic RBI guide search or substitute Table 4, FBIL, CCIL or mirror.
 - Next: C313 normal public-browser manual navigation on official Statistics > Financial Market > Forex Market route to find exact daily interbank report metadata/footnotes and actual export. No guessed endpoint, scraping, bypass or automation; if browser access unavailable, preserve blocker. ₹0; no production changes.
+
+ 
+## C313 handoff — RBI DBIE manual-access attempt / secondary catalogue cross-check (28-Nov-2026)
+- Official DBIE route yielded a JS shell with zero readable lines; no interactive browser session was available for report search/export. No guessed API, scraping or bypass.
+- MoSPI 2024 / RBI daily FX turnover press releases are turnover (USD million), not daily USD/INR OHLC rates.
+- Third-party RSI catalogue exposes discovery-only indicator code `IB_FOREX_RT_RN`; not RBI-verified. Dataful secondary snapshots conflict (6,308 rows / 30-Jun-2026 vs indexed 6,331 rows / 31-Jul-2026); no raw payload accepted.
+- Official report-specific metadata/export NOT_CAPTURED; OHLC semantics NOT_ESTABLISHED; C289 BLOCKED/REVIEW; GCR NOT_ADMITTED. Do not repeat secondary catalogue or turnover lookups as official proof.
+- Next C314: only RBI-owned report-specific publication/export reference or authorized browser capture of exact daily interbank report and original export bytes. ₹0; no external contact, guessed endpoint, automation or production change.
