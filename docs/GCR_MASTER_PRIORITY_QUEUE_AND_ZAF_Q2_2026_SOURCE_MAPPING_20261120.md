@@ -2528,3 +2528,11 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 - Generic public-document search completed: RBI Data Definitions page contains no located daily DBIE USD/INR OHLC field definition; MoSPI 2025 Annex-II reference is FTD/GPB turnover reporting; RBI generic spot/reference-rate definitions are non-equivalent.
 - Status: OHLC field semantics / observation window NOT_ESTABLISHED; C289 High<Low anomaly BLOCKED/REVIEW; GCR NOT_ADMITTED. Do not repeat generic Data Definitions, FTD/GPB Annex-II or old spot-rate definition searches.
 - Next admissible evidence: only an official DBIE report-specific metadata page/export footnote or RBI-published dictionary explicitly defining each OHLC field and its observation window. If official export exposes labels only, remain UNKNOWN. No scraper, scheduled downloader, guessed API, paid service or external contact; ₹0; production unchanged.
+
+ 
+## C312 handoff — RBI DBIE Forex Market navigation / report metadata access (28-Nov-2026)
+- RBI April-2026 Comprehensive Guide confirms the official DBIE path Statistics > Financial Market > Forex Market for Table 4 (monthly RBI USD purchase/sale operations). This is not the daily interbank USD/INR OHLC series.
+- RBI DBIE Brochure 2022 confirms daily interbank USD-vis-a-vis-INR series existence, but not its current table ID, metadata, OHLC semantics or payload.
+- Current portal catalogue was not readable in this retrieval surface (root 418; /DBIE/ JS shell with zero readable lines). Do not claim outage or report absence.
+- C289 remains BLOCKED/REVIEW; OHLC semantics NOT_ESTABLISHED; GCR NOT_ADMITTED. Do not repeat generic RBI guide search or substitute Table 4, FBIL, CCIL or mirror.
+- Next: C313 normal public-browser manual navigation on official Statistics > Financial Market > Forex Market route to find exact daily interbank report metadata/footnotes and actual export. No guessed endpoint, scraping, bypass or automation; if browser access unavailable, preserve blocker. ₹0; no production changes.
