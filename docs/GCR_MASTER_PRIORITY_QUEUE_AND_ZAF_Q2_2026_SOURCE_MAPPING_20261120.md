@@ -2476,3 +2476,13 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 | Automated acquisition | Website Terms explicitly prohibit systematic/automated collection incl. scraping, data mining, extraction and harvesting | CLOSED / NOT_ADMISSIBLE absent different written authorization |
 | Existing five user-uploaded CSVs | Preserved as evidence; no new download or row processing; prior acquisition route/end-use classification not certified | RAW FILES UNCHANGED; no dedup/OHLC/GCR admission |
 - Detail: docs/GCR_CONTINUATION305_CCIL_DATA_SHARING_POLICY_AND_AUTOMATED_COLLECTION_TERMS_GATE_20261128.md; sources: CCIL Data Sharing Policy Oct-2025 and Website Terms of Use. Next: do not automate CCIL; independently assess terms for alternative official USD/INR source. No external contact absent explicit approval; ₹0; no production changes; UNKNOWN never PASS.
+
+
+## Continuation 306 — RBI DBIE USD/INR research-use and automation boundary (28-Nov-2026)
+| Work package | Official evidence / result | Status / next action |
+|---|---|---|
+| RBI copyright | Accurate, unmodified reproduction allowed with RBI acknowledgement, subject to third-party rights | RESEARCH REPRODUCTION GUIDANCE PASS |
+| DBIE access / research | FAQ: no login required; data downloadable; research use allowed with courtesy. 2022 brochure: reusable time series and daily interbank USD/INR series | MANUAL RESEARCH SOURCE PASS |
+| Automated/scheduled collection | No explicit DBIE API/scraping/automation permission found | NOT_ESTABLISHED; no scraper/scheduled collector |
+| Existing RBI TXT | C289 raw hash and QA reused; latest date 31-Jul-2026; High/Low anomaly unresolved | RAW INTEGRITY PASS; DATA QUALITY BLOCKED |
+- Detail: docs/GCR_CONTINUATION306_RBI_DBIE_USDINR_RESEARCH_REUSE_AND_AUTOMATION_TERMS_AUDIT_20261128.md; next: prefer official manual DBIE downloads, keep data citation and source attribution, seek explicit policy before automation; no CCIL/RBI scraping, no column repair/OHLC. ₹0; no IMF query/cohort rebuild/country matrix edit; production unchanged.
