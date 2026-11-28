@@ -2466,3 +2466,13 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 | Public Individual Trade Details CSV | No Quantity unit, Trade Price semantics, stable trade ID, cancellation/status inclusion or duplicate export rule in FAQ | NOT_ESTABLISHED / BLOCKED |
 | Data admission | C303 five raw files and all anomaly/duplicate results unchanged | NO DEDUP; NO OHLC; GCR NOT_ADMITTED |
 - Detail: docs/GCR_CONTINUATION304_CCIL_FX_CLEAR_OFFICIAL_FAQ_CANCELLATION_AND_FIELD_SEMANTICS_BOUNDARY_20261128.md; official FAQ https://dr.ccilindia.com/web/ccil/faqmoduleforex-settlement. Next: obtain current official public CSV field dictionary/report specification or export metadata; no contact or access bypass without approval. No IMF re-query/cohort rebuild/country matrix edit; ₹0; UNKNOWN never PASS.
+
+
+## Continuation 305 — CCIL data-sharing / website automated-collection permission gate (28-Nov-2026)
+| Work package | Official evidence / result | Status / next action |
+|---|---|---|
+| CCIL non-commercial use | Oct-2025 policy permits website data use for non-commercial purposes; bespoke non-commercial requests require formal request, approval and Undertaking; no redistribution; cite data | POLICY LOCATED; user's exact classification/undertaking NOT_ESTABLISHED |
+| Commercial / index use | Commercial use requires express written consent; financial index/instrument creation restricted unless agreement permits | NOT_AUTHORIZED |
+| Automated acquisition | Website Terms explicitly prohibit systematic/automated collection incl. scraping, data mining, extraction and harvesting | CLOSED / NOT_ADMISSIBLE absent different written authorization |
+| Existing five user-uploaded CSVs | Preserved as evidence; no new download or row processing; prior acquisition route/end-use classification not certified | RAW FILES UNCHANGED; no dedup/OHLC/GCR admission |
+- Detail: docs/GCR_CONTINUATION305_CCIL_DATA_SHARING_POLICY_AND_AUTOMATED_COLLECTION_TERMS_GATE_20261128.md; sources: CCIL Data Sharing Policy Oct-2025 and Website Terms of Use. Next: do not automate CCIL; independently assess terms for alternative official USD/INR source. No external contact absent explicit approval; ₹0; no production changes; UNKNOWN never PASS.
