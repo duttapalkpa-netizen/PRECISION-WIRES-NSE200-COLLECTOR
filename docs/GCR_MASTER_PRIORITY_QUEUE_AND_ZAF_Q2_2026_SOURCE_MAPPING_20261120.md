@@ -2522,3 +2522,9 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 - Completed bounded official regulatory-document review. FTD/GPB daily reporting through CIMS is documented, but not the public DBIE OHLC field semantics.
 - DBIE Open/High/Low/Close definitions and observation window remain NOT_ESTABLISHED; C289 OHLC remains BLOCKED/REVIEW; no GCR admission.
 - Next actionable evidence: official DBIE series-specific data dictionary/methodology. Do not repeat C289 raw scan, C307 empty XLSX intake, C308 FBIL archive locator or C309 timeliness audit. Do not infer OHLC from FTD/GPB, CCIL SPOT or FBIL.
+
+
+## C311 handoff — RBI DBIE USD/INR OHLC documentation gap (28-Nov-2026)
+- Generic public-document search completed: RBI Data Definitions page contains no located daily DBIE USD/INR OHLC field definition; MoSPI 2025 Annex-II reference is FTD/GPB turnover reporting; RBI generic spot/reference-rate definitions are non-equivalent.
+- Status: OHLC field semantics / observation window NOT_ESTABLISHED; C289 High<Low anomaly BLOCKED/REVIEW; GCR NOT_ADMITTED. Do not repeat generic Data Definitions, FTD/GPB Annex-II or old spot-rate definition searches.
+- Next admissible evidence: only an official DBIE report-specific metadata page/export footnote or RBI-published dictionary explicitly defining each OHLC field and its observation window. If official export exposes labels only, remain UNKNOWN. No scraper, scheduled downloader, guessed API, paid service or external contact; ₹0; production unchanged.
