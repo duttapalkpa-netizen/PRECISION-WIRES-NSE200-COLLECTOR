@@ -2505,3 +2505,13 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 | Series equivalence | Reference Rate is not DBIE interbank OHLC and not CCIL transaction SPOT | NOT_EQUIVALENT; keep separate |
 | Data admission | No actual export bytes/schema/date coverage/hash | NOT_CAPTURED; NOT_ADMITTED |
 - Detail: docs/GCR_CONTINUATION308_RBI_REFERENCE_RATE_ARCHIVE_OFFICIAL_MANUAL_EXPORT_AND_SERIES_BOUNDARY_20261128.md; next: manual official USD archive export by user/authorized operator, then raw-byte/schema/vintage audit; no automation. No matrix change; ₹0; no production change.
+
+
+## Continuation 309 — RBI DBIE timeliness / collection lineage (28-Nov-2026)
+| Work package | Official metadata / result | Status / next action |
+|---|---|---|
+| Collection lineage | MoSPI metadata: AD Category-I banks and authorised standalone Primary Dealers report via CIMS; RBI FMRD final validation | LINEAGE DOCUMENTED |
+| Frequency / timeliness | Daily collection; one-month timeliness stated in compendium | METADATA BENCHMARK PASS; not an SLA guarantee |
+| Current Library TXT | Last observation 31-Jul-2026; 120 days old on 28-Nov-2026 | STALE / REVIEW relative to one-month benchmark |
+| Quality / ingestion | C289 High<Low and outlier findings unresolved; C307 XLSX empty; C308 FBIL reference fixing is non-equivalent | BLOCKED / NOT_ADMITTED |
+- Detail: docs/GCR_CONTINUATION309_RBI_DBIE_OFFICIAL_METADATA_TIMELINESS_AND_DATA_LINEAGE_AUDIT_20261128.md; next: fresh manual official DBIE export with exact bytes/hash and date tail later than 31-Jul-2026; no automation absent explicit permission. No CCIL/FBIL substitution, no matrix edit, ₹0, production unchanged.
