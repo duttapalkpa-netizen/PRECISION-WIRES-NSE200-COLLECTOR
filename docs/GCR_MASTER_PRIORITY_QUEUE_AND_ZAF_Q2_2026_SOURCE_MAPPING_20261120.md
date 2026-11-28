@@ -2544,3 +2544,10 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 - Third-party RSI catalogue exposes discovery-only indicator code `IB_FOREX_RT_RN`; not RBI-verified. Dataful secondary snapshots conflict (6,308 rows / 30-Jun-2026 vs indexed 6,331 rows / 31-Jul-2026); no raw payload accepted.
 - Official report-specific metadata/export NOT_CAPTURED; OHLC semantics NOT_ESTABLISHED; C289 BLOCKED/REVIEW; GCR NOT_ADMITTED. Do not repeat secondary catalogue or turnover lookups as official proof.
 - Next C314: only RBI-owned report-specific publication/export reference or authorized browser capture of exact daily interbank report and original export bytes. ₹0; no external contact, guessed endpoint, automation or production change.
+
+ 
+## C314 handoff — RBI-owned publication reference / interbank OHLC export gate (28-Nov-2026)
+- RBI DBIE Brochure 2022 officially names “daily interbank forex rates (USD vis-a-vis INR)” but does not provide current report ID, OHLC semantics, observation window or raw export.
+- RBI URL-change release confirms data.rbi.org.in is official DBIE domain. RBI Report 722 reference-rate polling window (11:45–12:15 IST) is a separate benchmark, not OHLC methodology. RBI turnover releases and MoSPI FTD/GPB Annex-II are turnover/reporting objects, not rate bars.
+- Exact RBI-owned live report ID/metadata/export and OHLC definitions remain NOT_CAPTURED / NOT_ESTABLISHED; C289 BLOCKED/REVIEW; GCR NOT_ADMITTED. No substitutions or raw repairs.
+- Do not repeat generic RBI/MoSPI public-document searches. Next C315 only if public interactive browser session or user-provided official DBIE report capture is available; capture exact metadata and original export bytes/hash/QA. Otherwise preserve blocker. ₹0; no guessed endpoints, scraping, external contact, automation or production change.
