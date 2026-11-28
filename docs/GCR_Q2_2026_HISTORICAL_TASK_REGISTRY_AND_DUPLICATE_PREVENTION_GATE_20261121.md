@@ -1112,3 +1112,7 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - MoSPI Government of India Compendium 2025 metadata identifies RBI DBIE daily interbank USD/INR series, daily frequency, one-month timeliness, collection from AD Category-I banks and authorised standalone Primary Dealers through CIMS, and final RBI FMRD validation. Metadata dates 14/15-May-2026; MoSPI directs users to source agencies for current updates.
 - Existing TXT latest date 31-Jul-2026 is 120 calendar days old on 28-Nov-2026; stale relative to the one-month benchmark, but not proof of formal SLA breach. C289 OHLC anomalies remain blocked; C307 XLSX empty; C308 FBIL reference fixing remains non-equivalent. No new payload or automation permission established; no GCR admission.
 - Detail: docs/GCR_CONTINUATION309_RBI_DBIE_OFFICIAL_METADATA_TIMELINESS_AND_DATA_LINEAGE_AUDIT_20261128.md. No country matrix change; ₹0; UNKNOWN never PASS; production invariants unchanged.
+
+
+
+| FX / India DBIE | RBI DBIE public daily USD/INR | C306–C310; official Master Direction FTD/GPB and CIMS reporting | DBIE OHLC field semantics NOT_ESTABLISHED; C289 High<Low anomaly unresolved; OHLC admission BLOCKED | CLOSED for generic Master Direction / Annex-II interpretation; do not repeat | Only a new official DBIE-specific data dictionary/methodology with field definitions, observation window and aggregation semantics |
