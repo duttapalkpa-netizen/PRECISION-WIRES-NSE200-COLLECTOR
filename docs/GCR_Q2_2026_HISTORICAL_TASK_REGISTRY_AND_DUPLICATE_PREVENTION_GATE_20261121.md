@@ -1116,3 +1116,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 
 
 | FX / India DBIE | RBI DBIE public daily USD/INR | C306–C310; official Master Direction FTD/GPB and CIMS reporting | DBIE OHLC field semantics NOT_ESTABLISHED; C289 High<Low anomaly unresolved; OHLC admission BLOCKED | CLOSED for generic Master Direction / Annex-II interpretation; do not repeat | Only a new official DBIE-specific data dictionary/methodology with field definitions, observation window and aggregation semantics |
+
+
+## Continuation 311 — RBI DBIE USD/INR OHLC official documentation gap adjudication (28-Nov-2026)
+- Preflight re-read current Ledger, Queue, Registry, fixed 63-country matrix and Library Mother File; reused C289/C306–C310 evidence without repeat extraction or processing.
+- RBI Data Definitions page (17-Jun-2026) yielded no DBIE OHLC field definition. MoSPI 2025 entry 4.1.58 covers Forex Turnover and points to FTD/GPB Annex-II; that reporting methodology is not a public OHLC dictionary. RBI older spot/interbank definitions and reference-rate explanation are generic and non-equivalent.
+- Decision: OHLC Open/High/Low/Close semantics and observation window NOT_ESTABLISHED; C289 anomaly BLOCKED/REVIEW; GCR NOT_ADMITTED. No raw data, 63-country matrix, or production change.
+- Detail: `docs/GCR_CONTINUATION311_RBI_DBIE_USDINR_OFFICIAL_OHLC_DOCUMENTATION_GAP_ADJUDICATION_20261128.md`; commit `20871c5ae02ced8e58824f4bb42fede229cd1deb`. Next only official report-specific DBIE metadata/export footnote or RBI OHLC data dictionary. ₹0; UNKNOWN never PASS; no external contact or automation.
