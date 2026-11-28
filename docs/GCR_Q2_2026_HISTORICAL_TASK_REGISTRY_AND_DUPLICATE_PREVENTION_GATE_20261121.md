@@ -1123,3 +1123,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - RBI Data Definitions page (17-Jun-2026) yielded no DBIE OHLC field definition. MoSPI 2025 entry 4.1.58 covers Forex Turnover and points to FTD/GPB Annex-II; that reporting methodology is not a public OHLC dictionary. RBI older spot/interbank definitions and reference-rate explanation are generic and non-equivalent.
 - Decision: OHLC Open/High/Low/Close semantics and observation window NOT_ESTABLISHED; C289 anomaly BLOCKED/REVIEW; GCR NOT_ADMITTED. No raw data, 63-country matrix, or production change.
 - Detail: `docs/GCR_CONTINUATION311_RBI_DBIE_USDINR_OFFICIAL_OHLC_DOCUMENTATION_GAP_ADJUDICATION_20261128.md`; commit `20871c5ae02ced8e58824f4bb42fede229cd1deb`. Next only official report-specific DBIE metadata/export footnote or RBI OHLC data dictionary. ₹0; UNKNOWN never PASS; no external contact or automation.
+
+ 
+## Continuation 312 — RBI DBIE Forex Market navigation and report-specific metadata access audit (28-Nov-2026)
+- Preflight re-read current Ledger, Queue, Registry, C311 report and Library Mother File / pages 32–37 FX registers; reused prior evidence and skipped completed C289/C307–C311 tasks.
+- RBI April-2026 Comprehensive Guide maps monthly RBI USD purchase/sale Table 4 to Statistics > Financial Market > Forex Market; Table 4 is not daily interbank OHLC. RBI DBIE Brochure 2022 confirms the daily interbank USD/INR series exists but does not define its modern report ID, OHLC fields, observation window or aggregation.
+- Official portal root returned 418 and /DBIE/ returned a JS shell with no readable catalogue through this retrieval surface. Access limitation only; no claim of outage or nonexistence.
+- Status: report-specific metadata NOT_LOCATED / NOT_CAPTURED; OHLC semantics NOT_ESTABLISHED; C289 BLOCKED/REVIEW; GCR NOT_ADMITTED. No mirror/API, substitution, raw data change or matrix edit.
+- Detail: `docs/GCR_CONTINUATION312_RBI_DBIE_FOREX_MARKET_NAVIGATION_AND_REPORT_METADATA_ACCESS_AUDIT_20261128.md`; commit `6eacea7c66f8f9b95e1ba419a12a4c851ed2b0a2`. Next C313 normal browser manual navigation to inspect exact official daily interbank report metadata/footnotes and actual export; if unavailable, preserve blocker. ₹0; UNKNOWN never PASS; no unapproved automation or production change.
