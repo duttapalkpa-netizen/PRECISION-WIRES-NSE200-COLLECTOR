@@ -1085,3 +1085,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Official Website Terms prohibit systematic or automated collection including scraping, data mining, extraction and harvesting; commercial use requires express written consent. Therefore CCIL automated website acquisition is CLOSED / NOT_ADMISSIBLE absent separate written authorization.
 - Existing five CSVs remain unchanged as user-uploaded evidence; no new CCIL acquisition. No legal conclusion about the user's past download route. No redistribution, automated downloader, scraper, dedup, OHLC or GCR admission; no matrix edit.
 - Detail: docs/GCR_CONTINUATION305_CCIL_DATA_SHARING_POLICY_AND_AUTOMATED_COLLECTION_TERMS_GATE_20261128.md. ₹0; no external contact without explicit approval; UNKNOWN never PASS; production invariants unchanged.
+
+
+## Continuation 306 — RBI DBIE research-use / automated acquisition terms audit (28-Nov-2026)
+- Preflight reread current Ledger, Queue, Registry, fixed cohort, Library Mother File and C289/C305. Reused existing RBI TXT hash/QA; no duplicate download or scan.
+- RBI Copyright Policy permits accurate, unmodified reproduction with RBI acknowledgement, subject to third-party rights. DBIE FAQ says public access without account and permits research use with courtesy to DBIE/RBI. May-2022 brochure describes reusable/downloadable time-series and lists daily interbank USD/INR rates.
+- RBI DBIE is a stronger official candidate for manual, cited research downloads. Explicit API/scraping/scheduled acquisition permission was not found; automation remains NOT_ESTABLISHED. No automated collector approved or built.
+- C289's latest date 31-Jul-2026, High/Low inversion and outliers remain unchanged; no column swap, OHLC or GCR ingestion. Keep separate from CCIL SPOT transaction records and FBIL benchmark rates.
+- Detail: docs/GCR_CONTINUATION306_RBI_DBIE_USDINR_RESEARCH_REUSE_AND_AUTOMATION_TERMS_AUDIT_20261128.md. ₹0; no external contact; UNKNOWN never PASS; production invariants unchanged.
