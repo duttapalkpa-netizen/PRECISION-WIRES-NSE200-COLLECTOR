@@ -1105,3 +1105,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Preflight reread current Ledger, Queue, Registry, fixed cohort, Library Mother File and C305–C307. Reused DBIE interbank source audit; no duplicate data download or CCIL route attempt.
 - Official RBI Reference Rate Archive page exposes USD selection, From/To date fields and Excel download. No export payload or selected date observations captured. RBI Press Release 2018-2019/35 states FBIL assumed USD/INR reference-rate computation/dissemination from 10-Jul-2018; RBI homepage 27-Nov-2026 attributes current reference rates to FBIL.
 - Treat as separate reference benchmark, not interbank OHLC or CCIL SPOT. Locator PASS; payload NOT_CAPTURED; no merge or GCR admission. Report docs/GCR_CONTINUATION308_RBI_REFERENCE_RATE_ARCHIVE_OFFICIAL_MANUAL_EXPORT_AND_SERIES_BOUNDARY_20261128.md. ₹0; no unapproved automation, no external contact; production unchanged.
+
+
+## Continuation 309 — RBI DBIE official metadata timeliness and lineage audit (28-Nov-2026)
+- Preflight reread current Ledger, Queue, Registry, fixed cohort, Library Mother File and C306–C308 reports; reused C289 data QA, no repeated extraction or arithmetic.
+- MoSPI Government of India Compendium 2025 metadata identifies RBI DBIE daily interbank USD/INR series, daily frequency, one-month timeliness, collection from AD Category-I banks and authorised standalone Primary Dealers through CIMS, and final RBI FMRD validation. Metadata dates 14/15-May-2026; MoSPI directs users to source agencies for current updates.
+- Existing TXT latest date 31-Jul-2026 is 120 calendar days old on 28-Nov-2026; stale relative to the one-month benchmark, but not proof of formal SLA breach. C289 OHLC anomalies remain blocked; C307 XLSX empty; C308 FBIL reference fixing remains non-equivalent. No new payload or automation permission established; no GCR admission.
+- Detail: docs/GCR_CONTINUATION309_RBI_DBIE_OFFICIAL_METADATA_TIMELINESS_AND_DATA_LINEAGE_AUDIT_20261128.md. No country matrix change; ₹0; UNKNOWN never PASS; production invariants unchanged.
