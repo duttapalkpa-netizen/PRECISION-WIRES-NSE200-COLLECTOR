@@ -1131,3 +1131,12 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Official portal root returned 418 and /DBIE/ returned a JS shell with no readable catalogue through this retrieval surface. Access limitation only; no claim of outage or nonexistence.
 - Status: report-specific metadata NOT_LOCATED / NOT_CAPTURED; OHLC semantics NOT_ESTABLISHED; C289 BLOCKED/REVIEW; GCR NOT_ADMITTED. No mirror/API, substitution, raw data change or matrix edit.
 - Detail: `docs/GCR_CONTINUATION312_RBI_DBIE_FOREX_MARKET_NAVIGATION_AND_REPORT_METADATA_ACCESS_AUDIT_20261128.md`; commit `6eacea7c66f8f9b95e1ba419a12a4c851ed2b0a2`. Next C313 normal browser manual navigation to inspect exact official daily interbank report metadata/footnotes and actual export; if unavailable, preserve blocker. ₹0; UNKNOWN never PASS; no unapproved automation or production change.
+
+ 
+## Continuation 313 — RBI DBIE manual-access attempt and external catalogue cross-check (28-Nov-2026)
+- Preflight re-read current Ledger, Queue, Registry, C312 report, Library Mother File and FX evidence pages 30, 32–39; skipped prior PASS audits C289/C307–C312.
+- Official DBIE normal route returned a JS shell with zero readable lines; no interactive session available to submit a report search/export form. No guessed API, scraping, reverse engineering or bypass.
+- MoSPI 2024 entry 4.1.59 and RBI turnover press releases cover daily merchant/interbank turnover in USD million, not USD/INR OHLC.
+- Third-party RSI catalogue's `IB_FOREX_RT_RN` is discovery-only, not verified by RBI. Dataful secondary snapshots conflict: 6,308 rows/latest 30-Jun-2026 vs indexed 6,331 rows/latest 31-Jul-2026; no file downloaded or admitted.
+- Status: official report ID/metadata/export NOT_CAPTURED; OHLC semantics NOT_ESTABLISHED; C289 BLOCKED/REVIEW; GCR NOT_ADMITTED. No raw file/matrix changes or substitutions.
+- Detail: `docs/GCR_CONTINUATION313_RBI_DBIE_MANUAL_ACCESS_AND_SECONDARY_CATALOGUE_CROSSCHECK_20261128.md`; commit `73b0b25b10ce588164f8bab77992511cde8c5930`. Next C314 requires RBI-owned report-specific publication/export reference or authorized browser capture of exact report and original bytes. ₹0; UNKNOWN never PASS; no automation or production changes.
