@@ -1066,3 +1066,9 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - This supports RBI DBIE as a stronger official manual research source than CCIL for this project. It does not grant explicit API/scraping/scheduled-automation permission; that remains NOT_ESTABLISHED. Do not infer unrestricted redistribution/commercial use. No new download performed.
 - C289 High/Low inversion and outlier issues remain BLOCKED; no silent repair or OHLC generation. Keep DBIE daily interbank series separate from CCIL transaction SPOT and FBIL reference fixing. No matrix edit/production change.
 - Report: docs/GCR_CONTINUATION306_RBI_DBIE_USDINR_RESEARCH_REUSE_AND_AUTOMATION_TERMS_AUDIT_20261128.md; report commit `6b8da3f925e1dd470b3fe0adad383cc46b1110b4`; report blob pending final read-back. ₹0; no external contact; UNKNOWN never PASS.
+
+
+## Continuation 307 — RBI DBIE XLSX intake validation / empty-export classification (28-Nov-2026)
+- Preflight reread current Ledger, Queue, Registry, fixed 63-country matrix, Library Mother File and C306/C289. Exact Library XLSX Daily Interbank Forex Rates (USD vis-a-vis INR)(1).xlsx (file id file_00000000bb648211b164e248f8375c0d) was materialized read-only; 5,302 bytes, SHA-256 7d730c669776fdabb6ca63a1b6ce299a9da80bd0ef7599649e9445bb658741ad, one sheet, 11×5 cells, title/source/date heading only, no observations.
+- This XLSX is an empty export shell, not an independent history or refreshed coverage. Do not re-upload or merge. Separate TXT remains C289 substantive file (348,819 bytes, 6,330 dates, 08-Aug-2000–31-Jul-2026; hash and QA unchanged).
+- No new download, TXT re-scan, correction, OHLC or GCR admission. Matrix unchanged. Report: docs/GCR_CONTINUATION307_RBI_DBIE_EMPTY_XLSX_INTAKE_AND_DUPLICATE_SOURCE_CLASSIFICATION_20261128.md; commit to be added after read-back. ₹0; no external contact; no unapproved automation; UNKNOWN never PASS.
