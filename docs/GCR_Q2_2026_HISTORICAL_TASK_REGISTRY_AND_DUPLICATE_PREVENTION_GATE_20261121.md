@@ -1093,3 +1093,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - RBI DBIE is a stronger official candidate for manual, cited research downloads. Explicit API/scraping/scheduled acquisition permission was not found; automation remains NOT_ESTABLISHED. No automated collector approved or built.
 - C289's latest date 31-Jul-2026, High/Low inversion and outliers remain unchanged; no column swap, OHLC or GCR ingestion. Keep separate from CCIL SPOT transaction records and FBIL benchmark rates.
 - Detail: docs/GCR_CONTINUATION306_RBI_DBIE_USDINR_RESEARCH_REUSE_AND_AUTOMATION_TERMS_AUDIT_20261128.md. ₹0; no external contact; UNKNOWN never PASS; production invariants unchanged.
+
+
+## Continuation 307 — RBI DBIE empty XLSX intake classification (28-Nov-2026)
+- Preflight reread current Ledger, Queue, Registry, fixed cohort, Library Mother File and C306/C289. Materialized exact Library XLSX file_00000000bb648211b164e248f8375c0d read-only: 5,302 bytes, 11×5 worksheet, only title/source/Date heading and dash marker, zero observation rows. SHA-256 7d730c669776fdabb6ca63a1b6ce299a9da80bd0ef7599649e9445bb658741ad.
+- Classify as EMPTY EXPORT / NOT_DATASET; do not merge or re-upload. Existing RBI TXT C289 remains substantive through 31-Jul-2026; no TXT re-scan or data repair. No OHLC/GCR admission, no country matrix change.
+- Detail: docs/GCR_CONTINUATION307_RBI_DBIE_EMPTY_XLSX_INTAKE_AND_DUPLICATE_SOURCE_CLASSIFICATION_20261128.md. ₹0; no unapproved automation; UNKNOWN never PASS; production invariants unchanged.
