@@ -2515,3 +2515,10 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 | Current Library TXT | Last observation 31-Jul-2026; 120 days old on 28-Nov-2026 | STALE / REVIEW relative to one-month benchmark |
 | Quality / ingestion | C289 High<Low and outlier findings unresolved; C307 XLSX empty; C308 FBIL reference fixing is non-equivalent | BLOCKED / NOT_ADMITTED |
 - Detail: docs/GCR_CONTINUATION309_RBI_DBIE_OFFICIAL_METADATA_TIMELINESS_AND_DATA_LINEAGE_AUDIT_20261128.md; next: fresh manual official DBIE export with exact bytes/hash and date tail later than 31-Jul-2026; no automation absent explicit permission. No CCIL/FBIL substitution, no matrix edit, ₹0, production unchanged.
+
+
+
+## C310 handoff — RBI DBIE USD/INR field semantics (28-Nov-2026)
+- Completed bounded official regulatory-document review. FTD/GPB daily reporting through CIMS is documented, but not the public DBIE OHLC field semantics.
+- DBIE Open/High/Low/Close definitions and observation window remain NOT_ESTABLISHED; C289 OHLC remains BLOCKED/REVIEW; no GCR admission.
+- Next actionable evidence: official DBIE series-specific data dictionary/methodology. Do not repeat C289 raw scan, C307 empty XLSX intake, C308 FBIL archive locator or C309 timeliness audit. Do not infer OHLC from FTD/GPB, CCIL SPOT or FBIL.
