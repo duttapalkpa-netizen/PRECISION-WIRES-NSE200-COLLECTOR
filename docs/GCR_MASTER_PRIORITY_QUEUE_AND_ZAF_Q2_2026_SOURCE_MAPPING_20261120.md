@@ -2551,3 +2551,11 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 - RBI URL-change release confirms data.rbi.org.in is official DBIE domain. RBI Report 722 reference-rate polling window (11:45–12:15 IST) is a separate benchmark, not OHLC methodology. RBI turnover releases and MoSPI FTD/GPB Annex-II are turnover/reporting objects, not rate bars.
 - Exact RBI-owned live report ID/metadata/export and OHLC definitions remain NOT_CAPTURED / NOT_ESTABLISHED; C289 BLOCKED/REVIEW; GCR NOT_ADMITTED. No substitutions or raw repairs.
 - Do not repeat generic RBI/MoSPI public-document searches. Next C315 only if public interactive browser session or user-provided official DBIE report capture is available; capture exact metadata and original export bytes/hash/QA. Otherwise preserve blocker. ₹0; no guessed endpoints, scraping, external contact, automation or production change.
+
+ 
+## C315 handoff — Library interbank FX candidate forensic QA (29-Nov-2026)
+- Existing Library TXT candidate found (348,819 bytes; SHA-256 `ac8cbec57bc8c87b2c4cacd5a02f68620e44672f488bd711fd0f81565ca6bf1c`), source header says RBI but no official URL/report ID/retrieval receipt. 6,330 rows 08-Aug-2000–31-Jul-2026; no parse errors/duplicates/order breaks. Local structural PASS only, NOT_VERIFIED as original RBI export.
+- 6,017/6,124 complete rows have printed High<Low; printed labels pass OHLC bounds on 14 rows only. Hypothetical swap passes 5,971, with 153 remaining failures; do not swap. 21-Mar-2016 Open=3,355.73 outlier matches a secondary compilation's stated misprint. Companion XLSX is only 11×4 shell, no observations.
+- Dataful later snapshot 6,331 rows vs TXT 6,330; Measure of India counts are one per series higher after date-range and misprint handling. Exact one-row reconciliation unresolved. Secondary sources discovery/cross-check only.
+- C289 / candidate OHLC remains BLOCKED; original RBI provenance NOT_VERIFIED; GCR NOT_ADMITTED. No raw repair, no matrix/production change.
+- Next C316: obtain official RBI DBIE report 691 report-page capture and untouched original export with report ID, field order, units, coverage, retrieval timestamp; reconcile one-row gap and 153 residual bound failures against RBI primary only. Do not repeat generic searches or use secondary/mirror as primary. ₹0.
