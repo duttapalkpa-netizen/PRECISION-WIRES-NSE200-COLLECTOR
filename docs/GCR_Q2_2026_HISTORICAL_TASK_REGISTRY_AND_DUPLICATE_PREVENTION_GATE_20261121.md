@@ -1140,3 +1140,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Third-party RSI catalogue's `IB_FOREX_RT_RN` is discovery-only, not verified by RBI. Dataful secondary snapshots conflict: 6,308 rows/latest 30-Jun-2026 vs indexed 6,331 rows/latest 31-Jul-2026; no file downloaded or admitted.
 - Status: official report ID/metadata/export NOT_CAPTURED; OHLC semantics NOT_ESTABLISHED; C289 BLOCKED/REVIEW; GCR NOT_ADMITTED. No raw file/matrix changes or substitutions.
 - Detail: `docs/GCR_CONTINUATION313_RBI_DBIE_MANUAL_ACCESS_AND_SECONDARY_CATALOGUE_CROSSCHECK_20261128.md`; commit `73b0b25b10ce588164f8bab77992511cde8c5930`. Next C314 requires RBI-owned report-specific publication/export reference or authorized browser capture of exact report and original bytes. ₹0; UNKNOWN never PASS; no automation or production changes.
+
+ 
+## Continuation 314 — RBI-owned publication reference and official interbank OHLC export gate (28-Nov-2026)
+- Preflight re-read current Ledger, Queue, Registry, C313 report, Library Mother File and page-34 identity register; skipped completed C289/C307–C313 work.
+- RBI DBIE Brochure 2022 confirms exact daily interbank USD-vis-a-vis-INR series title/existence. RBI 2024 URL-change release confirms data.rbi.org.in as official portal. Neither provides current report ID or raw export.
+- RBI Report 722 is reference-rate polling methodology (11:45–12:15 IST, randomly selected five-minute window), not interbank OHLC. RBI Foreign Exchange Turnover releases and MoSPI FTD/GPB metadata concern USD-million turnover/reporting, not daily rate OHLC.
+- Status: series existence PASS only; live report ID/metadata NOT_CAPTURED; official raw export NOT_ACQUIRED; OHLC semantics NOT_ESTABLISHED; C289 BLOCKED/REVIEW; GCR NOT_ADMITTED. No raw data, matrix or production changes.
+- Detail: `docs/GCR_CONTINUATION314_RBI_OWNED_PUBLICATION_REFERENCE_AND_OFFICIAL_INTERBANK_OHLC_EXPORT_GATE_20261128.md`; commit `58b05b1d2edcf976422659fdeab9c9ae060fac7d`. Next C315 requires public interactive browser or user-provided official DBIE report capture and original export bytes/hash/QA. Do not repeat generic searches. ₹0; UNKNOWN never PASS; no automation or production change.
