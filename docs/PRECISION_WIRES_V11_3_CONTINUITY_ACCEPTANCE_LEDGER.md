@@ -1095,3 +1095,10 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - C310 status: regulatory reporting context DOCUMENTED; DBIE OHLC semantics NOT_ESTABLISHED; raw TXT OHLC admission BLOCKED/REVIEW; GCR NOT_ADMITTED. No matrix change, raw data change, workflow run or production change.
 - Report: docs/GCR_CONTINUATION310_RBI_DBIE_INTERBANK_OHLC_FIELD_SEMANTICS_AND_REPORTING_METHODODOLOGY_AUDIT_20261128.md; commit 67d4222caa12c4f59695320ea6fb94b2a01c5a2c.
 - Next: only an official DBIE-specific data dictionary/methodology defining OHLC fields and time window can close the gate. ₹0; UNKNOWN never PASS; all production invariants unchanged.
+
+
+## Continuation 311 — RBI DBIE USD/INR OHLC official documentation gap adjudication (28-Nov-2026)
+- Preflight re-fetched current Ledger, GCR Priority Queue, Historical Task Registry and fixed 63-country matrix; read Library Mother File 1–53. Reused C289 and C306–C310 findings; no repeat TXT/XLSX scan, hash, download, mirror/API request, workflow run or matrix rebuild.
+- RBI official Data Definitions page (updated 17-Jun-2026) has no DBIE daily USD/INR OHLC field definitions located. MoSPI Compendium 2025 entry 4.1.58 is Turnover in Forex Market; its Annex-II reference concerns FTD/GPB turnover reporting, not public DBIE OHLC semantics. RBI's older generic spot/interbank definitions and noon reference-rate explanation also do not define Open/High/Low/Close or observation window.
+- Official field semantics, bid/ask-vs-transaction basis, contributors/weighting and aggregation remain NOT_ESTABLISHED. C289 High<Low anomaly remains unexplained; raw TXT OHLC remains BLOCKED/REVIEW and GCR NOT_ADMITTED. No repair, swap, synthetic bar, reference-rate or CCIL substitution; no country matrix change.
+- Report: `docs/GCR_CONTINUATION311_RBI_DBIE_USDINR_OFFICIAL_OHLC_DOCUMENTATION_GAP_ADJUDICATION_20261128.md`; report commit `20871c5ae02ced8e58824f4bb42fede229cd1deb`. Next: only official DBIE report-specific metadata/export footnote or RBI data dictionary explicitly defining OHLC fields and observation window. ₹0; no external contact/automation; production invariants unchanged.
