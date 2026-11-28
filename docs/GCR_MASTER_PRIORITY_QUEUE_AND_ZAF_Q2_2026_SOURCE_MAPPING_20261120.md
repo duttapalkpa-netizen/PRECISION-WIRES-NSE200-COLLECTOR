@@ -2486,3 +2486,12 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 | Automated/scheduled collection | No explicit DBIE API/scraping/automation permission found | NOT_ESTABLISHED; no scraper/scheduled collector |
 | Existing RBI TXT | C289 raw hash and QA reused; latest date 31-Jul-2026; High/Low anomaly unresolved | RAW INTEGRITY PASS; DATA QUALITY BLOCKED |
 - Detail: docs/GCR_CONTINUATION306_RBI_DBIE_USDINR_RESEARCH_REUSE_AND_AUTOMATION_TERMS_AUDIT_20261128.md; next: prefer official manual DBIE downloads, keep data citation and source attribution, seek explicit policy before automation; no CCIL/RBI scraping, no column repair/OHLC. ₹0; no IMF query/cohort rebuild/country matrix edit; production unchanged.
+
+
+## Continuation 307 — RBI DBIE Library XLSX empty-export classification (28-Nov-2026)
+| Work package | Result | Status / next action |
+|---|---|---|
+| Exact Library XLSX | 5,302 bytes; 1 sheet, 11×5; title/source/date heading only; no observations; SHA-256 7d730c669776fdabb6ca63a1b6ce299a9da80bd0ef7599649e9445bb658741ad | EMPTY EXPORT / NOT_DATASET |
+| Existing RBI TXT | C289 substantive 6,330-date series through 31-Jul-2026; prior hash/quality findings unchanged | REUSE PRIOR AUDIT; no re-scan |
+| Intake action | No re-upload, merge, synthetic rows or coverage promotion | KEEP XLSX AS FAILED-EXPORT PROVENANCE ONLY |
+- Detail: docs/GCR_CONTINUATION307_RBI_DBIE_EMPTY_XLSX_INTAKE_AND_DUPLICATE_SOURCE_CLASSIFICATION_20261128.md; next: only a new manual official DBIE export with actual observations and later date tail; no automated downloader without official permission. No matrix edit; ₹0; production unchanged.
