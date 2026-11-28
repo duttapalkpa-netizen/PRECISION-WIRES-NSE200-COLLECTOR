@@ -2495,3 +2495,13 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 | Existing RBI TXT | C289 substantive 6,330-date series through 31-Jul-2026; prior hash/quality findings unchanged | REUSE PRIOR AUDIT; no re-scan |
 | Intake action | No re-upload, merge, synthetic rows or coverage promotion | KEEP XLSX AS FAILED-EXPORT PROVENANCE ONLY |
 - Detail: docs/GCR_CONTINUATION307_RBI_DBIE_EMPTY_XLSX_INTAKE_AND_DUPLICATE_SOURCE_CLASSIFICATION_20261128.md; next: only a new manual official DBIE export with actual observations and later date tail; no automated downloader without official permission. No matrix edit; ₹0; production unchanged.
+
+
+## Continuation 308 — RBI Reference Rate Archive manual export route / non-equivalence gate (28-Nov-2026)
+| Work package | Result | Status / next action |
+|---|---|---|
+| RBI archive locator | USD filter, From/To date fields and Excel download affordance on official RBI Reference Rate Archive | LOCATOR PASS; no payload captured |
+| Publisher handoff | FBIL assumed computation/dissemination from 10-Jul-2018; RBI daily reference-rate press releases stopped after 09-Jul-2018 | SOURCE OWNERSHIP BOUNDARY PASS |
+| Series equivalence | Reference Rate is not DBIE interbank OHLC and not CCIL transaction SPOT | NOT_EQUIVALENT; keep separate |
+| Data admission | No actual export bytes/schema/date coverage/hash | NOT_CAPTURED; NOT_ADMITTED |
+- Detail: docs/GCR_CONTINUATION308_RBI_REFERENCE_RATE_ARCHIVE_OFFICIAL_MANUAL_EXPORT_AND_SERIES_BOUNDARY_20261128.md; next: manual official USD archive export by user/authorized operator, then raw-byte/schema/vintage audit; no automation. No matrix change; ₹0; no production change.
