@@ -1099,3 +1099,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Preflight reread current Ledger, Queue, Registry, fixed cohort, Library Mother File and C306/C289. Materialized exact Library XLSX file_00000000bb648211b164e248f8375c0d read-only: 5,302 bytes, 11×5 worksheet, only title/source/Date heading and dash marker, zero observation rows. SHA-256 7d730c669776fdabb6ca63a1b6ce299a9da80bd0ef7599649e9445bb658741ad.
 - Classify as EMPTY EXPORT / NOT_DATASET; do not merge or re-upload. Existing RBI TXT C289 remains substantive through 31-Jul-2026; no TXT re-scan or data repair. No OHLC/GCR admission, no country matrix change.
 - Detail: docs/GCR_CONTINUATION307_RBI_DBIE_EMPTY_XLSX_INTAKE_AND_DUPLICATE_SOURCE_CLASSIFICATION_20261128.md. ₹0; no unapproved automation; UNKNOWN never PASS; production invariants unchanged.
+
+
+## Continuation 308 — RBI Reference Rate Archive manual-export route audit (28-Nov-2026)
+- Preflight reread current Ledger, Queue, Registry, fixed cohort, Library Mother File and C305–C307. Reused DBIE interbank source audit; no duplicate data download or CCIL route attempt.
+- Official RBI Reference Rate Archive page exposes USD selection, From/To date fields and Excel download. No export payload or selected date observations captured. RBI Press Release 2018-2019/35 states FBIL assumed USD/INR reference-rate computation/dissemination from 10-Jul-2018; RBI homepage 27-Nov-2026 attributes current reference rates to FBIL.
+- Treat as separate reference benchmark, not interbank OHLC or CCIL SPOT. Locator PASS; payload NOT_CAPTURED; no merge or GCR admission. Report docs/GCR_CONTINUATION308_RBI_REFERENCE_RATE_ARCHIVE_OFFICIAL_MANUAL_EXPORT_AND_SERIES_BOUNDARY_20261128.md. ₹0; no unapproved automation, no external contact; production unchanged.
