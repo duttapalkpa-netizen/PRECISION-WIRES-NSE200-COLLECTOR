@@ -2822,3 +2822,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Direct open of the analytical PDF, XLSX and interactive DBP17 route still failed (cache miss/internal error). The indexed DBP22 generator page is visible but selected-period values are not exposed. Therefore no Q2 portfolio A/L number, raw file bytes, SHA-256 or vintage is claimed.
 - IMF SDDS NSDP page states last update 27-Nov-2026 and reports Q2/26 portfolio investment net USD -29.00m. This is a net-only national summary statistic; it does not close the separate A/L gate.
 - Status remains source discovery PASS; national dual-leg capture NOT_CAPTURED; dual-leg comparison NOT_DONE; same-vintage PENDING; MDA full acceptance NO; aggregate NOT_AUTHORIZED.
+
+
+## Continuation 340 Part-4 — MDA DBP22 official series-tree boundary (29-Nov-2026)
+- DBP22 officially exposes quarterly EUR/USD 2026 report configuration and distinct portfolio investment asset 3.a.2 / liability 3.p.2 series. Selected Q2 output could not be retrieved because direct open returned cache miss; no guessed API route.
+- MDA remains dual-leg NOT_CAPTURED / NOT_DONE; vintage PENDING; FULL_PASS NO; aggregate NOT_AUTHORIZED. NBM/IMF net-only values and IIP stocks are not proxies.
+- Duplicate prevention: do not repeat DBP22 tree search or IMF retrieval. Resume only with selected-period official export/raw attachment bytes plus metadata and SHA-256. Fixed cohort unchanged.
