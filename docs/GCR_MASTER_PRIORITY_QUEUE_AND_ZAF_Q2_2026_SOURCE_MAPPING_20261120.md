@@ -2805,3 +2805,11 @@ Execution decision: LKA trade overlay completed (bounded). LKA national BOP rema
 - DGCIS_DATA (6)–(25) are 20 additional CSVs / ten annual value-quantity pairs; 152,697 data rows; all pair sequences align. HS8 width is eight characters.
 - Do not classify as ten countries yet: partner-country and import/export direction fields are missing. Repeated HS8 codes exist in all files, so unique-HS8 key/aggregation is HOLD pending identification of hidden report grain.
 - Obtain country/direction/vintage/filter manifest for each pair, then resolve repeated HS8 rows before issuer overlay. Report: docs/GCR_CROSS_COUNTRY_DGCIS_HS8_LIBRARY_INVENTORY_20261129.md.
+
+
+## Continuation 340 — MDA Moldova Q2-2026 source gate (29-Nov-2026)
+| Country | Priority / evidence fingerprint | Status | Duplicate-prevention decision | Reopen only if |
+|---|---|---|---|---|
+| MDA Moldova | NBM Q2-2026 BOP release 30-Sep-2026; standard/detailed/analytic BPM6 XLSX links; IMF SDDS NSDP; prior archived IMF Q2 observations | C340 report: docs/GCR_CONTINUATION340_MOLDOVA_Q2_2026_NATIONAL_PORTFOLIO_FLOW_SOURCE_GATE_20261129.md | Official source routes and net aggregate discovered; direct XLSX retrieval failed; A/L raw transactions and same-vintage NOT_CAPTURED. Do not use IIP stocks or net totals as A/L proxies; no IMF re-query. | Auditable capture of NBM Q2 XLSX bytes/hash and exact separate portfolio A/L flow lines with vintage metadata. |
+
+Execution decision: MDA national-source gate remains open / NOT_DONE for dual-leg numeric validation; source discovery PASS only. Fixed 63-country cohort unchanged.
