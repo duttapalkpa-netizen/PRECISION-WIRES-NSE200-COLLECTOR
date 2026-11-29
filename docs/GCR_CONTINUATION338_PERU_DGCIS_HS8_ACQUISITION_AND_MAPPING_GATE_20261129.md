@@ -94,3 +94,55 @@ The public retrieval interface exposed the filters but did not return the post-s
   - User manual: https://trade-analytics.commerce.gov.in/public/de/quickfiles/User_manual_Public_Dashboard.pdf
   - DGCIS separate priced dissemination policy (excluded): https://www.dgciskol.gov.in/data_dissemination_fee_structure.aspx
 - No code/workflow dispatch, no production integration, no BOP/cohort/matrix change. CORE-672, Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E and IPO-PLX V2.0 unchanged. ₹0; no paid API or service; UNKNOWN never PASS.
+
+
+## C338 Part-4 — Library DGCIS Peru FY2025-26 annual HS8 data captured and integrity-audited (29-Nov-2026)
+### 1. Library files inspected
+Five raw CSVs found in the Library and materialized byte-for-byte for analysis:
+| File | Size bytes | SHA-256 | Direction / content | HS8 rows |
+|---|---:|---|---|---:|
+| DGCIS_DATA (1).csv | 621,847 | defe2054901fbc01fc6df80a728f1555bbd0939847fa943838ecab32b83c8a3f | India exports to Peru; monthly value, April 2025–February 2026 only | 2,586 |
+| DGCIS_DATA (2).csv | 212,144 | c4143db2ca2766985bbd8915ecf525896a3ce39e1f6147eb9c8e4ab2a413b204 | India exports to Peru; FY2025-26 annual value | 2,646 |
+| DGCIS_DATA (3).csv | 12,355 | 6c273db8aec7eebc45635be86b94a794245720710e1b8d540ef64b7b223d5150 | India imports from Peru; FY2025-26 annual value | 154 |
+| DGCIS_DATA (4).csv | 12,522 | b395b05a5803e5538a57783d9f38e9a2b9e1aaeddc7fa8492036548e2e7a637d | India imports from Peru; FY2025-26 annual quantity by unit | 154 |
+| DGCIS_DATA (5).csv | 214,257 | 1fda99fd9e69bee6aea548e7f4ee3a1191c45797c1ed123afad085dc77909c70 | India exports to Peru; FY2025-26 annual quantity by unit | 2,646 |
+
+### 2. Direction and annual totals (source TOTAL rows)
+- India exports to Peru: INR 10,159.721 crore; USD 1,149.132 million.
+- India imports from Peru: INR 79,062.274 crore; USD 8,870.465 million.
+- Peru-to-India value is about 7.72x India-to-Peru value for these FY25-26 files.
+- Direction assignment cross-checked against C337's separately recorded FY25-26 bilateral values; annual value and quantity code sets match exactly in both directions.
+
+### 3. HS8 structural QA
+- India exports to Peru: 2,646 annual HS8 rows; 2,646 unique codes; all 8 digits; no duplicate HS8; no blank core fields; annual value code set = annual quantity code set; HS descriptions match for all codes.
+- India imports from Peru: 154 annual HS8 rows; 154 unique codes; all 8 digits; no duplicate HS8; no blank core fields; annual value code set = annual quantity code set; HS descriptions match for all codes.
+- Quantity fields parse numerically with no negative or null quantities. Export quantity: 42 zero-quantity rows; import quantity: 9 zero-quantity rows.
+- Quantity units are mixed and must not be summed as a single physical total. India exports to Peru unit counts: KGS 1,707; NOS 751; SQM 113; PRS 28; MTR 17; CTM 13; TON 7; KG 5; LTR 1; CBM 1; CRT 1; blank/whitespace 2 (both zero-quantity special transaction/sample rows). India imports from Peru: KGS 119; NOS 31; LTR 2; blank/whitespace 1 (zero-quantity sample row). Keep each unit separate.
+- Annual detail-row sums versus source TOTAL rows have small rounding residuals: exports detail USD 1,149.095m vs total 1,149.132m (difference 0.037m); detail INR 10,159.712cr vs total 10,159.721cr (0.009cr). Imports detail USD 8,870.467m vs total 8,870.465m (0.002m); detail INR 79,062.277cr vs total 79,062.274cr (0.003cr). Preserve source TOTAL rows and record these as small rounding/display residuals, not forced adjustments.
+
+### 4. Monthly coverage failure — India exports to Peru only
+- DGCIS_DATA (1).csv has 11 monthly pairs: Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec, Jan, Feb. March-2026 is absent.
+- Monthly file has 2,586 unique HS8 codes, while annual export value/quantity have 2,646; 60 annual HS8 codes are absent from the monthly file.
+- Monthly TOTAL row sums to USD 1,031.559m across its 11 supplied months; annual export TOTAL is USD 1,149.132m. Do not label this a complete 12-month time series or infer March per HS8 by residual allocation.
+- Monthly detail rows sum to USD 1,031.343m, differing from the monthly TOTAL-row sum by USD 0.216m; monthly INR detail sums to INR 9,069.021cr vs monthly TOTAL-row sum INR 9,069.103cr (difference INR 0.082cr). These source display/aggregation residuals are recorded.
+- Monthly file code set is a subset of annual export code set; no extra codes or duplicate HS8 rows. Annual HS8 value+quantity dataset remains structurally complete; monthly coverage gate remains FAIL/PENDING until March and the 60 absent HS8 records are resolved.
+
+### 5. Initial commodity concentration screen — Peru exports to India
+From annual India-import-from-Peru value file (USD million):
+- HS 71081290, unwrought gold, other forms: USD 7,920.946m (89.296% of total).
+- HS 26030000, copper ores and concentrates: USD 720.593m (8.124%).
+- HS 80011090, tin primary forms: USD 64.784m (0.730%).
+- HS 71069229, semi-manufactured silver: USD 37.618m (0.424%).
+- HS 71069221, high-purity semi-manufactured silver: USD 34.128m (0.385%).
+- Gold plus copper ores = 97.419% of the file's Peru-to-India import value. This is a concentration screen only, not issuer revenue/procurement exposure and not a stock catalyst.
+- India exports to Peru top items include passenger cars HS87032291 USD125.396m (10.913%), motorcycles HS87112029 USD69.731m (6.068%), cotton yarn HS52052310 USD66.859m (5.818%), three-wheelers HS87032120 USD59.761m (5.201%), and cotton yarn HS52052210 USD51.657m (4.495%).
+
+### 6. Evidence status and next gates
+- Annual FY2025-26 HS8 value+quantity payloads for both trade directions: DATA_CAPTURED / structural QA PASS.
+- Monthly India-export-to-Peru file: PARTIAL (11/12 months, 60 HS8 missing vs annual).
+- FY2025-26 DGCIS mapping workbook: NOT_FOUND in Library; bytes/hash not captured; mapping vintage applicability remains UNKNOWN.
+- Source URL, exact interactive filter screenshot, extraction timestamp, Year Type (Final/Revised Final) and dashboard export metadata are not embedded in the five CSVs. Thus raw content integrity is verifiable, but official-source provenance/vintage remains PARTIAL until portal metadata or matching official mapping/release note is attached.
+- Next: (a) retrieve missing March monthly HS8 and reconcile all 12 months to annual totals; (b) obtain FY25-26 mapping workbook and compare with portal's stated 2026-27 current mapping; (c) only then map high-value HS8 items to Indian NSE issuer procurement/revenue disclosures and verify materiality; (d) synchronized NSE/sector/flow confirmation.
+- No importer/exporter identity is supplied by these aggregate customs CSVs. Do not infer a listed company from a commodity match alone. No NSE signal.
+- C338 status revised: annual value+quantity data capture PASS; monthly series FAIL/PENDING; mapping/vintage PENDING; issuer-level exposure NOT_STARTED; NSE confirmation NOT_STARTED. This supersedes earlier blanket "raw payload NOT_CAPTURED" status for the annual files only; it does not close the monthly/mapping gate.
+- Invariants unchanged: ₹0, free sources only; fixed 63-country cohort and BOP state unchanged; CORE-672, Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E and IPO-PLX V2.0 unchanged; no workflow dispatch or production change.
