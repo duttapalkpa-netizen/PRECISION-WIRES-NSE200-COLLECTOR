@@ -1246,3 +1246,13 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Exact extraction spec: FY25-26 Apr-Mar and FY26-27 Apr-Sep; Bangladesh; separate Export/Import; HS8; Value USDm and Volume separate; split monthly if >10k; save untouched bytes/hash, filters, update/vintage and QA. Raw BGD HS8 payload NOT_CAPTURED; CAPTCHA/download NOT_EXECUTED; GCR NOT_ADMITTED.
 - BGD C239 national BOP remains separate: portfolio A/L NOT_CAPTURED; vintage UNKNOWN; FULL_PASS NO; aggregate NOT_AUTHORIZED. No matrix/cohort/production/workflow changes.
 - Detail: docs/GCR_CONTINUATION330_BANGLADESH_DGCIS_HS8_TRADE_DATA_ACQUISITION_GATE_AUDIT_20261129.md; report commit 546b8e27f367793860adb190bd62cf219bdbda38. Next: normal public portal download and original bytes, plus official 2026-27 mapping/change notice; then QA and issuer/NSE join. ₹0; UNKNOWN never PASS.
+
+
+## Continuation 331 — Vietnam VNM India trade-to-equity overlay (29-Nov-2026)
+- Preflight re-read current Ledger, Queue, Registry, fixed 63-country matrix, Library Mother File and C330. VNM matrix status source FOUND, capture NO, A/L NOT_CAPTURED, vintage UNKNOWN, FULL_PASS NO, aggregate NOT_AUTHORIZED.
+- Reused VNM C59/C124. C124 already closed official SBV Q2-2026 national portfolio dual-leg source search; no repeat SBV annual reports, NSO adjacent releases, IMF query or cohort rebuild. Trade overlay is a distinct workstream.
+- Official Embassy Hanoi page: FY2025-26 bilateral merchandise trade USD18.28bn (+15.98%); India exports USD6,665.86m; Vietnam fifth-largest ASEAN partner/19th global. Embassy's printed Vietnam-export-to-India unit is malformed (“USD 11,615.23 billion”); do not use or silently correct. Commodity summaries recorded as profile evidence, not raw HS8.
+- IBEF Oct-2026 secondary profile cross-check: USD18.27bn trade, exports USD6.66bn/imports USD11.61bn; commodity summary remains secondary. Joint Statement 06-May-2026: USD25bn 2030 target, market-access/supply-chain and investment cooperation.
+- Issuer-specific exposure, dated catalyst, synchronized NSE price-volume/sector relative strength and FII/DII confirmation NOT_VALIDATED/NOT_CAPTURED; no stock call or factor admission. Raw DGCIS HS8 payload/hash NOT_CAPTURED.
+- VNM national BOP remains PARTIAL / NOT PASS under C124; no matrix/cohort/denominator change.
+- Detail: docs/GCR_CONTINUATION331_VIETNAM_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md; report commit 9b4d91d2a626ca4db9ac588deab63ffd908183d4. Next: advance to next eligible in-cohort country after fresh matrix and route-history preflight; reopen VNM only on genuinely new official trade raw data/issuer evidence or new Q2 dual-leg BOP publication. ₹0; UNKNOWN never PASS.
