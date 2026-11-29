@@ -2654,3 +2654,12 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 - Conditional sector map: power/metals/cement/logistics; edible oils/FMCG/food processing; steel/mining; chemicals/fertilizers/paints; EMS/electronics; engineering/pharma/food exporters. Company-level exposure and market direction not validated; no 1–5 session stock pick or trade call.
 - Report: docs/GCR_CONTINUATION325_INDONESIA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md; commit ce471c366bedb61f1a648e6034212a76c1cb18ec.
 - No cohort/matrix, production, workflow or invariant changes. Next: Malaysia only after fresh PASS/vintage/route-history review; keep non-cohort priority countries outside denominator.
+
+
+## Continuation 326 — Tier-1 Malaysia trade-to-equity transmission audit (29-Nov-2026)
+- Preflight re-read current Master Ledger, GCR queue, Historical Task Registry, fixed 63-country matrix, India Trade Exposure overlay, Library Mother File 1–53, MYS BNM/IMF reconciliation and C299 vintage report. MYS is in the fixed cohort; existing asset/liability numeric PASS preserved, vintage PENDING, FULL_PASS=NO, aggregate NOT_AUTHORIZED.
+- Skipped completed PASS work: BNM 1200-middle daily/monthly raw capture, 60-row Q2 FX mean and monthly cross-check, sign mapping, separate IMF asset/liability numeric comparisons. Reused C299 DOSM revision-policy/net corroboration and vintage chronology. No IMF GET, BNM recapture, FX re-download, numeric repeat or matrix update.
+- Distinct India trade overlay: Indian FY2025-26 series (IBEF/Department of Commerce) exports USD6.82bn, imports USD14.17bn, total USD20.99bn. Main imports: vegetable oil USD3.18bn, electronic goods USD2.70bn, non-ferrous metals USD1.45bn, machinery USD1.40bn, chemicals USD0.764bn, petroleum USD0.735bn. Exports led by engineering USD1.69bn and petroleum products USD1.68bn.
+- Malaysia MFA separately reports CY2025 bilateral trade USD18.59bn; not blended with Indian FY series. Product/sector map includes palm oil, E&E, metals, machinery, chemicals, petroleum, engineering and food exports. Issuer-specific exposure and current market catalyst not validated; no 1–5 session stock pick or trade call.
+- Report: docs/GCR_CONTINUATION326_MALAYSIA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md; commit 24340a87cbbc40467d221059ca4400d5f9ea80b0.
+- No matrix/cohort/production/workflow change. Next country selection must re-check fixed cohort and duplicate-route registry; MYS BOP/FX work remains closed absent a new observation-level vintage source.
