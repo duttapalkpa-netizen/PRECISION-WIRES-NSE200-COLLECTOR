@@ -2663,3 +2663,15 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 - Malaysia MFA separately reports CY2025 bilateral trade USD18.59bn; not blended with Indian FY series. Product/sector map includes palm oil, E&E, metals, machinery, chemicals, petroleum, engineering and food exports. Issuer-specific exposure and current market catalyst not validated; no 1–5 session stock pick or trade call.
 - Report: docs/GCR_CONTINUATION326_MALAYSIA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md; commit 24340a87cbbc40467d221059ca4400d5f9ea80b0.
 - No matrix/cohort/production/workflow change. Next country selection must re-check fixed cohort and duplicate-route registry; MYS BOP/FX work remains closed absent a new observation-level vintage source.
+
+
+## Continuation 327 — Tier-2 Thailand India trade-to-equity transmission audit (29-Nov-2026)
+- Preflight re-read current Ledger, Queue, Registry, fixed 63-country matrix, India Trade Exposure overlay, Library Mother File 1–53, and THA C209/C300 history. Reused C323–C326 overlays; THA is in the fixed cohort.
+- Reused THA BOP numeric PASS evidence (assets +4,679.07 USDm; liabilities -238.36 USDm; both comparisons PASS) and C300 annual revision boundary. Vintage remains PENDING; FULL_PASS=NO; aggregate NOT_AUTHORIZED. No BOT/IMF numeric recalculation, IMF GET, or matrix update.
+- New FY2025-26 trade overlay: PIB 16-Nov-2026 reports bilateral trade USD21.49bn, +12.6% y/y, 16.7% of India's ASEAN trade. IBEF Oct-2026 profile reports USD21.47bn (exports 5.05bn, imports 16.42bn); USD0.02bn discrepancy retained, not reconciled.
+- Commodity map: imports led by gems/precious stones/precious-metal articles USD4.37bn, machinery USD2.00bn, electrical machinery USD1.85bn, plastics USD1.49bn, fats/oils USD1.48bn; exports led by machinery USD811.96m, gems USD684.47m, marine products USD356.95m, vehicles USD306.77m. IBEF secondary profile, not raw DGCIS extract.
+- Mapped conditional sectors: capital goods/engineering, electrical/electronics/EMS, gems/jewellery, plastics/chemicals/rubber/tyres, auto/metal/cables, seafood/pharma/food oils, tourism/logistics/fintech. JTC discussions on AITIGA, market access, UPI–PromptPay and local-currency settlement are policy context, not implemented catalysts.
+- Company-specific exposure, dated issuer catalyst and synchronized NSE confirmation NOT_ESTABLISHED; no 1–5 session stock call. Trade overlay does not alter BOP A/L evidence or production.
+- Report: `docs/GCR_CONTINUATION327_THAILAND_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md`; source: PIB 16-Nov-2026, Department of Commerce TIA/DGCIS portal, IBEF Oct-2026 country profile.
+- Next: continue with next eligible in-cohort country only after fresh matrix/route-history preflight. THA BOP reopens only on portfolio-specific revision metadata or matched IMF observation-vintage evidence.
+- Fixed cohort/denominator, ₹0 and all production invariants unchanged.
