@@ -2,7 +2,7 @@
 Date: 29-Nov-2026 (Asia/Kolkata)
 
 ## Decision
-LIBRARY ORIGINAL FILE BYTE INTEGRITY AND 23-SERIES STRUCTURAL QA PASS; OFFICIAL DDP PACKAGE IDENTITY/VINTAGE/23-SERIES COUNT MATCH; INR SERIES CONTENT MATCH WAS PREVIOUSLY CHECKED 10/10; OTHER 22 SERIES HAVE NOT BEEN INDEPENDENTLY ROW-MATCHED TO THEIR COUNTRY PAGES; ORIGINAL DOWNLOAD RECEIPT/HTTP PROVENANCE NOT_ESTABLISHED; FULL HISTORY, REVISION/PIT AND GCR ADMISSION NOT_DONE / NOT_ADMITTED.
+LIBRARY ORIGINAL FILE BYTE INTEGRITY AND 23-SERIES STRUCTURAL QA PASS; OFFICIAL DDP PACKAGE IDENTITY/VINTAGE/23-SERIES COUNT MATCH; ALL 23 SERIES × 5 DATES (16–20 NOV) MATCH THE OFFICIAL 23-NOV H.10 RELEASE EXACTLY (115/115); 09/10/12/13-NOV VALUES AND 11-NOV ND ROW NOT INDEPENDENTLY CROSS-CHECKED IN THIS ADDENDUM; ORIGINAL DOWNLOAD RECEIPT/HTTP PROVENANCE NOT_ESTABLISHED; FULL HISTORY, REVISION/PIT AND GCR ADMISSION NOT_DONE / NOT_ADMITTED.
 
 This is a bounded non-country-series FX evidence audit. It does not modify the immutable 63-country Q2-2026 cohort or its denominator.
 
@@ -24,7 +24,7 @@ This is a bounded non-country-series FX evidence audit. It does not modify the i
 - Official DDP Download page reports the same 23-Nov-2026 vintage, Last 10 Observations, CSV, series-column layout, Processing Complete and 23 series.
 - Official DDP Review page exposes 23 series identifiers/descriptions and available-from / available-to / observation counts. The current package's India series ID is `H10/H10/RXI_N.B.IN`.
 - The supplied file is 3,573 bytes, matching the official page's rounded 3.5 KB description. Package identity and metadata are corroborated; this does not independently establish the file's original HTTP response headers or local download receipt.
-- The Board's H.10 methodology describes daily bilateral exchange rates as New York noon buying rates for cable transfers payable in foreign currencies, based on a sample of market participants collected by the Federal Reserve Bank of New York. It is not RBI interbank OHLC, CCIL transaction SPOT, FBIL fixing, or a direct measure of capital flows.
+- Official 23-Nov H.10 release page: https://www.federalreserve.gov/releases/h10/current/. Its published 16–20-Nov table was transcribed into a comparison vector and matched against the file's corresponding 23 × 5 values: 115/115 exact, zero mismatches. The page states rates are currency units per U.S. dollar except currencies marked with an asterisk, which are U.S. dollars per currency unit. The Board's H.10 methodology describes daily bilateral exchange rates as New York noon buying rates for cable transfers payable in foreign currencies, based on a sample of market participants collected by the Federal Reserve Bank of New York. It is not RBI interbank OHLC, CCIL transaction SPOT, FBIL fixing, or a direct measure of capital flows.
 
 ## 4. Raw CSV structural QA
 - 16 rows total: five metadata rows, one Time Period/series-code row, ten dated observations.
@@ -79,8 +79,9 @@ This is a bounded non-country-series FX evidence audit. It does not modify the i
 | Unit and multiplier metadata | PASS |
 | Ten unique ordered dates / C319 sample adjacency | PASS |
 | Numeric parsing / no blank cells / ND retained | PASS |
-| INR series content comparison | PASS (10/10, previous C321 scope) |
-| Other 22 series exact official-page value comparison | NOT_DONE |
+| Official H.10 23-Nov release comparison, 16–20 Nov | PASS (115/115 exact across 23 series) |
+| 09/10/12/13-Nov values and 11-Nov ND row exact official comparison | NOT_DONE |
+| Remaining four numeric dates and common ND date exact official-page comparison | NOT_DONE |
 | Original HTTP/DDP download receipt / response provenance | NOT_ESTABLISHED |
 | Full-history payload and series-specific coverage audit | NOT_CAPTURED |
 | 1973 vs country-page-visible 2000 start discrepancy | UNRECONCILED |
@@ -95,13 +96,14 @@ This is a bounded non-country-series FX evidence audit. It does not modify the i
 - No 63-country matrix row, cohort denominator, source-coverage status, or aggregate admission changes.
 
 ## 8. Next exact actions
-1. Keep the H.10 23-series sample as a structurally accepted, short-window candidate only.
-2. Obtain a supported original official full-history XML/CSV payload through the ordinary official interface or a user/authorized-browser capture; do not repeat the same failed Output.aspx retrieval surface.
-3. Preserve original bytes, metadata, URL, retrieval timestamp, headers where available and SHA-256 before parsing.
-4. Reconcile series-specific available-from dates and the DDP metadata/page-visible coverage boundary; do not infer 1973 India coverage from generic package metadata.
-5. Validate all 23 series independently: dates, ND, gaps, duplicates, revisions, unit/multiplier, identifiers and exact official-page overlap.
-6. Only after historical and point-in-time validation may `FED_H10_USDINR_NOON_BUYING_RATE` or any broader FX factor be assessed for research suitability. Keep it NOT_ADMITTED until then.
-7. Per the current GCR Master Priority Queue, after this bounded H.10 task the next major workstream remains Rank-1 fixed-cohort national-source scale/sign/vintage validation, selecting the next country only after a fresh matrix/report/route-history preflight. The 63-country cohort must not be rebuilt.
+1. Keep the H.10 23-series sample as a structurally accepted, short-window candidate only; the 16–20-Nov 115/115 official comparison is now PASS.
+2. Independently compare 09/10/12/13-Nov values and the 11-Nov ND row against the 16-Nov H.10 release and/or official country histories.
+3. Obtain a supported original official full-history XML/CSV payload through the ordinary official interface or a user/authorized-browser capture; do not repeat the same failed Output.aspx retrieval surface.
+4. Preserve original bytes, metadata, URL, retrieval timestamp, headers where available and SHA-256 before parsing.
+5. Reconcile series-specific available-from dates and the DDP metadata/page-visible coverage boundary; do not infer 1973 India coverage from generic package metadata.
+6. Validate all 23 series independently: dates, ND, gaps, duplicates, revisions, unit/multiplier, identifiers and exact official-page overlap.
+7. Only after historical and point-in-time validation may `FED_H10_USDINR_NOON_BUYING_RATE` or any broader FX factor be assessed for research suitability. Keep it NOT_ADMITTED until then.
+8. Per the current GCR Master Priority Queue, after this bounded H.10 task the next major workstream remains Rank-1 fixed-cohort national-source scale/sign/vintage validation, selecting the next country only after a fresh matrix/report/route-history preflight. The 63-country cohort must not be rebuilt.
 
 ## 9. Protected invariants
 ₹0; official/free sources only; UNKNOWN is neither PASS nor FAIL. No synthetic rows, guessed timestamps, forward-fill, proxy substitution, scraping, hidden API, paid API, or external contact. No matrix/cohort rebuild or status promotion. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged. No workflow dispatch, merge or production integration.
