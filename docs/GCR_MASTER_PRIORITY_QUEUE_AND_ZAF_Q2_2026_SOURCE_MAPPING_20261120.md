@@ -2627,3 +2627,12 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 - Proposed 40/25/20/10/5 country research-priority score is queue-only, not production weighting. Trade data does not substitute for BOP portfolio A/L or capital-flow data and does not create stock buy/sell signals.
 - GEO 30-Nov-2026 trigger remains pending but no longer automatically outranks high-impact trade-linked work solely due to calendar proximity; inspect only after actual official release, do not repeat C261/C294.
 - ₹0, official/free sources only; no production selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0, cohort, denominator or workflow changes.
+
+
+## Continuation 323 — Tier-0 China trade-to-equity transmission audit (29-Nov-2026)
+- Applied the user-directed India trade-exposure overlay after re-reading the ledger, queue, registry, fixed 63-country matrix and overlay. CHN is the highest-ranked Tier-0 country in the fixed cohort with an active unfinished validation gate.
+- Reused C247/C264; no repeat SAFE release/XLSX route or IMF query. China remains asset sign REVIEW, liability PASS, vintage PENDING, FULL_PASS=NO, aggregate NOT_AUTHORIZED.
+- New official evidence map uses the DGCIS FY2025-26 YTD portal snapshot and FY2024-25 Parliamentary/DGCIS commodity shares; Department of Pharmaceuticals API concentration; RBI Annual Report trade/commodity context.
+- Report: `docs/GCR_CONTINUATION323_CHINA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md`; commit `a2ace19c3639ccb40864fb4147a703cd176ee3db`.
+- Result: strategic input exposure and sector hypotheses mapped; company-level exposure, dated catalysts, market confirmation and 1–5 session predictive edge remain NOT_VALIDATED/UNKNOWN. No live stock shortlist is asserted without synchronized evidence.
+- Next: apply same bounded official-source map to next Tier-0 country in the fixed cohort/eligible watchlist; reopen CHN BOP only on a genuinely new supported SAFE raw/unrounded Q2 A/L plus sign/vintage bridge. No cohort/denominator or production change.
