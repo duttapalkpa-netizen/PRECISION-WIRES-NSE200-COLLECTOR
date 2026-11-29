@@ -1198,3 +1198,18 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - No 63-country matrix/cohort/denominator changes; no workflow dispatch, production, selector, ranking, weight, threshold or trade-gate changes. ₹0; official/free sources only; UNKNOWN never PASS.
 - Next: compare the four earlier numeric dates and ND row against the preceding official release; only a supported official full-history XML/CSV or original user/authorized-browser capture can reopen full-history QA. Do not repeat C320's same failed retrieval surface. After this bounded task, the next major priority remains Rank-1 fixed-cohort national-source scale/sign/vintage validation, with a fresh matrix/report/route-history preflight before country selection.
 
+
+
+
+## Continuation 322 — Federal Reserve H.10 23-series coverage metadata reconciliation (29-Nov-2026)
+- Mandatory preflight re-fetched current Master Ledger, GCR Queue, Historical Task Registry, fixed 63-country matrix/cohort; re-read Library Mother File 1–53 and C321 report/current H.10 CSV. Reused C321's 3,573-byte file/hash and 115/115 official 16–20-Nov match; no duplicate upload, hash, or row comparison.
+- New official DDP Review metadata compared the 16-Nov and 23-Nov releases. Both show the same 23 series; Available To advances 13-Nov to 20-Nov and every one of 23 observation counts increases exactly +5.
+- Exact series-level Available From metadata is recorded in C322 report. Crucially, DDP Review explicitly maps India Rupee `H10/H10/RXI_N.B.IN` to Available From 1973-01-02 and counts 14,054 → 14,059. This resolves the prior ambiguity whether the 1973 metadata referred to India or another series; it resolves metadata only, not raw-history payload.
+- Other series also have distinct starts (e.g. Euro 1999-01-04, BRL 1995-01-02, CNY/HKD/SGD 1981-01-02); do not assign a common generic start date to all series.
+- VEB metadata code vs VES series suffix remains an unresolved alias; no canonicalization.
+- Acceptance: 23-series identity PASS; per-series start/end/count metadata PASS; +5 observation-count delta PASS 23/23; full historical raw values NOT_CAPTURED; original download provenance NOT_ESTABLISHED; revisions/PIT NOT_DONE; GCR NOT_ADMITTED.
+- Report: `docs/GCR_CONTINUATION322_FEDERAL_RESERVE_H10_23_SERIES_COVERAGE_METADATA_RECONCILIATION_20261129.md`; commit `5a4dbe4a5f32bd16354aaf433b899ae69ca0b50b`.
+- No 63-country matrix/cohort/country gate changes; no workflow dispatch or production integration. ₹0; official/free sources only; UNKNOWN never PASS.
+- Next: H.10 full-history raw capture only via supported official XML/CSV or original user/authorized-browser bytes; do not retry C320 Output.aspx. GEO Q3-2026 NBG release trigger is 30-Nov-2026; inspect only after publication for Q2 separate A/L revision, BPM5/BPM6 bridge and observation-specific vintage. Re-read GEO history before acting; do not repeat C261/C294 pre-release checks or rebuild the 63-country cohort.
+
+
