@@ -2777,3 +2777,10 @@ Execution decision: continue the distinct Peru raw HS8 acquisition gate only. PE
 | LKA Sri Lanka | Tier-4 regional/remittance/connectivity priority; Lok Sabha Committee Sixteenth Report (Sep-2026); HCI Colombo; Sri Lanka MFA/EDB; DoC ISFTA; MAZDOCK, APSEZ and CEAT exchange/company disclosures | C339: docs/GCR_CONTINUATION339_SRI_LANKA_INDIA_TRADE_TO_EQUITY_PRIORITY_AUDIT_20261129.md | FY26 India DoC total USD7.176bn and HS chapter leaders; calendar-2025 Sri Lankan series kept separate; ISFTA implemented with exceptions, ETCA not implemented; MAZDOCK 51% Colombo Dockyard, APSEZ 51% CWIT, CEAT Sri Lanka operations documented. No synchronized equity catalyst. | New period-matched HS8 data, implemented ETCA/tariff/policy, executed project contract, or issuer filing with synchronized NSE confirmation. Do not repeat C188 CBSL BOP routes. |
 
 Execution decision: LKA trade overlay completed (bounded). LKA national BOP remains asset/liability PASS with vintage PENDING, FULL_PASS=NO, aggregate NOT_AUTHORIZED. Fixed 63-country cohort unchanged; no production/workflow/selector changes.
+
+
+## C338 Part-2 — PER Peru HS8 acquisition remains the active explicit blocker (2026-11-29)
+- C338 report updated with official TIA manual/FAQ evidence. The official Data Extraction dashboard supports FY2025-26, PERU, monthly, separate Import/Export, HS8, Value/Volume and CSV/Excel export.
+- The linked FY2025-26 DGCIS mapping workbook could not be fetched from the official host; raw bytes/hash NOT_CAPTURED. TIA form submit/export did not return post-filter Peru rows in this retrieval session; raw monthly HS8 data NOT_CAPTURED.
+- Do not treat method/source discovery as data acquisition PASS. Continue C338 before any Peru issuer join; do not advance the same Peru chain to signal mapping until raw data and mapping are verified. No BOP retry/cohort rebuild.
+- Evidence: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md. Next: obtain official mapping XLSX + SHA-256 and execute the 12-month Peru FY25-26 HS8 Export and Import CSV/XLSX downloads with exact filter metadata.
