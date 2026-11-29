@@ -1213,3 +1213,13 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Next: H.10 full-history raw capture only via supported official XML/CSV or original user/authorized-browser bytes; do not retry C320 Output.aspx. GEO Q3-2026 NBG release trigger is 30-Nov-2026; inspect only after publication for Q2 separate A/L revision, BPM5/BPM6 bridge and observation-specific vintage. Re-read GEO history before acting; do not repeat C261/C294 pre-release checks or rebuild the 63-country cohort.
 
 
+
+
+## Continuation 323 — China–India trade-to-equity transmission priority audit (29-Nov-2026)
+- Re-read current ledger, GCR queue, historical task registry, fixed 63-country Q2-2026 matrix and India trade-exposure overlay before selecting work. CHN is Tier 0 and an in-cohort unfinished country; selected ahead of low-exposure countries.
+- Reused C247/C264 national BOP work. No duplicate SAFE Q2/Q3 checks, no failed XLSX route retry, no IMF re-query. CHN status unchanged: asset sign REVIEW, liability PASS, vintage PENDING, FULL_PASS=NO, aggregate NOT_AUTHORIZED.
+- Official trade-to-sector evidence: FY2025-26 DGCIS portal snapshot (explicit YTD caveat); FY2024-25 DGCIS parliamentary commodity shares; FY2024-25 API import concentration; RBI Annual Report trade/commodity context.
+- Mapped China-linked electronics, telecom/computer hardware, machinery, chemicals/API, polymers and auto-component channels to Indian listed sectors as research hypotheses only. No company-level exposure or synchronized current-market bundle captured; no 1–5 session stock list or BUY/SELL claim.
+- Report: `docs/GCR_CONTINUATION323_CHINA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md`; commit `a2ace19c3639ccb40864fb4147a703cd176ee3db`.
+- Acceptance: trade exposure baseline CONFIRMED with vintage caveat; strategic input concentration CONFIRMED; sector transmission MAPPED; company-specific direction NOT_VALIDATED; GCR predictive edge UNKNOWN. Fixed cohort, denominator and all production invariants unchanged.
+- Next: same bounded official-source trade-to-sector map for the next Tier-0 country in the immutable cohort/eligible watchlist. Reopen CHN only on genuinely new official raw/unrounded Q2 portfolio A/L and observation-specific sign/vintage evidence. ₹0; official/free sources only.
