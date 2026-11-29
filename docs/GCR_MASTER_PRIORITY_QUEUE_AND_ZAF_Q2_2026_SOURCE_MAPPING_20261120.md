@@ -2756,3 +2756,11 @@ Execution decision: BRA selected as unfinished Tier-2 in-cohort trade-to-equity 
 - FY24-25 DGCI&S trade USD5,985.07m (exports USD1,002.26m/imports USD4,982.81m); gold USD4,438.73m/89.08% of imports; bulk minerals USD428.21m. FY25-26 Embassy total USD10.02bn (exports USD1.15bn/imports USD8.87bn), item split NOT_CAPTURED; vintages not merged.
 - India–Peru FTA negotiations remain ongoing; critical minerals included in negotiation chapters; no implementation. No issuer/NSE signal; predictive edge UNKNOWN; no stock call.
 - Next: fresh preflight before selecting next unfinished fixed-cohort task. No matrix/cohort/production changes; ₹0; UNKNOWN never PASS.
+
+
+## Continuation 338 — PER Peru DGCIS FY2025-26 HS8 acquisition/mapping gate (2026-11-29)
+| Country | Source / evidence fingerprint | Status | Duplicate-prevention decision | Reopen only if |
+|---|---|---|---|---|
+| PER Peru | MEIDB country-wise principal commodity-wise all HSCode; TIA HS8 filters; DGCIS FY2025-26 mapping workbook locator | C338 report: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md | Source route and PERU/HS8/Value/Volume selectors verified; FY25-26 mapping locator found; raw mapping bytes/hash and monthly HS8 export/import payload NOT_CAPTURED. Portal says current data uses 2026-27 mapping; FY25-26 applicability UNKNOWN. | Capture original 2025-26 mapping bytes/hash and execute monthly PERU FY25-26 HS8 export/import with exact filters/vintage. Do not infer FY26 commodity split from FY25 profile; do not repeat C337 aggregate baseline or BOP liability PASS. |
+
+Execution decision: continue the distinct Peru raw HS8 acquisition gate only. PER BOP remains asset NOT_STARTED, liability PASS, vintage PENDING, FULL_PASS=NO, aggregate NOT_AUTHORIZED. Fixed 63-country cohort unchanged. No production/selector/workflow changes.
