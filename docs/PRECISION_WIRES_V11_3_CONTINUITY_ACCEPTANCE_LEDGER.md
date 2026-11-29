@@ -1368,3 +1368,12 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Raw Peru FY25-26 monthly HS8 export/import payload NOT_CAPTURED; issuer join NOT_STARTED. Source discovery PASS only; no dataset acquisition PASS or stock signal.
 - Report: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md; report commit a93d30ab213aa730e71004b373e6dfb266d9d55b. PER BOP remains DATA_CAPTURED / liability PASS / asset NOT_STARTED / vintage PENDING / FULL_PASS NO / aggregate NOT_AUTHORIZED. No matrix/cohort/production/workflow/selector changes; ₹0; official/free sources only.
 - Next: acquire original mapping workbook and hash; execute Peru FY25-26 monthly HS8 Value+Volume exports/imports separately; preserve filters/vintage; QA keys/units/coverage before issuer/NSE join.
+
+
+## GCR Continuation 339 — SAU Tier-0 SAMA October-2026 release-day / Q2 vintage gate (29-Nov-2026)
+- Re-fetched current Ledger, GCR Priority Queue, Historical Task Registry, fixed 63-country matrix and read Library Mother File through C57; reused prior accepted SAU Q2 numeric PASS; no repeated September extraction/arithmetic or IMF query.
+- SAMA official release calendar schedules the Monthly Statistical Bulletin for 29-Nov-2026 for October data. Current official Monthly Bulletin page/search surface still surfaced September-2026 bulletin (published 29-Oct); October PDF/new Q2 revision not located/captured in this check. This is NOT_LOCATED, not proof of non-publication.
+- September bulletin Q2 portfolio A/L remain prior accepted: assets USD9,664m; liabilities USD6,381m; estimated (e). Prior IMF residuals -0.217914m/+0.234539m within ±0.5m; numeric PASS reused. Same-vintage remains PENDING; FULL_PASS=NO; aggregate NOT_AUTHORIZED.
+- Tier-0 SAU chosen for release-day gate under India Trade Exposure policy. IDN C185/C186/C193 BOP route remains closed absent new vintage evidence; no repeat BI extraction or IMF GET.
+- Report: docs/GCR_CONTINUATION339_SAUDI_ARABIA_SAMA_OCT2026_RELEASE_DAY_VINTAGE_GATE_20261129.md; commit 18f9c09911628925093d405977f249e9637b9877. No matrix/cohort/production/workflow/selector changes; ₹0; official/free sources only.
+- Next: recheck SAMA only when October-2026 bulletin is exposed; inspect only Q2 portfolio A/L revision + observation-vintage metadata. If absent, keep VINTAGE_PENDING and select next eligible unfinished in-cohort task using research-only 40/25/20/10/5 priority score.
