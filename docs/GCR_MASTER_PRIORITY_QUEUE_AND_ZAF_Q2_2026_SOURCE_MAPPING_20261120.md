@@ -2675,3 +2675,14 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 - Report: `docs/GCR_CONTINUATION327_THAILAND_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md`; source: PIB 16-Nov-2026, Department of Commerce TIA/DGCIS portal, IBEF Oct-2026 country profile.
 - Next: continue with next eligible in-cohort country only after fresh matrix/route-history preflight. THA BOP reopens only on portfolio-specific revision metadata or matched IMF observation-vintage evidence.
 - Fixed cohort/denominator, ₹0 and all production invariants unchanged.
+
+
+## Continuation 328 — Tier-2 South Africa India trade-to-equity transmission audit (29-Nov-2026)
+- Preflight re-read current Ledger, Queue, Registry, fixed 63-country matrix, priority overlay, Library Mother File 1–53 and ZAF C215/C215A/C217–C219/C255/C298 route history. ZAF is in-cohort; existing BOP asset REVIEW/liability PASS/vintage PENDING/FULL_PASS NO retained.
+- Reused all SARB/IMF numeric and FX boundary work; no IMF query, date-format/API retry, PDF re-extraction or FX arithmetic repeat. New task was separate trade-to-sector overlay.
+- High Commission of India Pretoria (MoCI source) FY2025-26 Apr-Jan: exports USD5,838.84m; imports USD7,184.63m; total USD13,023.40m. FY2024-25 full year total USD18,010.42m. IBEF Apr-2026 profile separately says approximate FY26 USD15.56bn (exports 7.00bn/imports 8.56bn); kept separate, not reconciled with 10-month official table.
+- IBEF profile commodities: exports led engineering USD2.90bn, petroleum products USD1.91bn, pharma USD751.17m; imports led gold USD3.09bn, coal/coke USD2.86bn, metalliferous ores USD815.27m. Page's FY26/till-Nov-2025 scope ambiguity retained; not raw DGCIS HS8 capture.
+- Sector map: bullion/gems, power/cement/steel/logistics, mining/metals/copper/cables, capital goods/auto, refiners/OMCs, pharma/chemicals/plastics, paper/packaging and food. Critical-minerals symposium 17-Mar-2026 is cooperation context, not issuer catalyst.
+- No issuer-specific South Africa exposure + dated catalyst + synchronized NSE evidence; no 1–5 session stock call or factor admission. BOP/matrix unchanged; ₹0; production invariants unchanged.
+- Report: `docs/GCR_CONTINUATION328_SOUTH_AFRICA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md`; official sources: HCI Pretoria; Department of Commerce TIA/DGCIS; RBI Table 116; IBEF secondary commodity profile.
+- Next: select next unfinished in-cohort country only after current preflight; ZAF BOP reopens only on full official Q2 FX payload plus SARB-specific BOP conversion rule.
