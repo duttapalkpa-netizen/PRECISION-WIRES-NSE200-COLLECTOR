@@ -1256,3 +1256,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Issuer-specific exposure, dated catalyst, synchronized NSE price-volume/sector relative strength and FII/DII confirmation NOT_VALIDATED/NOT_CAPTURED; no stock call or factor admission. Raw DGCIS HS8 payload/hash NOT_CAPTURED.
 - VNM national BOP remains PARTIAL / NOT PASS under C124; no matrix/cohort/denominator change.
 - Detail: docs/GCR_CONTINUATION331_VIETNAM_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md; report commit 9b4d91d2a626ca4db9ac588deab63ffd908183d4. Next: advance to next eligible in-cohort country after fresh matrix and route-history preflight; reopen VNM only on genuinely new official trade raw data/issuer evidence or new Q2 dual-leg BOP publication. ₹0; UNKNOWN never PASS.
+
+
+## Continuation 332 — NPL Nepal India trade-to-equity overlay (2026-11-29)
+| Country | Source-route / task fingerprint | Evidence | Status | Duplicate-prevention decision | Reopen condition |
+|---|---|---|---|---|---|
+| NPL Nepal | Embassy of India Kathmandu Commerce Wing Brief; DGCI&S ITJ India–Nepal Country Profile; PIB 18-Sep-2026 IGSC; prior NPL C94 NRB BPM6 route | C332 report: docs/GCR_CONTINUATION332_NEPAL_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md | FY26 bilateral merchandise trade USD9.38899bn (Indian FY); CY2024 UN COMTRADE HS-2 commodity composition; policy/connectivity and power channel mapped; issuer-level exposure and NSE confirmation NOT_CAPTURED | C94 NRB XLSX route is closed; do not repeat NRB byte retrieval or IMF query. Keep calendar-year HS-2 and FY26 totals separate. | New official FY26 item-wise DGCIS HS8 file, implemented policy change, issuer disclosure plus synchronized NSE evidence; BOP only on a new official Q2 A/L source with vintage metadata. |
