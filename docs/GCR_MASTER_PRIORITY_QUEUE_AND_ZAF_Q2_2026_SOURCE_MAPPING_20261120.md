@@ -2799,3 +2799,9 @@ Execution decision: LKA trade overlay completed (bounded). LKA national BOP rema
 - Peru-to-India import value concentration: unwrought gold 89.296%, copper ores 8.124%; no listed-issuer identity implied.
 - Mapping XLSX absent from Library; source/vintage metadata absent from CSV; mapping/vintage remains UNKNOWN; issuer mapping not started.
 - C338 report: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md. Annual value+quantity capture PASS; monthly partial; mapping/vintage pending. Continue missing March/mapping before issuer/NSE overlay.
+
+
+## Cross-country DGCIS Library batch — mapping and row-grain gate (29-Nov-2026)
+- DGCIS_DATA (6)–(25) are 20 additional CSVs / ten annual value-quantity pairs; 152,697 data rows; all pair sequences align. HS8 width is eight characters.
+- Do not classify as ten countries yet: partner-country and import/export direction fields are missing. Repeated HS8 codes exist in all files, so unique-HS8 key/aggregation is HOLD pending identification of hidden report grain.
+- Obtain country/direction/vintage/filter manifest for each pair, then resolve repeated HS8 rows before issuer overlay. Report: docs/GCR_CROSS_COUNTRY_DGCIS_HS8_LIBRARY_INVENTORY_20261129.md.
