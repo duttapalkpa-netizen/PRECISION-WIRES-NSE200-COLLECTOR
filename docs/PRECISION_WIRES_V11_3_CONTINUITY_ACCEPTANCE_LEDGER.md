@@ -1418,3 +1418,10 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Important QA hold: repeated HS8 codes exist within every additional file (741–17,498 repeated occurrences beyond first per file). Do not deduplicate or aggregate until the missing data grain/grouping dimension is established.
 - Country Name, partner identity, import/export direction, source filters and extraction metadata are absent. Country and direction remain UNKNOWN; do not infer from commodity mix.
 - Inventory report: docs/GCR_CROSS_COUNTRY_DGCIS_HS8_LIBRARY_INVENTORY_20261129.md. Peru DGCIS_DATA (1)–(5) remains separately identified.
+
+
+## Continuation 340 — Moldova Q2-2026 national portfolio-flow source gate (29-Nov-2026)
+- Re-read Library Mother File/recent records, current Ledger, GCR Priority Queue and Historical Task Registry; reused prior archived IMF MDA Q2-2026 observations and selected MDA as the next unfinished national-source gate. No cohort rebuild or IMF re-query.
+- NBM official Q2-2026 release dated 30-Sep-2026 discovered; standard/detailed/analytic BPM6 presentations and three official XLSX attachment links located. NBM summary reports portfolio net EUR -24.9m; IMF SDDS NSDP reports portfolio net USD -29.00m. These net figures are not separate A/L transactions and are not reconciled here.
+- Direct official XLSX retrievals returned cache-miss/internal errors; BDI detailed/analytic routes inaccessible in this session. Raw workbook bytes/hash, exact Q2 portfolio A/L transaction legs and same-vintage metadata NOT_CAPTURED. NSDP IIP portfolio assets USD152.16m/liabilities USD23.58m are stocks, explicitly not substituted for flows.
+- MDA remains national-source discovery PASS only; dual-leg comparison NOT_DONE; vintage PENDING; FULL_PASS NO; aggregate NOT_AUTHORIZED. Report: docs/GCR_CONTINUATION340_MOLDOVA_Q2_2026_NATIONAL_PORTFOLIO_FLOW_SOURCE_GATE_20261129.md. No production/selector/workflow changes; ₹0; official/free only; UNKNOWN never PASS.
