@@ -2784,3 +2784,10 @@ Execution decision: LKA trade overlay completed (bounded). LKA national BOP rema
 - The linked FY2025-26 DGCIS mapping workbook could not be fetched from the official host; raw bytes/hash NOT_CAPTURED. TIA form submit/export did not return post-filter Peru rows in this retrieval session; raw monthly HS8 data NOT_CAPTURED.
 - Do not treat method/source discovery as data acquisition PASS. Continue C338 before any Peru issuer join; do not advance the same Peru chain to signal mapping until raw data and mapping are verified. No BOP retry/cohort rebuild.
 - Evidence: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md. Next: obtain official mapping XLSX + SHA-256 and execute the 12-month Peru FY25-26 HS8 Export and Import CSV/XLSX downloads with exact filter metadata.
+
+
+## C338 Part-3 — Peru HS8 interactive CAPTCHA blocker (2026-11-29)
+- Official TIA FAQ requires CAPTCHA after Submit and a second CAPTCHA at CSV/Excel download. Assistant can inspect official pages but has no interactive control of user's Chrome session in this chat. No bypass attempted.
+- C338 raw Peru FY25-26 HS8 Export/Import files and mapping workbook remain NOT_CAPTURED. Do not promote extraction-method PASS to acquisition PASS.
+- Continue C338 after one-time authorized CAPTCHA/download handoff; assistant performs all subsequent bytes/hash/coverage/unit/mapping/issuer QA. Paid DGCIS route remains excluded.
+- Report: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md. ₹0, official/free source only; no production changes.
