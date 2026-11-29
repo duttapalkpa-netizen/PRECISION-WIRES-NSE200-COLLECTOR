@@ -1189,3 +1189,8 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Existing Library `FRB_H10 (1)(1).csv`: 3,672 bytes, SHA-256 `cafe63d09de50d3e051f0733f5c6ded7382ebf2194447d128b9f5d28fd5012d9`; INR identifier `H10/H10/RXI_N.B.IN`; 10 unique dates 26-Oct–06-Nov-2026, 24 columns, numeric INR values. Exact 10/10 match to official 23-Nov H.10 India history page.
 - This sample's original DDP download provenance is NOT_ESTABLISHED and it is not the current latest-ten package through 20-Nov. Full history/ND/gap/revision/PIT gates remain NOT_DONE; H.10 GCR admission NOT_ADMITTED. No country row promoted; cohort/matrix unchanged.
 - Detail report: `docs/GCR_CONTINUATION319_FEDERAL_RESERVE_H10_EXISTING_DAILY_CSV_FORENSIC_QA_20261129.md`. Next: C320 current official DDP daily CSV capture if supplied through ordinary download; otherwise preserve access blocker and choose next executable priority item.
+
+## Continuation 320 — H.10 DDP current payload route closure (29-Nov-2026)
+- Official DDP page confirms latest release 23-Nov-2026 and H.10 Daily rates CSV last 10 observations / 23 series. Direct Output.aspx URL resolved, but current retrieval returned unsupported CSV content type and normal download failed; no bytes/hash/row QA captured.
+- C319 existing sample is not current through 20-Nov. H.10 remains NOT_ADMITTED; no country row or cohort status changed.
+- Report: `docs/GCR_CONTINUATION320_FEDERAL_RESERVE_H10_CURRENT_DDP_DOWNLOAD_ACCESS_BLOCKER_20261129.md`. Reopen only with an original user/authorized-browser payload or a genuinely new supported transfer route; otherwise advance queue after a fresh duplicate preflight.
