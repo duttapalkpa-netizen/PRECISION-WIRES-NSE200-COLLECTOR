@@ -1327,3 +1327,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | Country | Source/file fingerprint | Status | Duplicate-prevention decision | Reopen condition |
 |---|---|---|---|---|
 | PER Peru | DGCIS_DATA (1)–(5).csv; SHA-256, row counts and code sets in C338 Part-4 report | Annual India→Peru export value+quantity 2,646 HS8 rows exact code/description match; annual Peru→India import value+quantity 154 HS8 rows exact match; annual totals USD1,149.132m and USD8,870.465m. Monthly India→Peru file only Apr-Feb, 2,586 codes; March missing and 60 codes absent. Mapping XLSX not found; metadata/vintage incomplete. | Do not re-fetch or reprocess annual files absent new version/source; do not infer missing March or map commodity to issuer without disclosures. C337 bilateral totals reused. | Add March and full monthly HS8 export series, attach FY25-26 mapping workbook and source vintage metadata; then proceed to issuer filing evidence and synchronized NSE confirmation. |
+
+
+## Cross-country DGCIS Library batch fingerprint gate (29-Nov-2026)
+| Batch | Evidence | Status | Duplicate-prevention / reopen condition |
+|---|---|---|---|
+| DGCIS_DATA (6)–(25) | 20 CSVs, ten value/quantity pairs, 152,697 rows; exact pairwise HS8+description sequence alignment; HS8 width 8; repeated HS8 keys in every file; no country/direction metadata | DATA_CAPTURED; identity/direction UNKNOWN; row grain QA HOLD | Do not infer partner or direction; do not deduplicate repeated HS8 rows. Reopen when a country/direction/vintage/filter manifest and report-grain explanation are attached. |
