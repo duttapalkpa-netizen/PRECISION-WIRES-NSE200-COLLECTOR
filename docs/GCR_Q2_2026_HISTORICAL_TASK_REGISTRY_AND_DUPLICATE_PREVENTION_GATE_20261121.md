@@ -1298,3 +1298,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | Country | Source-route / task fingerprint | Evidence | Status | Duplicate-prevention decision | Reopen condition |
 |---|---|---|---|---|---|
 | PER Peru | MEIDB monthly Country-wise Principal Commodity-wise all HSCode; TIA FY/month/country/Import-Export/HS8/Value/Volume controls; DGCIS FY2025-26 mapping workbook | C338: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md | Route selectors and PERU filter visible; mapping workbook locator found; original mapping bytes/hash and raw monthly HS8 payload NOT_CAPTURED; mapping vintage applicability UNKNOWN | C337 aggregate baseline reused; no BOP/IMF re-query, no commodity share extrapolation, no cohort rebuild. Do not count source discovery as raw-data capture. | Original mapping bytes/hash and executed monthly FY25-26 Peru HS8 raw exports/imports with source vintage, units and metadata; then issuer filing plus synchronized NSE confirmation. |
+
+
+## Continuation 339 — SAU SAMA October-2026 release-day gate fingerprint (2026-11-29)
+| Country | Source-route / task fingerprint | Evidence | Status | Duplicate-prevention decision | Reopen condition |
+|---|---|---|---|---|---|
+| SAU Saudi Arabia | SAMA Advance Release Calendar (29-Nov-2026 October data); SAMA Monthly Bulletin Statistics; September-2026 Table 2 Contd.6 p.131 | C339: docs/GCR_CONTINUATION339_SAUDI_ARABIA_SAMA_OCT2026_RELEASE_DAY_VINTAGE_GATE_20261129.md | October bulletin not located/captured in checked public retrieval surface; September Q2 A/L numeric PASS retained; Q2 estimated; vintage PENDING; FULL_PASS NO; aggregate NOT_AUTHORIZED | Do not repeat September PDF extraction, prior ±0.5m numeric comparison or IMF query. Release calendar date is a due trigger, not evidence of publication. | October-2026 bulletin becomes accessible and exposes Q2 portfolio A/L revision plus observation-specific vintage/revision metadata. |
