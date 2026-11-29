@@ -66,7 +66,7 @@ This is a bounded non-country-series FX evidence audit. It does not modify the i
 ### Identifier boundary
 - The first four identifiers use the `RXI$US` prefix; the remaining 19 use `RXI_N`. Preserve exact official identifiers; do not normalize prefixes.
 - Venezuela has a metadata/identifier alias discrepancy: Currency metadata says `VEB`, while the series identifier suffix is `VES`. Keep both exact strings and require an explicit documented alias rule before downstream canonicalization.
-- The DDP page's 23-series inventory is consistent with the file's 23 columns; series-by-series raw value equality against all 23 official country pages has not been completed.
+- The DDP page's 23-series inventory is consistent with the file's 23 columns. The 16–20-Nov-2026 official weekly-release overlap is an exact 115/115 match across all 23 currencies; the earlier four numeric dates and the common ND date remain unchecked against the prior official release.
 
 ## 6. Acceptance matrix
 | Gate | Status |
