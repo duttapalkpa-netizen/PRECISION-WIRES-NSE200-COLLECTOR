@@ -1309,3 +1309,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | Country | Source / evidence fingerprint | Status | Duplicate-prevention decision | Reopen condition |
 |---|---|---|---|---|
 | LKA Sri Lanka | Lok Sabha Committee Sixteenth Report (Sep-2026); HCI Colombo; Sri Lanka MFA/EDB; Sri Lanka DoC ISFTA; NSE-hosted MAZDOCK/CEAT filings; APSEZ annual report and CWIT release | C339 report: docs/GCR_CONTINUATION339_SRI_LANKA_INDIA_TRADE_TO_EQUITY_PRIORITY_AUDIT_20261129.md | LKA fixed-cohort Tier-4 member; prior C188 is BOP-only, no prior LKA trade overlay found. FY26 Indian DoC and CY25 Sri Lankan series kept separate; direct issuer ownership/operations evidence found for MAZDOCK, ADANIPORTS and CEAT; no earnings materiality or synchronized NSE signal. | New period-matched HS8 payload, implemented ETCA/tariff, executed contract, or issuer disclosure + synchronized NSE evidence. BOP only on distinct current CBSL Table 2.10 export/revision/vintage ID; do not repeat C175–C177 closed routes. |
+
+
+## C338 Part-2 — PER Peru DGCIS HS8 extraction method / raw-data blocker fingerprint (2026-11-29)
+| Country | Source / task fingerprint | Status | Duplicate-prevention decision | Reopen condition |
+|---|---|---|---|---|
+| PER Peru | Official TIA Data Extraction manual/FAQ; FY25-26, PERU, monthly, HS8, Import/Export, Value/Volume, CSV/XLSX controls; DGCIS FY25-26 mapping link | C338 updated report: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md | Extraction method confirmed; no Peru post-submit rows returned; mapping link fetch failed at official host. Raw monthly HS8 export/import and mapping bytes/hash remain NOT_CAPTURED. Do not label method discovery as acquisition PASS. | Obtain official mapping workbook and run 12-month FY25-26 Peru HS8 Import/Export downloads with original files, units, filters, metadata and SHA-256; then QA before issuer/NSE join. |
