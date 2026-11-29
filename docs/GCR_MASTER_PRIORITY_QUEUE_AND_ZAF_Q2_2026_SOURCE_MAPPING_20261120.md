@@ -2636,3 +2636,12 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 - Report: `docs/GCR_CONTINUATION323_CHINA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md`; commit `a2ace19c3639ccb40864fb4147a703cd176ee3db`.
 - Result: strategic input exposure and sector hypotheses mapped; company-level exposure, dated catalysts, market confirmation and 1–5 session predictive edge remain NOT_VALIDATED/UNKNOWN. No live stock shortlist is asserted without synchronized evidence.
 - Next: apply same bounded official-source map to next Tier-0 country in the fixed cohort/eligible watchlist; reopen CHN BOP only on a genuinely new supported SAFE raw/unrounded Q2 A/L plus sign/vintage bridge. No cohort/denominator or production change.
+
+
+## Continuation 324 — Tier-0 Saudi Arabia trade-to-equity transmission audit (29-Nov-2026)
+- After C323, applied the user-directed overlay to SAU, an in-cohort Tier-0 country. Re-read ledger, queue, registry, fixed matrix, overlay and existing SAMA↔IMF report.
+- Reused existing Q2 national BOP work: asset PASS, liability PASS, SAMA estimate (e), same-vintage REVIEW/PENDING, FULL_PASS=NO, aggregate NOT_AUTHORIZED. No IMF re-query or duplicate Q2 extraction.
+- Official Embassy of India/Riyadh DGFT-DGCIS brief confirms FY2025-26 bilateral trade USD41.071bn; crude imports 35.88 MMT (13.81% of India's total) and LPG 2.94 MMT (13.08%). Mapped conditional links to OMC/refining/upstream, aviation, city gas/LPG, fertilizers, chemicals/polymers, logistics and engineering/pharma/textile exporters.
+- SAMA calendar lists 29-Nov for October bulletin data, but inspected English Monthly Statistics page still displayed September bulletin; actual October payload not observed. Treat as due trigger only; inspect once actually accessible.
+- Report: `docs/GCR_CONTINUATION324_SAUDI_ARABIA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_AUDIT_20261129.md`; commit `1309423a697b47975583c953e9dbab293793e87d`.
+- Company-specific exposure, synchronized market confirmation and 1–5 session predictive edge remain NOT_VALIDATED/UNKNOWN; no stock call. Fixed cohort/denominator and production invariants unchanged.
