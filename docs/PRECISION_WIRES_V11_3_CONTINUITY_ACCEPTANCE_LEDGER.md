@@ -1223,3 +1223,13 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Report: `docs/GCR_CONTINUATION323_CHINA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md`; commit `a2ace19c3639ccb40864fb4147a703cd176ee3db`.
 - Acceptance: trade exposure baseline CONFIRMED with vintage caveat; strategic input concentration CONFIRMED; sector transmission MAPPED; company-specific direction NOT_VALIDATED; GCR predictive edge UNKNOWN. Fixed cohort, denominator and all production invariants unchanged.
 - Next: same bounded official-source trade-to-sector map for the next Tier-0 country in the immutable cohort/eligible watchlist. Reopen CHN only on genuinely new official raw/unrounded Q2 portfolio A/L and observation-specific sign/vintage evidence. ₹0; official/free sources only.
+
+
+## Continuation 324 — Saudi Arabia–India trade-to-equity transmission audit (29-Nov-2026)
+- Re-read current ledger, queue, historical task registry, fixed 63-country Q2-2026 matrix, India Trade Exposure overlay and prior SAU national BOP report. SAU is an in-cohort Tier-0 country; selected after C323 China.
+- Reused SAMA↔IMF 46/46 exact-key comparison and Q2 rounded dual-leg checks; no IMF query or duplicate numeric extraction. SAU remains asset PASS, liability PASS, same-vintage REVIEW/PENDING, FULL_PASS=NO, aggregate NOT_AUTHORIZED.
+- Official Embassy of India/Riyadh DGFT-DGCIS brief: FY2025-26 bilateral trade USD41.071bn; Saudi crude 35.88 MMT (13.81% of India's crude imports); LPG 2.94 MMT (13.08%). Sector hypotheses mapped across OMC/refining/upstream, aviation, gas/LPG, fertilizer, chemicals/plastics, logistics and exporters.
+- SAMA advance calendar lists 29-Nov for October bulletin data; inspected English Monthly Statistics page still surfaced September issue. October payload not observed; no inference about Q2 revision.
+- Report: `docs/GCR_CONTINUATION324_SAUDI_ARABIA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_AUDIT_20261129.md`; commit `1309423a697b47975583c953e9dbab293793e87d`.
+- Acceptance: trade and commodity exposure CONFIRMED; sector transmission MAPPED; company-level exposure/market direction NOT_VALIDATED; GCR 1–5 session predictive edge UNKNOWN. No stock call; no cohort, denominator or production change.
+- Next: next Tier-0 country only if in fixed cohort and unfinished after route-history preflight; separately inspect actual SAMA October payload once accessible. ₹0, official/free sources only.
