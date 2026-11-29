@@ -2828,3 +2828,11 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - DBP22 officially exposes quarterly EUR/USD 2026 report configuration and distinct portfolio investment asset 3.a.2 / liability 3.p.2 series. Selected Q2 output could not be retrieved because direct open returned cache miss; no guessed API route.
 - MDA remains dual-leg NOT_CAPTURED / NOT_DONE; vintage PENDING; FULL_PASS NO; aggregate NOT_AUTHORIZED. NBM/IMF net-only values and IIP stocks are not proxies.
 - Duplicate prevention: do not repeat DBP22 tree search or IMF retrieval. Resume only with selected-period official export/raw attachment bytes plus metadata and SHA-256. Fixed cohort unchanged.
+
+
+## Continuation 69 Part-5 — Priority policy re-ranking and Peru C338 continuation (29-Nov-2026)
+- Applied the research-only 40/25/20/10/5 score: bilateral scale 40%, strategic commodity/input criticality 25%, listed-sector transmission 20%, volatility/geopolitical/tariff/logistics shock 10%, data timeliness/source quality/vintage 5%. No production weights changed.
+- Fixed roster check: PER is in 63-country Q2 cohort; ARE/UAE, USA, RUS, IRQ absent and therefore remain separate watchlist, not cohort candidates.
+- PER evidence: FY26 bilateral trade USD10.02bn (Embassy series; not cohort-normalized), annual HS8 Peru-to-India gold+copper concentration 97.419%, listed-sector issuer materiality UNKNOWN, FTA negotiations ongoing/no implemented tariff catalyst, annual files captured but monthly/mapping incomplete. Composite score intentionally NOT_CALCULATED because comparable 63-country scale normalization and some components are unavailable.
+- Continue existing C338 monthly HS8/mapping blocker before selecting another country. Official MEIDB reports Revised Final data through Mar-2026; TIA HS8 Value/Volume export route is documented but interactive CAPTCHA required on Submit and download. No bypass/paid route.
+- Do not repeat C337 overlay, C338 annual-file arithmetic, IMF query or BOP asset route. No BOP/cohort/matrix/production/workflow change. C338 remains open with annual PASS, monthly partial, mapping/vintage pending.
