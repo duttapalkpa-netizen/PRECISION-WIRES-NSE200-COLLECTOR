@@ -2608,3 +2608,11 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 - C320's failed Output.aspx retrieval route remains closed in the same retrieval surface. Reopen only on supported official full-history XML/CSV transfer or original user/authorized-browser payload.
 - **Queue handoff:** the next major executable workstream remains Rank 1 — fixed 63-country Q2-2026 national-source scale/sign/vintage validation. Before selecting the next country, re-read the current matrix and country-specific report/route history; reuse the immutable 63-country cohort and archived IMF raw rows; skip PASS and duplicate routes. Do not rebuild the cohort. Rank 2 Brazil PA/Dataflow remains external-owner blocked; Rank 3 India FPI/DII retains archival/terms boundaries; neither should be used to bypass Rank 1.
 - The fixed 63-country matrix/cohort and all country statuses remain unchanged. No source promotion, aggregate admission, production change or workflow dispatch.
+
+
+
+## Continuation 322 — H.10 23-series DDP coverage metadata / queue handoff (29-Nov-2026)
+- C322 report: `docs/GCR_CONTINUATION322_FEDERAL_RESERVE_H10_23_SERIES_COVERAGE_METADATA_RECONCILIATION_20261129.md`; commit `5a4dbe4a5f32bd16354aaf433b899ae69ca0b50b`.
+- Official DDP Review metadata reconciles the 16-Nov and 23-Nov release packages: same 23 series, Available To 13-Nov → 20-Nov, each of 23 series adds exactly five observations. India daily series `H10/H10/RXI_N.B.IN` explicitly Available From 1973-01-02; prior 1973/2000 issue closed at metadata level only. Full raw history, revisions/PIT and GCR factor remain NOT_ADMITTED.
+- C321's 115/115 16–20-Nov raw-value check is reused, not repeated. Four earlier dates/ND row still NOT_DONE; no matrix or cohort change.
+- **Next external trigger:** GEO NBG Q3-2026 BOP release scheduled 30-Nov-2026. Inspect only after publication for a Q2 separate portfolio asset/liability revision, BPM5/BPM6 resolution and observation-specific vintage. C261/C294 pre-release checks are closed; do not repeat them. If no usable Q2 revision payload appears, re-read the fixed cohort matrix and all candidate country route histories before selecting the next Rank-1 country. No cohort rebuild, IMF re-query or production change.
