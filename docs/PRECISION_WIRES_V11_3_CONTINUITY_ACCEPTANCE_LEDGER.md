@@ -1395,3 +1395,11 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - TIA post-submit/export interaction was not available through this retrieval session; no Peru raw rows returned. HS8 monthly import/export files and SHA-256 NOT_CAPTURED. Do not mark acquisition PASS.
 - Exact next: select FY2025-26, all 12 months Apr-2025–Mar-2026, PERU, Export then Import separately, HS8, Value+Volume, record displayed currency/unit and export original CSV/XLSX; preserve filters and hashes. Acquire and hash FY25-26 mapping workbook; inspect code/unit changes against portal's stated current 2026-27 mapping.
 - Report updated: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md; commit 5438073da77aa95451fc5df99327f2f4265bbd0b. C338 remains open; no issuer join, no NSE signal. No BOP/matrix/cohort/production/workflow/selector change; ₹0; official/free sources only; UNKNOWN never PASS.
+
+
+## C338 Part-3 — TIA CAPTCHA execution boundary (29-Nov-2026)
+- User delegated Peru FY25-26 HS8 extraction. Re-inspected official TIA dashboard, FAQ and manual. FAQ specifies CAPTCHA after Submit and again after CSV/Excel download. Manual confirms CSV/Excel output follows this interactive flow.
+- Available assistant session can inspect the public page/docs but cannot control the user's Chrome or complete the interactive CAPTCHA/download action. No CAPTCHA bypass attempted. Separate priced DGCIS dissemination route excluded under ₹0 / free official source constraint.
+- C338 remains open: method/source discovery PASS; Peru raw Export/Import HS8 bytes NOT_CAPTURED; FY25-26 mapping bytes NOT_CAPTURED; no SHA-256, row counts, issuer join or NSE confirmation. This is an interactive access blocker, not a PASS.
+- One-time user-side CAPTCHA confirmation in the official TIA page is the only handoff; attach resulting original CSV/XLSX and assistant will do all downstream hashing, QA, mapping and issuer/NSE analysis. Filters fixed: FY25-26, Apr-2025–Mar-2026, PERU, Export and Import separately, HS8, Value+Volume, preserve units/currency and metadata.
+- Report: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md; commit 4a752b379b02b98a7ead0bf1e81943b66eb54b65. No workflow/production/BOP/cohort/matrix/selector changes; ₹0.
