@@ -2739,3 +2739,12 @@ Execution decision: BRA selected as unfinished Tier-2 in-cohort trade-to-equity 
 - Sector hypotheses: Indian copper/metals/cables, bullion, specialty chemicals/materials, food/pulp, pharma/autos/machinery/textiles. No issuer materiality or synchronized NSE/FPI/DII evidence; no stock call; predictive edge UNKNOWN.
 - CHL national BOP remains DATA_CAPTURED, historical A/L PASS, vintage PENDING, FULL_PASS NO, aggregate NOT_AUTHORIZED. C253 revised portfolio net is not A/L; no BDE route repeated.
 - Next: fresh preflight and next unfinished in-cohort country. No cohort/production changes; ₹0; UNKNOWN never PASS.
+
+
+## Continuation 336 — MEX Mexico India trade overlay completed (29-Nov-2026)
+- MEX fixed-cohort member; targeted "other fixed-cohort" overlay selected due official trade/sector relevance and PTA negotiation trigger. No prior MEX trade overlay found; C325–C335 completed overlays skipped.
+- C336 report: docs/GCR_CONTINUATION336_MEXICO_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md (commit ae91e9354dd4765ad5d759127b2b654d3468e49a).
+- FY24-25 DGCI&S trade USD8.62bn (exports USD5.75bn/imports USD2.87bn); CY2025 Embassy brief USD11.090bn (exports USD9.13bn/imports USD1.969bn); periods not merged. RBI FY24-25 engineering USD3.5bn, auto group USD1.8bn; NITI HS30 2025 pharma exports USD0.29bn, 24.2% CAGR 2015–25.
+- PTA negotiations formally launched 28-Oct-2026; not implemented. No issuer materiality / synchronized NSE evidence; predictive edge UNKNOWN; no stock call.
+- MEX BOP C272 remains asset REVIEW/liability PASS, exact series/version metadata absent, same-vintage PENDING, FULL_PASS NO, aggregate NOT_AUTHORIZED; no token/API/IMF re-query.
+- Next: fresh preflight and next unfinished in-cohort country. Fixed cohort and production invariants unchanged; ₹0; UNKNOWN never PASS.
