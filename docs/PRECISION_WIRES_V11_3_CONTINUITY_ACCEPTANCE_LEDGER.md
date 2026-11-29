@@ -1251,3 +1251,11 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Malaysia MFA separately reports CY2025 bilateral trade USD18.59bn; not blended with Indian FY series. Product/sector map includes palm oil, E&E, metals, machinery, chemicals, petroleum, engineering and food exports. Issuer-specific exposure and current market catalyst not validated; no 1–5 session stock pick or trade call.
 - Report: docs/GCR_CONTINUATION326_MALAYSIA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md; commit 24340a87cbbc40467d221059ca4400d5f9ea80b0.
 - No matrix/cohort/production/workflow change. Next country selection must re-check fixed cohort and duplicate-route registry; MYS BOP/FX work remains closed absent a new observation-level vintage source.
+
+
+## Continuation 327 — Thailand trade-to-equity overlay (29-Nov-2026)
+- Applied the user-directed India trade-exposure priority policy to THA, which is in the fixed 63-country cohort. Re-read the current queue, registry, matrix, overlay, Library Mother File and THA C209/C300 reports before work.
+- Reused accepted THA Q2 portfolio asset/liability numeric PASS; retained vintage PENDING, FULL_PASS=NO, aggregate NOT_AUTHORIZED. C300 annual revision evidence does not establish portfolio-specific revision or same-vintage IMF match.
+- New research-only trade map: PIB 16-Nov reports FY2025-26 bilateral trade USD21.49bn (+12.6% y/y; 16.7% of India-ASEAN trade). IBEF Oct profile reports USD21.47bn; discrepancy retained. Commodity and sector map recorded in C327 report. No raw DGCIS commodity payload captured; IBEF breakdown is secondary summary.
+- No issuer-specific exposure + dated catalyst + synchronized NSE evidence; no stock signal or trade call. No matrix, cohort, production, workflow or factor change.
+- Report: `docs/GCR_CONTINUATION327_THAILAND_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md`.
