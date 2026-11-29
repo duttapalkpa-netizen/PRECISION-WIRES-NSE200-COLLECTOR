@@ -1434,3 +1434,10 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Direct open of the analytical PDF, XLSX and interactive DBP17 route still failed (cache miss/internal error). The indexed DBP22 generator page is visible but selected-period values are not exposed. Therefore no Q2 portfolio A/L number, raw file bytes, SHA-256 or vintage is claimed.
 - IMF SDDS NSDP page states last update 27-Nov-2026 and reports Q2/26 portfolio investment net USD -29.00m. This is a net-only national summary statistic; it does not close the separate A/L gate.
 - Status remains source discovery PASS; national dual-leg capture NOT_CAPTURED; dual-leg comparison NOT_DONE; same-vintage PENDING; MDA full acceptance NO; aggregate NOT_AUTHORIZED.
+
+
+## Continuation 340 Part-4 — Moldova DBP22 series schema recheck (29-Nov-2026)
+- Official NBM DBP22 interactive report confirms quarterly EUR/USD options through 2026 and separate Portfolio Investment 3.2 / assets 3.a.2 / liabilities 3.p.2 series tree.
+- Direct selected-period retrieval remains unavailable (cache miss); no query guessing or hidden endpoint probing. No raw Q2 A/L values, bytes/hash or vintage captured. NBM net EUR -24.9m and IMF net USD -29.00m are not dual-leg substitutes; IIP stocks excluded.
+- MDA: source/schema discovery PASS; asset capture NOT_CAPTURED; liability capture NOT_CAPTURED; dual-leg comparison NOT_DONE; vintage PENDING; FULL_PASS NO; aggregate NOT_AUTHORIZED. Reopen only on official selected-period DBP22 export or official XLSX/PDF raw bytes.
+- Report: docs/GCR_CONTINUATION340_MOLDOVA_Q2_2026_NATIONAL_PORTFOLIO_FLOW_SOURCE_GATE_20261129.md. No IMF re-query, cohort rebuild, paid source, or production change.
