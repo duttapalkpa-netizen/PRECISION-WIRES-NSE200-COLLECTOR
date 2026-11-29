@@ -1348,3 +1348,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Direct open of the analytical PDF, XLSX and interactive DBP17 route still failed (cache miss/internal error). The indexed DBP22 generator page is visible but selected-period values are not exposed. Therefore no Q2 portfolio A/L number, raw file bytes, SHA-256 or vintage is claimed.
 - IMF SDDS NSDP page states last update 27-Nov-2026 and reports Q2/26 portfolio investment net USD -29.00m. This is a net-only national summary statistic; it does not close the separate A/L gate.
 - Status remains source discovery PASS; national dual-leg capture NOT_CAPTURED; dual-leg comparison NOT_DONE; same-vintage PENDING; MDA full acceptance NO; aggregate NOT_AUTHORIZED.
+
+
+## Continuation 340 Part-4 — MDA DBP22 duplicate-prevention fingerprint (29-Nov-2026)
+| Country | Source/task fingerprint | Status | Duplicate-prevention decision | Reopen condition |
+|---|---|---|---|---|
+| MDA Moldova | NBM DBP22 official interactive BPM6 analytical report; Quarterly; EUR/USD; 2026; portfolio 3.2 / assets 3.a.2 / liabilities 3.p.2 | C340 Part-4 report | Series-tree and configuration confirmed; selected Q2 numeric output unavailable (cache miss); A/L bytes, values and vintage NOT_CAPTURED | Official selected-period Q2 export or original XLSX/PDF bytes with metadata, hash and separate leg values. Do not repeat tree search, net-only lookup or IMF query. |
