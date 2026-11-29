@@ -1259,3 +1259,11 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - New research-only trade map: PIB 16-Nov reports FY2025-26 bilateral trade USD21.49bn (+12.6% y/y; 16.7% of India-ASEAN trade). IBEF Oct profile reports USD21.47bn; discrepancy retained. Commodity and sector map recorded in C327 report. No raw DGCIS commodity payload captured; IBEF breakdown is secondary summary.
 - No issuer-specific exposure + dated catalyst + synchronized NSE evidence; no stock signal or trade call. No matrix, cohort, production, workflow or factor change.
 - Report: `docs/GCR_CONTINUATION327_THAILAND_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md`.
+
+
+## Continuation 328 — South Africa trade-to-equity overlay (29-Nov-2026)
+- Applied the India Trade Exposure overlay to ZAF, an in-cohort Tier-2 targeted country, after reading current ledger, queue, registry, matrix, Library Mother File and ZAF source-route history. Reused C215/C215A/C217–C219/C255/C298; did not repeat BOP/FX PASS or blocked probes.
+- HCI Pretoria MoCI series FY26 Apr-Jan: USD13.0234bn; IBEF Apr-2026 profile separately reports approximate FY26 USD15.56bn. Different scopes/vintages retained; no reconciliation. IBEF commodity values are secondary profile data with “till Nov-2025” timing ambiguity, not raw DGCIS capture.
+- Mapped gold, coal, ores/metals, engineering, petroleum, pharma, chemicals and other channels to Indian sectors. Critical-minerals symposium is not an implemented company catalyst.
+- No issuer-level exposure, dated catalyst or synchronized NSE confirmation; no stock signal. ZAF BOP asset REVIEW/liability PASS/vintage PENDING/FULL_PASS NO and aggregate NOT_AUTHORIZED unchanged. No matrix/cohort/production/workflow changes.
+- Report: `docs/GCR_CONTINUATION328_SOUTH_AFRICA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md`.
