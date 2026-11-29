@@ -1194,3 +1194,12 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Official DDP page confirms latest release 23-Nov-2026 and H.10 Daily rates CSV last 10 observations / 23 series. Direct Output.aspx URL resolved, but current retrieval returned unsupported CSV content type and normal download failed; no bytes/hash/row QA captured.
 - C319 existing sample is not current through 20-Nov. H.10 remains NOT_ADMITTED; no country row or cohort status changed.
 - Report: `docs/GCR_CONTINUATION320_FEDERAL_RESERVE_H10_CURRENT_DDP_DOWNLOAD_ACCESS_BLOCKER_20261129.md`. Reopen only with an original user/authorized-browser payload or a genuinely new supported transfer route; otherwise advance queue after a fresh duplicate preflight.
+
+
+## Continuation 322 — H.10 DDP series coverage metadata reconciliation (29-Nov-2026)
+- Reused C321 raw file and 115/115 overlap result; no duplicate processing.
+- Official DDP Review 16-Nov vs 23-Nov metadata: same 23 H.10 daily series, each series Available To advances 13-Nov to 20-Nov and each observation count increases exactly +5.
+- India Rupee series `H10/H10/RXI_N.B.IN` Available From 1973-01-02, 14,054 → 14,059 observations. The former 1973-vs-2000 discrepancy is resolved for series metadata only; no raw pre-2000 history admitted.
+- Full raw-history payload, original download provenance, revision/PIT and GCR admission remain NOT_CAPTURED / NOT_ESTABLISHED / NOT_DONE / NOT_ADMITTED. VEB/VES alias unresolved.
+- Report `docs/GCR_CONTINUATION322_FEDERAL_RESERVE_H10_23_SERIES_COVERAGE_METADATA_RECONCILIATION_20261129.md`, commit `5a4dbe4a5f32bd16354aaf433b899ae69ca0b50b`.
+- Next: wait for GEO NBG Q3-2026 release trigger 30-Nov-2026; inspect only new Q2 revision pair and vintage metadata after publication; otherwise select next Rank-1 country after matrix and report-history preflight. No duplicate C261/C294 checks, no IMF re-query/cohort rebuild, ₹0, UNKNOWN never PASS.
