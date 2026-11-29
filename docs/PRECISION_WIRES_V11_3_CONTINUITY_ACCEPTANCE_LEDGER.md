@@ -1386,3 +1386,12 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - LKA BOP unchanged: DATA_CAPTURED, asset PASS, liability PASS, vintage PENDING, FULL_PASS NO, aggregate NOT_AUTHORIZED. C174/C188 reused; no repeated CBSL 403/secondary/stale SDDS routes.
 - Report: docs/GCR_CONTINUATION339_SRI_LANKA_INDIA_TRADE_TO_EQUITY_PRIORITY_AUDIT_20261129.md; commit b56fae748d0f1d41e67c1740edcc4436583bf148. No matrix/cohort/production/workflow/selector changes; ₹0; official/free sources only; UNKNOWN never PASS.
 - Next: fresh preflight and select next eligible unfinished fixed-cohort item. Reopen LKA trade only on new period-matched HS8, implemented policy, executed contract, or issuer filing + synchronized NSE evidence.
+
+
+## C338 Part-2 — PER Peru official HS8 extraction method verified; raw acquisition remains blocked (29-Nov-2026)
+- Re-read Library Mother File and current Ledger/Queue/Registry/C338 report; did not switch to C339 or repeat any completed PASS task.
+- Official TIA Data Extraction manual and FAQ confirm HS8 granular extraction and CSV/Excel export. Portal controls expose FY2025-26, months, PERU, separate Import/Export, HS8, Value/Volume and currency/unit selection. This is method verification only, not raw-data capture.
+- Opened the FY25-26 DGCIS mapping link from the official TIA page; browser returned cache-miss/internal fetch error and direct download attempts on both official host variants failed. No mirror used. Mapping bytes/hash NOT_CAPTURED.
+- TIA post-submit/export interaction was not available through this retrieval session; no Peru raw rows returned. HS8 monthly import/export files and SHA-256 NOT_CAPTURED. Do not mark acquisition PASS.
+- Exact next: select FY2025-26, all 12 months Apr-2025–Mar-2026, PERU, Export then Import separately, HS8, Value+Volume, record displayed currency/unit and export original CSV/XLSX; preserve filters and hashes. Acquire and hash FY25-26 mapping workbook; inspect code/unit changes against portal's stated current 2026-27 mapping.
+- Report updated: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md; commit 5438073da77aa95451fc5df99327f2f4265bbd0b. C338 remains open; no issuer join, no NSE signal. No BOP/matrix/cohort/production/workflow/selector change; ₹0; official/free sources only; UNKNOWN never PASS.
