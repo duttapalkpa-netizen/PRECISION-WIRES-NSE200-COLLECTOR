@@ -146,3 +146,40 @@ From annual India-import-from-Peru value file (USD million):
 - No importer/exporter identity is supplied by these aggregate customs CSVs. Do not infer a listed company from a commodity match alone. No NSE signal.
 - C338 status revised: annual value+quantity data capture PASS; monthly series FAIL/PENDING; mapping/vintage PENDING; issuer-level exposure NOT_STARTED; NSE confirmation NOT_STARTED. This supersedes earlier blanket "raw payload NOT_CAPTURED" status for the annual files only; it does not close the monthly/mapping gate.
 - Invariants unchanged: ₹0, free sources only; fixed 63-country cohort and BOP state unchanged; CORE-672, Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E and IPO-PLX V2.0 unchanged; no workflow dispatch or production change.
+
+
+## C338 Part-5 — New India-trade priority policy applied; Peru HS8 blocker retained (29-Nov-2026)
+### 1. Preflight / selection decision
+- Re-fetched the current Master Continuity Ledger, GCR Master Priority Queue, Historical Task Registry, immutable 2026-Q2 63-country cohort CSV and C338/C337/C340 reports; searched Library for Peru annual/monthly DGCIS files and prior work.
+- Cohort CSV explicitly includes PER (Peru) and does not include ARE/UAE, USA, RUS or IRQ. Therefore the Tier-0 names outside cohort stay on the separate India Trade & Equity watchlist and are not inserted into the 63-country denominator.
+- Reused C337 Peru overlay and C338 Part-4 five-file annual HS8 audit. No duplicate annual arithmetic, no re-hash of unchanged files, no IMF re-query, no BOP asset retry and no cohort rebuild.
+- Among the already completed in-cohort country overlays in C325–C337, Peru is the one with an explicit unresolved DGCIS monthly HS8/mapping acquisition task and material precious-metal/mineral trade concentration. Continue C338 rather than selecting a new country or repeating completed overlays.
+
+### 2. 40/25/20/10/5 research-only scorecard (no fabricated total)
+| Component | Weight | Peru evidence available | Gate |
+|---|---:|---|---|
+| Bilateral trade scale | 40% | FY2025-26 Embassy of India, Lima total USD10.02bn (exports USD1.15bn; imports USD8.87bn); keep distinct from FY2024-25 DGCI&S and raw annual HS8 vintages | Material; normalized cohort score NOT_CALCULATED because comparable current snapshot for all cohort members was not refreshed |
+| Strategic commodity/input criticality | 25% | C338 annual HS8 imports-from-Peru file: gold + copper ores = 97.419% of USD8,870.465m source total; gold 89.296%, copper ores 8.124% | Strong evidenced commodity relevance; not an issuer signal |
+| Indian listed-sector transmission | 20% | Conditional bullion/jewellery, copper/metals/cables, auto, textiles and pharma channels in C337; no issuer-specific materiality or synchronized market evidence | UNKNOWN / NOT_VALIDATED |
+| Volatility/geopolitical/tariff/logistics shock | 10% | India–Peru FTA negotiations remain ongoing; no signed/implemented tariff schedule or verified near-term shock catalyst in reviewed sources | No positive catalyst admitted; shock score UNKNOWN |
+| Data timeliness/source quality/vintage | 5% | Five Library CSVs byte-hashed; annual HS8 value/quantity sets match. Monthly export has 11/12 months and 60 annual HS8 codes absent; mapping workbook and extraction vintage metadata missing | PARTIAL / PENDING |
+- No composite score is published: the trade-scale normalization universe is not freshly captured for all 63 cohort members, and two weighted components remain UNKNOWN. Do not fill missing components with zero or invent a rank. The priority decision is qualitative and task-specific: finish the extant high-criticality Peru raw HS8/mapping blocker.
+
+### 3. New official-source recheck
+- Official MEIDB country-wise principal commodity-wise all-HSCode page currently states data availability Jan-2018 to Sep-2026; Revised Final through Mar-2026 and Final through Sep-2026; last updated 18-Nov-2026. This confirms March-2026 is within the published Revised Final availability window, but does not itself expose the selected Peru rows or a downloadable file.
+- Official TIA User Manual confirms the Data Extraction dashboard supports FY/month/country, Export or Import, HS8, Value/Volume, and CSV/Excel export after filters. Official FAQ confirms Submit requires CAPTCHA and the CSV/Excel download step requires a second CAPTCHA.
+- Thus March is not an official data-period availability gap. The blocker is interactive TIA CAPTCHA/download execution in this assistant session plus absent mapping workbook bytes. No CAPTCHA bypass, hidden endpoint, guessed URL, paid route or proxy mirror used.
+
+### 4. Current acceptance boundary
+- Annual FY2025-26 Peru export/import HS8 value+quantity: DATA_CAPTURED / structural QA PASS (C338 Part-4).
+- Monthly India exports to Peru: 11/12 months only; March-2026 absent; 60 annual HS8 codes absent from monthly export. Monthly completeness NOT_PASS.
+- Monthly India imports from Peru: no monthly HS8 file captured yet.
+- FY2025-26 mapping workbook: locator SOURCE_FOUND; bytes/hash and code/unit rows NOT_CAPTURED; mapping vintage applicability UNKNOWN.
+- Official portal source/filter metadata, Year Type and extraction timestamps absent from CSVs; provenance PARTIAL.
+- Issuer-level exposure, synchronized NSE/sector/FPI-DII confirmation and 1–5 session predictive edge remain NOT_STARTED / UNKNOWN. No stock call.
+- PER national BOP remains DATA_CAPTURED / liability numeric PASS / asset NOT_STARTED (not PASS) / vintage PENDING / FULL_PASS=NO / aggregate NOT_AUTHORIZED. This trade task does not alter BOP.
+
+### 5. Exact next execution gate
+- On an interactive official TIA session, select FY2025-26, March-2026, PERU, Export, HS8, Value and Volume, and export CSV/XLSX; repeat separately for Import. Preserve currency/units, Year Type, filters and retrieval timestamp. Then compare March rows against annual export code set and 60 missing codes; do not residual-backsolve.
+- Obtain official FY2025-26 DGCIS mapping workbook bytes and SHA-256; inspect code additions/deletions/reallocations and unit fields. Determine from official metadata whether FY25-26 output uses FY25-26 or current 2026-27 mapping.
+- No interactive CAPTCHA bypass or paid DGCIS route. If export requires user-side CAPTCHA, the exact minimal handoff remains the original official CSV/XLSX attachments; all downstream analysis stays with assistant.
