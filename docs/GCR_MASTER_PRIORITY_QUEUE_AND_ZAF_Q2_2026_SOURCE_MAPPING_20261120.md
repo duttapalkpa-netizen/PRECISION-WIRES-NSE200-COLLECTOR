@@ -2791,3 +2791,11 @@ Execution decision: LKA trade overlay completed (bounded). LKA national BOP rema
 - C338 raw Peru FY25-26 HS8 Export/Import files and mapping workbook remain NOT_CAPTURED. Do not promote extraction-method PASS to acquisition PASS.
 - Continue C338 after one-time authorized CAPTCHA/download handoff; assistant performs all subsequent bytes/hash/coverage/unit/mapping/issuer QA. Paid DGCIS route remains excluded.
 - Report: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md. ₹0, official/free source only; no production changes.
+
+
+## C338 Part-4 — Peru annual HS8 data capture state (2026-11-29)
+- Library contains DGCIS_DATA (1)–(5). Raw-byte SHA-256 and file sizes recorded in C338 report. Annual FY25-26 India exports to Peru: 2,646 HS8 value and quantity rows; exact HS8+description match. Annual FY25-26 India imports from Peru: 154 HS8 value and quantity rows; exact match. Annual source totals USD1,149.132m export / USD8,870.465m import. Structural QA pass; mixed quantity units must remain disaggregated.
+- Monthly India-export-to-Peru file has only Apr-Feb (11 months), 2,586 HS8 codes; 60 annual HS8 codes absent. March and 12-month reconciliation pending. Do not claim complete monthly series.
+- Peru-to-India import value concentration: unwrought gold 89.296%, copper ores 8.124%; no listed-issuer identity implied.
+- Mapping XLSX absent from Library; source/vintage metadata absent from CSV; mapping/vintage remains UNKNOWN; issuer mapping not started.
+- C338 report: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md. Annual value+quantity capture PASS; monthly partial; mapping/vintage pending. Continue missing March/mapping before issuer/NSE overlay.
