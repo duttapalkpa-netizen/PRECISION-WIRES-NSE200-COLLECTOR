@@ -2686,3 +2686,9 @@ The earlier C246 prose saying both MEX legs PASS is superseded by direct compari
 - No issuer-specific South Africa exposure + dated catalyst + synchronized NSE evidence; no 1–5 session stock call or factor admission. BOP/matrix unchanged; ₹0; production invariants unchanged.
 - Report: `docs/GCR_CONTINUATION328_SOUTH_AFRICA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md`; official sources: HCI Pretoria; Department of Commerce TIA/DGCIS; RBI Table 116; IBEF secondary commodity profile.
 - Next: select next unfinished in-cohort country only after current preflight; ZAF BOP reopens only on full official Q2 FX payload plus SARB-specific BOP conversion rule.
+
+
+## Continuation 329 — BGD Bangladesh India trade-exposure overlay fingerprint (2026-11-29)
+| Country | Authority / source fingerprint | Evidence | Status | Duplicate decision | Reopen only if |
+|---|---|---|---|---|---|
+| BGD Bangladesh | Assistant High Commission of India Rajshahi; Department of Commerce TIA/DGCIS; IBEF FY26 profile; RBI Tables 117/118; DGFT Notifications 07/2025-26 and 24/2025-26; BSS Aug/Oct-2026 trade discussions | C329: docs/GCR_CONTINUATION329_BANGLADESH_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md | FY26 bilateral trade: AHC through Feb USD11.35bn; IBEF FY26 profile USD12.36bn; periods retained. Cotton/textiles and engineering lead IBEF export profile; selected RBI commodity corroboration; policy barriers mapped; no issuer/market signal | Do not repeat C239 Bangladesh Bank net-only PDF extraction or back-solve BOP legs; no IMF re-query/cohort rebuild; do not treat policy discussions as implemented or IBEF as raw DGCIS HS8 payload | New official raw HS8/monthly DGCIS extract with filters/vintage/hash or issuer filing plus synchronized NSE evidence; BOP only distinct official Q2 portfolio A/L dataset with revision metadata |
