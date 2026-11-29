@@ -2721,3 +2721,12 @@ Execution decision: NPL selected as the next Tier-2 in-cohort trade-exposure ove
 | BRA Brazil | Embassy of India Brasília India–Brazil Relations; Consulate General of India São Paulo Trade Overview; PIB TMM release 07-Oct-2025; Embassy Brazil New Delhi recent developments | C333: docs/GCR_CONTINUATION333_BRAZIL_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md | CY2025 bilateral USD15.21bn; H1 CY2026 USD8.774bn; CY2024 ComexStat commodity top-10; sector/policy channels mapped; issuer/market signal absent | Distinct trade overlay only. Do not reopen BRA Q2 BOP/BCB/IMF/Brazil Reconstruction route. Do not treat CY2024 ComexStat commodity data as FY26 HS8 or Embassy corporate presence as listed-issuer exposure. | New official period-matched HS8 commodity data/mapping; implemented trade-policy or contract change; issuer disclosure plus synchronized NSE confirmation. BOP only if new accessible official Q2 portfolio A/L payload and vintage evidence appears. |
 
 Execution decision: BRA selected as unfinished Tier-2 in-cohort trade-to-equity overlay after C332 NPL; no prior BRA-specific overlay acceptance/fingerprint found in checked registry/search. BOP remains blocked and unchanged.
+
+
+## Continuation 334 — PHL trade-to-equity overlay completed (29-Nov-2026)
+- C334 Philippines selected after fresh preflight and duplicate check; fixed 63-country cohort membership confirmed. PHL trade overlay was absent in scoped repo history. C325–C333 completed overlays skipped.
+- Official FY26 DGCIS TIA YTD snapshot USD2.33bn exports / USD1.57bn imports; PIB confirms USD3.9bn total. DGCI&S FY25 comparator USD2,162.05m exports / USD1,210.04m imports / USD3,372.09m total; FY24-25 commodity profile documented. Do not merge periods or call FY26 snapshot final audited full-year split.
+- Conditional pharma, petroleum, tyres/auto/engineering, gold and electronics channels mapped. No issuer-specific exposure or synchronized NSE/FPI/DII confirmation; no stock signal; predictive edge UNKNOWN.
+- PHL national BOP status remains DATA_CAPTURED / asset REVIEW / liability REVIEW / vintage PENDING / FULL_PASS NO / aggregate NOT_AUTHORIZED. No matrix row edited, no closed BOP route repeated.
+- Report: docs/GCR_CONTINUATION334_PHILIPPINES_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md (commit a0a7affdcbcddf007b86751550974d271831ad32).
+- Next: fresh matrix/queue/route-history preflight before selecting next unfinished in-cohort country. ₹0; fixed cohort denominator unchanged; no production changes.
