@@ -1411,3 +1411,10 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Peru-to-India import concentration: HS71081290 unwrought gold USD7,920.946m (89.296%); HS26030000 copper ores USD720.593m (8.124%); gold+copper 97.419%. This is not issuer exposure or a stock signal.
 - Mapping workbook not found in Library; mapping/vintage remains UNKNOWN. CSVs lack source URL, filter screenshot, extraction timestamp and Year Type metadata. Provenance partial.
 - Report updated: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md; commit 0a26d72a3e5e18391ab54760a16cb2318c6da844. Annual value+quantity DATA_CAPTURED/structural QA PASS; monthly PARTIAL; mapping/vintage PENDING; issuer mapping NOT_STARTED; NSE confirmation NOT_STARTED.
+
+
+## Cross-country DGCIS Library inventory (29-Nov-2026)
+- Additional DGCIS_DATA (6)–(25): 20 CSVs = ten annual value/quantity pairs, 152,697 rows. All ten value/quantity pairs align exactly by HS Code+description row sequence; all HS Code strings are 8 characters.
+- Important QA hold: repeated HS8 codes exist within every additional file (741–17,498 repeated occurrences beyond first per file). Do not deduplicate or aggregate until the missing data grain/grouping dimension is established.
+- Country Name, partner identity, import/export direction, source filters and extraction metadata are absent. Country and direction remain UNKNOWN; do not infer from commodity mix.
+- Inventory report: docs/GCR_CROSS_COUNTRY_DGCIS_HS8_LIBRARY_INVENTORY_20261129.md. Peru DGCIS_DATA (1)–(5) remains separately identified.
