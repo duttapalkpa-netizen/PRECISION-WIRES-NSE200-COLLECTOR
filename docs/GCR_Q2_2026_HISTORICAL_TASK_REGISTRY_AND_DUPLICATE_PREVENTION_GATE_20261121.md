@@ -1203,3 +1203,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Full raw-history payload, original download provenance, revision/PIT and GCR admission remain NOT_CAPTURED / NOT_ESTABLISHED / NOT_DONE / NOT_ADMITTED. VEB/VES alias unresolved.
 - Report `docs/GCR_CONTINUATION322_FEDERAL_RESERVE_H10_23_SERIES_COVERAGE_METADATA_RECONCILIATION_20261129.md`, commit `5a4dbe4a5f32bd16354aaf433b899ae69ca0b50b`.
 - Next: wait for GEO NBG Q3-2026 release trigger 30-Nov-2026; inspect only new Q2 revision pair and vintage metadata after publication; otherwise select next Rank-1 country after matrix and report-history preflight. No duplicate C261/C294 checks, no IMF re-query/cohort rebuild, ₹0, UNKNOWN never PASS.
+
+
+## Continuation 325 — IDN India trade-exposure overlay fingerprint (2026-11-29)
+| Country | Authority / source fingerprint | Evidence | Status | Duplicate decision | Reopen only if |
+|---|---|---|---|---|---|
+| IDN Indonesia | PIB 19-Nov-2026 India-Indonesia WGTI release; Embassy Jakarta Economic & Commercial Brief 02-Nov-2026 (DGCIS); DGCIS TIA portal; Indonesian Ministry of Trade CY2025 / Jan-Sep 2026 release | C325: docs/GCR_CONTINUATION325_INDONESIA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md | FY2025-26 Indian bilateral trade USD24.78bn; exports USD4.491bn; imports USD20.292bn; commodity exposure mapped; listed-sector hypotheses only; no stock signal | Do not repeat PIB/Embassy commodity extraction or merge Indian FY with Indonesian CY series. Keep C185/C186/C193 BOP work closed absent new vintage evidence; no IMF GET | New official dated trade/catalyst update or company-level filing plus synchronized Indian market confirmation; for BOP, a new archived IMF vintage/observation timestamp or official BI-IMF same-vintage bridge |
