@@ -1333,3 +1333,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | Batch | Evidence | Status | Duplicate-prevention / reopen condition |
 |---|---|---|---|
 | DGCIS_DATA (6)–(25) | 20 CSVs, ten value/quantity pairs, 152,697 rows; exact pairwise HS8+description sequence alignment; HS8 width 8; repeated HS8 keys in every file; no country/direction metadata | DATA_CAPTURED; identity/direction UNKNOWN; row grain QA HOLD | Do not infer partner or direction; do not deduplicate repeated HS8 rows. Reopen when a country/direction/vintage/filter manifest and report-grain explanation are attached. |
+
+
+## Continuation 340 — MDA Moldova Q2-2026 national portfolio-flow source gate fingerprint (29-Nov-2026)
+| Country | Source / task fingerprint | Status | Duplicate-prevention decision | Reopen condition |
+|---|---|---|---|---|
+| MDA Moldova | NBM official Q2-2026 BOP release (30-Sep-2026), standard/detailed/analytic BPM6 attachments; IMF SDDS NSDP; prior IMF Q2 observations | C340 report: docs/GCR_CONTINUATION340_MOLDOVA_Q2_2026_NATIONAL_PORTFOLIO_FLOW_SOURCE_GATE_20261129.md | Source discovery PASS; Q2 portfolio net located but not A/L; raw workbook/hash, separate asset/liability flow values and same-vintage NOT_CAPTURED. IIP stocks excluded; no IMF re-query. | Capture official NBM workbooks and validate separate Q2 A/L flows, units/signs, SHA-256 and observation vintage. |
