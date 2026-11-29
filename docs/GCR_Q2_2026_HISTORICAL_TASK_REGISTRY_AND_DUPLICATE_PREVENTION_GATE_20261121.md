@@ -1315,3 +1315,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | Country | Source / task fingerprint | Status | Duplicate-prevention decision | Reopen condition |
 |---|---|---|---|---|
 | PER Peru | Official TIA Data Extraction manual/FAQ; FY25-26, PERU, monthly, HS8, Import/Export, Value/Volume, CSV/XLSX controls; DGCIS FY25-26 mapping link | C338 updated report: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md | Extraction method confirmed; no Peru post-submit rows returned; mapping link fetch failed at official host. Raw monthly HS8 export/import and mapping bytes/hash remain NOT_CAPTURED. Do not label method discovery as acquisition PASS. | Obtain official mapping workbook and run 12-month FY25-26 Peru HS8 Import/Export downloads with original files, units, filters, metadata and SHA-256; then QA before issuer/NSE join. |
+
+
+## C338 Part-3 — interactive TIA CAPTCHA blocker fingerprint (2026-11-29)
+| Country | Source / task fingerprint | Status | Duplicate-prevention decision | Reopen condition |
+|---|---|---|---|---|
+| PER Peru | Official TIA Data Extraction dashboard + FAQ/User Manual CAPTCHA workflow | C338 report: docs/GCR_CONTINUATION338_PERU_DGCIS_HS8_ACQUISITION_AND_MAPPING_GATE_20261129.md | FY25-26/PERU/HS8/Import-Export/Value-Volume selectors confirmed; FAQ requires CAPTCHA after Submit and again at CSV/XLSX download. No interactive browser control in this assistant session; raw data and mapping bytes NOT_CAPTURED. Paid DGCIS route excluded. | One-time authorized CAPTCHA/download in official TIA UI; then assistant hashes, validates 12-month HS8 keys, units/vintage, mapping and issuer evidence. |
