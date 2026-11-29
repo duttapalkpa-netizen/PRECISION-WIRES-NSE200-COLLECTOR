@@ -1354,3 +1354,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | Country | Source/task fingerprint | Status | Duplicate-prevention decision | Reopen condition |
 |---|---|---|---|---|
 | MDA Moldova | NBM DBP22 official interactive BPM6 analytical report; Quarterly; EUR/USD; 2026; portfolio 3.2 / assets 3.a.2 / liabilities 3.p.2 | C340 Part-4 report | Series-tree and configuration confirmed; selected Q2 numeric output unavailable (cache miss); A/L bytes, values and vintage NOT_CAPTURED | Official selected-period Q2 export or original XLSX/PDF bytes with metadata, hash and separate leg values. Do not repeat tree search, net-only lookup or IMF query. |
+
+
+## Continuation 69 Part-5 — PER C338 priority scorecard fingerprint (29-Nov-2026)
+| Country/task | Priority evidence | Current score completeness | Status / duplicate prevention | Reopen condition |
+|---|---|---|---|---|
+| PER — FY25-26 DGCIS HS8 monthly + mapping | FY26 bilateral Embassy USD10.02bn; annual Peru-to-India HS8 gold+copper 97.419%; fixed cohort member; active monthly/mapping blocker | 40% trade input available but not cohort-normalized; 25% commodity criticality evidenced; 20% issuer transmission UNKNOWN; 10% shock catalyst not established; 5% provenance/vintage partial. Composite NOT_CALCULATED. | Continue C338; skip C337 overlay and annual five-file QA; no IMF/BOP re-query. Annual files PASS; monthly export 11/12 and 60 codes missing; monthly import not captured; mapping bytes/hash absent. | Official interactive TIA CSV/XLSX export after user-side CAPTCHA and official mapping workbook bytes/hash plus metadata. |
