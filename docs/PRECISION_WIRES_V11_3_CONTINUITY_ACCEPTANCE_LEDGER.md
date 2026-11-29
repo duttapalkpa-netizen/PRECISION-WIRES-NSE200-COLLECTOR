@@ -1181,3 +1181,21 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Direct Output.aspx retrieval returned `400 Unsupported content-type: text/csv`; normal direct file download also failed in this runtime. No original bytes/headers/byte count/hash captured. This is a retrieval-surface limitation, not evidence of endpoint outage.
 - Status: package identity and direct URL PASS; current CSV payload NOT_CAPTURED; INR field/series and row QA NOT_VERIFIED/NOT_DONE; H.10 factor NOT_ADMITTED. Do not retry same route in same retrieval surface, synthesize from HTML, reuse C319 sample as current, or substitute monthly series.
 - Detail: `docs/GCR_CONTINUATION320_FEDERAL_RESERVE_H10_CURRENT_DDP_DOWNLOAD_ACCESS_BLOCKER_20261129.md`; commit `8b0788bf1aa9395c1a97314edae19743948b6b09`. Next: accept untouched user/authorized-browser CSV for hash-first QA; absent that, choose next queue-ranked executable task after fresh route-history preflight. ₹0; all invariants unchanged.
+
+
+
+## Continuation 321 — Federal Reserve H.10 23-currency daily sample forensic QA (29-Nov-2026)
+- Mandatory preflight re-fetched the current Master Ledger, GCR Priority Queue, Historical Task Registry, immutable 63-country Q2-2026 matrix/cohort, Library Mother File 1–53 (curated record with addenda through C57), and C319/C320 reports. Existing PASS work was reused; the failed C320 Output.aspx retrieval was not repeated.
+- New Library file `FRB_H10 (4)(1).csv` was materialized read-only: 3,573 bytes; SHA-256 `957d09c0ec77c6cf6d134830783a92cbfd70fe24b1c933e28504d91d993f82a5`.
+- Raw CSV: 16 rows total = five metadata rows + one Time Period/series-code row + ten observations; all 16 rows have 24 fields. 23 descriptions, 23 currency metadata codes and 23 unique H.10 identifiers; Unit=Currency and Multiplier=1 for every series.
+- Ten unique ordered dates: 09–20-Nov-2026 business-date sequence. 207 numeric cells (23 series × 9 numeric dates), 23 ND cells (all series on 11-Nov), zero blanks, malformed-width rows, duplicate dates or duplicate series IDs. All non-ND observation cells parse as numeric. ND retained; no zero conversion, interpolation or forward-fill.
+- C319's prior sample ends 06-Nov and this file begins 09-Nov; adjacent sample-window continuity PASS only, not full-history completeness.
+- Official DDP Choose/Download/Review pages identify the 23-Nov-2026 H.10 Daily rates package, Last 10 Observations, CSV, 23 series and last available date 20-Nov-2026. Official H.10 methodology is New York noon buying rates based on FRBNY market-participant sample; it is not RBI interbank OHLC, CCIL transaction SPOT, FBIL fixing or direct portfolio-flow data.
+- INR series `H10/H10/RXI_N.B.IN` and 10/10 date-value comparison were previously checked in the Part-1 C321 scope. The other 22 series have not been independently row-matched to their official country pages. Original download receipt/HTTP provenance remains NOT_ESTABLISHED despite package identity/metadata match.
+- Identifier boundary: first four series use `RXI$US`, remaining 19 use `RXI_N`; preserve exact IDs. Venezuela metadata code `VEB` differs from series-ID suffix `VES`; do not normalize without an explicit alias rule.
+- Acceptance: local byte/structure/metadata QA PASS; DDP package identity/23-series count PASS; INR sample comparison PASS (prior scope); other 22 series exact value comparison NOT_DONE; full-history payload, coverage reconciliation, ND/gap/revision/vintage/PIT audit NOT_DONE; H.10 FX factor NOT_ADMITTED.
+- Report: `docs/GCR_CONTINUATION321_FEDERAL_RESERVE_H10_23_CURRENCY_DAILY_SAMPLE_FORENSIC_QA_20261129.md`; commit `5477e3a10a891bab958167bea5e4955c64c05b77`; blob `60c74e320f62d8aaa6bccfeba790991b14ae8b6f`.
+- No 63-country matrix/cohort/denominator changes; no workflow dispatch, production, selector, ranking, weight, threshold or trade-gate changes. ₹0; official/free sources only; UNKNOWN never PASS.
+- Next: only a supported official full-history XML/CSV or original user/authorized-browser capture can reopen H.10 full-history QA; do not repeat C320's same failed retrieval surface. After this bounded task, the next major priority remains Rank-1 fixed-cohort national-source scale/sign/vintage validation, with a fresh matrix/report/route-history preflight before country selection.
+
+
