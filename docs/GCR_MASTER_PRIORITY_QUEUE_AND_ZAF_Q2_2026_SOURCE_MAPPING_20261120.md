@@ -2730,3 +2730,12 @@ Execution decision: BRA selected as unfinished Tier-2 in-cohort trade-to-equity 
 - PHL national BOP status remains DATA_CAPTURED / asset REVIEW / liability REVIEW / vintage PENDING / FULL_PASS NO / aggregate NOT_AUTHORIZED. No matrix row edited, no closed BOP route repeated.
 - Report: docs/GCR_CONTINUATION334_PHILIPPINES_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md (commit a0a7affdcbcddf007b86751550974d271831ad32).
 - Next: fresh matrix/queue/route-history preflight before selecting next unfinished in-cohort country. ₹0; fixed cohort denominator unchanged; no production changes.
+
+
+## Continuation 335 — CHL Chile trade overlay completed (29-Nov-2026)
+- CHL is fixed-cohort Tier-3 strategic commodities priority; no previous CHL trade-to-equity overlay found. C325–C334 completed overlays skipped.
+- C335 report: docs/GCR_CONTINUATION335_CHILE_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md (commit eb61964ee3d7d2f9ef70e1643c39744ea25b2f0e).
+- FY25 India DGCIS and calendar-2025 Chile Customs/SUBREI series retained separately; source valuation/coverage differences not reconciled. FY26 DGCIS portal tile is YTD only. Chile-source 2025 SACH commodity table shows copper concentrates USD2,222m, gold USD1,026m, iodine USD229m, molybdenum USD178m, copper anodes USD107m.
+- Sector hypotheses: Indian copper/metals/cables, bullion, specialty chemicals/materials, food/pulp, pharma/autos/machinery/textiles. No issuer materiality or synchronized NSE/FPI/DII evidence; no stock call; predictive edge UNKNOWN.
+- CHL national BOP remains DATA_CAPTURED, historical A/L PASS, vintage PENDING, FULL_PASS NO, aggregate NOT_AUTHORIZED. C253 revised portfolio net is not A/L; no BDE route repeated.
+- Next: fresh preflight and next unfinished in-cohort country. No cohort/production changes; ₹0; UNKNOWN never PASS.
