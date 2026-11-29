@@ -1233,3 +1233,12 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Report: `docs/GCR_CONTINUATION324_SAUDI_ARABIA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_AUDIT_20261129.md`; commit `1309423a697b47975583c953e9dbab293793e87d`.
 - Acceptance: trade and commodity exposure CONFIRMED; sector transmission MAPPED; company-level exposure/market direction NOT_VALIDATED; GCR 1–5 session predictive edge UNKNOWN. No stock call; no cohort, denominator or production change.
 - Next: next Tier-0 country only if in fixed cohort and unfinished after route-history preflight; separately inspect actual SAMA October payload once accessible. ₹0, official/free sources only.
+
+
+## Continuation 325 — Tier-1 Indonesia trade-to-equity transmission audit (29-Nov-2026)
+- Preflight re-read current Ledger, Queue, Registry, fixed 63-country matrix, Library Mother File 1–53 and India Trade Exposure overlay. CHN/SAU prior overlay work reused; IDN selected as next eligible Tier-1 in-cohort country. Out-of-cohort Tier-0/Tier-1 countries remain separate watchlist; no denominator change.
+- Reused IDN C185 sign crosswalk, C186 BI Q3/Q2 revision report and C193 closed archive inventory. No IMF re-query, repeat BI numeric extraction or duplicate route. IDN national BOP remains asset REVIEW / liability REVIEW / vintage PENDING / FULL_PASS=NO / aggregate NOT_AUTHORIZED because the 20-Nov BI revision does not align within rounding to the archived 19-Nov IMF snapshot and no later IMF vintage is archived.
+- New official trade evidence: PIB 19-Nov-2026 confirms FY2025-26 bilateral trade USD24.78bn (19.30% of India's ASEAN trade); Embassy Jakarta/DGCIS figures exports USD4.491bn, imports USD20.292bn. Key imports include coal USD6.59bn, vegetable oils USD3.87bn, iron/steel USD1.71bn, chemicals USD1.26bn and ores/minerals USD0.847bn. Indian exports led by engineering goods USD1.61bn.
+- Conditional sector map: power/metals/cement/logistics; edible oils/FMCG/food processing; steel/mining; chemicals/fertilizers/paints; EMS/electronics; engineering/pharma/food exporters. Company-level exposure and market direction not validated; no 1–5 session stock pick or trade call.
+- Report: docs/GCR_CONTINUATION325_INDONESIA_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md; commit ce471c366bedb61f1a648e6034212a76c1cb18ec.
+- No cohort/matrix, production, workflow or invariant changes. Next: Malaysia only after fresh PASS/vintage/route-history review; keep non-cohort priority countries outside denominator.
