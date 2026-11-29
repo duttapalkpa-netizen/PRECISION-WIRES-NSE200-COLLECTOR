@@ -2748,3 +2748,11 @@ Execution decision: BRA selected as unfinished Tier-2 in-cohort trade-to-equity 
 - PTA negotiations formally launched 28-Oct-2026; not implemented. No issuer materiality / synchronized NSE evidence; predictive edge UNKNOWN; no stock call.
 - MEX BOP C272 remains asset REVIEW/liability PASS, exact series/version metadata absent, same-vintage PENDING, FULL_PASS NO, aggregate NOT_AUTHORIZED; no token/API/IMF re-query.
 - Next: fresh preflight and next unfinished in-cohort country. Fixed cohort and production invariants unchanged; ₹0; UNKNOWN never PASS.
+
+
+## Continuation 337 — PER Peru India trade overlay completed (29-Nov-2026)
+- PER confirmed in fixed cohort; matrix BOP DATA_CAPTURED, liability numeric PASS, asset NOT_STARTED/not PASS, vintage PENDING, FULL_PASS NO, aggregate NOT_AUTHORIZED. No prior PER trade overlay found; C325–C336 completed overlays skipped.
+- C337 report: docs/GCR_CONTINUATION337_PERU_INDIA_TRADE_TO_EQUITY_TRANSMISSION_PRIORITY_AUDIT_20261129.md (commit f6eb9f38c92ad987dc0615c1902bcc163b11e379).
+- FY24-25 DGCI&S trade USD5,985.07m (exports USD1,002.26m/imports USD4,982.81m); gold USD4,438.73m/89.08% of imports; bulk minerals USD428.21m. FY25-26 Embassy total USD10.02bn (exports USD1.15bn/imports USD8.87bn), item split NOT_CAPTURED; vintages not merged.
+- India–Peru FTA negotiations remain ongoing; critical minerals included in negotiation chapters; no implementation. No issuer/NSE signal; predictive edge UNKNOWN; no stock call.
+- Next: fresh preflight before selecting next unfinished fixed-cohort task. No matrix/cohort/production changes; ₹0; UNKNOWN never PASS.
