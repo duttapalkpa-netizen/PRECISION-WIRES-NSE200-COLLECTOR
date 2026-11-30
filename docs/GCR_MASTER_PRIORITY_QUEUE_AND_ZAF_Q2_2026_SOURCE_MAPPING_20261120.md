@@ -2836,3 +2836,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - PER evidence: FY26 bilateral trade USD10.02bn (Embassy series; not cohort-normalized), annual HS8 Peru-to-India gold+copper concentration 97.419%, listed-sector issuer materiality UNKNOWN, FTA negotiations ongoing/no implemented tariff catalyst, annual files captured but monthly/mapping incomplete. Composite score intentionally NOT_CALCULATED because comparable 63-country scale normalization and some components are unavailable.
 - Continue existing C338 monthly HS8/mapping blocker before selecting another country. Official MEIDB reports Revised Final data through Mar-2026; TIA HS8 Value/Volume export route is documented but interactive CAPTCHA required on Submit and download. No bypass/paid route.
 - Do not repeat C337 overlay, C338 annual-file arithmetic, IMF query or BOP asset route. No BOP/cohort/matrix/production/workflow change. C338 remains open with annual PASS, monthly partial, mapping/vintage pending.
+
+
+## C339 Part-6 — SAU October-2026 publication evidence / Q2 vintage boundary (30-Nov-2026)
+- Official SAMA monthly statistics page displays October-2026 bulletin published 29-Nov-2026; official release calendar corroborates due date. New publication-card evidence confirmed.
+- October PDF/table not retrieved; Q2 portfolio A/L revision values and observation-specific vintage remain NOT_CAPTURED/UNKNOWN. Do not repeat September extraction or IMF GET.
+- Reuse September accepted Q2 assets USD9,664m / liabilities USD6,381m and prior ±USD0.5m residual PASS; estimated Q2 vintage still PENDING; FULL_PASS=NO; aggregate NOT_AUTHORIZED.
+- Next: acquire official October PDF, inspect Q2 A/L and revision/vintage only; compare archived IMF snapshot only if same-vintage. Report: docs/GCR_CONTINUATION339_SAUDI_ARABIA_SAMA_OCT2026_RELEASE_DAY_VINTAGE_GATE_20261129.md.
