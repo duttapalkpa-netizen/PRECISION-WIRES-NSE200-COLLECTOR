@@ -1360,3 +1360,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | Country/task | Priority evidence | Current score completeness | Status / duplicate prevention | Reopen condition |
 |---|---|---|---|---|
 | PER — FY25-26 DGCIS HS8 monthly + mapping | FY26 bilateral Embassy USD10.02bn; annual Peru-to-India HS8 gold+copper 97.419%; fixed cohort member; active monthly/mapping blocker | 40% trade input available but not cohort-normalized; 25% commodity criticality evidenced; 20% issuer transmission UNKNOWN; 10% shock catalyst not established; 5% provenance/vintage partial. Composite NOT_CALCULATED. | Continue C338; skip C337 overlay and annual five-file QA; no IMF/BOP re-query. Annual files PASS; monthly export 11/12 and 60 codes missing; monthly import not captured; mapping bytes/hash absent. | Official interactive TIA CSV/XLSX export after user-side CAPTCHA and official mapping workbook bytes/hash plus metadata. |
+
+
+## Continuation 69 Part-6 — SAU October-2026 bulletin publication / Q2 vintage fingerprint (30-Nov-2026)
+| Country | Source/task fingerprint | Status | Duplicate-prevention decision | Reopen condition |
+|---|---|---|---|---|
+| SAU Saudi Arabia | Official SAMA Monthly Bulletin Statistics page; official Advanced Release Calendar; October-2026 publication card dated 29-Nov-2026 | October bulletin publication CONFIRMED; PDF/table content, Q2 A/L revision values, bytes/hash and observation-vintage metadata NOT_CAPTURED; September Q2 A/L numeric PASS retained; VINTAGE_PENDING; FULL_PASS=NO | Do not repeat September PDF extraction, accepted ±USD0.5m arithmetic, or IMF GET. Do not infer October table values from publication card or unrelated reserve statistics. | Retrieve official October PDF and extract Q2 portfolio assets/liabilities plus revision/vintage metadata; only then test same-vintage against archived IMF snapshot. |
