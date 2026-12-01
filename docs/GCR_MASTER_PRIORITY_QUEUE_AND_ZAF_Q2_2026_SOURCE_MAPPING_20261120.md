@@ -2923,3 +2923,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Continue Peru C338/C346 monthly HS8/mapping gate before next country. Library search found no new Peru March export, monthly import or mapping bytes; do not repeat annual pair QA.
 - Official legacy DGCI&S site lists FY25-26 QE/PC mapping; XLSX link resolves but file bytes could not be retrieved (unsupported MIME/download failure). TIA current mapping is 2026-27; applicability bridge remains UNKNOWN. Legacy site finalised data through Aug-2026 vs TIA Sep-2026; preserve vintage distinction.
 - Official FAQ confirms country-specific monthly HS8 Value/Volume CSV/XLSX extraction after normal CAPTCHA. Next: user-side PERU FY25-26 monthly Export and Import separately, all months; download mapping workbook via official legacy site. Report C347. No bypass/production/cohort change.
+
+
+## C348 handoff — Library delta scan and duplicate guard (2026-12-01)
+- Peru remains active queue item. New Library search found no distinct March-2026 monthly export, monthly import or FY25-26 mapping bytes; no annual pair QA repeated.
+- Kazakhstan import quantity workbook is the same 112-row KAZ quantity-side gap already in C345; a duplicate copy also surfaced. No KAZ Import Value found. Do not count duplicate quantity file as new bilateral evidence.
+- Next: user-side official TIA PERU monthly HS8 Value/Volume Import+Export all 12 months and FY25-26 mapping workbook bytes/hash. Then issuer/NSE join. Report C348; no bypass or production/cohort change.
