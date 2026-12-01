@@ -2929,3 +2929,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Peru remains active queue item. New Library search found no distinct March-2026 monthly export, monthly import or FY25-26 mapping bytes; no annual pair QA repeated.
 - Kazakhstan import quantity workbook is the same 112-row KAZ quantity-side gap already in C345; a duplicate copy also surfaced. No KAZ Import Value found. Do not count duplicate quantity file as new bilateral evidence.
 - Next: user-side official TIA PERU monthly HS8 Value/Volume Import+Export all 12 months and FY25-26 mapping workbook bytes/hash. Then issuer/NSE join. Report C348; no bypass or production/cohort change.
+
+
+## C349 handoff — Peru remains active unfinished blocker (2026-12-01)
+- Re-read ledger/queue/registry/transmission/C348 and re-searched Library. Peru remains queue's active in-cohort task; do not select another country yet.
+- No new Peru March-2026 monthly export, FY26 monthly import HS8 Value/Quantity or mapping bytes/hash. Existing annual pairing PASS retained. Kazakhstan Import Value still absent; existing quantity file/duplicate remains C345, not new evidence.
+- Next: official TIA FY26 PERU monthly HS8 Value/Volume Import and Export separately, all 12 months, plus FY25-26 mapping workbook. Preserve receipt, currency/unit, timestamp, raw bytes/hash. Report C349; no bypass/production/cohort change.
