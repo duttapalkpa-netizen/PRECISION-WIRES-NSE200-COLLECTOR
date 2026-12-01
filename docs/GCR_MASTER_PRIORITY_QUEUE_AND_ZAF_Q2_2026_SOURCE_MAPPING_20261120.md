@@ -2893,3 +2893,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Official IndianOil B2B pipeline/terminal projects and existing transnational pipeline establish strategic petroleum-supply channel. NTPC/NVVN official cross-border power-trading role established; no HS8 shipment attribution to either issuer.
 - GCR 40/25/20/10/5 qualitative only; no composite score. No synchronized NSE/sector/FX/commodity/FPI-DII response; 1–5 session edge UNKNOWN. NPL Q2 BOP remains BLOCKED / NOT PASS; no NRB/IMF retry, cohort or production changes.
 - Next: recover source/filter/mapping receipts; verify shipment counterparties; then matched market/commodity event panel. Keep C332 baseline unchanged until reconciliation is resolved.
+
+
+## Continuation 344 handoff — Israel FY2025-26 bilateral HS8 trade overlay (2026-12-01)
+- Selected as a bounded India Market Transmission trade overlay because all four FY26 Library files exist: Israel IMPORT Value/Quantity and EXPORT Value/Quantity. Exact pair QA PASS (1,522 import rows; 3,609 export rows); HS8-only status PARTIAL due 17 import and 126 export non8 codes; quantity units mixed and preserved.
+- Library totals USD1.666238bn imports, USD2.235176bn exports, two-way USD3.901414bn. PIB FY26 headline USD3.93bn; delta USD28.586m REVIEW pending source URL/filter/mapping receipt. No issuer attribution or synchronized market response; impact NOT_RANKED and 1–5 session edge UNKNOWN.
+- Detailed report: docs/GCR_CONTINUATION344_PART1_ISRAEL_FY2025_26_LIBRARY_HS8_TRADE_TO_EQUITY_ADDENDUM_20261201.md. Next action: recover source/filter/mapping provenance and reconcile aggregate; then shipment-level issuer evidence. Do not repeat pair QA absent new files.
