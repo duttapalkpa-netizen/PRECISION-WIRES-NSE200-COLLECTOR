@@ -1,21 +1,29 @@
 #!/usr/bin/env python3
-"""Audit-only immutable prospective watchlist ledger. Never changes ranking."""
+"""Audit-only prospective ledger. Requires a hash-verified official NSE session spine."""
 from __future__ import annotations
 import argparse
 import hashlib
+import json
 from pathlib import Path
 import pandas as pd
 
 PICKS_DEFAULT = Path("outputs/prospective/latest_picks.csv")
 PRICES_DEFAULT = Path("data/processed/nse_eq_200_sessions.csv")
 LEDGER_DEFAULT = Path("outputs/prospective/watchlist_ledger.csv")
+SESSIONS_DEFAULT = Path("data/reference/nse_trading_sessions.csv")
+SESSION_MANIFEST_DEFAULT = Path("data/reference/nse_trading_sessions_manifest.json")
 SELECTORS = {"CURRENT_WINNER_PROB", "P10_P20_MEAN"}
 KEY = ["CUT_OFF", "SYMBOL", "SELECTOR"]
+OUTCOME_COLUMNS = [
+    "T1_HIGH_PCT", "T3_HIGH_PCT", "T5_HIGH_PCT",
+    "T5_H1_HIT", "T10_H3_HIT", "T20_H5_HIT",
+    "MATURED_T1", "MATURED_T3", "MATURED_T5",
+    "T1_OUTCOME_LAST_DATE", "T3_OUTCOME_LAST_DATE", "T5_OUTCOME_LAST_DATE",
+    "OUTCOME_LAST_DATE",
+]
 COLUMNS = [
     "CUT_OFF", "SYMBOL", "SELECTOR", "WATCH_RANK", "BASE_RANK",
-    "SELECTION_SCORE_VALUE", "PICK_SOURCE_SHA256", "T1_HIGH_PCT", "T3_HIGH_PCT",
-    "T5_HIGH_PCT", "T5_H1_HIT", "T10_H3_HIT", "T20_H5_HIT", "MATURED_T1",
-    "MATURED_T3", "MATURED_T5", "OUTCOME_LAST_DATE",
+    "SELECTION_SCORE_VALUE", "PICK_SOURCE_SHA256", *OUTCOME_COLUMNS,
 ]
 
 def sha256_file(path: Path) -> str:
@@ -25,43 +33,85 @@ def sha256_file(path: Path) -> str:
             h.update(block)
     return h.hexdigest()
 
-def outcome(prices: pd.DataFrame, cutoff: str, symbol: str) -> dict:
-    d = prices[prices["SYMBOL"].astype(str).str.upper().eq(str(symbol).upper())].copy()
-    d["DATE"] = pd.to_datetime(d["DATE"], errors="coerce")
-    d = d.dropna(subset=["DATE"]).sort_values("DATE").drop_duplicates("DATE").reset_index(drop=True)
-    ct = pd.to_datetime(cutoff, errors="raise")
-    positions = d.index[d["DATE"].eq(ct)]
-    if not len(positions):
-        return {}
-    i = int(positions[0])
-    close = pd.to_numeric(pd.Series([d.iloc[i]["CLOSE_PRICE"]]), errors="coerce").iloc[0]
-    if pd.isna(close) or close <= 0:
-        return {}
-    out = {}
-    for h in (1, 3, 5):
-        future = d.iloc[i + 1:i + h + 1]
-        if len(future) < h:
-            out[f"T{h}_HIGH_PCT"] = None
-            out[f"MATURED_T{h}"] = False
-            continue
-        highs = pd.to_numeric(future["HIGH_PRICE"], errors="coerce")
-        if highs.isna().any():
-            out[f"T{h}_HIGH_PCT"] = None
-            out[f"MATURED_T{h}"] = False
-            continue
-        pct = float((highs.max() / close - 1.0) * 100.0)
-        out[f"T{h}_HIGH_PCT"] = pct
-        out[f"MATURED_T{h}"] = True
-        hit_col, threshold = {1: ("T5_H1_HIT", 5.0), 3: ("T10_H3_HIT", 10.0), 5: ("T20_H5_HIT", 20.0)}[h]
-        out[hit_col] = pct >= threshold
-        if h == 5:
-            out["OUTCOME_LAST_DATE"] = pd.to_datetime(future.iloc[-1]["DATE"]).date().isoformat()
-    return out
+def load_session_spine(path: Path, manifest_path: Path) -> list[pd.Timestamp]:
+    if not path.is_file() or not manifest_path.is_file():
+        raise SystemExit("BLOCKED: official NSE session spine or manifest missing")
+    try:
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        raise SystemExit(f"BLOCKED: session manifest unreadable: {exc}")
+    required = {"calendar_type", "version", "source", "source_url", "retrieved_at", "sha256"}
+    if required - set(manifest):
+        raise SystemExit("BLOCKED: session manifest missing provenance fields")
+    if str(manifest["calendar_type"]).lower() != "official_nse":
+        raise SystemExit("BLOCKED: calendar is not declared official_nse")
+    actual_hash = sha256_file(path)
+    if str(manifest["sha256"]).lower() != actual_hash:
+        raise SystemExit("BLOCKED: session spine SHA-256 does not match manifest")
+    try:
+        frame = pd.read_csv(path)
+        if "DATE" not in frame.columns or frame.empty:
+            raise ValueError("DATE column missing or empty")
+        dates = pd.to_datetime(frame["DATE"], errors="raise").dt.normalize()
+    except Exception as exc:
+        raise SystemExit(f"BLOCKED: session spine invalid: {exc}")
+    if dates.duplicated().any():
+        raise SystemExit("BLOCKED: duplicate dates in session spine")
+    if not dates.is_monotonic_increasing:
+        raise SystemExit("BLOCKED: session spine is not strictly chronological")
+    return list(dates)
 
-def run_tracker(picks_path=PICKS_DEFAULT, prices_path=PRICES_DEFAULT, ledger_path=LEDGER_DEFAULT):
-    picks_path, prices_path, ledger_path = map(Path, (picks_path, prices_path, ledger_path))
+def outcome(prices: pd.DataFrame, cutoff: str, symbol: str,
+            sessions: list[pd.Timestamp]) -> dict:
+    ct = pd.to_datetime(cutoff, errors="raise").normalize()
+    if ct not in sessions:
+        raise ValueError(f"cutoff {cutoff} is not in official session spine")
+    d = prices[prices["SYMBOL"].astype(str).str.upper().eq(str(symbol).upper())].copy()
+    if d.empty:
+        return {}
+    d["DATE"] = pd.to_datetime(d["DATE"], errors="raise").dt.normalize()
+    if d["DATE"].duplicated().any():
+        raise ValueError(f"duplicate price date for {symbol}")
+    if not d["DATE"].is_monotonic_increasing:
+        raise ValueError(f"out-of-order price rows for {symbol}")
+    if not d["DATE"].isin(sessions).all():
+        raise ValueError(f"non-session price row for {symbol}")
+    rows = d.set_index("DATE")
+    if ct not in rows.index:
+        return {}
+    close = pd.to_numeric(pd.Series([rows.loc[ct, "CLOSE_PRICE"]]), errors="coerce").iloc[0]
+    if pd.isna(close) or close <= 0:
+        raise ValueError(f"invalid cutoff close for {symbol}")
+    start = sessions.index(ct)
+    result = {}
+    for h in (1, 3, 5):
+        expected = sessions[start + 1:start + h + 1]
+        if len(expected) != h or any(day not in rows.index for day in expected):
+            result[f"MATURED_T{h}"] = False
+            result[f"T{h}_HIGH_PCT"] = None
+            continue
+        highs = pd.to_numeric(rows.loc[expected, "HIGH_PRICE"], errors="coerce")
+        if highs.isna().any() or (highs <= 0).any():
+            raise ValueError(f"invalid HIGH_PRICE within T{h} horizon for {symbol}")
+        pct = float((highs.max() / close - 1.0) * 100.0)
+        result[f"T{h}_HIGH_PCT"] = pct
+        result[f"MATURED_T{h}"] = True
+        result[f"T{h}_OUTCOME_LAST_DATE"] = expected[-1].date().isoformat()
+        hit_col, threshold = {1: ("T5_H1_HIT", 5.0), 3: ("T10_H3_HIT", 10.0),
+                              5: ("T20_H5_HIT", 20.0)}[h]
+        result[hit_col] = pct >= threshold
+    if result.get("MATURED_T5"):
+        result["OUTCOME_LAST_DATE"] = result["T5_OUTCOME_LAST_DATE"]
+    return result
+
+def run_tracker(picks_path=PICKS_DEFAULT, prices_path=PRICES_DEFAULT,
+                ledger_path=LEDGER_DEFAULT, sessions_path=SESSIONS_DEFAULT,
+                sessions_manifest_path=SESSION_MANIFEST_DEFAULT):
+    picks_path, prices_path, ledger_path, sessions_path, sessions_manifest_path = map(
+        Path, (picks_path, prices_path, ledger_path, sessions_path, sessions_manifest_path))
+    sessions = load_session_spine(sessions_path, sessions_manifest_path)
     for path in (picks_path, prices_path):
-        if not path.exists():
+        if not path.is_file():
             raise SystemExit(f"Required input missing: {path}")
     picks = pd.read_csv(picks_path, dtype={"SYMBOL": str, "SELECTOR": str})
     prices = pd.read_csv(prices_path, dtype={"SYMBOL": str})
@@ -77,6 +127,8 @@ def run_tracker(picks_path=PICKS_DEFAULT, prices_path=PRICES_DEFAULT, ledger_pat
         raise SystemExit("No rows for frozen selectors CURRENT_WINNER_PROB / P10_P20_MEAN")
     if picks.duplicated(KEY).any():
         raise SystemExit("Duplicate pick keys in latest picks input")
+    prices["SYMBOL"] = prices["SYMBOL"].astype(str).str.upper()
+    prices["DATE"] = pd.to_datetime(prices["DATE"], errors="raise").dt.normalize()
     src_hash = sha256_file(picks_path)
     additions = []
     for r in picks.to_dict("records"):
@@ -84,9 +136,6 @@ def run_tracker(picks_path=PICKS_DEFAULT, prices_path=PRICES_DEFAULT, ledger_pat
             "CUT_OFF": r["CUT_OFF"], "SYMBOL": str(r["SYMBOL"]).upper(), "SELECTOR": r["SELECTOR"],
             "WATCH_RANK": int(r["WATCH_RANK"]), "BASE_RANK": int(r["BASE_RANK"]),
             "SELECTION_SCORE_VALUE": float(r["SELECTION_SCORE_VALUE"]), "PICK_SOURCE_SHA256": src_hash,
-            "T1_HIGH_PCT": pd.NA, "T3_HIGH_PCT": pd.NA, "T5_HIGH_PCT": pd.NA,
-            "T5_H1_HIT": pd.NA, "T10_H3_HIT": pd.NA, "T20_H5_HIT": pd.NA,
-            "MATURED_T1": False, "MATURED_T3": False, "MATURED_T5": False, "OUTCOME_LAST_DATE": "",
         })
     ledger_path.parent.mkdir(parents=True, exist_ok=True)
     ledger = pd.read_csv(ledger_path, dtype={"CUT_OFF": str, "SYMBOL": str, "SELECTOR": str}) if ledger_path.exists() else pd.DataFrame(columns=COLUMNS)
@@ -100,23 +149,16 @@ def run_tracker(picks_path=PICKS_DEFAULT, prices_path=PRICES_DEFAULT, ledger_pat
     appended = [r for r in additions if tuple(str(r[k]) for k in KEY) not in existing]
     if appended:
         ledger = pd.concat([ledger, pd.DataFrame(appended)], ignore_index=True)
-    prices["DATE"] = pd.to_datetime(prices["DATE"], errors="coerce")
-    prices["SYMBOL"] = prices["SYMBOL"].astype(str).str.upper()
-    # Captured pick/rank/score fields are immutable. Only previously empty outcomes can mature.
+    # Legacy outcomes lack calendar proof; invalidate and recompute them against this spine.
+    for col in OUTCOME_COLUMNS:
+        ledger[col] = pd.NA
     for ix, row in ledger.iterrows():
-        result = outcome(prices, str(row["CUT_OFF"]), str(row["SYMBOL"]))
-        if not result:
-            continue
-        for h in (1, 3, 5):
-            pct_col, matured_col = f"T{h}_HIGH_PCT", f"MATURED_T{h}"
-            value = result.get(pct_col)
-            if pd.isna(row[pct_col]) and value is not None:
-                ledger.at[ix, pct_col] = value
-                ledger.at[ix, matured_col] = True
-                hit_col = {1: "T5_H1_HIT", 3: "T10_H3_HIT", 5: "T20_H5_HIT"}[h]
-                ledger.at[ix, hit_col] = bool(result[hit_col])
-        if not str(row.get("OUTCOME_LAST_DATE", "")).strip() and result.get("OUTCOME_LAST_DATE"):
-            ledger.at[ix, "OUTCOME_LAST_DATE"] = result["OUTCOME_LAST_DATE"]
+        try:
+            result = outcome(prices, str(row["CUT_OFF"]), str(row["SYMBOL"]), sessions)
+        except ValueError as exc:
+            raise SystemExit(f"BLOCKED: {exc}")
+        for col, value in result.items():
+            ledger.at[ix, col] = value
     ledger = ledger[COLUMNS].sort_values(KEY).reset_index(drop=True)
     ledger.to_csv(ledger_path, index=False)
     unresolved = {f"T{h}": int(ledger[f"MATURED_T{h}"].astype(str).str.lower().ne("true").sum()) for h in (1, 3, 5)}
@@ -128,8 +170,10 @@ def main():
     p.add_argument("--picks", default=str(PICKS_DEFAULT))
     p.add_argument("--prices", default=str(PRICES_DEFAULT))
     p.add_argument("--ledger", default=str(LEDGER_DEFAULT))
+    p.add_argument("--sessions", default=str(SESSIONS_DEFAULT))
+    p.add_argument("--sessions-manifest", default=str(SESSION_MANIFEST_DEFAULT))
     a = p.parse_args()
-    run_tracker(a.picks, a.prices, a.ledger)
+    run_tracker(a.picks, a.prices, a.ledger, a.sessions, a.sessions_manifest)
 
 if __name__ == "__main__":
     main()
