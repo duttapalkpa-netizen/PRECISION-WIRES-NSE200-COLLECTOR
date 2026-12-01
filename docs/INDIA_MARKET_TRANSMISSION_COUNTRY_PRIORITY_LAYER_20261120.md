@@ -152,3 +152,9 @@ For each country and event, capture:
 - Potential India sector channels: gems/jewellery/diamond processing; fertilizers and chemicals; electronics/telecom; engineering/machinery; ceramics/tiles; pharma/medical devices; food/rice; apparel/textiles. These are HS category channels only; issuer-level shipment IDs/materiality not established.
 - Policy catalysts: PIB reports FY26 bilateral merchandise trade USD3.93bn and second FTA negotiating round 20–23 July 2026; Feb-2026 first round included goods/services, origin, SPS/TBT, customs, IP and digital trade. Embassy reports agriculture cooperation and 43 approved/35 functional Centres of Excellence.
 - GCR 40/25/20/10/5 applied qualitatively only; no normalized composite or country rank. Synchronized NSE/sector/INR/VIX/final FPI-DII and matured event tests absent. Country impact NOT_RANKED; 1–5 session edge UNKNOWN. Detailed report C344. No production change.
+
+
+## Kazakhstan (KAZ) — FY2025-26 India trade HS8 completeness audit (C345, 2026-12-01)
+- Library has export Value/Quantity pair (1,509 rows, exact HS-key and description alignment); all-source export USD185.234m, strict HS8 USD173.402m. Import Quantity 112 rows; matching Import Value not located. Thus no bilateral trade total/balance or normalized trade-scale comparison yet.
+- Export commodity channels led by medicines/pharma, off-highway dumpers/mining equipment, black tea, drilling tools and electrical parts. These are trade categories, not named issuer exposure.
+- India-market overlay PARTIAL/NOT_RANKED; synchronized NSE/sector/FX/VIX/final FPI-DII event evidence absent; 1–5 session edge UNKNOWN. Distinct from KAZ Q2 IMF BOP C144/C145 numeric PASS and C293 vintage-pending state. Report C345; no cohort/production change.
