@@ -1453,3 +1453,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Preflight re-read Ledger/Queue/Registry/India Transmission. Peru remains active per queue; no country/cohort substitution.
 - Library delta search: no new Peru March monthly export, monthly import or mapping workbook. KAZ import quantity file 112 rows is same C345 quantity-side evidence; duplicate copy not a new revision. No KAZ import value file surfaced.
 - Do not rerun Peru annual pairing or KAZ export pairing. Reopen Peru on official TIA monthly Import/Export HS8 Value+Volume files and FY25-26 mapping bytes/hash. Report C348.
+
+
+## C349 — Peru active monthly HS8 blocker / KAZ import-value absence (2026-12-01)
+- Library recheck found no new Peru March monthly export, monthly import HS8 Value/Quantity or FY25-26 mapping bytes/hash. C338 annual pair PASS remains closed; do not rerun absent new bytes.
+- Kazakhstan Import Value remains NOT_LOCATED; existing 112-row quantity file and duplicate are same C345 evidence, not a revision.
+- Peru remains active per queue and fixed cohort; reopen on official TIA monthly Import/Export HS8 Value/Volume files and FY25-26 mapping bytes/hash. Report C349.
