@@ -1404,3 +1404,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|---|
 | MAR Morocco | FY2025-26 country-specific IMPORT/EXPORT HS8 VALUE+QUANTITY workbooks; 320 import rows and 2,566 export rows; PPL/FACT/Tata Chemicals OCP-linked exposure | Pair alignment and duplicate-key QA PASS; strict HS8 structure PARTIAL (12 import / 53 export exceptions); trade-to-sector overlay PARTIAL; national Q2 BOP PARTIAL / NOT PASS | Do not repeat C87 national extraction, IMF raw-row retrieval, generic BAM reference-rate methodology, or the C342 Library pair arithmetic. Do not rebuild fixed 63-country cohort. | Recover original TIA source/filter/extraction/mapping receipts; issuer shipment-level attribution; synchronized NSE/sector/FX/commodity/FPI-DII panel. Reopen C341 FX only on new official Office des Changes/BAM BPM6 transaction-flow conversion documentation. |
 - Report: docs/GCR_CONTINUATION342_PART1_MOROCCO_INDIA_HS8_LIBRARY_TRADE_TO_EQUITY_TRANSMISSION_20261201.md.
+
+
+
+## GCR Continuation 343 Part-1 — NPL FY2025-26 Library HS8 addendum (2026-12-01)
+| Country | Work fingerprint | Status | Duplicate-prevention decision | Reopen / next evidence |
+|---|---|---|---|---|
+| NPL Nepal | New FY2025-26 country-specific IMPORT 537-row and EXPORT 7,891-row HS8 VALUE+QUANTITY combined workbooks; IOC pipeline/supply and NTPC/NVVN cross-border power role | Pairing/duplicate QA PASS; strict HS8 PARTIAL (21 import / 292 export 7-digit exceptions); description/unit completeness PARTIAL; aggregate value reconciliation REVIEW (+USD0.229880m vs DGCI&S total); sector overlay PARTIAL; stock edge UNKNOWN; national Q2 BOP BLOCKED / NOT PASS | C332 aggregate baseline and CY2024 HS-2 mapping are not repeated. New FY26 item-wise payload satisfies C332 reopen condition. Do not repeat closed NRB XLSX route, IMF query or cohort rebuild. Do not replace C332 baseline until source/filter/mapping reconciliation is resolved. | Recover TIA/DGCIS source/filter/extraction/mapping receipt; resolve total discrepancy; shipment-level IOC/NTPC/edible-oil counterparty; synchronized NSE/sector/FX/commodity/final FPI-DII. BOP only on new official Q2 portfolio A/L + vintage evidence. |
+- Report: docs/GCR_CONTINUATION343_PART1_NEPAL_FY2025_26_LIBRARY_HS8_TRADE_TO_EQUITY_ADDENDUM_20261201.md.
