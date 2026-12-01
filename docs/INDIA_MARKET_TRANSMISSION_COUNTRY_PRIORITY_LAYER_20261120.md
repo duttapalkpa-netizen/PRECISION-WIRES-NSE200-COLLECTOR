@@ -164,3 +164,9 @@ For each country and event, capture:
 - Continue PER's existing C338 monthly HS8 and FY2025-26 mapping acquisition blocker before selecting a new country. Annual Peru import/export HS8 Value+Quantity pairs remain prior C338 structural PASS; monthly export remains Apr-2025 to Feb-2026 only (11/12) with 60 annual HS8 keys absent; monthly import payload and mapping workbook bytes/hash not captured.
 - Netherlands is listed as Tier-1 in the India-trade overlay, but the immutable 63-country cohort CSV does not contain NLD. Do not treat Netherlands as an in-cohort BOP validation target or change the 63-country denominator. Trade overlay eligibility and BOP cohort membership are separate dimensions.
 - TIA portal states current classification uses 2026-27 mapping. Its 2025-26 mapping link resolves to https://www.dgciskol.gov.in/QE_PC_HS_Mapping_2025-26_Final_Sent.xlsx; direct download failed, so bytes/hash and FY25-26 applicability bridge remain UNKNOWN. Next gate: ordinary user-side TIA HS8 Value/Volume monthly Import and Export downloads incl. March plus original mapping bytes/hash; then issuer filing and synchronized NSE panel. No stock signal; no production changes. See C346 report.
+
+
+## Peru (PER) — C347 official trade-data extraction gate (2026-12-01)
+- Continue Peru before next country; annual FY26 HS8 Value/Quantity pairs already PASS from C338 and are not repeated. Monthly export 11/12 with 60 annual HS8 keys absent; monthly import not captured; mapping bytes/hash unavailable.
+- Official legacy DGCI&S site provides a 2025-26 QE/PC mapping link, but XLSX bytes not retrievable in this session; current TIA mapping is 2026-27. Official FAQ supports country-specific monthly HS8 Value/Volume Import/Export downloads via ordinary CAPTCHA + CSV/XLSX. Preserve vintage distinction.
+- Issuer/NSE confirmation NOT_STARTED; 1–5 session edge UNKNOWN. Detail C347; no cohort/production change.
