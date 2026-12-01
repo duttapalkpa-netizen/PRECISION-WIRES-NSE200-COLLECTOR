@@ -76,3 +76,7 @@ No issuer-specific current Brazil exposure filing, dated implemented catalyst, s
 - 1–5 session predictive edge: UNKNOWN.
 - Brazil national Q2-2026 BOP remains BLOCKED / NOT PASS; no BOP/BCB/IMF route was reopened.
 - Fixed cohort and denominator unchanged; ₹0, official/free sources only; no production, workflow or trading-rule changes.
+
+
+## 8. New FY2025-26 Library HS8 evidence — Continuation 333 Part-2 (2026-12-01)
+A new Library payload was received after this bounded C333 report, meeting the stated reopen condition for new item-level evidence. See the dedicated Part-2 report: `docs/GCR_CONTINUATION333_PART2_BRAZIL_INDIA_DGCIS_HS8_LIBRARY_QA_AND_NSE_SECTOR_TRANSMISSION_20261201.md` (commit `c11a1422ca517d81015a3a5e081852b68a85220b`). It audits four Brazil HS8 value/quantity workbooks (IMPORT 1,630 rows; EXPORT 3,750 rows), exact pair alignment and hashes; Library FY25-26 value totals sum to USD15.072524bn and reconcile to the official PIB FY25-26 rounded bilateral headline USD15.07bn. Import/export splits and HS8 concentrations are sourced from Library files only. This does not alter the earlier CY2025 or CY2024 evidence and does not reopen the Brazil national BOP gate. Issuer-level revenue, current catalyst and synchronized NSE/FPI/DII confirmation remain unvalidated; 1–5 session edge UNKNOWN.
