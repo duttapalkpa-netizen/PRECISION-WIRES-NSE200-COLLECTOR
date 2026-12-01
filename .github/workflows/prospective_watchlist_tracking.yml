@@ -122,9 +122,26 @@ jobs:
       - name: Generate label-free picks from latest NSE session
         if: steps.macro_geo_gate.outputs.candidate_release_allowed == 'true'
         run: python pipeline/live_prospective_selector.py
-      - name: Append picks and mature only complete outcomes
+      - name: Append picks and mature only calendar-verified outcomes
         if: steps.macro_geo_gate.outputs.candidate_release_allowed == 'true'
-        run: python prospective_watchlist_tracker.py
+        shell: bash
+        run: |
+          set -euo pipefail
+          sessions="data/reference/nse_trading_sessions.csv"
+          manifest="data/reference/nse_trading_sessions_manifest.json"
+          if [ ! -s "$sessions" ] || [ ! -s "$manifest" ]; then
+            mkdir -p outputs/prospective
+            python - <<'PY'
+          import json
+          from pathlib import Path
+          Path("outputs/prospective/calendar_aware_tracker_status.json").write_text(
+              json.dumps({"status":"BLOCKED","reason":"versioned official NSE session spine or manifest missing","candidate_release_allowed":False}, indent=2)
+          )
+          PY
+            echo "::warning::Calendar-aware tracker BLOCKED: verified official NSE session spine unavailable; no outcome maturity updates."
+          else
+            python prospective_watchlist_tracker.py --sessions "$sessions" --sessions-manifest "$manifest"
+          fi
       - name: Persist audit ledger with remote-branch reconciliation
         if: steps.macro_geo_gate.outputs.candidate_release_allowed == 'true'
         shell: bash
@@ -209,6 +226,9 @@ jobs:
             outputs/prospective/acquisition_manifest_validation.json
             data/reference/security_master.csv
             data/reference/security_master_manifest.json
+            data/reference/nse_trading_sessions.csv
+            data/reference/nse_trading_sessions_manifest.json
+            outputs/prospective/calendar_aware_tracker_status.json
             outputs/prospective/watchlist_ledger.csv
             outputs/prospective/latest_picks.csv
             outputs/backtest/walk_forward_metrics.json
