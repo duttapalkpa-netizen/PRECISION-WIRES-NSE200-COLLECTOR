@@ -108,3 +108,11 @@ For each country and event, capture:
 - Country-level impact strength: NOT_RANKED until minimum matured observations and pre-registered OOS tests are met.
 - Sector impact: NOT_ESTABLISHED until issuer-level exposure and event response are measured.
 - Production use: NOT_AUTHORIZED until independent OOS evidence and explicit approval.
+
+
+## 9. Brazil FY2025-26 HS8 Library addendum (2026-12-01)
+- Brazil remains Tier 3 in this India Market Transmission universe. A new FY2025-26 Library item-level dataset triggered a bounded extension of the existing C333 trade overlay; no duplicate country overlay and no change to the fixed 63-country Q2-2026 cohort.
+- Library HS8 Value/Quantity pairs cover 1,630 import rows and 3,750 export rows. FY25-26 value-file totals: imports from Brazil USD8.050bn; exports to Brazil USD7.022bn; two-way USD15.073bn. The aggregate matches PIB's official rounded USD15.07bn FY25-26 bilateral headline. Import top-10 commodity concentration 80.645%; export top-10 30.031%.
+- Import channels: crude oil, cane sugar, soybean oil, iron ore, cotton, copper ore, gold, pulses, metal scrap and sesame. Export channels: insecticides/fungicides, diesel/ATF, pharma, auto/motorcycle parts, agrochemicals and aluminium. Conditional India sector links are refining/OMCs, sugar/edible oils, metals/mining/copper, textiles, food/agri-processing, agrochemicals, pharma, auto components and aluminium/engineering.
+- File pair alignment and hashes PASS; extraction URL/filter timestamp/mapping vintage PARTIAL. Corporate presence in Brazil does not prove listed issuer revenue materiality. NSE/FPI/DII confirmation NOT_CAPTURED; Brazil 1–5 session edge UNKNOWN. Brazil BOP remains BLOCKED; no BCB/IMF retry.
+- Detailed report: `docs/GCR_CONTINUATION333_PART2_BRAZIL_INDIA_DGCIS_HS8_LIBRARY_QA_AND_NSE_SECTOR_TRANSMISSION_20261201.md`. ₹0; research-only; no production or factor changes.
