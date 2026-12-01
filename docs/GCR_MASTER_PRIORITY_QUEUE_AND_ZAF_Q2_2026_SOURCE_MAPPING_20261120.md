@@ -2899,3 +2899,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Selected as a bounded India Market Transmission trade overlay because all four FY26 Library files exist: Israel IMPORT Value/Quantity and EXPORT Value/Quantity. Exact pair QA PASS (1,522 import rows; 3,609 export rows); HS8-only status PARTIAL due 17 import and 126 export non8 codes; quantity units mixed and preserved.
 - Library totals USD1.666238bn imports, USD2.235176bn exports, two-way USD3.901414bn. PIB FY26 headline USD3.93bn; delta USD28.586m REVIEW pending source URL/filter/mapping receipt. No issuer attribution or synchronized market response; impact NOT_RANKED and 1–5 session edge UNKNOWN.
 - Detailed report: docs/GCR_CONTINUATION344_PART1_ISRAEL_FY2025_26_LIBRARY_HS8_TRADE_TO_EQUITY_ADDENDUM_20261201.md. Next action: recover source/filter/mapping provenance and reconcile aggregate; then shipment-level issuer evidence. Do not repeat pair QA absent new files.
+
+
+## C345 handoff — Kazakhstan FY2025-26 Library HS8 trade overlay gap (2026-12-01)
+- Bounded KAZ India bilateral HS8 audit: export Value/Quantity pair QA PASS (1,509 rows, exact HS-key/description alignment); export USD185.234m, strict-HS8 USD173.402m. Import Quantity 112 rows found; matching Import Value workbook NOT_LOCATED. Bilateral total/balance cannot be calculated; no balanced GCR score.
+- KAZ Q2 BOP C144/C145 numeric PASS remains closed; C293 vintage pending remains separate and unchanged. Do not repeat BOP extraction or IMF requests.
+- Next action: locate KAZ IMPORT HS8 Value workbook plus source/filter/vintage receipt, then pair with retained quantity. Report docs/GCR_CONTINUATION345_PART1_KAZAKHSTAN_FY2025_26_LIBRARY_HS8_TRADE_PAIR_GAP_AUDIT_20261201.md. Do not repeat export pair QA absent new bytes.
