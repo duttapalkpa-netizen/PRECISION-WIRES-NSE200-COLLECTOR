@@ -133,3 +133,14 @@ For each country and event, capture:
 - Policy context: August-2026 Joint Commission agreed to work toward doubling trade over five years and explore a PTA via a JWG. No signed PTA or near-term tariff effect confirmed.
 - Morocco sector transmission PARTIAL; synchronized NSE/sector/FX/commodity/final FPI-DII evidence absent; 1–5 session stock edge UNKNOWN. No stock call or production change.
 - Detailed report: docs/GCR_CONTINUATION342_PART1_MOROCCO_INDIA_HS8_LIBRARY_TRADE_TO_EQUITY_TRANSMISSION_20261201.md.
+
+
+
+## Nepal (NPL) — FY2025-26 Library HS8 trade transmission addendum (C343 Part-1, 2026-12-01)
+- New Library IMPORT/EXPORT pairs: 537/7,891 rows; 100% Value/Quantity pairing and no duplicate HS codes. Strict eight-digit rows 516/7,599; 21/292 seven-digit exceptions. Export has one blank description and unit blank/whitespace rows; mixed units retained. Source extraction/filter/mapping provenance PARTIAL.
+- FY26 Library totals imports USD1.942103bn; exports USD7.447117bn; total USD9.389220bn; derived India surplus USD5.505014bn. DGCI&S FY26 profile reports imports USD1.94187bn, exports USD7.44712bn, total USD9.38899bn; delta +USD0.229880m remains REVIEW.
+- Strict-HS8 import top-10 share 76.442%; soybean oil alone 51.735%, three edible-oil lines ~57.17%. India exports top-10 share 36.701%, led by diesel, gasoline, other petroleum gases, DRI, ATF, rice, motorcycles/scooters, bitumen and maize.
+- Direct official issuer/agency channel: IndianOil's existing Motihari–Amlekhgunj transnational pipeline and B2B projects for Siliguri–Jhapa (1 MMTPA) and Amlekhgunj–Chitwan (2 MMTPA); NTPC's NVVN is official nodal agency for cross-border power trading with Nepal. These confirm infrastructure/trading roles, not HS8 row-level issuer attribution.
+- Conditional sectors: OMCs/refiners/pipelines; edible-oil processors subject to tariff/preference and refining-spread conditions; power traders/generators; steel/DRI; rice/food; two-wheelers; jute/textiles/plywood. No issuer revenue/materiality coefficients or synchronized NSE response.
+- NPL fundamental sector map PARTIAL; 1–5 session stock edge UNKNOWN; no BUY/SELL signal. National Q2-2026 BOP remains BLOCKED / NOT PASS; no NRB route retry or cohort change.
+- Detailed report: docs/GCR_CONTINUATION343_PART1_NEPAL_FY2025_26_LIBRARY_HS8_TRADE_TO_EQUITY_ADDENDUM_20261201.md.
