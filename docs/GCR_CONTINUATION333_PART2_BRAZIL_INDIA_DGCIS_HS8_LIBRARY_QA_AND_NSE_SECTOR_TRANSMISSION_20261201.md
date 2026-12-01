@@ -140,3 +140,10 @@ No composite numeric score is calculated: cohort-wide comparable normalization a
 
 ## 11. Invariants
 ₹0; official/free sources only; no synthetic data, fabricated timestamps, silent FX conversion, mixed-unit quantity summation, netting, forward-fill or unsupported causal claim. Fixed 63-country cohort unchanged. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged. No production integration, workflow dispatch, factor admission or trading-rule change. UNKNOWN is neither PASS nor FAIL.
+
+
+## Continuation 333 Part-3 issuer evidence update (2026-12-01)
+- New issuer-level follow-up report: `docs/GCR_CONTINUATION333_PART3_BRAZIL_ISSUER_EXPOSURE_AND_DATED_CATALYST_VERIFICATION_20261201.md` (commit `057d6329cdc5c2d3ff43b3b83c4833ddcb5ffa65`).
+- Bajaj Auto FY2025-26 MD&A confirms wholly owned Bajaj Do Brasil, nearly 32,000 CY2025 unit sales, Manaus manufacturing, 50,000 annual capacity and >60 dealerships across 24 states; Brazil subsidiary revenue/profit share not separately established. HS8 motorcycle-parts line not attributable to Bajaj without shipment IDs.
+- Sun Pharma's 29-Jul-2026 SEBI Regulation 30 disclosure confirms ANVISA semaglutide approval in Brazil and planned launch with Hypera Pharma; Brazil market estimate USD413m is total addressable market, not company revenue. Brazil sales/distribution operations confirmed; actual launch status/revenue not captured.
+- Issuer operational exposure confirmed, but materiality, HS8 attribution and current synchronized NSE/FPI/DII response remain open. 1–5 session edge UNKNOWN; no stock signal or BOP gate promotion.
