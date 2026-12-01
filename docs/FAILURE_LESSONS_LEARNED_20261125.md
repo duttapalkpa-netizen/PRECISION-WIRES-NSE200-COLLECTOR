@@ -118,3 +118,43 @@
 - **Bounded acceptance tests:** (1) point-in-time decision ledger audit with universe membership, per-filter state, rank, source timestamps and code/config hash; (2) calendar-aware exact H+1/H+3/H+5 session spine and OUTCOME_LAST_DATE; (3) universe-wide target/horizon missed-winner reconciliation; (4) cutoff-only root-cause reconstruction and lesson linkage. Expected artifacts: point_in_time_decision_ledger_audit.json, calendar_aware_tracker_regression.json, universe_missed_winner_reconciliation.json, missed_winner_root_cause_audit.json.
 - **Carry-forward:** include open tests and existing lesson references in every subsequent morning and nightly alert. Immature outcomes remain PENDING. No single case changes production logic; require repeated out-of-sample evidence and explicit user approval.
 - **Report linkage:** docs/MISSED_WINNER_DISCOVERY_AND_RESEARCH_INTEGRATION_20261125.md. Implementation, alert automation persistence and regression acceptance remain OPEN; no selector/ranking/CORE-672/Engine/IPO-PLX changes.
+
+
+---
+
+## Continuation 71 — 1-Dec-2026 knowledge integration (same immutable lesson ID)
+
+### PW-LSN-20261125-001 — status reaffirmed OPEN / UNRESOLVED
+- No duplicate lesson ID created. Existing holiday/session-root-cause evidence remains in force; implementation and regression acceptance are still OPEN.
+- The 1-Dec user alert note reiterates that 200 date labels must not be represented as 200 valid NSE trading sessions; it reports 13 NSE holiday dates counted as sessions in an earlier audit. Treat this as an alert-derived observation until the raw audit artifact is independently re-read.
+- `MATURED_T1/T3/T5=true` is insufficient when `OUTCOME_LAST_DATE` is absent. Such outcomes are NOT_ACCEPTED.
+- Required acceptance: official NSE session spine; exact next 1/3/5 valid-session H+1/H+3/H+5 maturity dates; populated and matching `OUTCOME_LAST_DATE`; reproducible `calendar_aware_tracker_regression.json`; source/vintage, dataset/config/code hashes, denominator reconciliation and independent verification.
+- Holiday, duplicate, missing, or non-session rows fail closed. No forward-fill or synthetic session dates.
+
+### Linked full-universe discovery requirements (same existing lesson context; no new ID)
+- Audit the complete eligible NSE EQ universe at the same point-in-time cutoff, not only the selected Top-5.
+- Count unique symbols separately from signal rows.
+- Keep intraday high-touch, close-to-close target hit and executable trade outcome as distinct measures.
+- Without a full-universe inclusion/exclusion ledger and per-symbol decision trace, missed-winner attribution remains UNKNOWN.
+- Expected artifacts: `point_in_time_decision_ledger_audit.json`, `universe_missed_winner_reconciliation.json`, `missed_winner_root_cause_audit.json`; calendar artifact remains `calendar_aware_tracker_regression.json`.
+
+### 1-Dec mover leads — observation only
+- RATNAVEER: 21-Nov official supply-commitment information is a SUPPORTED pre-move lead, not causal proof.
+- MTARTECH: SpaceX/Bloom Energy-related news is reported as post-move discussion; predictive classification awaits full timestamp and exchange-clarification chronology.
+- HEGAM, DHANBANK, AFCONS, SYNCOMF, TEJASNET and DENTA: no specific pre-move official catalyst confirmed in the supplied evidence. Retain UNKNOWN rather than infer one.
+- These cases do not create production rules or alter thresholds.
+
+### Engine and prospective-admission safeguards carried forward
+- V11.4 Historical Behavioural Selector: NOT VALIDATED pending calendar/maturity and denominator reconciliation.
+- V11.3 Cost-aware Trade Replay: UNKNOWN / NOT_AUTHORIZED pending user-approved execution assumptions and independent replay.
+- GCR: UNKNOWN / BLOCKED; Macro-Geo P0 6/8 and synchronized vintage-aligned panel incomplete; no boost.
+- 2-Dec alert: supplied note reports 0 qualified and 0 provisional candidates. Do not recycle the seven 30-Nov raw symbols without fresh evidence; do not fill five slots with stale/weak names.
+- Every confirmed lesson must be converted into leakage-safe out-of-sample tests. No look-ahead; cutoff features frozen.
+
+### Acceptance controls
+- ₹0; free official sources only; no synthetic data, forward-fill, guessed mapping, fabricated timestamps or look-ahead leakage.
+- Reuse PASS evidence; do not repeat unchanged work. Append to immutable lesson IDs; no duplicate.
+- Audit runtime maximum 10 minutes.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and thresholds remain unchanged absent separate explicit approval.
+- UNKNOWN is neither PASS nor FAIL. All listed artifacts/tests remain OPEN until reproducible evidence and independent verification are read back.
+- Continuation report: `docs/RESEARCH_BACKLOG_CONTINUATION71_DAILY_ALERT_KNOWLEDGE_INTEGRATION_20261201.md`.
