@@ -144,3 +144,11 @@ For each country and event, capture:
 - Conditional sectors: OMCs/refiners/pipelines; edible-oil processors subject to tariff/preference and refining-spread conditions; power traders/generators; steel/DRI; rice/food; two-wheelers; jute/textiles/plywood. No issuer revenue/materiality coefficients or synchronized NSE response.
 - NPL fundamental sector map PARTIAL; 1–5 session stock edge UNKNOWN; no BUY/SELL signal. National Q2-2026 BOP remains BLOCKED / NOT PASS; no NRB route retry or cohort change.
 - Detailed report: docs/GCR_CONTINUATION343_PART1_NEPAL_FY2025_26_LIBRARY_HS8_TRADE_TO_EQUITY_ADDENDUM_20261201.md.
+
+
+## Israel (ISR) — FY2025-26 HS8 trade-to-equity transmission addendum (C344, 2026-12-01)
+- Israel added as an evidence-backed bilateral trade transmission node, without changing the fixed 63-country IMF BOP cohort. Library paired FY26 data: imports USD1.666238bn; exports USD2.235176bn; two-way USD3.901414bn; PIB FY26 headline USD3.93bn, difference USD28.586m REVIEW.
+- Import top-10 share 52.845% led by rough/worked diamonds, potassium chloride, aluminium scrap, digital ICs, telecom apparatus, insecticides and radar. Export top-10 share 41.894% led by worked diamonds, electronics/parts, ceramics, telecom conductors, basmati/parboiled rice, apparel and chemicals.
+- Potential India sector channels: gems/jewellery/diamond processing; fertilizers and chemicals; electronics/telecom; engineering/machinery; ceramics/tiles; pharma/medical devices; food/rice; apparel/textiles. These are HS category channels only; issuer-level shipment IDs/materiality not established.
+- Policy catalysts: PIB reports FY26 bilateral merchandise trade USD3.93bn and second FTA negotiating round 20–23 July 2026; Feb-2026 first round included goods/services, origin, SPS/TBT, customs, IP and digital trade. Embassy reports agriculture cooperation and 43 approved/35 functional Centres of Excellence.
+- GCR 40/25/20/10/5 applied qualitatively only; no normalized composite or country rank. Synchronized NSE/sector/INR/VIX/final FPI-DII and matured event tests absent. Country impact NOT_RANKED; 1–5 session edge UNKNOWN. Detailed report C344. No production change.
