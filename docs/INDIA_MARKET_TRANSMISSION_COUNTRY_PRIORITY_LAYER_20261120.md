@@ -158,3 +158,9 @@ For each country and event, capture:
 - Library has export Value/Quantity pair (1,509 rows, exact HS-key and description alignment); all-source export USD185.234m, strict HS8 USD173.402m. Import Quantity 112 rows; matching Import Value not located. Thus no bilateral trade total/balance or normalized trade-scale comparison yet.
 - Export commodity channels led by medicines/pharma, off-highway dumpers/mining equipment, black tea, drilling tools and electrical parts. These are trade categories, not named issuer exposure.
 - India-market overlay PARTIAL/NOT_RANKED; synchronized NSE/sector/FX/VIX/final FPI-DII event evidence absent; 1–5 session edge UNKNOWN. Distinct from KAZ Q2 IMF BOP C144/C145 numeric PASS and C293 vintage-pending state. Report C345; no cohort/production change.
+
+
+## C346 — Peru continuation gate / cohort boundary (2026-12-01)
+- Continue PER's existing C338 monthly HS8 and FY2025-26 mapping acquisition blocker before selecting a new country. Annual Peru import/export HS8 Value+Quantity pairs remain prior C338 structural PASS; monthly export remains Apr-2025 to Feb-2026 only (11/12) with 60 annual HS8 keys absent; monthly import payload and mapping workbook bytes/hash not captured.
+- Netherlands is listed as Tier-1 in the India-trade overlay, but the immutable 63-country cohort CSV does not contain NLD. Do not treat Netherlands as an in-cohort BOP validation target or change the 63-country denominator. Trade overlay eligibility and BOP cohort membership are separate dimensions.
+- TIA portal currently states 2026-27 mapping is used for current data and lists mapping files through 2025-26; FY25-26 mapping bytes and vintage bridge remain UNKNOWN. Next gate: ordinary user-side TIA HS8 Value/Volume monthly Import and Export downloads incl. March plus original mapping bytes/hash; then issuer filing and synchronized NSE panel. No stock signal; no production changes. See C346 report.
