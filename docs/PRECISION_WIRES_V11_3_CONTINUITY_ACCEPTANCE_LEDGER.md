@@ -1509,3 +1509,11 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Official IndianOil evidence: Nepal Oil Corporation B2B pipeline/terminal projects; existing Motihari–Amlekhgunj supply link; new Siliguri–Jhapa 1 MMTPA and Amlekhgunj–Chitwan 2 MMTPA under implementation. NTPC/NVVN is official nodal agency for cross-border power trade incl Nepal. HS8 rows not assigned to companies absent shipment IDs.
 - Country-to-sector fundamental map improved but PARTIAL; issuer revenue materiality and synchronized NSE/FX/commodity/FPI/DII event study NOT_CAPTURED; 1–5 session edge UNKNOWN. NPL national Q2 BOP remains BLOCKED / NOT PASS; aggregate NOT_AUTHORIZED. No production/workflow/selector changes; ₹0.
 - Report: docs/GCR_CONTINUATION343_PART1_NEPAL_FY2025_26_LIBRARY_HS8_TRADE_TO_EQUITY_ADDENDUM_20261201.md.
+
+
+## Continuation 344 — Israel FY2025-26 Library HS8 trade-to-equity addendum (2026-12-01)
+- Selected after fetching current ledger/queue/registry/transmission layer and reading Mother File/C343; PASS work skipped. Israel chosen because both IMPORT and EXPORT FY2025-26 Value/Quantity pairs are present in Library.
+- IMPORT pair: 1,522/1,522 rows, exact HS set match, no duplicates/null codes, 1,505 eight-digit + 17 non8 codes, descriptions match. EXPORT pair: 3,609/3,609, exact HS set match, no duplicates/null codes, 3,483 eight-digit + 126 non8 codes, descriptions match. Four raw SHA-256 values are recorded in the C344 report. Mixed units preserved; whitespace-only unit values: import 1, export 2.
+- Library USD totals: imports 1.666238bn; exports 2.235176bn; two-way 3.901414bn; derived India surplus 0.568938bn. Top-10 concentration: imports 52.845%, exports 41.894%. PIB FY26 merchandise headline USD3.93bn; USD28.586m difference REVIEW, no forced reconciliation.
+- GCR 40/25/20/10/5 qualitative only; no normalized score. Issuer exposure PARTIAL; synchronized NSE/sector/FX/VIX/final FPI-DII/event panel absent; country impact NOT_RANKED; 1–5 session edge UNKNOWN. Macro-Geo P0 remains 6/8; strict gate BLOCKED; candidate_release_allowed=false.
+- Report: docs/GCR_CONTINUATION344_PART1_ISRAEL_FY2025_26_LIBRARY_HS8_TRADE_TO_EQUITY_ADDENDUM_20261201.md. No production/selector/weight/workflow change; ₹0.
