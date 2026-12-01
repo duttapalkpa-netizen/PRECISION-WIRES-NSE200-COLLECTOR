@@ -123,3 +123,13 @@ For each country and event, capture:
 - Bajaj Auto FY2025-26 MD&A confirms wholly owned Bajaj Do Brasil, nearly 32,000 CY2025 unit sales, Manaus manufacturing, 50,000 annual capacity and >60 dealerships across 24 states; Brazil subsidiary revenue/profit share not separately established. HS8 motorcycle-parts line not attributable to Bajaj without shipment IDs.
 - Sun Pharma's 29-Jul-2026 SEBI Regulation 30 disclosure confirms ANVISA semaglutide approval in Brazil and planned launch with Hypera Pharma; Brazil market estimate USD413m is total addressable market, not company revenue. Brazil sales/distribution operations confirmed; actual launch status/revenue not captured.
 - Issuer operational exposure confirmed, but materiality, HS8 attribution and current synchronized NSE/FPI/DII response remain open. 1–5 session edge UNKNOWN; no stock signal or BOP gate promotion.
+
+
+
+## Morocco (MAR) — FY2025-26 Library HS8 transmission update (C342 Part-1, 2026-12-01)
+- Library Morocco IMPORT/EXPORT pairs: 320/2,566 rows; exact Value/Quantity HS8+description sequence match; no duplicates; strict eight-digit rows 308/2,513. Mixed quantity units are preserved; no cross-unit summation. Source URL/filter/extraction receipt/mapping vintage PARTIAL.
+- Imports USD2.896861bn; exports USD1.067530bn; two-way USD3.964391bn; India deficit USD1.829330bn. Strict-HS8 import top-10 concentration 98.792%, with DAP, superphosphate, phosphoric acid and ground natural calcium phosphate leading. Export top-10 27.069%, including passenger cars, specialty chemicals, medicines, denim, rice, polyester yarn and crane lorries.
+- Direct listed issuer exposure: PPL has OCP Morocco long-term phosphate rock and phosphoric-acid supply; FACT has documented DAP/TSP procurement from OCP Nutricrops; Tata Chemicals has one-third IMACID stake and Morocco phosphoric-acid capacity. This establishes strategic supply/JV exposure, not shipment-level attribution of HS8 lines or listed-company revenue from Morocco.
+- Policy context: August-2026 Joint Commission agreed to work toward doubling trade over five years and explore a PTA via a JWG. No signed PTA or near-term tariff effect confirmed.
+- Morocco sector transmission PARTIAL; synchronized NSE/sector/FX/commodity/final FPI-DII evidence absent; 1–5 session stock edge UNKNOWN. No stock call or production change.
+- Detailed report: docs/GCR_CONTINUATION342_PART1_MOROCCO_INDIA_HS8_LIBRARY_TRADE_TO_EQUITY_TRANSMISSION_20261201.md.
