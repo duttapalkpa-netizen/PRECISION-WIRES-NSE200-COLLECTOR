@@ -80,3 +80,10 @@ No issuer-specific current Brazil exposure filing, dated implemented catalyst, s
 
 ## 8. New FY2025-26 Library HS8 evidence — Continuation 333 Part-2 (2026-12-01)
 A new Library payload was received after this bounded C333 report, meeting the stated reopen condition for new item-level evidence. See the dedicated Part-2 report: `docs/GCR_CONTINUATION333_PART2_BRAZIL_INDIA_DGCIS_HS8_LIBRARY_QA_AND_NSE_SECTOR_TRANSMISSION_20261201.md` (commit `c11a1422ca517d81015a3a5e081852b68a85220b`). It audits four Brazil HS8 value/quantity workbooks (IMPORT 1,630 rows; EXPORT 3,750 rows), exact pair alignment and hashes; Library FY25-26 value totals sum to USD15.072524bn and reconcile to the official PIB FY25-26 rounded bilateral headline USD15.07bn. Import/export splits and HS8 concentrations are sourced from Library files only. This does not alter the earlier CY2025 or CY2024 evidence and does not reopen the Brazil national BOP gate. Issuer-level revenue, current catalyst and synchronized NSE/FPI/DII confirmation remain unvalidated; 1–5 session edge UNKNOWN.
+
+
+## Continuation 333 Part-3 issuer evidence update (2026-12-01)
+- New issuer-level follow-up report: `docs/GCR_CONTINUATION333_PART3_BRAZIL_ISSUER_EXPOSURE_AND_DATED_CATALYST_VERIFICATION_20261201.md` (commit `057d6329cdc5c2d3ff43b3b83c4833ddcb5ffa65`).
+- Bajaj Auto FY2025-26 MD&A confirms wholly owned Bajaj Do Brasil, nearly 32,000 CY2025 unit sales, Manaus manufacturing, 50,000 annual capacity and >60 dealerships across 24 states; Brazil subsidiary revenue/profit share not separately established. HS8 motorcycle-parts line not attributable to Bajaj without shipment IDs.
+- Sun Pharma's 29-Jul-2026 SEBI Regulation 30 disclosure confirms ANVISA semaglutide approval in Brazil and planned launch with Hypera Pharma; Brazil market estimate USD413m is total addressable market, not company revenue. Brazil sales/distribution operations confirmed; actual launch status/revenue not captured.
+- Issuer operational exposure confirmed, but materiality, HS8 attribution and current synchronized NSE/FPI/DII response remain open. 1–5 session edge UNKNOWN; no stock signal or BOP gate promotion.
