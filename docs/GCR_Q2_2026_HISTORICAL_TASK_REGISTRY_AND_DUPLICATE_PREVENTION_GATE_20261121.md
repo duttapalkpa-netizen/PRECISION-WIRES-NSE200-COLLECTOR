@@ -1396,3 +1396,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Issuer operational exposure is now CONFIRMED for Bajaj Auto and Sun Pharma, but issuer materiality and HS8 company-level attribution remain PARTIAL/NOT_ESTABLISHED. No synchronized NSE price-volume/sector RS, FX, commodity or FPI/DII response captured; Brazil 1–5 session edge UNKNOWN; no stock call.
 - Report: docs/GCR_CONTINUATION333_PART3_BRAZIL_ISSUER_EXPOSURE_AND_DATED_CATALYST_VERIFICATION_20261201.md; commit 057d6329cdc5c2d3ff43b3b83c4833ddcb5ffa65.
 - Next: obtain subsidiary financials / post-approval launch update and issuer-specific shipment/order evidence; then synchronize NSE and FPI/DII. If materiality remains unproven, keep UNKNOWN and advance to next unfinished Library country. No BOP/matrix/cohort/production/workflow/selector change; ₹0; UNKNOWN never PASS.
+
+
+
+## GCR Continuation 342 Part-1 — MAR Library trade overlay (2026-12-01)
+| Country | Work fingerprint | Status | Duplicate-prevention decision | Reopen / next evidence |
+|---|---|---|---|---|
+| MAR Morocco | FY2025-26 country-specific IMPORT/EXPORT HS8 VALUE+QUANTITY workbooks; 320 import rows and 2,566 export rows; PPL/FACT/Tata Chemicals OCP-linked exposure | Pair alignment and duplicate-key QA PASS; strict HS8 structure PARTIAL (12 import / 53 export exceptions); trade-to-sector overlay PARTIAL; national Q2 BOP PARTIAL / NOT PASS | Do not repeat C87 national extraction, IMF raw-row retrieval, generic BAM reference-rate methodology, or the C342 Library pair arithmetic. Do not rebuild fixed 63-country cohort. | Recover original TIA source/filter/extraction/mapping receipts; issuer shipment-level attribution; synchronized NSE/sector/FX/commodity/FPI-DII panel. Reopen C341 FX only on new official Office des Changes/BAM BPM6 transaction-flow conversion documentation. |
+- Report: docs/GCR_CONTINUATION342_PART1_MOROCCO_INDIA_HS8_LIBRARY_TRADE_TO_EQUITY_TRANSMISSION_20261201.md.
