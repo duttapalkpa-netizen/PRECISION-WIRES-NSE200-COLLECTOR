@@ -1441,3 +1441,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Existing Library annual FY26 import/export Value+Quantity pair PASS retained from C338; no duplicate annual pair QA. Five files and hashes documented in C338/C346. Monthly export 11/12, March absent, 60 annual HS8 codes absent; monthly import payload NOT_CAPTURED; FY25-26 mapping workbook bytes/hash NOT_CAPTURED.
 - Official TIA page states current classification uses DGCIS 2026-27 mapping. Its 2025-26 link resolves to https://www.dgciskol.gov.in/QE_PC_HS_Mapping_2025-26_Final_Sent.xlsx, but direct download failed; bytes/hash and FY25-26 applicability bridge remain NOT_CAPTURED/UNKNOWN. Official user instructions require ordinary submit/download with CAPTCHA; no bypass.
 - Reopen only on user-side normal official TIA monthly import/export download (March and missing monthly imports) and original mapping bytes/hash; then reconcile and proceed issuer/NSE panel. Detail docs/GCR_CONTINUATION346_PART1_PERU_LIBRARY_MONTHLY_HS8_AND_DGCIS_MAPPING_REVALIDATION_20261201.md. BOP status unchanged; no IMF re-query/cohort rebuild.
+
+
+## PER Peru — C347 DGCIS legacy mapping route / TIA protocol (2026-12-01)
+- C338 annual FY26 import/export Value+Quantity pairing PASS retained; C346 monthly/mapping blocker still open. Library re-search yielded no new Peru March export, monthly import or mapping workbook bytes.
+- Official old DGCI&S site exposes FY25-26 mapping link; link resolves to XLSX but fetch failed due unsupported MIME and download failure. Mapping bytes/hash NOT_CAPTURED. TIA says current mapping 2026-27; no FY25-26 applicability bridge.
+- Official TIA FAQ documents monthly country-specific HS8 Value/Volume Import/Export and CAPTCHA CSV/XLSX process. Reopen when user-side normal official download supplies missing payloads and mapping bytes/hash. Report C347. No BOP/cohort retry.
