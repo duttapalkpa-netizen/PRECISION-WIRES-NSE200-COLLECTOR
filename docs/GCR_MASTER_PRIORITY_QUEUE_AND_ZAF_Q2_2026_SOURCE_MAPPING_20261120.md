@@ -2873,3 +2873,12 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Issuer operational exposure is now CONFIRMED for Bajaj Auto and Sun Pharma, but issuer materiality and HS8 company-level attribution remain PARTIAL/NOT_ESTABLISHED. No synchronized NSE price-volume/sector RS, FX, commodity or FPI/DII response captured; Brazil 1–5 session edge UNKNOWN; no stock call.
 - Report: docs/GCR_CONTINUATION333_PART3_BRAZIL_ISSUER_EXPOSURE_AND_DATED_CATALYST_VERIFICATION_20261201.md; commit 057d6329cdc5c2d3ff43b3b83c4833ddcb5ffa65.
 - Next: obtain subsidiary financials / post-approval launch update and issuer-specific shipment/order evidence; then synchronize NSE and FPI/DII. If materiality remains unproven, keep UNKNOWN and advance to next unfinished Library country. No BOP/matrix/cohort/production/workflow/selector change; ₹0; UNKNOWN never PASS.
+
+
+
+## GCR Continuation 342 — Morocco Library HS8 trade-to-equity overlay (2026-12-01)
+- Completed a bounded, separate trade overlay using actual Library Morocco IMPORT and EXPORT HS8 Value/Quantity workbooks. IMPORT 320 rows (308 strict HS8); EXPORT 2,566 rows (2,513 strict HS8); exact pair sequence and duplicate checks PASS. Strict-HS8 import top-10 concentration 98.792%; export top-10 27.069%.
+- FY2025-26 Library two-way trade USD3.964391bn; India import USD2.896861bn; export USD1.067530bn; derived deficit USD1.829330bn. Source extraction receipt/filter/mapping vintage PARTIAL.
+- Direct official issuer links: PPL–OCP phosphate rock and phosphoric-acid supply; FACT–OCP Nutricrops DAP/TSP PO; Tata Chemicals one-third IMACID stake/capacity. HS8 rows cannot be assigned to named issuers without shipment IDs. No synchronized NSE/sector/FX/commodity/final FPI-DII event window; 1–5 session edge UNKNOWN.
+- MAR Q2 national validation remains PARTIAL / NOT PASS under C341; aggregate remains NOT_AUTHORIZED. C341 conversion rule should be reopened only with new official transaction-flow FX methodology evidence.
+- Next in rank order: recover source/filter/vintage receipts and build matched market/commodity panel; then advance to the next unfinished fixed-cohort country, inspecting that country's Library IMPORT and EXPORT files before sector mapping. ₹0; research-only; no production/workflow changes.
