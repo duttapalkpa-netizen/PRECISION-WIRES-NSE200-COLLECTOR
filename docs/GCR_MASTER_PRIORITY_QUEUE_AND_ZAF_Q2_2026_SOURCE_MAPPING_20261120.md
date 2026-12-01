@@ -2905,3 +2905,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Bounded KAZ India bilateral HS8 audit: export Value/Quantity pair QA PASS (1,509 rows, exact HS-key/description alignment); export USD185.234m, strict-HS8 USD173.402m. Import Quantity 112 rows found; matching Import Value workbook NOT_LOCATED. Bilateral total/balance cannot be calculated; no balanced GCR score.
 - KAZ Q2 BOP C144/C145 numeric PASS remains closed; C293 vintage pending remains separate and unchanged. Do not repeat BOP extraction or IMF requests.
 - Next action: locate KAZ IMPORT HS8 Value workbook plus source/filter/vintage receipt, then pair with retained quantity. Report docs/GCR_CONTINUATION345_PART1_KAZAKHSTAN_FY2025_26_LIBRARY_HS8_TRADE_PAIR_GAP_AUDIT_20261201.md. Do not repeat export pair QA absent new bytes.
+
+
+## C346 handoff — continue Peru monthly HS8/mapping gate (2026-12-01)
+- Preflight confirms PER in fixed 63-country cohort and queue policy still directs C338 blocker completion before a new country. NLD is Tier-1 in India-trade priority layer but not in immutable 63-country cohort; do not insert it into denominator.
+- Existing Library annual Peru imports/exports Value+Quantity pair PASS retained (USD8,870.465m import / USD1,149.132m export). No duplicate annual arithmetic. Monthly export remains 11/12 with March absent and 60 annual HS8 keys missing; monthly import not captured; FY25-26 mapping workbook bytes/hash absent.
+- New official TIA page confirms current classification uses DGCIS 2026-27 mapping and displays mapping years through 2025-26; mapping bytes/applicability bridge still not established. Next gate: normal user-side TIA export of March + all monthly imports and original mapping bytes/hash; then issuer/NSE join. Report C346. ₹0, no CAPTCHA bypass, no production/cohort change.
