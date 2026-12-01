@@ -7,7 +7,7 @@ Scope: existing Peru (PER) in-cohort trade-to-India-equity task; no BOP re-query
 Fetched current Master Continuity Ledger, GCR Master Priority Queue, Historical Task Registry, India Market Transmission layer, C338 Peru report and fixed 63-country matrix/cohort. PER is explicitly in the immutable 63-country cohort. The queue explicitly says continue the existing Peru monthly HS8/mapping blocker before selecting another country. Netherlands appears as Tier-1 in the trade-priority overlay but is not in the fixed 63-country cohort CSV; it is therefore excluded from the 63-country task and cannot be substituted into its denominator. No PASS work was repeated.
 
 ## 2. Library trade files rechecked
-Library search re-surfaced the five existing Peru FY2025-26 DGCIS files previously byte-audited in C338 Part-4:
+Library search in this turn re-surfaced DGCIS_DATA (1)–(4); DGCIS_DATA (5) was not independently re-surfaced in this search and is retained only as a prior C338 Part-4 byte-audited Library artifact reference:
 - DGCIS_DATA (1).csv — India exports to Peru, monthly value Apr-2025 to Feb-2026 only; 2,586 HS8 keys; 621,847 bytes; SHA-256 defe2054901fbc01fc6df80a728f1555bbd0939847fa943838ecab32b83c8a3f.
 - DGCIS_DATA (2).csv — India exports to Peru, annual value; 2,646 HS8 keys; 212,144 bytes; SHA-256 c4143db2ca2766985bbd8915ecf525896a3ce39e1f6147eb9c8e4ab2a413b204.
 - DGCIS_DATA (3).csv — India imports from Peru, annual value; 154 HS8 keys; 12,355 bytes; SHA-256 6c273db8aec7eebc45635be86b94a794245720710e1b8d540ef64b7b223d5150.
