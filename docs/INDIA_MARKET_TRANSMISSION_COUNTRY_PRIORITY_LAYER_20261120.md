@@ -116,3 +116,10 @@ For each country and event, capture:
 - Import channels: crude oil, cane sugar, soybean oil, iron ore, cotton, copper ore, gold, pulses, metal scrap and sesame. Export channels: insecticides/fungicides, diesel/ATF, pharma, auto/motorcycle parts, agrochemicals and aluminium. Conditional India sector links are refining/OMCs, sugar/edible oils, metals/mining/copper, textiles, food/agri-processing, agrochemicals, pharma, auto components and aluminium/engineering.
 - File pair alignment and hashes PASS; extraction URL/filter timestamp/mapping vintage PARTIAL. Corporate presence in Brazil does not prove listed issuer revenue materiality. NSE/FPI/DII confirmation NOT_CAPTURED; Brazil 1–5 session edge UNKNOWN. Brazil BOP remains BLOCKED; no BCB/IMF retry.
 - Detailed report: `docs/GCR_CONTINUATION333_PART2_BRAZIL_INDIA_DGCIS_HS8_LIBRARY_QA_AND_NSE_SECTOR_TRANSMISSION_20261201.md`. ₹0; research-only; no production or factor changes.
+
+
+## Continuation 333 Part-3 issuer evidence update (2026-12-01)
+- New issuer-level follow-up report: `docs/GCR_CONTINUATION333_PART3_BRAZIL_ISSUER_EXPOSURE_AND_DATED_CATALYST_VERIFICATION_20261201.md` (commit `057d6329cdc5c2d3ff43b3b83c4833ddcb5ffa65`).
+- Bajaj Auto FY2025-26 MD&A confirms wholly owned Bajaj Do Brasil, nearly 32,000 CY2025 unit sales, Manaus manufacturing, 50,000 annual capacity and >60 dealerships across 24 states; Brazil subsidiary revenue/profit share not separately established. HS8 motorcycle-parts line not attributable to Bajaj without shipment IDs.
+- Sun Pharma's 29-Jul-2026 SEBI Regulation 30 disclosure confirms ANVISA semaglutide approval in Brazil and planned launch with Hypera Pharma; Brazil market estimate USD413m is total addressable market, not company revenue. Brazil sales/distribution operations confirmed; actual launch status/revenue not captured.
+- Issuer operational exposure confirmed, but materiality, HS8 attribution and current synchronized NSE/FPI/DII response remain open. 1–5 session edge UNKNOWN; no stock signal or BOP gate promotion.
