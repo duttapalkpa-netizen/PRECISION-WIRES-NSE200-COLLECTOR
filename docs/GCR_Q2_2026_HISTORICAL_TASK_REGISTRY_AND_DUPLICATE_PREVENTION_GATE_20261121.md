@@ -1420,3 +1420,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - State: Value/Quantity HS-code pair QA PASS (1,522 import; 3,609 export); strict eight-digit coverage PARTIAL (1,505/1,522 imports; 3,483/3,609 exports); unit cleanliness PARTIAL (whitespace-only 1 import/2 export); aggregate reconciliation REVIEW (Library USD3.901414bn vs PIB USD3.93bn). Issuer transmission PARTIAL; event impact UNKNOWN.
 - Closed duplicate boundary: do not rerun exact four-file pair audit unless new source bytes/revision appear. Reopen for original source URL/filter/export timestamp/mapping hash, official exact FY26 reconciliation, shipment counterparty data, or new dated tariff/FTA/event evidence.
 - Report: docs/GCR_CONTINUATION344_PART1_ISRAEL_FY2025_26_LIBRARY_HS8_TRADE_TO_EQUITY_ADDENDUM_20261201.md.
+
+
+## KAZ Kazakhstan — India bilateral HS8 trade overlay gap audit (C345, 2026-12-01)
+- Scope distinct from fixed Q2-2026 IMF BOP validation. C144/C145 BOP numeric legs CLOSED/PASS; C293 vintage trigger pending; no IMF/BOP retry or cohort rebuild in C345.
+- Library files: IMPORT quantity 112 rows; EXPORT value+quantity 1,509 rows each, exact HS-key/description pair. IMPORT value file NOT_LOCATED. Export HS8 1,453/1,509; import quantity HS8 109/112; mixed quantity units preserved.
+- Export USD185.233690m (all source codes), strict HS8 USD173.402182m. No import value => no bilateral total/balance; GCR trade-scale score NOT_CALCULABLE. Market impact NOT_RANKED; 1–5 session edge UNKNOWN.
+- Duplicate prevention: do not repeat export pair QA absent new bytes; reopen when KAZ import Value payload and provenance appear. Detail docs/GCR_CONTINUATION345_PART1_KAZAKHSTAN_FY2025_26_LIBRARY_HS8_TRADE_PAIR_GAP_AUDIT_20261201.md.
