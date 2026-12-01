@@ -1545,3 +1545,10 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Library search for Peru March-2026 monthly Export, FY26 monthly Import and mapping bytes returned only known DGCIS_DATA (1) family; no new payload/mapping bytes.
 - KAZ Library surfaced IMPORT_HS8_QUANTITY_2025-26_2026-12-01_051505.xlsx plus duplicate copy. Read confirms 112 rows, Apr-2025–Mar-2026 month columns, KAZAKHSTAN, mixed KGS/NOS/MTR and one whitespace-only unit. This is same quantity-side gap recorded in C345; no KAZ Import Value surfaced. Treat duplicate copy as no new evidence.
 - Continue Peru per queue. Annual pairs PASS retained; monthly export 11/12, 60 annual codes absent; monthly import and mapping bytes NOT_CAPTURED. Issuer/NSE panel NOT_STARTED; short-horizon edge UNKNOWN. PER BOP unchanged; Macro-Geo P0 6/8, hard gate BLOCKED. Report docs/GCR_CONTINUATION348_PART1_LIBRARY_DELTA_SCAN_PERU_AND_KAZAKHSTAN_20261201.md. ₹0; no production/cohort/workflow change.
+
+
+## Continuation 349 — Peru/Kazakhstan Library delta recheck (2026-12-01)
+- Re-read Ledger/Queue/Registry/India Transmission/C348. Peru C338/C346/C347/C348 monthly HS8 and FY25-26 mapping acquisition remains active unfinished queue item; no PASS work reopened.
+- Focused Library search again found only known Peru DGCIS_DATA (1).csv family; no distinct March-2026 export payload, monthly import HS8 Value/Quantity payload or FY25-26 mapping raw bytes/hash. Annual pairing PASS retained, not recomputed.
+- No Kazakhstan Import HS8 Value workbook surfaced; existing 112-row import quantity file and duplicate remain C345 evidence, not new revision.
+- Peru remains selected, fixed 63-country member. Current status: monthly export 11/12, 60 annual HS8 codes absent in monthly file; monthly import and mapping bytes NOT_CAPTURED; issuer/NSE panel NOT_STARTED; 1–5 session edge UNKNOWN. PER BOP unchanged; Macro-Geo P0 6/8, hard gate BLOCKED. Report docs/GCR_CONTINUATION349_PART1_PERU_KAZAKHSTAN_LIBRARY_DELTA_RECHECK_20261201.md. ₹0; no production/cohort/workflow change.
