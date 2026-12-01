@@ -67,6 +67,13 @@ class CalendarAwareTrackerTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             load_session_spine(self.sessions,self.manifest)
 
+    def test_unofficial_calendar_source_blocks(self):
+        manifest=json.loads(self.manifest.read_text())
+        manifest["source_url"]="https://example.com/calendar"
+        self.manifest.write_text(json.dumps(manifest))
+        with self.assertRaises(SystemExit):
+            load_session_spine(self.sessions,self.manifest)
+
     def test_duplicate_price_date_rejected(self):
         prices=pd.read_csv(self.prices)
         prices=pd.concat([prices,prices.iloc[[1]]],ignore_index=True)
