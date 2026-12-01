@@ -45,6 +45,12 @@ def load_session_spine(path: Path, manifest_path: Path) -> list[pd.Timestamp]:
         raise SystemExit("BLOCKED: session manifest missing provenance fields")
     if str(manifest["calendar_type"]).lower() != "official_nse":
         raise SystemExit("BLOCKED: calendar is not declared official_nse")
+    source_url = str(manifest["source_url"]).strip().lower()
+    if not (source_url.startswith("https://www.nseindia.com/") or
+            source_url.startswith("https://nsearchives.nseindia.com/")):
+        raise SystemExit("BLOCKED: session spine source is not an approved official NSE domain")
+    if not str(manifest["version"]).strip() or not str(manifest["retrieved_at"]).strip():
+        raise SystemExit("BLOCKED: session manifest version/retrieval timestamp is empty")
     actual_hash = sha256_file(path)
     if str(manifest["sha256"]).lower() != actual_hash:
         raise SystemExit("BLOCKED: session spine SHA-256 does not match manifest")
