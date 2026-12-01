@@ -2935,3 +2935,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Re-read ledger/queue/registry/transmission/C348 and re-searched Library. Peru remains queue's active in-cohort task; do not select another country yet.
 - No new Peru March-2026 monthly export, FY26 monthly import HS8 Value/Quantity or mapping bytes/hash. Existing annual pairing PASS retained. Kazakhstan Import Value still absent; existing quantity file/duplicate remains C345, not new evidence.
 - Next: official TIA FY26 PERU monthly HS8 Value/Volume Import and Export separately, all 12 months, plus FY25-26 mapping workbook. Preserve receipt, currency/unit, timestamp, raw bytes/hash. Report C349; no bypass/production/cohort change.
+
+
+## C350 handoff — Peru official TRADESTAT source gate (2026-12-01)
+- Official Department of Commerce TRADESTAT MEIDB Export/Import country-wise pages show Jan-2018–Sep-2026 coverage, Revised Final through Mar-2026, Final through Sep-2026 (updated 18-Nov-2026). March-2026 is in published coverage, but no Peru-specific FY25-26 monthly HS8 raw export/import payload has been captured in Library.
+- Peru remains active in-cohort blocker; no annual PASS rerun. Monthly Export 11/12; 60 annual HS8 keys absent in known monthly extract; monthly Import and FY25-26 mapping workbook bytes/hash NOT_CAPTURED. DGCIS finalized data homepage through Aug-2026; preserve vintage distinction.
+- Next: normal user-side TIA/TRADESTAT export for PERU FY25-26 monthly HS8 Value/Volume, Import and Export separately, all 12 months, plus original FY25-26 mapping workbook; retain filter receipt, Year Type, currency/unit, timestamp, bytes/hash. Then QA, issuer transmission, synchronized NSE market response. Report C350. ₹0; no CAPTCHA bypass, workflow dispatch, production or cohort change.
