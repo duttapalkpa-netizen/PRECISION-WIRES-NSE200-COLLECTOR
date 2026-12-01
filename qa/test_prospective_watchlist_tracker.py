@@ -1,41 +1,102 @@
+import hashlib
+import json
 import tempfile
 import unittest
 from pathlib import Path
 import pandas as pd
-from prospective_watchlist_tracker import run_tracker
+from prospective_watchlist_tracker import run_tracker, load_session_spine, outcome
 
-class ProspectiveLedgerTests(unittest.TestCase):
+class CalendarAwareTrackerTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
-        self.picks, self.prices, self.ledger = (self.root / n for n in ("latest.csv", "prices.csv", "ledger.csv"))
-        pd.DataFrame([
-            {"CUT_OFF":"2026-01-01","TARGET":"BOTH_TARGETS_DIAGNOSTIC","SELECTOR":"CURRENT_WINNER_PROB","SYMBOL":"ABC","BASE_RANK":35,"WATCH_RANK":1,"SELECTION_SCORE_VALUE":99.0,"STATUS":"PROSPECTIVE_UNRESOLVED"},
-            {"CUT_OFF":"2026-01-01","TARGET":"BOTH_TARGETS_DIAGNOSTIC","SELECTOR":"P10_P20_MEAN","SYMBOL":"XYZ","BASE_RANK":38,"WATCH_RANK":1,"SELECTION_SCORE_VALUE":98.0,"STATUS":"PROSPECTIVE_UNRESOLVED"},
-        ]).to_csv(self.picks,index=False)
-        rows=[]
-        for sym, highs in [("ABC",[100,106,103,112,110,122]),("XYZ",[100,102,103,104,105,106])]:
-            for j, high in enumerate(highs):
-                rows.append({"SYMBOL":sym,"DATE":f"2026-01-0{j+1}","CLOSE_PRICE":100,"HIGH_PRICE":high})
+        self.sessions = self.root / "sessions.csv"
+        self.manifest = self.root / "sessions.json"
+        self.picks = self.root / "picks.csv"
+        self.prices = self.root / "prices.csv"
+        self.ledger = self.root / "ledger.csv"
+        self.dates = pd.to_datetime([
+            "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27",
+            "2026-11-30", "2026-12-01"
+        ])
+        pd.DataFrame({"DATE": self.dates.strftime("%Y-%m-%d")}).to_csv(self.sessions, index=False)
+        self.write_manifest()
+        pd.DataFrame([{
+            "CUT_OFF":"2026-11-23", "SYMBOL":"ABC", "SELECTOR":"CURRENT_WINNER_PROB",
+            "WATCH_RANK":1, "BASE_RANK":2, "SELECTION_SCORE_VALUE":99.0
+        }]).to_csv(self.picks, index=False)
+        rows = [{"SYMBOL":"ABC","DATE":d.strftime("%Y-%m-%d"),"CLOSE_PRICE":100,"HIGH_PRICE":h}
+                for d,h in zip(self.dates,[100,106,108,112,115,122])]
         pd.DataFrame(rows).to_csv(self.prices,index=False)
-    def tearDown(self): self.tmp.cleanup()
-    def test_outcomes_mature_and_append_is_idempotent(self):
-        first=run_tracker(self.picks,self.prices,self.ledger)
-        self.assertEqual(len(first),2)
-        abc=first[first.SYMBOL=="ABC"].iloc[0]
-        self.assertTrue(str(abc.MATURED_T1).lower()=="true")
-        self.assertTrue(str(abc.MATURED_T3).lower()=="true")
-        self.assertTrue(str(abc.MATURED_T5).lower()=="true")
-        self.assertTrue(str(abc.T5_H1_HIT).lower()=="true")
-        self.assertTrue(str(abc.T10_H3_HIT).lower()=="true")
-        self.assertTrue(str(abc.T20_H5_HIT).lower()=="true")
-        second=run_tracker(self.picks,self.prices,self.ledger)
-        self.assertEqual(len(second),2)
-        self.assertEqual(first.loc[first.SYMBOL=="ABC","WATCH_RANK"].iloc[0],second.loc[second.SYMBOL=="ABC","WATCH_RANK"].iloc[0])
-    def test_latest_cutoff_stays_unresolved_without_future_rows(self):
-        prices=pd.read_csv(self.prices); prices=prices[prices.DATE<="2026-01-01"]; prices.to_csv(self.prices,index=False)
-        result=run_tracker(self.picks,self.prices,self.ledger)
-        self.assertFalse(result.MATURED_T1.astype(str).str.lower().eq("true").any())
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def write_manifest(self):
+        self.manifest.write_text(json.dumps({
+            "calendar_type":"official_nse", "version":"fixture-2026-v1",
+            "source":"NSE official calendar fixture", "source_url":"https://www.nseindia.com/",
+            "retrieved_at":"2026-12-01T00:00:00Z",
+            "sha256":hashlib.sha256(self.sessions.read_bytes()).hexdigest()
+        }))
+
+    def test_calendar_excludes_holiday_and_records_each_horizon_end(self):
+        sessions=load_session_spine(self.sessions,self.manifest)
+        prices=pd.read_csv(self.prices)
+        result=outcome(prices,"2026-11-23","ABC",sessions)
+        self.assertEqual(result["T1_OUTCOME_LAST_DATE"],"2026-11-25")
+        self.assertEqual(result["T3_OUTCOME_LAST_DATE"],"2026-11-27")
+        self.assertEqual(result["T5_OUTCOME_LAST_DATE"],"2026-12-01")
+        self.assertTrue(result["MATURED_T1"])
+        self.assertTrue(result["MATURED_T3"])
+        self.assertTrue(result["MATURED_T5"])
+
+    def test_tracker_persists_horizon_specific_dates(self):
+        result=run_tracker(self.picks,self.prices,self.ledger,self.sessions,self.manifest)
+        row=result.iloc[0]
+        self.assertEqual(row["T1_OUTCOME_LAST_DATE"],"2026-11-25")
+        self.assertEqual(row["T3_OUTCOME_LAST_DATE"],"2026-11-27")
+        self.assertEqual(row["T5_OUTCOME_LAST_DATE"],"2026-12-01")
+
+    def test_missing_calendar_blocks(self):
+        with self.assertRaises(SystemExit):
+            load_session_spine(self.root/"missing.csv",self.manifest)
+
+    def test_tampered_calendar_hash_blocks(self):
+        self.sessions.write_text("DATE\n2026-11-23\n")
+        with self.assertRaises(SystemExit):
+            load_session_spine(self.sessions,self.manifest)
+
+    def test_duplicate_price_date_rejected(self):
+        prices=pd.read_csv(self.prices)
+        prices=pd.concat([prices,prices.iloc[[1]]],ignore_index=True)
+        with self.assertRaises(ValueError):
+            outcome(prices,"2026-11-23","ABC",load_session_spine(self.sessions,self.manifest))
+
+    def test_holiday_or_non_session_price_row_rejected(self):
+        prices=pd.read_csv(self.prices)
+        holiday=pd.DataFrame([{"SYMBOL":"ABC","DATE":"2026-11-24","CLOSE_PRICE":100,"HIGH_PRICE":110}])
+        prices=pd.concat([prices,holiday],ignore_index=True).sort_values("DATE")
+        with self.assertRaises(ValueError):
+            outcome(prices,"2026-11-23","ABC",load_session_spine(self.sessions,self.manifest))
+
+    def test_out_of_order_price_rows_rejected(self):
+        prices=pd.read_csv(self.prices).iloc[[0,2,1,3,4,5]]
+        with self.assertRaises(ValueError):
+            outcome(prices,"2026-11-23","ABC",load_session_spine(self.sessions,self.manifest))
+
+    def test_missing_expected_session_keeps_horizon_pending(self):
+        prices=pd.read_csv(self.prices)
+        prices=prices[prices.DATE!="2026-11-25"]
+        result=outcome(prices,"2026-11-23","ABC",load_session_spine(self.sessions,self.manifest))
+        self.assertFalse(result["MATURED_T1"])
+        self.assertFalse(result["MATURED_T3"])
+        self.assertFalse(result["MATURED_T5"])
+
+    def test_cutoff_must_be_in_session_spine(self):
+        with self.assertRaises(ValueError):
+            outcome(pd.read_csv(self.prices),"2026-11-24","ABC",
+                    load_session_spine(self.sessions,self.manifest))
 
 if __name__ == "__main__":
     unittest.main()
