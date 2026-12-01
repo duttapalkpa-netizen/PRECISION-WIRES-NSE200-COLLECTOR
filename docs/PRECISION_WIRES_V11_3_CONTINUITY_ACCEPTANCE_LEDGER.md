@@ -1517,3 +1517,10 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Library USD totals: imports 1.666238bn; exports 2.235176bn; two-way 3.901414bn; derived India surplus 0.568938bn. Top-10 concentration: imports 52.845%, exports 41.894%. PIB FY26 merchandise headline USD3.93bn; USD28.586m difference REVIEW, no forced reconciliation.
 - GCR 40/25/20/10/5 qualitative only; no normalized score. Issuer exposure PARTIAL; synchronized NSE/sector/FX/VIX/final FPI-DII/event panel absent; country impact NOT_RANKED; 1–5 session edge UNKNOWN. Macro-Geo P0 remains 6/8; strict gate BLOCKED; candidate_release_allowed=false.
 - Report: docs/GCR_CONTINUATION344_PART1_ISRAEL_FY2025_26_LIBRARY_HS8_TRADE_TO_EQUITY_ADDENDUM_20261201.md. No production/selector/weight/workflow change; ₹0.
+
+
+## Continuation 345 — Kazakhstan FY2025-26 Library HS8 trade-pair gap audit (2026-12-01)
+- Preflight fetched current ledger/queue/registry/India transmission layer/C344. Registry confirms KAZ Q2 BOP C144/C145 numeric work CLOSED/PASS and C293 vintage follow-up separate; no repeat of IMF extraction/request/arithmetic/cohort rebuild.
+- Library located KAZ IMPORT quantity (112 rows), EXPORT value (1,509 rows) and EXPORT quantity (1,509 rows); matching IMPORT value workbook not located. Raw SHA-256 and sizes in C345 report.
+- Export value/quantity HS sets align exactly; no duplicates/nulls/description mismatches; 1,453 strict HS8 + 56 non8. Export USD total 185.233690m; strict HS8 USD173.402182m. Import quantity 109 strict HS8 +3 non8; one whitespace unit. Export quantities have mixed units and two whitespace units; do not aggregate unlike units.
+- Import value absent: bilateral totals/balance and balanced trade-scale score not calculable. KAZ India-market overlay PARTIAL/NOT_RANKED; 1–5 session edge UNKNOWN. KAZ Q2 BOP remains VINTAGE_PENDING/FULL_PASS=NO; Macro-Geo P0 6/8; hard gate BLOCKED. Report docs/GCR_CONTINUATION345_PART1_KAZAKHSTAN_FY2025_26_LIBRARY_HS8_TRADE_PAIR_GAP_AUDIT_20261201.md. No production/workflow/cohort change; ₹0.
