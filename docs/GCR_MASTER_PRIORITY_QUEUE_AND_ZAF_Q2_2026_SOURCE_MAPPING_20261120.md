@@ -2882,3 +2882,14 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Direct official issuer links: PPL–OCP phosphate rock and phosphoric-acid supply; FACT–OCP Nutricrops DAP/TSP PO; Tata Chemicals one-third IMACID stake/capacity. HS8 rows cannot be assigned to named issuers without shipment IDs. No synchronized NSE/sector/FX/commodity/final FPI-DII event window; 1–5 session edge UNKNOWN.
 - MAR Q2 national validation remains PARTIAL / NOT PASS under C341; aggregate remains NOT_AUTHORIZED. C341 conversion rule should be reopened only with new official transaction-flow FX methodology evidence.
 - Next in rank order: recover source/filter/vintage receipts and build matched market/commodity panel; then advance to the next unfinished fixed-cohort country, inspecting that country's Library IMPORT and EXPORT files before sector mapping. ₹0; research-only; no production/workflow changes.
+
+
+
+## GCR Continuation 343 — Nepal FY2025-26 Library HS8 trade-to-equity addendum (2026-12-01)
+- Reopened C332 only because new Nepal country-specific FY2025-26 item-wise IMPORT/EXPORT HS8 workbooks arrived in Library; no repeat of old CY2024 UN COMTRADE HS-2 detail or C332 aggregate baseline.
+- IMPORT 537 rows (516 strict HS8); EXPORT 7,891 rows (7,599 strict HS8); exact Value/Quantity pair status both 100%, no duplicate HS codes. Non-8-digit rows 21/292; export blank description and several blank/mixed units retained.
+- FY26 Library totals imports USD1.942103bn, exports USD7.447117bn, two-way USD9.389220bn. DGCI&S Table 5 reports USD1.94187bn imports, USD7.44712bn exports, total USD9.38899bn; total delta +USD0.229880m retained REVIEW pending source receipt/filter/mapping hash.
+- Strict HS8 import top-10 concentration 76.442%; soybean oil 51.735%; three edible-oil codes ~57.17%. Export top-10 36.701%; diesel, gasoline, other petroleum gases, DRI, ATF, rice, motorcycles/scooters, bitumen and maize dominate.
+- Official IndianOil B2B pipeline/terminal projects and existing transnational pipeline establish strategic petroleum-supply channel. NTPC/NVVN official cross-border power-trading role established; no HS8 shipment attribution to either issuer.
+- GCR 40/25/20/10/5 qualitative only; no composite score. No synchronized NSE/sector/FX/commodity/FPI-DII response; 1–5 session edge UNKNOWN. NPL Q2 BOP remains BLOCKED / NOT PASS; no NRB/IMF retry, cohort or production changes.
+- Next: recover source/filter/mapping receipts; verify shipment counterparties; then matched market/commodity event panel. Keep C332 baseline unchanged until reconciliation is resolved.
