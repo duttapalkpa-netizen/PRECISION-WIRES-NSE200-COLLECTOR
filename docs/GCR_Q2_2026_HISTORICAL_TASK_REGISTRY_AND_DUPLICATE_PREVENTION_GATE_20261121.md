@@ -1447,3 +1447,9 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - C338 annual FY26 import/export Value+Quantity pairing PASS retained; C346 monthly/mapping blocker still open. Library re-search yielded no new Peru March export, monthly import or mapping workbook bytes.
 - Official old DGCI&S site exposes FY25-26 mapping link; link resolves to XLSX but fetch failed due unsupported MIME and download failure. Mapping bytes/hash NOT_CAPTURED. TIA says current mapping 2026-27; no FY25-26 applicability bridge.
 - Official TIA FAQ documents monthly country-specific HS8 Value/Volume Import/Export and CAPTCHA CSV/XLSX process. Reopen when user-side normal official download supplies missing payloads and mapping bytes/hash. Report C347. No BOP/cohort retry.
+
+
+## C348 — Peru active blocker / KAZ duplicate quantity guard (2026-12-01)
+- Preflight re-read Ledger/Queue/Registry/India Transmission. Peru remains active per queue; no country/cohort substitution.
+- Library delta search: no new Peru March monthly export, monthly import or mapping workbook. KAZ import quantity file 112 rows is same C345 quantity-side evidence; duplicate copy not a new revision. No KAZ import value file surfaced.
+- Do not rerun Peru annual pairing or KAZ export pairing. Reopen Peru on official TIA monthly Import/Export HS8 Value+Volume files and FY25-26 mapping bytes/hash. Report C348.
