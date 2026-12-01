@@ -5,16 +5,8 @@ on:
   schedule:
     # 17:00 India time (11:30 UTC), weekdays; GitHub may delay scheduled starts.
     - cron: "30 11 * * 1-5"
-  push:
-    branches: [audit/prospective-selector-tracking]
-    paths:
-      - "prospective_watchlist_tracker.py"
-      - "qa/**"
-      - "pipeline/**"
-      - "collector/**"
-      - "requirements.txt"
-      - "config/macro_factor_registry.csv"
-      - ".github/workflows/prospective_watchlist_tracking.yml"
+  # Deliberately no push trigger: research-code commits must not launch the
+  # long acquisition workflow. Runs remain manual or scheduled and bounded.
 
 permissions:
   contents: write
