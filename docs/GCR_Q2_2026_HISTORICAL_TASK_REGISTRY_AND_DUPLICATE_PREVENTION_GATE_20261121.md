@@ -1513,3 +1513,15 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - India–Peru FTA: official PIB confirms 9th negotiation round 03–05 Nov 2025 including critical minerals. Government answer 06-Feb-2026 still lists FTA under negotiation. Commerce Minister statement reported 04-Jul-2026 says unlikely soon due to market-access concerns. Latest located Reuters update 11-Sep-2026 says Peru awaited India's response to a counterproposal and hoped to sign in 2027. Status NEGOTIATION / COUNTERPROPOSAL PENDING; NOT SIGNED / NOT IMPLEMENTED; no tariff benefit booked.
 - No 1–5 session signal or country ranking; actual company volumes and market transmission remain UNKNOWN. Peru mapping/monthly-source blockers unchanged. ₹0; fixed cohort and all production invariants unchanged.
 - Detailed report: docs/GCR_CONTINUATION364_PERU_ISSUER_EVIDENCE_CORRECTION_AND_FTA_CATALYST_STATUS_20261202.md; commit 0eb8ad51bba47702cb5fb33ba0f54e3de7f2619e.
+
+## Continuation 365 — PER Peru CY2024/CY2025 HS260300 share route fingerprint (2026-12-02)
+| Country | Authority / exact route fingerprint | Prior evidence | Last known status | Duplicate decision | Reopen only if |
+|---|---|---|---|---|---|
+| PER Peru | WITS / UN Comtrade, India reporter, HS 260300, CY2024 and CY2025, Import, partner Peru vs ALL; Peru reporter CY2025 Export cross-check | C365 report docs/GCR_CONTINUATION365_PERU_COPPER_IMPORT_SHARE_CY2024_CY2025_20261202.md | National origin-share comparison completed; CY2025 Peru share 12.70% value / 16.06% quantity; Peru reporter discrepancy retained | CLOSED for same CY HS6 comparison; do not mix with FY HS8 or repeat unchanged comparison | New official revision, new year, or source-side reconciliation evidence |
+
+## Continuation 366 — PER Peru DGCIS FY2026-27 mapping-vintage route fingerprint (2026-12-02)
+| Country | Authority / exact route fingerprint | Prior evidence | Last known status | Duplicate decision | Reopen only if |
+|---|---|---|---|---|---|
+| PER Peru | Department of Commerce TIA /public/de DGCIS Mapping Files; DGCI&S official home; TRADESTAT; DGFT Schedule-I/II notifications | C366 report docs/GCR_CONTINUATION366_DGCIS_2026_27_MAPPING_VINTAGE_GATE_AND_DATA_AVAILABILITY_20261202.md | TIA states current classification uses 2026-27 mapping; visible download list through 2025-26 only; mapping bytes/effective statement not captured; FY26-27 remains NOT_ACCEPTED / UNKNOWN | CLOSED for identical public-page inspection and policy-notification-as-statistical-mapping substitution | Official 2026-27 QE/PC mapping bytes or verifiable user-side official export with vintage/effective date; do not repeat same page inspection absent changed content |
+- C365/C366 report read-back verification: C365 blob SHA-1 315127a108a0ec7b7ce8d27a07217a5343398422; C366 blob SHA-1 807a403f38966f6df901b79b17620b333cc3eeee.
+- The next Peru task remains gated by new evidence: official mapping-vintage bytes/receipt, missing FY25-26 monthly files, and issuer executed shipment/contract materiality. Do not rerun accepted C353/C363/C365/C366 routes without the stated reopen trigger. Fixed cohort remains 63; UNKNOWN is neither PASS nor FAIL.
