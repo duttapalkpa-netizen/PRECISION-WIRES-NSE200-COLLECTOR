@@ -1596,3 +1596,18 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Engine status: V11.4 NOT VALIDATED; V11.3 replay UNKNOWN / NOT_AUTHORIZED; GCR UNKNOWN / BLOCKED (Macro-Geo P0 6/8; no boost). 2-Dec supplied alert reported 0 qualified/0 provisional; do not recycle 30-Nov seven raw symbols without fresh continuation evidence; no forced five slots.
 - Safeguards: ₹0/free official sources; no synthetic/forward-fill/guessed mapping/fabricated timestamp/look-ahead; audit <=10 minutes; reuse PASS; UNKNOWN neither PASS nor FAIL. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and thresholds unchanged.
 - No tests or full-universe reconciliation are claimed PASS. Only backlog and lesson integration committed; all implementation/acceptance items remain OPEN / PARTIAL / UNKNOWN / BLOCKED pending reproducible artifacts and independent verification.
+
+
+---
+
+## Daily Unified Top-5 Alert — 2026-12-02 (Run #427)
+- Preflight read the Master Continuity Ledger, prior dated reports and Run #414/#427 artifacts; no accepted PASS task was re-run.
+- Run #427: workflow run 46765393447; job 143064638794; artifact 15550263239; source head d06855b5238a13f42660b8e581556d66f5ffa8e9; runtime 8m40s; SUCCESS. Artifact ZIP SHA-256 1058f903107e2932be367cf09835dd90463847f0488b0fda6f0c918587dc5f99 independently matched GitHub digest.
+- QA PASS is not accepted: 200 date labels include 13 official NSE holidays, each an exact duplicate of the preceding session; effective valid sessions 187. See docs/evidence/20261202/calendar_aware_tracker_regression.json.
+- Identity mismatch: 3,009 ranked symbols vs 2,640 security-master symbols; 366 of 2,791 01-Dec EQ symbols lack a master join; 3 of 500 archive movers lack ISIN. See docs/evidence/20261202/security_master_universe_reconciliation.json.
+- Live 1m feed HTTP 403, zero rows/symbols; final selection blocked. Today's five names are provisional research-only; 0 qualified.
+- 01-Dec archive-derived EQ scan: 500 movers in +2% to +20%; cumulative +2/+5/+10/+15/+20 = 500/110/19/5/1. Full missed-winner root cause remains PARTIAL/BLOCKED without raw official source files and full point-in-time decision ledger.
+- Existing lessons updated in place: PW-LSN-20261121-001, PW-LSN-20261121-003, PW-LSN-20261123-001, PW-LSN-20261125-001, PW-LSN-20261126-001. New lesson PW-LSN-20261202-001 records the security-master/universe parity defect.
+- Dated report: docs/DAILY_UNIFIED_TOP5_SWING_WATCHLIST_20261202.md. Failure log: docs/FAILURE_LESSONS_LEARNED_20261202.md. Five audit evidence JSONs are under docs/evidence/20261202/.
+- Engines: A V11.4 NOT_VALIDATED; B V11.3 UNKNOWN/NOT_AUTHORIZED; C GCR UNKNOWN/BLOCKED (Macro-Geo P0 6/8).
+- Code/config SHA-256 and raw-source acquisition manifest remain MISSING. No production changes, no broad workflow dispatch, no NSE scraping, no paid source. ₹0; UNKNOWN is neither PASS nor FAIL.
