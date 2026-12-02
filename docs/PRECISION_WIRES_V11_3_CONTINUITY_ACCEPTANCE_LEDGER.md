@@ -1611,3 +1611,12 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Dated report: docs/DAILY_UNIFIED_TOP5_SWING_WATCHLIST_20261202.md. Failure log: docs/FAILURE_LESSONS_LEARNED_20261202.md. Five audit evidence JSONs are under docs/evidence/20261202/.
 - Engines: A V11.4 NOT_VALIDATED; B V11.3 UNKNOWN/NOT_AUTHORIZED; C GCR UNKNOWN/BLOCKED (Macro-Geo P0 6/8).
 - Code/config SHA-256 and raw-source acquisition manifest remain MISSING. No production changes, no broad workflow dispatch, no NSE scraping, no paid source. ₹0; UNKNOWN is neither PASS nor FAIL.
+
+
+## Continuation 355 — Peru mapping workbook arrival and cross-vintage HS8 coverage audit (2026-12-02)
+- Re-fetched current Ledger, GCR Priority Queue, C354, C353 and /Peru Library. Reused C353 FY26-27 Apr-Sep four-file pair QA PASS; no duplicate pair arithmetic. Peru remains active unfinished queue item; fixed 63-country cohort unchanged.
+- User-uploaded original `QE_PC_HS_Mapping_2025-26_Final_Sent.xlsx` confirmed in `/Peru/HS8_MAPPING/`, 953,364 bytes, two tabs (EXPORT/IMPORT), both labelled FY2025-26. Raw SHA-256: `0157c5eb4f1660cca18fe30d3f4f550ae2baa24c1c3f5d5ec02f55f20f92d7a8`.
+- Bounded code-presence test against C353 FY26-27 Apr-Sep HS8: IMPORT 124/126 strict HS8 codes found; unmatched 13021939, 84219990. EXPORT 2,216/2,225 found; unmatched 13021921, 13021925, 13021939, 29242999, 29333999, 39232999, 84159090, 84219910, 84219990. No padding/fuzzy mapping/guessed assignment.
+- This proves file presence and crosswalk code coverage only. FY25-26 mapping applicability to FY26-27 remains UNKNOWN/NOT_ACCEPTED; obtain official effective-vintage evidence or FY26-27 mapping bytes. C353 pair QA remains PASS by reuse.
+- FY25-26 March monthly Export and complete 12-month monthly Import remain missing; FY26-27 remains Apr-Sep six-month snapshot. Issuer HS8 attribution/materiality and synchronized NSE/sector/FX/commodity/VIX/final FPI-DII panel remain NOT_CAPTURED; 1-5 session edge UNKNOWN/NOT_RANKED.
+- Detailed report: `docs/GCR_CONTINUATION355_RESEARCH_VERIFICATION72_PART4_PERU_MAPPING_ARRIVAL_CROSS_VINTAGE_HS8_AUDIT_20261202.md`. National BOP unchanged; Macro-Geo P0 6/8; strict hard gate BLOCKED; candidate_release_allowed=false. ₹0; no workflow, production, selector, ranking, cohort or invariant change.
