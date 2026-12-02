@@ -3095,3 +3095,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Correction to C368: targeted Library search confirms all four Peru FY2026-27 Apr-Sep HS8 raw files are already present: Import Value, Import Quantity, Export Value, Export Quantity. C368's claim that no raw files surfaced was too broad; the files existed and are now explicitly indexed here.
 - These are 6/12-month snapshots only. C353 pair alignment PASS and C367 exact hashes/Value bridge are reused; no duplicate QA. FY26-27 DGCIS mapping/effective-vintage and official filter receipt remain separate NOT_CAPTURED / UNKNOWN gates. Do not describe these four files as absent.
 - FY25-26 missing March Export and full 12-month Import Value+Quantity remain outstanding. Continue issuer materiality gate thereafter. Report C368 remains the official extraction route; C368A correction is recorded in Ledger and Registry. No rank/stock signal.
+
+
+## Continuation 369 — PER Peru FY26-27 HS8 cross-vintage diagnostic (2026-12-02)
+- All four FY26-27 Apr-Sep raw files exist; reuse C353/C367 pair QA. FY25-26 annual Peru import/export value/quantity files, mapping workbook and a FY25-26 DGCIS_DATA (3).csv were also found in /Peru; they are not FY26-27 mapping evidence.
+- FY25-26 mapping code-presence diagnostic only: Import 124/126 strict HS8 (98.41%), Export 2,216/2,225 (99.60%); 11 strict codes unmatched. No guessed normalization. Heterogeneous units retained.
+- Official TRADESTAT warns HS codes may be dropped/reallocated and units changed from Apr-2026; FY25-26 mapping cannot be accepted as FY26-27. FY26-27 official mapping/effective vintage and TIA export/filter receipt remain UNKNOWN / NOT_ACCEPTED.
+- Report docs/GCR_CONTINUATION369_PERU_FY2026_27_HS8_CROSS_VINTAGE_DIAGNOSTIC_AND_SOURCE_VINTAGE_GATE_20261202.md; commit ad3c49dad88de8f67e5d87fac227099b86de96d7. Next action is official 2026-27 mapping and receipt, not repeated raw pair QA. No rank/signal; invariants unchanged.
