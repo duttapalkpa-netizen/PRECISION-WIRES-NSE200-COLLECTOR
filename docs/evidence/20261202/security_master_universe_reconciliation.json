@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "status": "FAIL",
+  "qa_claimed_symbols": 3009,
+  "ranked_unique_symbols": 3009,
+  "security_master_unique_symbols": 2640,
+  "ranked_symbols_without_master": 369,
+  "current_eq_symbols": 2791,
+  "current_eq_without_master": 366,
+  "movers_2_20": 500,
+  "movers_without_isin": 3,
+  "root_cause": "QA does not enforce symbol/series/ISIN parity; reason for unmatched symbols remains UNKNOWN.",
+  "acceptance": "100% official symbol/series/ISIN parity or explicit source-backed exclusion."
+}
