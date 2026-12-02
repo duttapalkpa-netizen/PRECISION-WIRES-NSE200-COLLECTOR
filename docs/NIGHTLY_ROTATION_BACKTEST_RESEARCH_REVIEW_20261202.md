@@ -160,3 +160,14 @@ Only proven gaps are carried forward: official session-spine provenance, exact m
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 remain unchanged. No planning/organizing admission, threshold change, production write or paid source.
 
 **Final: PARTIAL / BLOCKED.** This report is a transparent audit of existing evidence, not a performance certification.
+
+
+## 13. Evidence links
+- [02-Dec Daily Unified Top-5 report](https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR/blob/main/docs/DAILY_UNIFIED_TOP5_SWING_WATCHLIST_20261202.md)
+- [Run #427 — morning alert](https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR/actions/runs/46765393447)
+- [Run #415 — after-close prospective audit](https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR/actions/runs/46848358047)
+- [Run #415 artifact #15588696487](https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR/actions/runs/46848358047/artifacts/15588696487)
+- [NSE 2026 Capital Market holiday circular](https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf)
+- [NSE All Reports — CM-UDiFF Common Bhavcopy Final (ZIP)](https://www.nseindia.com/all-reports)
+
+The official 02-Dec EOD CM-UDiFF payload was not captured in the retained run artifact; source URL receipt, publication/retrieval timestamp, raw bytes and raw-file SHA-256 remain NOT_CAPTURED.
