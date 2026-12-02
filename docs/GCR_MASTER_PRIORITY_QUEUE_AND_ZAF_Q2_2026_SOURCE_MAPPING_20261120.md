@@ -3004,3 +3004,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Next acceptance inputs: official FY26-27 effective mapping proof/bytes; official FY25-26 March Export and complete monthly Import Value+Quantity with filter receipt, if available through normal user-side access. Then continue HS8/pair QA, issuer attribution and synchronized market panel.
 - Part-8 report: docs/GCR_CONTINUATION358_RESEARCH_VERIFICATION72_PART8_FIXED63_TRADE_TO_EQUITY_ACTIVE_BLOCKER_AND_LIBRARY_DELTA_20261202.md; commit 8f4973ac2aecdb0996ab30a809ce36d18ffcacab.
 - Research-only 40/25/20/10/5 unchanged; ₹0; no workflow/production/selector/ranking/cohort changes. UNKNOWN neither PASS nor FAIL.
+
+
+## C359 handoff — Research Verification 73 Part-1 Peru mapping-vintage notice / fixed-63 gate (2026-12-02)
+- Fresh official MEIDB notice states ITC HS codes may be dropped/re-allocated and units may change from Apr-2026. This proves a transition boundary, not that FY25-26 DGCIS mapping is valid for FY26-27. Effective FY26-27 mapping proof/bytes remain NOT_CAPTURED; applicability UNKNOWN/NOT_ACCEPTED.
+- Reopened /Peru Library: no new official monthly payload/filter receipt or mapping-vintage proof. Reuse C353 FY26-27 Apr-Sep pair QA PASS and C355 mapping raw hash/code-presence results (Import 124/126; Export 2,216/2,225); do not rerun. FY25-26 March Export and complete 12-month monthly Import Value+Quantity remain missing.
+- Immutable cohort re-read: 63 rows / 63 unique codes; unchanged. Peru remains active blocker. Issuer-level attribution and synchronized market transmission UNKNOWN. All-63 four-file manifest and Top-HS8 matrix NOT_COMPUTED / NOT_CERTIFIED.
+- Next: official FY26-27 effective mapping proof/bytes and ordinary user-side official FY25-26 March Export + full monthly Import Value/Quantity with filter receipt, if available. No CAPTCHA bypass. Report: `docs/GCR_CONTINUATION359_RESEARCH_VERIFICATION73_PART1_PERU_VINTAGE_NOTICE_AND_FIXED63_PREFLIGHT_20261202.md`. ₹0; no cohort/BOP/production/workflow/selector/ranking change; UNKNOWN never PASS.
