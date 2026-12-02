@@ -1779,3 +1779,12 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Quantity units are heterogeneous; no unlike-unit aggregation. FY26-27 raw period is Apr-Sep only (6/12 months). No country rank, issuer composite or stock signal.
 - Detailed report: docs/GCR_CONTINUATION369_PERU_FY2026_27_HS8_CROSS_VINTAGE_DIAGNOSTIC_AND_SOURCE_VINTAGE_GATE_20261202.md; GitHub commit ad3c49dad88de8f67e5d87fac227099b86de96d7; read-back blob SHA-1 3331ec4b56bec0e53f41d1e12e73ed9ff61ca60c.
 - Next: acquire official FY26-27 QE/PC mapping/effective-vintage evidence and user-side TIA export/filter receipt; reconcile source totals; map 11 unmatched codes only against accepted vintage. ₹0; fixed-63 and all production invariants unchanged.
+
+
+## GCR Continuation 370 — Research Verification 74 Part-1 (2026-12-03)
+- Reopened C369 Peru blocker; reused C353/C367 accepted Apr-Sep four-file pairing/hash checks. No duplicate pair QA.
+- Official TIA Data Extraction page states current classification uses latest DGCIS 2026-27 mapping, but its visible mapping downloads stop at 2025-26. DGCIS home also exposes mapping/composition years through 2025-26. No FY2026-27 mapping bytes/hash or dated effective-date/revision instrument captured. Live-classification note FOUND; local mapping applicability remains UNKNOWN / NOT_ACCEPTED.
+- Official TIA manual/FAQ confirm FY/month/country/Import-Export/HS8 or QE-PC/Value-Volume/currency, Filter Parameter, Submit + manual CAPTCHA, then CSV/XLSX export. Actual user-side filter/export receipt and download timestamp remain NOT_CAPTURED; no CAPTCHA bypass.
+- Exact 11 unresolved strict-HS8 codes retained: Import 13021939, 84219990; Export 13021921, 13021925, 13021939, 29242999, 29333999, 39232999, 84159090, 84219910, 84219990. Cross-vintage presence remains Import 124/126 and Export 2,216/2,225 only; no guessed mapping.
+- FY26-27 raw four files remain present Apr-Sep only; pair QA reused. Full mapping revalidation with an approved FY26-27 artifact is BLOCKED / NOT_AUTHORIZED until original mapping bytes/effective-vintage proof arrive. Dataset PARTIAL / NOT_RANKED; no rank or stock signal.
+- Report: docs/GCR_CONTINUATION370_RESEARCH_VERIFICATION74_PART1_PERU_DGCIS_MAPPING_AND_TIA_RECEIPT_GATE_20261203.md; commit edac84f91ad91216c6fdd1f83a81b86b11d8c0e3. ₹0; fixed-63 and production invariants unchanged.
