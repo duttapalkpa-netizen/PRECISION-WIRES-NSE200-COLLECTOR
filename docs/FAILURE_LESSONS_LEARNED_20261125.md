@@ -158,3 +158,12 @@
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and thresholds remain unchanged absent separate explicit approval.
 - UNKNOWN is neither PASS nor FAIL. All listed artifacts/tests remain OPEN until reproducible evidence and independent verification are read back.
 - Continuation report: `docs/RESEARCH_BACKLOG_CONTINUATION71_DAILY_ALERT_KNOWLEDGE_INTEGRATION_20261201.md`.
+
+
+---
+
+## 2026-12-02 — Run #414/427 maturity evidence update (existing PW-LSN-20261125-001)
+- Run #414 ledger: 370 rows; T1 mature flags 351 with 343 blank OUTCOME_LAST_DATE; T3 flags 326 with 318 blank dates; T5 flags 298 with 290 blank dates.
+- 27-Nov cohort: 10/10 T1 flags but 0/10 outcome dates. 30-Nov cohort: 10 signal rows / 7 unique symbols.
+- Archive-only 01-Dec H+1 replay: ICIL +3.69% close; KRONOX +5.47%; SHALPAINTS +1.33% close despite +4.36% high; RSDFIN −5.04%; EBGNG −2.31%; ORTINGLOBE −3.53%; RMC −2.56%.
+- Outcomes remain NOT_ACCEPTED without raw official source bytes, acquisition manifest and exact session/horizon dates.
