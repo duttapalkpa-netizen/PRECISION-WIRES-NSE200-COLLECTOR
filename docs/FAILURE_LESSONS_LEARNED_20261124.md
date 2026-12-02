@@ -111,3 +111,12 @@
 - **Result/confidence:** JSON syntax and exact-byte hash PASS; original manifest identity and payload mapping BLOCKED/UNKNOWN.
 - **Carry-forward:** request the original export ZIP or extracted root with its genuine manifest and `.dat` payload directory. Never fabricate mappings, paths or hashes; do not treat filename+size matches as byte identity.
 - **Linked report:** `docs/PRECISION_WIRES_EXPORT_MANIFEST_SOURCE_VALIDITY_AUDIT_C71_2026-11-24.md`, report commit `cff0e0508b15b57e05d5e3590e65bda973e61ff0`.
+
+
+---
+
+## 2026-12-02 — Run #427 session-spine recheck (existing PW-LSN-20261123-001)
+- The 200 date labels include 13 official 2026 NSE Capital Market holidays.
+- For all 13 holiday dates, the symbol/series key set and every non-date field are identical to the immediately preceding session. Pair row counts: 2,423; 2,438; 2,448; 2,451; 2,456; 2,455; 2,463; 2,406; 2,637; 2,662; 2,698; 2,743; 2,773.
+- Effective valid session count is 187, not 200. QA still reports PASS because it checks date/file counts, not official calendar parity or duplicate-session content.
+- Status VERIFIED / OPEN / NOT_ACCEPTED. Expected: docs/evidence/20261202/calendar_aware_tracker_regression.json. No production code changed.
