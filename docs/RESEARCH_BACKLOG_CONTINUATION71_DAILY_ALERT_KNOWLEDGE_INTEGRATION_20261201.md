@@ -53,7 +53,7 @@ This commit records the backlog and acceptance contract only. No regression test
 
 1. **Calendar/session spine:** 200 date labels include 13 official NSE holidays; all 13 are exact duplicates of the preceding session across all non-date fields. Effective session count 187. Existing PW-LSN-20261121-001, PW-LSN-20261123-001 and PW-LSN-20261125-001 remain OPEN.
 2. **Maturity defect:** Run #414 had T1 351/343 missing dates, T3 326/318 missing dates, T5 298/290 missing dates. Exact OUTCOME_LAST_DATE is mandatory.
-3. **Identity parity:** 3,009 ranked symbols vs 2,640 security-master symbols; 366 of 2,791 current EQ symbols do not join; 3 of 500 archive movers lack ISIN. Add PW-LSN-20261202-001; no guessed mapping.
+3. **Identity parity:** 3,009 ranked symbols vs 2,640 security-master symbols; 366 of 2,791 current EQ symbols do not join; 2 of 500 archive movers lack ISIN. Add PW-LSN-20261202-001; no guessed mapping.
 4. **Full-universe discovery:** 01-Dec archive scan found 500 EQ movers in +2% to +20%; cumulative +2/+5/+10/+15/+20 = 500/110/19/5/1. Only ICIL and KRONOX overlap the prior 7-symbol raw lead set; 498 are outside it. This is not an accepted missed-winner denominator without a full decision ledger.
 5. **Success/failure learning:** ICIL (+3.69% close) and KRONOX (+5.47% close) are archive-only H+1 success hypotheses; SHALPAINTS was high-touch +4.36% but closed +1.33%. Keep high-touch, close-to-close and executable outcomes separate.
 6. **Source readiness:** Run #427 live feed HTTP 403, zero rows; raw official EOD files and acquisition manifest absent. Final selection blocked.
