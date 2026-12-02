@@ -3089,3 +3089,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - DGCIS free PC query is a separate evidence route, not a substitute for HS8 mapping or missing monthly HS8 payloads.
 - Active Peru blockers remain: official 2026-27 mapping/effective-vintage proof; FY25-26 March Export and full-year monthly Import Value+Quantity with receipts; Peru-specific executed issuer shipment/contract/materiality; then synchronized market panel. C353 pair QA and C363/C365/C366/C367 checks remain closed absent new evidence.
 - Fixed-63 manifest / comparable Top-HS8 matrix remain NOT_COMPUTED / NOT_CERTIFIED. No rank or stock signal. Report: docs/GCR_CONTINUATION368_PERU_OFFICIAL_TIA_EXTRACTION_ROUTE_AND_MISSING_EVIDENCE_GATE_20261202.md (commit c7273486172da1ab842db4b9c71e2b72758e16f4). ₹0; invariants unchanged.
+
+
+## C368A correction — Peru FY26-27 raw four-file Library set located (2026-12-02)
+- Correction to C368: targeted Library search confirms all four Peru FY2026-27 Apr-Sep HS8 raw files are already present: Import Value, Import Quantity, Export Value, Export Quantity. C368's claim that no raw files surfaced was too broad; the files existed and are now explicitly indexed here.
+- These are 6/12-month snapshots only. C353 pair alignment PASS and C367 exact hashes/Value bridge are reused; no duplicate QA. FY26-27 DGCIS mapping/effective-vintage and official filter receipt remain separate NOT_CAPTURED / UNKNOWN gates. Do not describe these four files as absent.
+- FY25-26 missing March Export and full 12-month Import Value+Quantity remain outstanding. Continue issuer materiality gate thereafter. Report C368 remains the official extraction route; C368A correction is recorded in Ledger and Registry. No rank/stock signal.
