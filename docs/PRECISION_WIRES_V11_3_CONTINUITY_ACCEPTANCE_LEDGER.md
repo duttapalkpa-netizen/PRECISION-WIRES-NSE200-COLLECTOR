@@ -1729,3 +1729,15 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - India–Peru FTA: official PIB confirms 9th negotiation round 03–05 Nov 2025 including critical minerals. Government answer 06-Feb-2026 still lists FTA under negotiation. Commerce Minister statement reported 04-Jul-2026 says unlikely soon due to market-access concerns. Latest located Reuters update 11-Sep-2026 says Peru awaited India's response to a counterproposal and hoped to sign in 2027. Status NEGOTIATION / COUNTERPROPOSAL PENDING; NOT SIGNED / NOT IMPLEMENTED; no tariff benefit booked.
 - No 1–5 session signal or country ranking; actual company volumes and market transmission remain UNKNOWN. Peru mapping/monthly-source blockers unchanged. ₹0; fixed cohort and all production invariants unchanged.
 - Detailed report: docs/GCR_CONTINUATION364_PERU_ISSUER_EVIDENCE_CORRECTION_AND_FTA_CATALYST_STATUS_20261202.md; commit 0eb8ad51bba47702cb5fb33ba0f54e3de7f2619e.
+
+## GCR Continuation 365 — Peru copper-origin national import-share comparison (2026-12-02)
+- WITS/UN Comtrade HS260300 comparison: CY2024 India all-origin imports USD3,708.365m / 1,165.610m kg; Peru USD250.697m / 103.367m kg (6.76% value; 8.87% quantity). CY2025 all-origin USD5,264.643m / 1,435.560m kg; Peru USD668.599m / 230.612m kg (12.70% value; 16.06% quantity). Derived Peru value +166.7%, quantity +123.0% YoY.
+- Peru reporter-side CY2025 export figure differs (USD677.119m / 238.973m kg); discrepancy retained, not reconciled. CY HS6 evidence is separate from FY HS8.
+- National origin importance increased; Indian issuer buyer/contract/volume/materiality and 1–5 session market transmission remain UNKNOWN. No country ranking/stock signal.
+- Report: docs/GCR_CONTINUATION365_PERU_COPPER_IMPORT_SHARE_CY2024_CY2025_20261202.md; commit 2a8e1f2086b3b54e5b9a344237c3b9a92040488c; read-back blob SHA-1 315127a108a0ec7b7ce8d27a07217a5343398422.
+
+## GCR Continuation 366 — DGCIS FY2026-27 mapping-vintage gate (2026-12-02)
+- Official TIA page says current data is classified using 2026-27 DGCIS mapping, but the reviewed public mapping-file list exposes only 2021-22 through 2025-26. DGCI&S landing page reports finalized trade data through Aug-2026 and PC-level data through Aug-2026; this does not itself expose the FY26-27 QE/PC mapping bytes.
+- DGFT Schedule-I/II policy notifications are not substitutes for DGCIS statistical QE/PC mapping. FY26-27 mapping remains NOT_ACCEPTED / UNKNOWN; Peru Apr-Sep pairs remain raw snapshots only. Exact filter receipts, six-month reconciliation and FY25-26 missing monthly periods remain open.
+- Report: docs/GCR_CONTINUATION366_DGCIS_2026_27_MAPPING_VINTAGE_GATE_AND_DATA_AVAILABILITY_20261202.md; commit 331187af112a6b73d52f95e48021fb949e099924; read-back blob SHA-1 807a403f38966f6df901b79b17620b333cc3eeee.
+- Continuity control: C365/C366 reports were read-back verified. Ledger, Priority Queue and Historical Registry now receive these entries; no cohort, production, selector, score, CORE-672, engine, IPO-PLX, workflow or automation changes.
