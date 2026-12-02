@@ -45,3 +45,20 @@ Status remains **OPEN / UNRESOLVED**. Existing root cause remains confirmed: the
 
 ## Current disposition
 This commit records the backlog and acceptance contract only. No regression test execution, full-NSE universe reconciliation, stock-catalyst causal attribution, or engine validation is claimed complete. The next work item is the bounded calendar-aware maturity regression, followed by denominator and point-in-time universe-ledger audits.
+
+
+---
+
+## 2026-12-02 daily-alert integration addendum — Run #427
+
+1. **Calendar/session spine:** 200 date labels include 13 official NSE holidays; all 13 are exact duplicates of the preceding session across all non-date fields. Effective session count 187. Existing PW-LSN-20261121-001, PW-LSN-20261123-001 and PW-LSN-20261125-001 remain OPEN.
+2. **Maturity defect:** Run #414 had T1 351/343 missing dates, T3 326/318 missing dates, T5 298/290 missing dates. Exact OUTCOME_LAST_DATE is mandatory.
+3. **Identity parity:** 3,009 ranked symbols vs 2,640 security-master symbols; 366 of 2,791 current EQ symbols do not join; 3 of 500 archive movers lack ISIN. Add PW-LSN-20261202-001; no guessed mapping.
+4. **Full-universe discovery:** 01-Dec archive scan found 500 EQ movers in +2% to +20%; cumulative +2/+5/+10/+15/+20 = 500/110/19/5/1. Only ICIL and KRONOX overlap the prior 7-symbol raw lead set; 498 are outside it. This is not an accepted missed-winner denominator without a full decision ledger.
+5. **Success/failure learning:** ICIL (+3.69% close) and KRONOX (+5.47% close) are archive-only H+1 success hypotheses; SHALPAINTS was high-touch +4.36% but closed +1.33%. Keep high-touch, close-to-close and executable outcomes separate.
+6. **Source readiness:** Run #427 live feed HTTP 403, zero rows; raw official EOD files and acquisition manifest absent. Final selection blocked.
+7. **Engines:** A V11.4 NOT_VALIDATED; B V11.3 UNKNOWN/NOT_AUTHORIZED; C GCR UNKNOWN/BLOCKED (Macro-Geo P0 6/8). No engine boost.
+8. **Next tests:** calendar_aware_tracker_regression.json; security_master_universe_reconciliation.json; point_in_time_decision_ledger_audit.json; universe_missed_winner_reconciliation.json; missed_winner_root_cause_audit.json. Each audit-only and ≤10 minutes.
+9. **Candidate rule:** five names remain PROVISIONAL/WATCH-ONLY, 0 qualified. Do not reuse 01-Dec 2%+ movers without separately verified continuation evidence. No ₹ targets until official reference price/time is reconciled.
+
+All production invariants remain unchanged. No scraping, paid data, synthetic data, guessed mappings, fabricated timestamps or look-ahead.
