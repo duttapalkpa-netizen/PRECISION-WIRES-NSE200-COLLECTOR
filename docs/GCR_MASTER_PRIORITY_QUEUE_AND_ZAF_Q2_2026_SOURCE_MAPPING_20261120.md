@@ -3102,3 +3102,11 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - FY25-26 mapping code-presence diagnostic only: Import 124/126 strict HS8 (98.41%), Export 2,216/2,225 (99.60%); 11 strict codes unmatched. No guessed normalization. Heterogeneous units retained.
 - Official TRADESTAT warns HS codes may be dropped/reallocated and units changed from Apr-2026; FY25-26 mapping cannot be accepted as FY26-27. FY26-27 official mapping/effective vintage and TIA export/filter receipt remain UNKNOWN / NOT_ACCEPTED.
 - Report docs/GCR_CONTINUATION369_PERU_FY2026_27_HS8_CROSS_VINTAGE_DIAGNOSTIC_AND_SOURCE_VINTAGE_GATE_20261202.md; commit ad3c49dad88de8f67e5d87fac227099b86de96d7. Next action is official 2026-27 mapping and receipt, not repeated raw pair QA. No rank/signal; invariants unchanged.
+
+
+## Continuation 370 — Peru FY2026-27 DGCIS mapping / TIA receipt gate (2026-12-03)
+- Official TIA page says live classification uses latest DGCIS 2026-27 mapping; visible download list still ends at 2025-26. No FY26-27 mapping file bytes/hash or effective-date/revision proof located. Status UNKNOWN / NOT_ACCEPTED.
+- Official manual/FAQ show ordinary TIA extraction flow; actual user-side filter/export receipt remains NOT_CAPTURED. Do not bypass CAPTCHA.
+- Exact 11 unmatched strict-HS8 codes: Import 13021939, 84219990; Export 13021921, 13021925, 13021939, 29242999, 29333999, 39232999, 84159090, 84219910, 84219990. No guessed or fuzzy assignments.
+- Reuse C353/C367 Apr-Sep four-file pair QA. Full FY26-27 mapping validation awaits original official mapping/effective-vintage proof and actual TIA receipt. No ranking/stock signal.
+- Report: docs/GCR_CONTINUATION370_RESEARCH_VERIFICATION74_PART1_PERU_DGCIS_MAPPING_AND_TIA_RECEIPT_GATE_20261203.md (commit edac84f91ad91216c6fdd1f83a81b86b11d8c0e3). Active country remains Peru; fixed-63 and production invariants unchanged.
