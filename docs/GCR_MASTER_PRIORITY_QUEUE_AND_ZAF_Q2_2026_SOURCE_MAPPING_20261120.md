@@ -3061,3 +3061,16 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - India–Peru FTA: official PIB confirms 9th negotiation round 03–05 Nov 2025 including critical minerals. Government answer 06-Feb-2026 still lists FTA under negotiation. Commerce Minister statement reported 04-Jul-2026 says unlikely soon due to market-access concerns. Latest located Reuters update 11-Sep-2026 says Peru awaited India's response to a counterproposal and hoped to sign in 2027. Status NEGOTIATION / COUNTERPROPOSAL PENDING; NOT SIGNED / NOT IMPLEMENTED; no tariff benefit booked.
 - No 1–5 session signal or country ranking; actual company volumes and market transmission remain UNKNOWN. Peru mapping/monthly-source blockers unchanged. ₹0; fixed cohort and all production invariants unchanged.
 - Detailed report: docs/GCR_CONTINUATION364_PERU_ISSUER_EVIDENCE_CORRECTION_AND_FTA_CATALYST_STATUS_20261202.md; commit 0eb8ad51bba47702cb5fb33ba0f54e3de7f2619e.
+
+## Continuation 365–366 — Peru trade-to-equity blocker handoff (2026-12-02)
+- C365 accepted only as national HS260300 CY2024/CY2025 origin-share evidence: Peru share rose 6.76%→12.70% by value and 8.87%→16.06% by quantity. Peru-reporter discrepancy retained. No issuer materiality or stock signal.
+- C366 confirms TIA's current 2026-27 classification statement but no visible 2026-27 DGCIS mapping download among reviewed public links. DGFT policy notifications are not statistical mapping. FY26-27 mapping remains NOT_ACCEPTED / UNKNOWN.
+- Active highest-priority country task remains PER (Peru); do not switch country or repeat accepted C353 pair QA / C363 V3 join / C365 HS6 comparison / C366 portal review.
+- Next executable sequence:
+  1. Recheck Library for newly arrived official DGCIS 2026-27 QE/PC mapping bytes or a user-side portal export with effective-vintage evidence; if absent, retain UNKNOWN and do not reuse FY25-26 mapping.
+  2. Inspect newly arrived Peru FY26-27 Apr-Sep four source files only for source metadata/filter receipt and exact six-month Value/Quantity reconciliation; reuse existing C353 pair QA and do not repeat unchanged row pairing.
+  3. Obtain missing FY25-26 March Export and complete monthly Import Value+Quantity files plus source-side Peru/direction/FY/month/HS-level/filter/export receipt. No CY substitution.
+  4. Continue issuer materiality only from official company disclosures/contract or shipment evidence; Hindalco country-origin remains verified but Peru-specific quantity/value/materiality UNKNOWN; Adani reported plans/negotiations are not execution.
+  5. Only after the above gates, build synchronized issuer/sector/FX/commodity/VIX/final FPI-DII transmission. All-63 four-file manifest and comparable Top-HS8 matrix remain NOT_COMPUTED / NOT_CERTIFIED; no rank or composite.
+- Stop rule: if official mapping/receipts/monthly payloads are not accessible, document the exact blocker and move only to independent tasks explicitly ranked above Peru by a newly fetched queue; do not manufacture evidence or claim completion.
+- C365 report commit 2a8e1f2086b3b54e5b9a344237c3b9a92040488c; C366 report commit 331187af112a6b73d52f95e48021fb949e099924. C365/C366 details are in Master Ledger.
