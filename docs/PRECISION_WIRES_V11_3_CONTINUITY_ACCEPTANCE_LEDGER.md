@@ -1759,3 +1759,13 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - DGCIS public portal provides free PC-level query route, but not a substitute for missing HS8 mapping/monthly files. DGCI&S reports general final/PC data through Aug-2026; this is not a Peru-specific extraction receipt.
 - FY26-27 mapping remains NOT_CAPTURED / NOT_ACCEPTED / UNKNOWN; C353 Apr-Sep structural pair PASS reused, provenance absent and HS8 partial. FY25-26 missing March Export and full 12-month Import Value+Quantity remain NOT_CAPTURED. Issuer-specific Peru materiality and synchronized market panel remain UNKNOWN / NOT_DONE.
 - Report: docs/GCR_CONTINUATION368_PERU_OFFICIAL_TIA_EXTRACTION_ROUTE_AND_MISSING_EVIDENCE_GATE_20261202.md; commit c7273486172da1ab842db4b9c71e2b72758e16f4. No data task promoted to PASS; no country rank/stock signal. ₹0; all cohort and production invariants unchanged.
+
+
+## C368A — Peru FY2026-27 four-file Library evidence correction (2026-12-02)
+- User correctly pointed out that Peru HS8 Value/Volume files are already in Library. A targeted follow-up Library search identified all four exact FY2026-27 Apr-Sep files; the prior C368 statement that no raw source files were found was over-broad and is corrected here. The files were present; the earlier search did not surface them.
+- IMPORT Value: PERU_IMPORT_HS8_VALUE_FY2026-27_Apr-Sep.xlsx (19,871 bytes; Library file ID libfile_db3e3d06ca488191bd1ec164a1ce1afd).
+- IMPORT Quantity: PERU_IMPORT_HS8_QUANTITY_FY2026-27_Apr-Sep.xlsx (16,393 bytes; Library file ID libfile_3d637da4bdd48191bf35fda59f0f78ae).
+- EXPORT Value: PERU_EXPORT_HS8_VALUE_FY2026-27_Apr-Sep.xlsx (222,156 bytes; Library file ID libfile_7a63f501af9c8191acf90bb40c47ad71).
+- EXPORT Quantity: PERU_EXPORT_HS8_QUANTITY_FY2026-27_Apr-Sep.xlsx (158,913 bytes; Library file ID libfile_1338c14911b081918d736be8fd5f7c10).
+- All four are FY2026-27 Apr-Sep only (6/12 months), not FY25-26 full year. Existing C353 alignment PASS and C367 hashes/arithmetic audit are reusable; do not repeat unchanged pair QA. FY26-27 mapping-vintage/source filter receipt is still not evidenced; this is a separate gate and does not mean the raw files are absent.
+- Next action: use these four already-stored files for detailed new-value reconciliation only if a new discrepancy/official receipt triggers it; continue to seek 2026-27 QE/PC mapping/effective vintage and FY25-26 missing periods. Corrected C368A does not promote mapping/provenance to PASS. No cohort/production change.
