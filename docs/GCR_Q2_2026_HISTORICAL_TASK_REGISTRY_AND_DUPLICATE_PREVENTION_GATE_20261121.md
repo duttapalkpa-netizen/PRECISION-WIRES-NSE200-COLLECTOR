@@ -1546,3 +1546,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|---|---|
 | PER Peru | Library exact files: PERU_IMPORT_HS8_VALUE_FY2026-27_Apr-Sep.xlsx; PERU_IMPORT_HS8_QUANTITY_FY2026-27_Apr-Sep.xlsx; PERU_EXPORT_HS8_VALUE_FY2026-27_Apr-Sep.xlsx; PERU_EXPORT_HS8_QUANTITY_FY2026-27_Apr-Sep.xlsx | C353 pair QA; C367 source hashes/value bridge; C368A targeted Library search | All four raw files present, Apr-Sep 2026 only; structural pair PASS reused; mapping vintage / extraction receipt remains UNKNOWN | CLOSED for unchanged file locator and pair QA; do not re-run | New source bytes/receipt, mismatch or changed monthly coverage |
 - C368A corrects the earlier over-broad C368 statement that no raw source files were found. Files were already in Library. FY25-26 missing March Export and full-year Import Value+Quantity remain outstanding.
+
+
+## Continuation 369 — PER Peru FY26-27 HS8 mapping-vintage gate (2026-12-02)
+| Country | Authority / exact route fingerprint | Prior evidence | Last known status | Duplicate decision | Reopen only if |
+|---|---|---|---|---|---|
+| PER Peru | Four FY26-27 Apr-Sep raw workbooks compared against available 2025-26 QE/PC mapping; official TRADESTAT HS-code/unit change warning | C353/C367 pair QA; 2025-26 mapping workbook; C369 report | Raw pairs PASS; cross-vintage diagnostic PARTIAL_PASS (Import 124/126, Export 2,216/2,225); official FY26-27 mapping/effective-vintage NOT_ACCEPTED / UNKNOWN; TIA filter receipt UNKNOWN | CLOSED for unchanged raw-pair QA and FY25-26 mapping workbook inspection; no repeat | New official FY26-27 mapping bytes/effective-vintage evidence, TIA receipt, source discrepancy or changed data |
+- 11 strict HS8 codes unmatched against the older map; do not normalize/pad/fuzzy-match. FY25-26 mapping is diagnostic only. Quantity units heterogeneous; no mixed-unit aggregation.
+- C369 report docs/GCR_CONTINUATION369_PERU_FY2026_27_HS8_CROSS_VINTAGE_DIAGNOSTIC_AND_SOURCE_VINTAGE_GATE_20261202.md; commit ad3c49dad88de8f67e5d87fac227099b86de96d7. Fixed 63 cohort; UNKNOWN neither PASS nor FAIL.
