@@ -2973,3 +2973,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Mover chronology leads remain observation-only and do not alter GCR or production logic. No country-to-equity mapping or issuer transmission is inferred from these alert cases.
 - Continuation report: `docs/RESEARCH_BACKLOG_CONTINUATION71_DAILY_ALERT_KNOWLEDGE_INTEGRATION_20261201.md`; detailed existing lesson addendum in `docs/FAILURE_LESSONS_LEARNED_20261125.md`.
 - ₹0; free official sources; no synthetic data, look-ahead, paid services or workflow dispatch. No production selector/ranking/threshold/CORE-672/Engines/IPO-PLX change. GCR priority weights, cohort and country-specific Library gates unchanged.
+
+
+## Continuation 355 — Peru mapping arrival / FY-vintage crosswalk gate (2026-12-02)
+- User-uploaded `/Peru/HS8_MAPPING/QE_PC_HS_Mapping_2025-26_Final_Sent.xlsx` now confirmed; raw SHA-256 `0157c5eb4f1660cca18fe30d3f4f550ae2baa24c1c3f5d5ec02f55f20f92d7a8`; EXPORT and IMPORT tabs are explicitly FY2025-26.
+- Compared with retained C353 FY26-27 Apr-Sep strict HS8 keys: IMPORT mapping coverage 124/126; EXPORT 2,216/2,225. Unmatched codes are recorded in C355. File presence/code coverage does NOT prove FY26-27 mapping applicability; that remains UNKNOWN until official vintage applicability or FY26-27 mapping bytes are evidenced.
+- Reuse C353 pair QA PASS; do not repeat. Peru remains active. FY25-26 March Export and full-year monthly Import gaps remain; FY26-27 only Apr-Sep captured. Issuer-specific HS8 attribution and synchronized NSE/event panel remain NOT_CAPTURED; 1-5 session edge UNKNOWN/NOT_RANKED.
+- C355: `docs/GCR_CONTINUATION355_RESEARCH_VERIFICATION72_PART4_PERU_MAPPING_ARRIVAL_CROSS_VINTAGE_HS8_AUDIT_20261202.md`. No BOP status, fixed cohort, priority weights, workflow, production or selector changes; ₹0; UNKNOWN never PASS.
