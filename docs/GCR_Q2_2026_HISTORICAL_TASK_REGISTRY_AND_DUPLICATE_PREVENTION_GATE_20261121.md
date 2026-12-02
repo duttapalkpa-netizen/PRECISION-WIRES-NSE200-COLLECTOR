@@ -1539,3 +1539,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|---|---|
 | PER Peru | TIA public Data Extraction FAQ/manual: FY, months, country Peru, Import/Export, HS8, Value/Volume, currency; Filter Parameter; manual CAPTCHA; Excel/CSV download; DGCIS public PC query separately | C368 report docs/GCR_CONTINUATION368_PERU_OFFICIAL_TIA_EXTRACTION_ROUTE_AND_MISSING_EVIDENCE_GATE_20261202.md | Extraction route documented; no new raw source bytes/receipt; FY26-27 mapping NOT_ACCEPTED / UNKNOWN; FY25-26 missing monthly files NOT_CAPTURED | CLOSED for same FAQ/manual route discovery; do not repeat absent changed portal instructions or new data | New official mapping bytes/effective-vintage proof, user-side extraction receipt/raw files, or issuer executed shipment evidence |
 - C368 report commit c7273486172da1ab842db4b9c71e2b72758e16f4. No upstream data gate accepted as PASS. Fixed 63 cohort and production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuation 368A — PER Peru FY26-27 four-file Library locator correction (2026-12-02)
+| Country | Authority / exact route fingerprint | Prior evidence | Last known status | Duplicate decision | Reopen only if |
+|---|---|---|---|---|---|
+| PER Peru | Library exact files: PERU_IMPORT_HS8_VALUE_FY2026-27_Apr-Sep.xlsx; PERU_IMPORT_HS8_QUANTITY_FY2026-27_Apr-Sep.xlsx; PERU_EXPORT_HS8_VALUE_FY2026-27_Apr-Sep.xlsx; PERU_EXPORT_HS8_QUANTITY_FY2026-27_Apr-Sep.xlsx | C353 pair QA; C367 source hashes/value bridge; C368A targeted Library search | All four raw files present, Apr-Sep 2026 only; structural pair PASS reused; mapping vintage / extraction receipt remains UNKNOWN | CLOSED for unchanged file locator and pair QA; do not re-run | New source bytes/receipt, mismatch or changed monthly coverage |
+- C368A corrects the earlier over-broad C368 statement that no raw source files were found. Files were already in Library. FY25-26 missing March Export and full-year Import Value+Quantity remain outstanding.
