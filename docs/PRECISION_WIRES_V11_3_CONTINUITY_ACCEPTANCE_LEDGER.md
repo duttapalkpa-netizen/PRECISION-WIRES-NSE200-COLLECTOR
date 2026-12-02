@@ -1788,3 +1788,12 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Exact 11 unresolved strict-HS8 codes retained: Import 13021939, 84219990; Export 13021921, 13021925, 13021939, 29242999, 29333999, 39232999, 84159090, 84219910, 84219990. Cross-vintage presence remains Import 124/126 and Export 2,216/2,225 only; no guessed mapping.
 - FY26-27 raw four files remain present Apr-Sep only; pair QA reused. Full mapping revalidation with an approved FY26-27 artifact is BLOCKED / NOT_AUTHORIZED until original mapping bytes/effective-vintage proof arrive. Dataset PARTIAL / NOT_RANKED; no rank or stock signal.
 - Report: docs/GCR_CONTINUATION370_RESEARCH_VERIFICATION74_PART1_PERU_DGCIS_MAPPING_AND_TIA_RECEIPT_GATE_20261203.md; commit edac84f91ad91216c6fdd1f83a81b86b11d8c0e3. ₹0; fixed-63 and production invariants unchanged.
+
+
+## Research Verification 74 — Part 2 (2026-12-03): Peru approved mapping acquisition / full HS8 reconciliation
+- Re-read C370, Ledger and Priority Queue; Peru remains active dependency. Reused C353/C367 accepted Apr-Sep four-file pair QA; no duplicate pair QA.
+- Fresh official review: TIA page says live data use latest DGCIS mapping 2026-27, but visible mapping downloads end at 2025-26. DGCIS homepage QE/PC year links likewise end at 2025-26; latest finalized trade/PC notices through Aug-2026. DGCIS PC-level query route and guest metadata portal are discovery/query interfaces, not the missing FY26-27 HS8 QE/PC mapping artifact or a TIA user-side receipt.
+- No official FY26-27 mapping bytes, SHA-256/revision, dated effective-from proof, actual TIA Filter Parameter receipt, or TIA export receipt/timestamp found in current Library or official public pages reviewed. Live-vintage statement FOUND; all original artifacts NOT_CAPTURED.
+- Full HS8 mapping reconciliation is BLOCKED / NOT_AUTHORIZED. C369 cross-vintage diagnostic retained: Import 124/126; Export 2,216/2,225; 11 unresolved codes unchanged (Import 13021939, 84219990; Export 13021921, 13021925, 13021939, 29242999, 29333999, 39232999, 84159090, 84219910, 84219990). No padding/fuzzy/parent mapping.
+- FY26-27 raw files remain Apr-Sep only; pair QA PASS reused. Dataset PARTIAL / NOT_RANKED; no country FULL_PASS or stock signal.
+- Report: docs/GCR_CONTINUATION371_RESEARCH_VERIFICATION74_PART2_PERU_APPROVED_MAPPING_ACQUISITION_AND_FULL_HS8_RECONCILIATION_20261203.md; commit f519299ce69d50bb95f82cf3207b336cb0937193. ₹0; fixed-63 and production invariants unchanged.
