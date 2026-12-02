@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "cutoff": "2026-12-02T08:45:00+05:30",
+  "last_data_date": "2026-12-01",
+  "run_id": 46765393447,
+  "artifact_id": 15550263239,
+  "status": "BLOCKED",
+  "counts": {
+    "ranked_unique_symbols": 3009,
+    "security_master_unique_symbols": 2640,
+    "ranked_without_master": 369,
+    "current_eq_unique_symbols": 2791,
+    "current_eq_without_master": 366,
+    "movers_2_20": 500,
+    "movers_without_isin": 3
+  },
+  "live_feed": {
+    "http_status": 403,
+    "rows": 0,
+    "symbols": 0
+  },
+  "final_selection_state": "PROVISIONAL_ONLY_FINAL_SELECTION_BLOCKED",
+  "missing": [
+    "raw official EOD files",
+    "per-file acquisition manifest and source/retrieval timestamps",
+    "fresh official 02-Dec price/time",
+    "ASM/GSM/circuit/price-band status",
+    "full point-in-time inclusion/exclusion ledger",
+    "per-symbol decision trace",
+    "dataset/config/code SHA-256",
+    "sector breadth and aligned macro-sector-stock panel"
+  ],
+  "qualified": 0,
+  "provisional": 5
+}
