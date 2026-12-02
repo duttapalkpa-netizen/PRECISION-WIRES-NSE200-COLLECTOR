@@ -8,7 +8,7 @@
   "current_eq_symbols": 2791,
   "current_eq_without_master": 366,
   "movers_2_20": 500,
-  "movers_without_isin": 3,
+  "movers_without_isin": 2,
   "root_cause": "QA does not enforce symbol/series/ISIN parity; reason for unmatched symbols remains UNKNOWN.",
   "acceptance": "100% official symbol/series/ISIN parity or explicit source-backed exclusion."
 }
