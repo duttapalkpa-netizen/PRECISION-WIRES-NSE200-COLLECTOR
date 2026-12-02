@@ -56,3 +56,52 @@
 5. security_master_universe_reconciliation.json
 
 Audit-only, ≤10 minutes each. No broad workflow rerun, no automated NSE scraping/harvesting, no paid data, no synthetic data, forward-fill, guessed mappings, fabricated timestamps, look-ahead or production changes.
+
+
+---
+
+## Nightly evidence update — 02-Dec-2026 (Run #415)
+
+**Run #415:** `46848358047` · job `143346334840` · artifact `15588696487` · source head `eb33152ab7992259d0520dc1137819834ea6e932` · workflow conclusion FAILURE (7m13s). Tracker step failed; persistence step skipped. Local downloaded artifact ZIP SHA-256: `7bbe0ca276bba21e5fbfc14bed4d09ef0370ce3a330dfd797a821981fdeacf1b`. No new tracker commit or accepted 02-Dec outcome rows.
+
+Artifact internal hashes:
+- `watchlist_ledger.csv`: `cac970859528a463a58d4d5786739c6c100b74d60a7cadbaa0ab9f836c533862`
+- `latest_picks.csv`: `7b5050ca07a1d737b41de8c45f6b273ad0cea71bce780765518008e1fa06ca8c`
+- `walk_forward_metrics.json`: `930aee2a3c8cf87273928b2a0125c2fcf63b070696788b1f4e04457d358a2f7e`
+- `strict_30_matured_cutoff_audit.json`: `7fdedd22fe1534b4c178df528b4554bc3918abb184b695ffc63a5baf33931602`
+- `target5_h1_selector_experiment.json`: `751f2c25a0c4f473bb66c867bb463ea4f26aada1d561a8120a84d77455b51430`
+- `reproducibility_check.json`: `5a3a32f4e8eccd4932c9290a2e5accec2dd3d33ad3504d907567f691283b29c7`
+- Repeated retrospective input `walk_forward_universe_probabilities.csv`: `b8faf30c341d33a1b2d512579df116831b95a11925dcb52dab656f816e4b6e1e` (before/between/after hashes match; reproducibility only).
+
+### Existing lesson updates — no duplicate IDs
+
+**PW-LSN-20261121-001 / PW-LSN-20261123-001 — official session spine**
+- Run #415 `qa_report.json` again reports 200 labels/processed dates, but the already verified semantic audit remains 13 holiday duplicates and 187 unique content sessions.
+- QA PASS is not session-calendar acceptance. Keep all affected labels NOT_VALIDATED.
+
+**PW-LSN-20261125-001 — maturity without exact horizon-end date**
+- Rechecked Run #415's 370-row / 165-symbol / 37-cutoff ledger. T1 flags 351 with 343 blank `OUTCOME_LAST_DATE`; T3 flags 326 with 318 blank dates; T5 flags 298 with 290 blank dates. Latest ledger cutoff is 30-Nov; no 02-Dec morning cohort rows.
+- Tracker-step failure is confirmed at workflow level. Static contract audit is **SUPPORTED**: tracker blob `d211c32d2781c3523a78d5c8b53faa1993c5a0a8` expects `data/reference/nse_trading_sessions.csv` plus `nse_trading_sessions_manifest.json`; workflow/downloader instead creates `data/raw/sessions.txt` and `data/raw/acquisition_manifest.json`, with no intervening path/schema generation step. Runtime stderr was unavailable, so do not claim the exact thrown error.
+- Code SHA-256: tracker `a8ec55fedd4a46026acb31e1109925cf07b91fc8d2bc863db0918d32614c2147`; workflow YAML `6ca980698ccd646091128e78d8ec93325d388c0c019dedba2d6b00e4b13d7310`; downloader `8beb0d1a053bd37a174951f53bdfb006374338b3d7a4689f83e2b6c92cf528eb`.
+- Prevention test remains OPEN: supply a hash-verified official NSE session spine to the exact tracker path and assert 23-Nov → H+1 25-Nov, H+3 27-Nov, H+5 01-Dec; holiday/missing/duplicate cases must stay PENDING/BLOCKED. Expected artifact: `calendar_aware_tracker_regression.json`.
+
+**PW-LSN-20261121-003 — raw source provenance**
+- Run #415 artifact contains no 02-Dec official EOD raw payload or per-file source-acquisition manifest. Official EOD source hash, publication/retrieval timestamp and raw-byte provenance remain MISSING. Keep 02-Dec full-universe scan BLOCKED.
+
+**PW-LSN-20261126-001 — source-health / provisional admission**
+- Run #427 morning state remains live 1m HTTP 403, zero rows/symbols, five provisional names and zero hard-gate-qualified names. Run #415 did not add a fresh 02-Dec price snapshot. Keep all five carry-forward names LOW / WATCH-ONLY.
+
+**PW-LSN-20261202-001 — security-master / universe parity**
+- Existing discrepancy remains: 3,009 ranked symbols vs 2,640 security-master symbols; 366 of 2,791 01-Dec EQ symbols lack a master join; two archive-derived movers lack ISIN. No guessed mapping or identity repair accepted.
+
+### Success/failure integration
+- ICIL and KRONOX 01-Dec archive-derived H+1 hits from the 30-Nov shadow cohort remain NOT_ACCEPTED without raw official source bytes and exact horizon-end reconciliation; no new success lesson is created.
+- 02-Dec morning cohort (VMART, KFINTECH, UNIMECH, BSE, LAURUSLABS): 5 unique symbols / 5 signal rows; 0 accepted matured outcomes. All remain PENDING, not false positives or successes.
+- Full-universe 02-Dec missed-winner comparison remains UNKNOWN/BLOCKED because official EOD outcomes and the point-in-time decision ledger are absent.
+
+### Bounded next tests
+1. `calendar_aware_tracker_regression.json` — official session spine path, manifest hash, exact T1/T3/T5 end dates and holiday/missing-row fail-closed tests.
+2. `nse_eod_20261202_source_manifest.json` plus `security_master_universe_reconciliation.json` — official 02-Dec CM-UDiFF source date, URL, retrieval timestamp, bytes/hash and symbol/series/ISIN parity.
+3. `point_in_time_decision_ledger_audit.json`, `universe_missed_winner_reconciliation.json`, `missed_winner_root_cause_audit.json` — full eligible universe, same-cutoff decision trace and target/horizon denominator reconciliation.
+
+No new immutable lesson ID, no duplicate lesson, no research admission, no selector/threshold/code/production change. ₹0; official/free sources only; no synthetic data, forward-fill, guessed mapping, fabricated timestamps or look-ahead.
