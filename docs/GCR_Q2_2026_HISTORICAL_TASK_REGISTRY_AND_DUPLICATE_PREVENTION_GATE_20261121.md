@@ -1554,3 +1554,13 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | PER Peru | Four FY26-27 Apr-Sep raw workbooks compared against available 2025-26 QE/PC mapping; official TRADESTAT HS-code/unit change warning | C353/C367 pair QA; 2025-26 mapping workbook; C369 report | Raw pairs PASS; cross-vintage diagnostic PARTIAL_PASS (Import 124/126, Export 2,216/2,225); official FY26-27 mapping/effective-vintage NOT_ACCEPTED / UNKNOWN; TIA filter receipt UNKNOWN | CLOSED for unchanged raw-pair QA and FY25-26 mapping workbook inspection; no repeat | New official FY26-27 mapping bytes/effective-vintage evidence, TIA receipt, source discrepancy or changed data |
 - 11 strict HS8 codes unmatched against the older map; do not normalize/pad/fuzzy-match. FY25-26 mapping is diagnostic only. Quantity units heterogeneous; no mixed-unit aggregation.
 - C369 report docs/GCR_CONTINUATION369_PERU_FY2026_27_HS8_CROSS_VINTAGE_DIAGNOSTIC_AND_SOURCE_VINTAGE_GATE_20261202.md; commit ad3c49dad88de8f67e5d87fac227099b86de96d7. Fixed 63 cohort; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuation 372 — RV74 Part 3 fixed-63 product/issuer transmission initial batch (2026-12-03)
+- Scope: cross-country India bilateral HS8 product comparison and Indian listed-sector transmission; separate from national BOP dual-leg validation.
+- Preflight: current Ledger, Queue, Registry, fixed cohort, India trade-priority overlay and C360-C371 reviewed. Cohort = 63 rows / 63 unique codes; immutable source retained.
+- Reuse: C353/C363 Peru pair QA, C355/C369 mapping diagnostics, C360 Uruguay import pair, C361 Serbia import pair, C362 Nigeria import/export pairs. No duplicate PASS execution.
+- Library: 18 in-cohort country locations checked; 12 FY25-26 product profiles compiled; 45 manifest rows NOT_INVENTORIED. Detailed per-country status in `docs/evidence/trade_overlay/2026Q2_fixed63_hs8_trade_inventory_20261203.csv`.
+- Report: `docs/GCR_CONTINUATION372_RESEARCH_VERIFICATION74_PART3_FIXED63_COUNTRY_PRODUCT_AND_ISSUER_TRANSMISSION_INITIAL_BATCH_20261203.md`; report commit `058dbe79d4374b2517b5a9330e9d0c58392fbc43`; manifest commit `3c00e3c58db8ec8acaab946a1d9cbbcab713461e`.
+- Status: initial batch complete; 63-country comparable matrix PARTIAL / NOT_CERTIFIED; no composite score/rank, no issuer materiality PASS beyond Peru/Hindalco country-origin-only, no synchronized market panel or stock signal.
+- Next unfinished actions: resolve CHN/IDN/THA/VNM/PHL mismatches; inspect SAU/ZAF/NPL/LKA combined files; repair KAZ and search MYS aliases; inventory remaining 45 countries; capture source receipts/vintage; issuer and market gates thereafter. Fixed cohort, ₹0/free-source policy and all production invariants unchanged. UNKNOWN is neither PASS nor FAIL.
