@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-02",
+  "market_date": "2026-12-01",
+  "series": "EQ",
+  "status": "PARTIAL_NOT_ACCEPTED",
+  "universe_symbols": 2791,
+  "mover_thresholds": {
+    ">=2%": 500,
+    ">=5%": 110,
+    ">=10%": 19,
+    ">=15%": 5,
+    ">=20%": 1
+  },
+  "exclusive_bands": {
+    "2_to_lt5": 390,
+    "5_to_lt10": 91,
+    "10_to_lt15": 14,
+    "15_to_lt20": 4,
+    "exactly20": 1
+  },
+  "movers_without_isin": 3,
+  "prior_raw_cohort": {
+    "signal_rows": 10,
+    "unique_symbols": 7,
+    "overlap": [
+      "ICIL",
+      "KRONOX"
+    ],
+    "outside_raw_set": 498
+  },
+  "h1_archive_replay": {
+    "ICIL": {
+      "high": 4.27,
+      "close": 3.69
+    },
+    "KRONOX": {
+      "high": 7.3,
+      "close": 5.47
+    },
+    "SHALPAINTS": {
+      "high": 4.36,
+      "close": 1.33
+    },
+    "RSDFIN": {
+      "high": 1.72,
+      "close": -5.04
+    },
+    "EBGNG": {
+      "high": 0.56,
+      "close": -2.31
+    },
+    "ORTINGLOBE": {
+      "high": 0,
+      "close": -3.53
+    },
+    "RMC": {
+      "high": 1.87,
+      "close": -2.56
+    }
+  },
+  "nonaccepted_reasons": [
+    "raw official EOD files/manifest absent",
+    "full point-in-time decision ledger absent",
+    "corporate-action reconciliation absent",
+    "SME/other series not audited",
+    "per-symbol source timestamps absent"
+  ],
+  "interpretation": "Daily movers are not selector capture rates; 498 outside raw leads are not an accepted missed-winner denominator."
+}
