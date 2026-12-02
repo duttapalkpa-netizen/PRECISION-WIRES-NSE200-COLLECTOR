@@ -31,7 +31,7 @@
 ## New immutable lesson
 
 ### PW-LSN-20261202-001 — QA symbol count does not reconcile security-master coverage
-- Evidence: QA reports 3,009 symbols and PASS; ranked_candidates_all has 3,009 unique symbols; security_master has 2,640 unique symbols. The 01-Dec EQ archive has 2,791 symbols, 366 without master join. Three of the 500 archive-derived movers lack ISIN join.
+- Evidence: QA reports 3,009 symbols and PASS; ranked_candidates_all has 3,009 unique symbols; security_master has 2,640 unique symbols. The 01-Dec EQ archive has 2,791 symbols, 366 without master join. Two of the 500 archive-derived movers lack ISIN join.
 - Root cause: VERIFIED count/coverage discrepancy; reason for each unmatched mapping remains UNKNOWN.
 - Why missed: QA checks date/file counts and delivery coverage, not full symbol/series/ISIN parity.
 - Test: security_master_universe_reconciliation.json from the official permitted security master and complete EQ universe.
