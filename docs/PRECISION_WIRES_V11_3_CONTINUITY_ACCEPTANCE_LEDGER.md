@@ -1645,3 +1645,12 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Same four-file validation gate and research-only 40/25/20/10/5 lens retained. Issuer-level shipment/counterparty/materiality and synchronized NSE/sector/FX/commodity/VIX/final FPI-DII confirmation remain separate gates; 1–5 session edge UNKNOWN.
 - Detailed report: docs/GCR_CONTINUATION358_RESEARCH_VERIFICATION72_PART8_FIXED63_TRADE_TO_EQUITY_ACTIVE_BLOCKER_AND_LIBRARY_DELTA_20261202.md (commit 8f4973ac2aecdb0996ab30a809ce36d18ffcacab).
 - No new raw trade pair accepted, no country FULL_PASS, no completion percentage claimed. ₹0; free official sources only; no CAPTCHA bypass, workflow dispatch, production integration, cohort change or invariant modification. UNKNOWN neither PASS nor FAIL.
+
+
+## GCR Continuation 359 — Research Verification 73 Part-1 Peru vintage notice / fixed-63 preflight (2026-12-02)
+- Re-fetched ledger, queue, C358, C357/C356 and immutable cohort CSV; current cohort blob `31f5bfe5adb59f4c1a139b6d8c54b5ad9fb672c8`: 63 rows, 63 unique codes; no cohort edit. Re-opened /Peru Library recursively; no new monthly payload, official filter receipt or applicable-vintage proof surfaced.
+- Official MEIDB country-wise Import/export pages explicitly warn that ITC HS codes may be dropped/re-allocated and commodity units may change from Apr-2026; coverage through Sep-2026, last updated 18-Nov-2026. This confirms a classification/unit transition boundary, but does NOT prove FY25-26 mapping applicability to FY26-27 or identify the effective mapping workbook. TIA manual confirms normal user-side HS8 Value/Volume monthly extraction and CAPTCHA; no bypass.
+- Reused C353 FY26-27 Apr-Sep pair QA PASS and C355 FY25-26 mapping hash/code-presence results (Import 124/126; Export 2,216/2,225). Applicability remains UNKNOWN/NOT_ACCEPTED; unmatched codes unresolved. FY25-26 March Export and full 12-month monthly Import Value+Quantity remain NOT_CAPTURED. No PASS work rerun.
+- Peru remains active queue blocker; issuer attribution and synchronized NSE/sector/FX/commodity/VIX/final FPI-DII transmission NOT_DONE/UNKNOWN. All-63 four-file manifest and Top-HS8 matrix NOT_COMPUTED/NOT_CERTIFIED; no ranking or completion percentage.
+- Report: `docs/GCR_CONTINUATION359_RESEARCH_VERIFICATION73_PART1_PERU_VINTAGE_NOTICE_AND_FIXED63_PREFLIGHT_20261202.md`; commit `a077f5427de21e41bf90b12848ea34d44491ceeb`.
+- ₹0; official/free only; no CAPTCHA bypass, cohort/BOP/production/workflow/selector/ranking changes. UNKNOWN never PASS.
