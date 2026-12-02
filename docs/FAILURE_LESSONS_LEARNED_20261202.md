@@ -62,7 +62,7 @@ Audit-only, ≤10 minutes each. No broad workflow rerun, no automated NSE scrapi
 
 ## Nightly evidence update — 02-Dec-2026 (Run #415)
 
-**Run #415:** `46848358047` · job `143346334840` · artifact `15588696487` · source head `eb33152ab7992259d0520dc1137819834ea6e932` · workflow conclusion FAILURE (7m13s). Tracker step failed; persistence step skipped. Local downloaded artifact ZIP SHA-256: `7bbe0ca276bba21e5fbfc14bed4d09ef0370ce3a330dfd797a821981fdeacf1b`. No new tracker commit or accepted 02-Dec outcome rows.
+**Run #415:** `46848358047` · job `143346334840` · artifact `15588696487` · source head `eb33152ab7992259d0520dc1137819834ea6e932` · workflow conclusion FAILURE (7m13s). Tracker step failed; persistence step skipped. GitHub artifact digest and local downloaded ZIP SHA-256 match exactly: `sha256:7bbe0ca276bba21e5fbfc14bed4d09ef0370ce3a330dfd797a821981fdeacf1b`. No new tracker commit or accepted 02-Dec outcome rows.
 
 Artifact internal hashes:
 - `watchlist_ledger.csv`: `cac970859528a463a58d4d5786739c6c100b74d60a7cadbaa0ab9f836c533862`
@@ -105,3 +105,11 @@ Artifact internal hashes:
 3. `point_in_time_decision_ledger_audit.json`, `universe_missed_winner_reconciliation.json`, `missed_winner_root_cause_audit.json` — full eligible universe, same-cutoff decision trace and target/horizon denominator reconciliation.
 
 No new immutable lesson ID, no duplicate lesson, no research admission, no selector/threshold/code/production change. ₹0; official/free sources only; no synthetic data, forward-fill, guessed mapping, fabricated timestamps or look-ahead.
+
+
+### Dated nightly report read-back — 02-Dec-2026
+- Report: `docs/NIGHTLY_ROTATION_BACKTEST_RESEARCH_REVIEW_20261202.md`
+- Report commit: `52393b5b14f318d66e1c42e1c966bb210900580c`
+- Report blob SHA-1: `b92dc7c7fe33a7df164c19a22e1843765900f5f1`
+- Report SHA-256: `bc7ea85fe90511defc54c092a57535ddec6d4825cf67a46e83c36527d03f3f1d`
+- Overall review status remains PARTIAL / BLOCKED; no verified performance PASS.
