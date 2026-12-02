@@ -18,7 +18,7 @@
     "15_to_lt20": 4,
     "exactly20": 1
   },
-  "movers_without_isin": 3,
+  "movers_without_isin": 2,
   "prior_raw_cohort": {
     "signal_rows": 10,
     "unique_symbols": 7,
