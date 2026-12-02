@@ -7,7 +7,7 @@
 ## Executive status
 - Run #427 completed SUCCESS in 8m40s, but final selection is PROVISIONAL_ONLY_FINAL_SELECTION_BLOCKED. Live 1m quote call returned HTTP 403; zero rows and zero symbols. No fresh 02-Dec stock quote.
 - QA JSON says PASS, but this is not accepted: 200 date labels include 13 official NSE holidays; all 13 holiday rows exactly duplicate the preceding session across all non-date fields. Effective valid session count is 187.
-- Security master does not reconcile: 3,009 ranked symbols vs 2,640 security-master symbols; 366 of 2,791 01-Dec EQ symbols have no master join; 3 of 500 archive movers lack ISIN.
+- Security master does not reconcile: 3,009 ranked symbols vs 2,640 security-master symbols; 366 of 2,791 01-Dec EQ symbols have no master join; 2 of 500 archive movers lack ISIN.
 - Five names below are research-only provisional candidates from the existing shadow output. Their 01-Dec archive closes are not independently reconciled to retained raw official bhavcopy files. No rupee target prices or target probabilities are issued.
 - No new workflow dispatch, no automated NSE scraping/retry, no paid source, and no production logic change.
 
@@ -59,7 +59,7 @@ No exploratory Run #414/#427 percentage is re-used as validated performance. His
 For +2%, +5%, +10%, +15% and +20%: **<3 / UNKNOWN**. No stock-level leaders admitted until session spine, maturity dates, identity mapping and denominators pass.
 
 ## 01-Dec full-NSE EQ mover discovery (archive-derived; not accepted as official)
-01-Dec archive has 2,791 unique EQ symbols. Exact-threshold scan: 500 movers in +2% to +20%; cumulative +2/+5/+10/+15/+20 counts = 500/110/19/5/1. Mutually exclusive bands: 2–<5 = 390; 5–<10 = 91; 10–<15 = 14; 15–<20 = 4; exactly 20 = 1. Three of the 500 mover symbols lack an ISIN join. SME/other series not audited.
+01-Dec archive has 2,791 unique EQ symbols. Exact-threshold scan: 500 movers in +2% to +20%; cumulative +2/+5/+10/+15/+20 counts = 500/110/19/5/1. Mutually exclusive bands: 2–<5 = 390; 5–<10 = 91; 10–<15 = 14; 15–<20 = 4; exactly 20 = 1. Two of the 500 mover symbols lack an ISIN join. SME/other series not audited.
 
 Largest archive movers: ENNATURE +20.00%; MTARTECH +19.9983% (rounds to 20.00%); HEGAM +19.62%; TTL +17.71%; MLKFOOD +15.50%; RATNAVEER +14.60%; SYNCOMF +13.70%; DHANBANK +13.63%; AFCONS +13.56%; POLYSPIN +12.79%; TEJASNET +12.36%; DENTA +12.22%.
 
