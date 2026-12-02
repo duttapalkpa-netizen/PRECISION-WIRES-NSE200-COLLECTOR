@@ -3110,3 +3110,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Exact 11 unmatched strict-HS8 codes: Import 13021939, 84219990; Export 13021921, 13021925, 13021939, 29242999, 29333999, 39232999, 84159090, 84219910, 84219990. No guessed or fuzzy assignments.
 - Reuse C353/C367 Apr-Sep four-file pair QA. Full FY26-27 mapping validation awaits original official mapping/effective-vintage proof and actual TIA receipt. No ranking/stock signal.
 - Report: docs/GCR_CONTINUATION370_RESEARCH_VERIFICATION74_PART1_PERU_DGCIS_MAPPING_AND_TIA_RECEIPT_GATE_20261203.md (commit edac84f91ad91216c6fdd1f83a81b86b11d8c0e3). Active country remains Peru; fixed-63 and production invariants unchanged.
+
+
+## Continuation 371 — Peru RV74 Part 2 approved mapping acquisition (2026-12-03)
+- Official TIA portal states live classification uses latest DGCIS 2026-27 mapping, but visible mapping files end at 2025-26. DGCIS homepage QE/PC links also end at 2025-26. Public PC query/guest portals do not substitute for HS8 QE/PC mapping bytes or user-side extraction receipt.
+- FY26-27 mapping workbook/hash/revision, effective-date proof, TIA filter receipt and actual export receipt remain NOT_CAPTURED. Full HS8 reconciliation BLOCKED / NOT_AUTHORIZED.
+- Reuse C353/C367 pair QA. C369 cross-vintage diagnostic only: Import 124/126; Export 2,216/2,225; same 11 unmatched codes retained. No guessed mapping. Apr-Sep only; PARTIAL / NOT_RANKED.
+- Report docs/GCR_CONTINUATION371_RESEARCH_VERIFICATION74_PART2_PERU_APPROVED_MAPPING_ACQUISITION_AND_FULL_HS8_RECONCILIATION_20261203.md (commit f519299ce69d50bb95f82cf3207b336cb0937193). Continue Peru only when original official mapping/effective-vintage proof and user-side TIA receipt arrive. Fixed-63 / production invariants unchanged.
