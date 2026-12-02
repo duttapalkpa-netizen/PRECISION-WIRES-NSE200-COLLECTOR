@@ -2995,3 +2995,12 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Recursive Library inventory timed out; roots contain aliases/duplicates/non-cohort folders. No four-file-complete country count or all-63 top-product matrix can be certified from folder presence. Existing overlay work reused; periods and gates differ.
 - Peru remains current active queue blocker; mapping-vintage applicability UNKNOWN, Import 124/126 and Export 2216/2225 code-presence only; unmatched codes unresolved; FY25-26 March Export and full-year monthly Import missing; FY26-27 Apr-Sep only. Await official mapping vintage and user-supplied official monthly files/filter receipt; no CAPTCHA bypass.
 - All-63 manifest and comparison NOT_COMPUTED / NOT_CERTIFIED. Require per-country IMPORT/EXPORT Value+Quantity strict-HS8 files, source receipt, period, currency/unit, mapping vintage, pair QA and SHA-256. Issuer evidence and synchronized market confirmation separate. Report: docs/GCR_CONTINUATION357_RESEARCH_VERIFICATION72_PART7_FIXED63_COHORT_LIBRARY_TRADE_INVENTORY_GATE_20261202.md. ₹0; no cohort/BOP/production/workflow/selector/ranking changes; UNKNOWN never PASS.
+
+
+## Continuation 358 — GCR fixed-63 trade-to-equity comparison (2026-12-02)
+- Current active dependency unchanged: Peru FY25-26 mapping-vintage applicability and missing monthly-source gate. Reuse C353 pair QA and C355 mapping/code-presence evidence; do not rerun PASS work.
+- No new official evidence in Part-8. Keep Peru PARTIAL / NOT_RANKED; no switch to another country and no duplicate acquisition attempt.
+- Fixed-63 four-file Library manifest, completeness count, comparable top-HS8 matrix and country ranking remain NOT_COMPUTED / NOT_CERTIFIED. Isolated country file snippets and root folders are not sufficient evidence.
+- Next acceptance inputs: official FY26-27 effective mapping proof/bytes; official FY25-26 March Export and complete monthly Import Value+Quantity with filter receipt, if available through normal user-side access. Then continue HS8/pair QA, issuer attribution and synchronized market panel.
+- Part-8 report: docs/GCR_CONTINUATION358_RESEARCH_VERIFICATION72_PART8_FIXED63_TRADE_TO_EQUITY_ACTIVE_BLOCKER_AND_LIBRARY_DELTA_20261202.md; commit 8f4973ac2aecdb0996ab30a809ce36d18ffcacab.
+- Research-only 40/25/20/10/5 unchanged; ₹0; no workflow/production/selector/ranking/cohort changes. UNKNOWN neither PASS nor FAIL.
