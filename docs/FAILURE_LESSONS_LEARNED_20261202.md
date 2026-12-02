@@ -109,7 +109,7 @@ No new immutable lesson ID, no duplicate lesson, no research admission, no selec
 
 ### Dated nightly report read-back — 02-Dec-2026
 - Report: `docs/NIGHTLY_ROTATION_BACKTEST_RESEARCH_REVIEW_20261202.md`
-- Report commit: `52393b5b14f318d66e1c42e1c966bb210900580c`
-- Report blob SHA-1: `b92dc7c7fe33a7df164c19a22e1843765900f5f1`
-- Report SHA-256: `bc7ea85fe90511defc54c092a57535ddec6d4825cf67a46e83c36527d03f3f1d`
+- Report commit: `877ebbbb332e3db04125d7ce8dbdbd80c59dc164`
+- Report blob SHA-1: `e4c2a9f0d8d20246e5d520ecdd2eefb91b1a3b1b`
+- Report SHA-256: `3ad1138183e6eea4e47356f61c031dcb8a424f809fe5609aac696164fba7e48d`
 - Overall review status remains PARTIAL / BLOCKED; no verified performance PASS.
