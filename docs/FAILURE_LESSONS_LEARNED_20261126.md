@@ -83,3 +83,12 @@ Keep each job bounded to 10 minutes and reuse existing evidence. Do not dispatch
 **গবেষণায় সংযোজন:** append new Run #411 evidence to PW-LSN-20261125-001; register PW-LSN-20261126-001; carry forward the existing forward-label, H+5 parity, holiday spine, source provenance, timestamp, denominator and execution-outcome lessons.
 
 **পরবর্তী যাচাই:** calendar-aware tracker regression first; then raw 25-Nov source manifest/session parity; then full-universe decision/outcome reconciliation and risk-gate admission audit. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 remain unchanged.
+
+
+---
+
+## 2026-12-02 — Run #427 source-readiness update (existing PW-LSN-20261126-001)
+- Live 1m feed returned HTTP 403 with zero rows and zero symbols. Final selection state: PROVISIONAL_ONLY_FINAL_SELECTION_BLOCKED.
+- No fresh 02-Dec official price/time, current ASM/GSM/circuit snapshot or per-symbol decision trace. Today's five names are provisional only; zero hard-gate qualified.
+- KFINTECH's 25-Nov SEBI adjudication disclosure remains an event-risk flag; the company says the impact was already accounted for in FY25-26 and no further FY26-27 impact is expected.
+- Status OPEN / NOT_ACCEPTED. Do not promote shadow scores to calibrated probabilities or admission.
