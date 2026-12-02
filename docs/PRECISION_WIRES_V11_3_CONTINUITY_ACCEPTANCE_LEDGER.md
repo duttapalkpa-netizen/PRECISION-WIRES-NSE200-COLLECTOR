@@ -1769,3 +1769,13 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - EXPORT Quantity: PERU_EXPORT_HS8_QUANTITY_FY2026-27_Apr-Sep.xlsx (158,913 bytes; Library file ID libfile_1338c14911b081918d736be8fd5f7c10).
 - All four are FY2026-27 Apr-Sep only (6/12 months), not FY25-26 full year. Existing C353 alignment PASS and C367 hashes/arithmetic audit are reusable; do not repeat unchanged pair QA. FY26-27 mapping-vintage/source filter receipt is still not evidenced; this is a separate gate and does not mean the raw files are absent.
 - Next action: use these four already-stored files for detailed new-value reconciliation only if a new discrepancy/official receipt triggers it; continue to seek 2026-27 QE/PC mapping/effective vintage and FY25-26 missing periods. Corrected C368A does not promote mapping/provenance to PASS. No cohort/production change.
+
+
+## GCR Continuation 369 — Peru FY2026-27 HS8 cross-vintage diagnostic and source-vintage gate (2026-12-02)
+- Recursively inspected /Peru Library; all four FY26-27 Apr-Sep raw files present and reopened. C353/C367 pair QA and six-month Value bridge reused, not repeated.
+- Also found FY25-26 Import/Export Value+Quantity files, prior QA/mapped workbooks, QE_PC_HS_Mapping_2025-26_Final_Sent.xlsx and DGCIS_DATA (3).csv. The latter is FY25-26 (155 Peru rows), not a FY26-27 mapping.
+- Cross-vintage-only diagnostic: strict HS8 Import 124/126 present in FY25-26 mapping (98.41%; unmatched 13021939, 84219990); Export 2,216/2,225 (99.60%; unmatched 13021921, 13021925, 13021939, 29242999, 29333999, 39232999, 84159090, 84219910, 84219990). No padding/fuzzy mapping; 11 unmatched codes retained.
+- Official Commerce TRADESTAT commodity pages warn ITC HS codes may be dropped/reallocated and units may change from Apr-2026. FY25-26 mapping is diagnostic only; FY26-27 QE/PC mapping/effective-vintage proof remains NOT_CAPTURED / NOT_ACCEPTED / UNKNOWN. TIA filter/export receipt remains UNKNOWN.
+- Quantity units are heterogeneous; no unlike-unit aggregation. FY26-27 raw period is Apr-Sep only (6/12 months). No country rank, issuer composite or stock signal.
+- Detailed report: docs/GCR_CONTINUATION369_PERU_FY2026_27_HS8_CROSS_VINTAGE_DIAGNOSTIC_AND_SOURCE_VINTAGE_GATE_20261202.md; GitHub commit ad3c49dad88de8f67e5d87fac227099b86de96d7; read-back blob SHA-1 3331ec4b56bec0e53f41d1e12e73ed9ff61ca60c.
+- Next: acquire official FY26-27 QE/PC mapping/effective-vintage evidence and user-side TIA export/filter receipt; reconcile source totals; map 11 unmatched codes only against accepted vintage. ₹0; fixed-63 and all production invariants unchanged.
