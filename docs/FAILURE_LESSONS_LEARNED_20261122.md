@@ -93,3 +93,11 @@
 - A workflow file/commit is not execution evidence. Empty status or unavailable run listing is neither PASS nor FAIL. Require actual Actions Run URL/ID, successful pytest step and artifact read-back.
 - Newer Library Phase-4/5/6 export reconciliation records exist; do not repeat filename/size scans or checklist generation. Metadata presence does not prove original .dat byte identity.
 - Detail: `docs/GCR_CONTINUATION277_PART7_REGRESSION_GATE_AND_EXPORT_SCOPE_RECHECK_20261127.md`.
+
+
+---
+
+## 2026-12-02 — Run #427 source-provenance follow-up (existing PW-LSN-20261121-003)
+- Run #427 / 46765393447; artifact 15550263239; ZIP SHA-256 1058f903107e2932be367cf09835dd90463847f0488b0fda6f0c918587dc5f99 independently matched the GitHub artifact digest.
+- The artifact retains processed output but no raw official EOD source bytes or per-file acquisition manifest. Processed dataset SHA-256: 36c58e5be21dffce91a756aa3036e2d130de5c9cdde122ad7582edd7cd67301a.
+- Artifact integrity is VERIFIED; original NSE source-byte provenance and independent EOD replay remain BLOCKED. No new download, historical redownload or automated scraping. Use only an explicitly permitted official route and retain source URL, publication/retrieval times, HTTP status, byte count and SHA-256.
