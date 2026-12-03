@@ -114,9 +114,3 @@ A second raw-byte verification found that the earlier C413 write-up had inadvert
 - The previous 927-row subtotal was USD155,431,987 from the first 927 data rows; the earlier report's USD155,431,810 was USD177 lower than even that subtotal. Rows 928–1,087 contain 160 additional country-labelled HS rows with USD28,989,353. These are not excluded or zero-filled; full workbook data are retained.
 - Updated top export list now includes HS21011110 instant coffee USD9.480m as the third-largest line; all ranks are based on full 1,087-row workbook.
 - TVS, Bajaj Auto and Balaxi remain country/product-channel research leads only; no transaction-level shipment attribution. No company is assigned the national HS line value.
-
-
----
-
-## C414 correction notice (2026-12-03)
-The C413 export row counts (927 value / 996 quantity), 69 quantity-only claim, nine-non8 count and USD155.431810m export total are superseded. Raw file SHA-256 values are unchanged from C390/C413; full Data-sheet counts are 1,087 export value and 1,087 export quantity rows, exact ordered HS-string/description/country pairing 1,087/1,087. Correct export strict HS8 is 1,077/1,087 with 10 non8 strings totaling USD459,736; two blank export units remain. Correct full export workbook sum is USD184.421340m. See C413-R1 correction report: docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_C413_ROW_COUNT_TRUNCATION_CORRECTION_20261203.md. C390 full-workbook result is corroborated.
