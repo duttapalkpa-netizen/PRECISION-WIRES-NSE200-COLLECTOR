@@ -3619,3 +3619,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Poland first-pass PARTIAL / NOT_FULLY_ACCEPTED; market panel UNKNOWN; no rank or stock signal.
 - Next: inspect fixed-63 inventory and prior country artifacts, then choose next country with available source files and uncompleted issuer/materiality bridge; do not assume alphabetical order or repeat PASS.
 - ₹0, free official sources; fixed cohort, CORE-672 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## C444 — Argentina (ARG) commercial materiality first pass (2026-12-04)
+- Status: PARTIAL / NOT_FULLY_ACCEPTED; pair-QA inherited PASS, commercial materiality analyzed.
+- Four Library workbooks inspected. FY2025-26 India imports USD4.955bn; exports USD1.013bn; total USD5.968bn; deficit USD3.942bn.
+- Import concentration: soybean oil HS15071000 USD2.848bn; gold HS71081290 USD902.063m; sunflower oil HS15121110 USD817.570m. Export leaders include automotive diesel HS27101944 USD176.496m; motorcycles HS87112029 USD48.959m; herbicides HS38089399 USD41.082m; diesel-engine parts HS84099941 USD30.541m.
+- Bajaj, TVS, UPL, KABIL and ONGC Videsh public Argentina product/strategic channels identified; no exact national HS8 customs allocation or revenue link. Oilseed/gold importer attribution UNKNOWN; market panel UNKNOWN.
+- Report: `docs/GCR_CONTINUATION444_RESEARCH_VERIFICATION80_PART4_ARGENTINA_COMMERCIAL_MATERIALITY_FIRST_PASS_20261204.md`. Do not rerun pairing QA; retain 17 import and 40 export non8 rows without padding; source vintage/receipt/timestamp UNKNOWN.
+- Next: choose next unfinished country from live fixed-63 inventory, reusing PASS work.
