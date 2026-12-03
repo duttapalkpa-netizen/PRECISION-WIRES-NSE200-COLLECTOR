@@ -3151,3 +3151,12 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Kazakhstan: two Import Quantity files have identical cell content (113x17) but different raw bytes/SHA-256; not independent evidence. Import Value absent in country folder and not found in bounded search. Remains BLOCKED.
 - Report docs/GCR_CONTINUATION375_RESEARCH_VERIFICATION75_PART2_MALAYSIA_KAZAKHSTAN_TRADE_PAIR_AUDIT_20261203.md commit bc23cadfefa72576a453005b027e3b624591b4fb; manifest commit 9db3c830eba961c5ba2e47ad1365e6b3b8a20d1c.
 - Next: Malaysia source receipts/vintage and issuer transmission; KAZ Import Value; continue remaining 63-country inventory. No production changes; ₹0; UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 75 — Part 3 / GCR Continuation 376 (2026-12-03)
+- Mandatory preflight: reopened current Ledger, GCR Priority Queue, Historical Task Registry, RV75 Part-1/Part-2 reports and fixed-63 manifest. Reused prior PASS work; no repeat of MYS or KAZ audits. Fixed 63 cohort unchanged.
+- Poland four Library workbooks found: Import Value/Quantity and Export Value/Quantity FY2025-26. Exact code joins: Import 1,938/1,938 matched; Export 3,451/3,451 matched; zero unmatched, duplicate, shared-description or country-label mismatches. Non-8-digit counts: 32 Import / 109 Export. Each Quantity file has one blank Unit Name. Pair alignment PASS; strict HS8 PARTIAL.
+- Strict-HS8 annual USD leaders (12 monthly USD columns): Poland imports from India? Trade direction in dataset is India imports from Poland — Other cokes of coal HS27040090 $239.99m; milk albumin HS35022000 $62.60m; turbo-jets HS84111200 $56.99m. India exports to Poland — cotton T-shirts HS61091000 $70.26m; ceramic tiles HS69072100 $65.42m; medicines HS30049099 $64.85m. Descriptive bilateral values only; no issuer materiality or stock signal.
+- Source/filter receipts, extraction timestamps, effective mapping vintage and issuer source/contract evidence remain NOT_CAPTURED. Poland not FULL_PASS; fixed-63 matrix NOT_CERTIFIED.
+- Report docs/GCR_CONTINUATION376_RESEARCH_VERIFICATION75_PART3_POLAND_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md commit 3c4a84c47d08976c5a9ed2108db43a5e4d0bef40; manifest commit ff5a14b14209e5e86592d64f12fa57824e7f1108.
+- Next: continue remaining NOT_INVENTORIED cohort countries, then official provenance/vintage and issuer evidence. ₹0; fixed cohort and production invariants unchanged; UNKNOWN is neither PASS nor FAIL.
