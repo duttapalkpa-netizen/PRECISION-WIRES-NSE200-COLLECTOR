@@ -1692,3 +1692,12 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | COL Colombia | Two files under /Trade Data/COLOMBIA; Import 230 rows, Export 2,852 rows; each has 12 monthly USD/INR and quantity columns merged per HS row; AUDIT tab records merged-row counts | In-row value/quantity alignment PASS; strict HS8 PASS both directions; blank units 1 import/3 export; rounded Embassy FY25-26 aggregate reconciliation PASS; source receipt/timestamp/mapping vintage UNKNOWN; Hero/Bajaj/TVS country-product links verified, exact HS8 shipment issuer allocation NOT_ESTABLISHED | Reuse unchanged row-alignment QA. Reopen only on new raw file version, source filter/receipt, extraction timestamp, mapping vintage, source-supported unit correction or named issuer shipment/contract attribution. Separate C248 BOP portfolio gate remains blocked; do not retry same 502/dashboard route. |
 - Detail: docs/GCR_CONTINUATION394_RESEARCH_VERIFICATION76_PART5_COLOMBIA_TWO_WORKBOOK_HS8_TRADE_AND_ISSUER_GATE_20261203.md.
+
+## Continuations 395–398 — fixed-63 duplicate-prevention fingerprints (2026-12-03)
+| Country | Evidence | Result | Duplicate decision / reopen only if |
+|---|---|---|---|
+| CPV Cabo Verde | Exact-name/title and semantic searches; recursive inspection of four trade roots | PATH_CHECKED only; no country-specific files/folders surfaced | Reopen on new country files/folder/official receipt or distinct Library path |
+| DOM Dominican Republic | Same bounded Library search/path check | PATH_CHECKED only; no country-specific files/folders surfaced | Reopen on new country files/folder/official receipt or distinct Library path |
+| GMB Gambia | Same bounded Library search/path check | PATH_CHECKED only; no country-specific files/folders surfaced | Reopen on new country files/folder/official receipt or distinct Library path |
+| HND Honduras | Same bounded Library search/path check | PATH_CHECKED only; no country-specific files/folders surfaced | Reopen on new country files/folder/official receipt or distinct Library path |
+- Detail: docs/GCR_CONTINUATIONS395_398_RESEARCH_VERIFICATION76_PART5_CPV_DOM_GMB_HND_BOUNDED_LIBRARY_PATH_CHECKS_20261203.md. Do not infer zero trade or treat PATH_CHECKED as FULL_PASS.
