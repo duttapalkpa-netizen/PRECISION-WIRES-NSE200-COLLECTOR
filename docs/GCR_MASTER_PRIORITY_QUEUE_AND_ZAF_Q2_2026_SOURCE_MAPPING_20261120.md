@@ -3409,3 +3409,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Consolidated verified country/product channels include PPL/Chambal/Tata Chemicals–Morocco phosphate; AWL–Ukraine crude sunflower oil; Ashapura–Guinea bauxite; Hindalco–Peru copper origin; UPL/M&M–Paraguay; TVS/Bajaj/Balaxi–El Salvador; TVS/Bajaj/M&M/Escorts–Tanzania; Dr Reddy/Spark Minda–Uzbekistan; Bajaj/Sun Pharma–Brazil; weaker capability/project leads Thermax/Mongolia, KEC/Georgia, BHEL/Belarus and Mahindra/Panama.
 - No national HS8 value is assigned to an issuer without shipment/counterparty evidence. Copper, energy, gold and electronics commodity clusters remain issuer-unallocated in several countries. 40/25/20/10/5 score, country ranking and stock signal NOT_COMPUTED.
 - C422 report docs/GCR_CONTINUATION422_RESEARCH_VERIFICATION76_PART5_FIXED63_CROSS_COUNTRY_PRODUCT_ISSUER_EVIDENCE_BRIDGE_STAGE1_20261203.md. Next: resolve source receipt/vintage, non8/blank/missing-file exceptions and named issuer shipment/materiality before ranking.
+
+
+## GCR Continuation 423 — Morocco source provenance follow-up (2026-12-03)
+- New AUDIT-tab evidence and raw hashes captured for the two combined workbooks. Import: 320/320, 12 non8, source filename tokens import-data-2026-12-01T06-53-28.xlsx / 06-54-28.xlsx. Export: 2,566/2,566, 53 non8, source filename tokens export-data-2026-12-01T06-53-58.xlsx / 06-55-16.xlsx.
+- XLSX core properties creator=openpyxl and created/modified 2026-12-01 11:10:21/22 are container metadata, not authenticated DGCIS extraction timestamps. Source receipt/filter/query, timezone and HS mapping vintage remain UNKNOWN.
+- C423 report docs/GCR_CONTINUATION423_RESEARCH_VERIFICATION76_PART5_MOROCCO_AUDIT_TAB_PROVENANCE_AND_WORKBOOK_METADATA_20261203.md. No repeated pair QA; PPL/Chambal/Tata phosphate channel unchanged; no national HS value assigned to issuers.
