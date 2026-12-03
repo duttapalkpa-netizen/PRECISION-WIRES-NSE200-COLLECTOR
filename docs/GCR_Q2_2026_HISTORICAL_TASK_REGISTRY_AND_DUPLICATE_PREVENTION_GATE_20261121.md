@@ -1610,3 +1610,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|---|
 | HUN Hungary | Four FY25-26 Import/Export Value/Quantity Library Data workbooks; exact HS string joins | Import 972/972; Export 1,614/1,614; zero unmatched/duplicates/blank-HS/shared-description/country-label mismatches; non-8-digit 5/17; one Import Quantity blank description; no blank units; pair PASS, strict HS8 PARTIAL; source receipt/vintage UNKNOWN; issuer materiality NOT_ESTABLISHED | CLOSED for unchanged current four-file pair QA | New raw file version, official filter/export receipt, mapping-vintage proof, source mismatch or issuer executed shipment/contract evidence |
 - Report `docs/GCR_CONTINUATION379_RESEARCH_VERIFICATION75_PART6_HUNGARY_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md`. Continue remaining NOT_INVENTORIED rows.
+
+
+## Continuation 380 — ARM Armenia fixed-63 trade inventory gate (2026-12-03)
+| Country | Evidence | Result | Duplicate decision | Reopen only if |
+|---|---|---|---|---|
+| ARM Armenia | Four FY25-26 Library Data workbooks; exact HS string joins | Import 36/36; Export 939/939; zero unmatched/duplicates/description/country mismatches; non-8-digit 2/35; Export Quantity 2 blank Unit Name; pair PASS, strict HS8 PARTIAL; source receipt/vintage UNKNOWN; BEL country-level export link only, no HS8 issuer attribution | CLOSED for unchanged current four-file pair QA | New raw file version, official TIA/DGCIS filter/export receipt, extraction timestamp/effective mapping vintage, source mismatch, or issuer-specific executed shipment/contract/product allocation evidence |
+- Report `docs/GCR_CONTINUATION380_RESEARCH_VERIFICATION76_PART2_ARMENIA_FOUR_FILE_HS8_PAIR_AND_PRODUCT_ISSUER_GATE_20261203.md`; manifest updated. Continue next NOT_INVENTORIED fixed-cohort row; no rank/composite/stock signal.
