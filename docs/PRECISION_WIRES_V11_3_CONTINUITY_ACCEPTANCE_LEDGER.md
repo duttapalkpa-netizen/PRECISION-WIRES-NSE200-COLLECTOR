@@ -2191,3 +2191,12 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 ## Fixed-63 inventory status after GCR C425 (2026-12-03)
 - Current fixed-63 manifest read-back: 63 rows / 63 unique codes; PATH_CHECKED 28; FILES_FOUND_PAIRING_PASS_COVERAGE_EXCEPTION_OPEN 18; FILES_FOUND_PAIRING_PASS 9; EXCEPTION_AUDITED_PARTIAL 6; FILES_FOUND_PATH_ALIAS_UNRESOLVED 2; NOT_INVENTORIED 0.
 - This supersedes the C422/C421 snapshot counts (29 PATH_CHECKED / 17 pairing-pass coverage-exception) because CHL advanced after C425's current raw-file pair audit. No country has been promoted to FULL_PASS by this status-count update. Provenance/vintage, issuer shipment allocation, financial materiality and market response remain separate gates.
+
+
+## Research Verification 77 — Part 5 / GCR Continuation 426 — GCR completion preflight and Peru blocker (2026-12-03)
+- Mandatory preflight: current Master Ledger, GCR Priority Queue, Historical Task Registry and fixed-63 manifest re-fetched; /Peru Library inventory and targeted semantic search reopened. C422–C425 and Peru C353/C355/C363/C365/C366/C367/C368/C369/C370/C371 reused; no accepted PASS pair QA repeated.
+- Peru remains the active highest-priority queue task. No new official FY26-27 QE/PC mapping/effective-vintage proof, TIA filter/export receipt, FY25-26 March Export or complete monthly Import Value/Quantity payload surfaced. Existing FY26-27 Apr-Sep pair QA remains reused; cross-vintage mapping code-presence does not establish mapping applicability.
+- Hindalco Peru copper origin is verified at country level; Peru-specific supplier, tonnage, spend, shipment/HS8 allocation and financial materiality remain UNKNOWN. Adani/Kutch Peru reports remain plan/negotiation/exploration, not verified execution.
+- Current queue stop-rule permits switching only to an independent task explicitly ranked above Peru; none found. Therefore PER remains BLOCKED / NOT_ACCEPTED and no country switch or unsupported GCR completion claim is made.
+- Fixed-63 comparable Top-HS8 matrix, normalized 40/25/20/10/5 score, country ranking, issuer materiality composite and synchronized market panel remain NOT_COMPUTED / NOT_CERTIFIED. No stock signal. Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLETION_PREFLIGHT_AND_PERU_SOURCE_BLOCKER_20261203.md.
+- ₹0; fixed cohort 63; CORE-672 (56×12), Engines A–E, Production Selector, RANKING_SCORE, +1 PRESSURE_FADE and IPO-PLX V2.0 unchanged; UNKNOWN neither PASS nor FAIL.
