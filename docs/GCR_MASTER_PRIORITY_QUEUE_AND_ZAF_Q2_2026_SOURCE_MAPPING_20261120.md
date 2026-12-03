@@ -3469,3 +3469,11 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - New user metadata describes Peru reporter / Import / World partner monthly FY25-26 HS8 Value, but exact CSV is absent from current attachments/Library and SHA-256 is a placeholder. Record as metadata-only, not raw capture.
 - This scope measures Peru imports from the world, not India's imports from Peru. Require separate bilateral India↔Peru extract before Indian issuer attribution. Exact source endpoint/vintage and 10-digit NANDINA→HS8 crosswalk also unresolved.
 - Parent PER remains BLOCKED / NOT_ACCEPTED; GCR NOT_COMPLETE / NOT_CERTIFIED. C432 report: `docs/GCR_CONTINUATION432_RESEARCH_VERIFICATION78_PART5_PERU_IMPORT_HS8_VALUE_PROVISIONAL_RECEIPT_GATE_20261203.md`. No production or cohort changes.
+
+
+## C433 queue status update (2026-12-03)
+- PER remains active priority; no country switch.
+- Completed the Peru Arancel 2022 10-digit→8-digit NANDINA parent crosswalk; preserved 8,017 source rows, descriptions and AD VALOREM, with 7,672 parents and 206 multi-child parents. Output saved under `/Peru/QA/`.
+- Reused Import/Export mapped V2 files and audited Value/Volume dimensions. Exact-key intersections against Peru NANDINA parents are diagnostic only because the files carry India-side ITCHS8, not Peru national 10-digit codes. Direct mapping QA cannot be certified without official India ITCHS↔NANDINA concordance.
+- FY2025-26 amendment gate PARTIAL_PASS: MEF confirms current Arancel 2022; DS 338-2025-EF updates selected price-band tables effective 2026-01-01; complete dated code-level amendment concordance remains open.
+- Peru parent remains BLOCKED / NOT_ACCEPTED; no GCR completion, stock signal or production change. C433 report: `${reportPath}`.
