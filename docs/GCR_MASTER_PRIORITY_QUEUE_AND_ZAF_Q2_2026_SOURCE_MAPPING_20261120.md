@@ -3269,3 +3269,8 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Export leaders are vaccines/biologicals, anti-tubercular drugs, antibiotics, insulin and organic chemicals. Official Govt May-Oct 2025 trade answer reports drug formulations/biologicals and bulk drug intermediates as top exports.
 - Policy gate: India prohibited all imports originating in or exported from Pakistan effective 2-May-2025. Annual USD68,520 import has no monthly transaction dates; leave legal timing UNKNOWN/OPEN. No listed issuer shipment attribution.
 - Report docs/GCR_CONTINUATION407_RESEARCH_VERIFICATION76_PART5_PAKISTAN_IR_FOUR_FILE_HS8_POLICY_AND_ISSUER_GATE_20261203.md. Continue next NOT_INVENTORIED member PAN Panama; no rank or stock signal.
+## GCR Continuation 408 — Panama PAN (2026-12-03)
+- Four generic root files all verified Country Name PANAMA REPUBLIC. Import pair 154/154, export 1,900/1,900. Strict HS8 import 154/154, export 1,825/1,900; 75 non8 exceptions; blank units 1/2. Totals USD242.400m import / USD310.894m export.
+- Import top five: copper ores, crude oil, teak, other waste/scrap, aluminium scrap = USD226.079m (93.27%). Export led by passenger cars, cotton apparel, medicines. Colon Free Zone re-export means origin/consignment/end-use must be separated.
+- M&M Panama farm-equipment presence is country channel only; no exact issuer shipment. No automaker or copper/oil importer attribution.
+- Report docs/GCR_CONTINUATION408_RESEARCH_VERIFICATION76_PART5_PANAMA_FOUR_FILE_HS8_TRADE_AND_ISSUER_GATE_20261203.md; next PRY Paraguay.
