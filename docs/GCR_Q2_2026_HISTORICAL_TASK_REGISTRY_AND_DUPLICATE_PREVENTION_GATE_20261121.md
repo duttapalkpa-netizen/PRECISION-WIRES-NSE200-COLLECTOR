@@ -1798,13 +1798,6 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - C414 correction report: docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_RAW_FILE_ROW_COVERAGE_CORRECTION_20261203.md.
 
 
-## Continuation 417 — TZA Tanzania quantity-only trade-overlay fingerprint (2026-12-03)
-| Country | Evidence / file set | Status | Duplicate decision / reopen only if |
-|---|---|---|---|
-| TZA Tanzania | TANZANIA_REP_IMPORT_QUANTITY.xlsx (310 rows) and TANZANIA_REP_EXPORT_QUANTITY.xlsx (5,909 rows); raw SHA-256 in C417 report | Quantity-only partial; strict HS8 270/310 import, 5,700/5,909 export; 40/209 non8; blank descriptions 0/29; blank units 2/3; no value files; no pair or issuer linkage; FY25-26 and FY26-27 months mixed | Reuse quantity-only audit. Reopen only on matching value files for both directions from same extraction, source receipt/filter, timestamp, HS mapping vintage or source-backed correction. Keep non8 unchanged and units separate. |
-- Detail report docs/GCR_CONTINUATION417_RESEARCH_VERIFICATION76_PART5_TANZANIA_QUANTITY_ONLY_HS8_INVENTORY_AUDIT_20261203.md.
-
-
 ## Continuation 415 — TZA Tanzania merchandise HS8 route fingerprint (2026-12-03)
 | Country | Evidence / exact file set | Status | Duplicate decision / reopen only if |
 |---|---|---|---|
