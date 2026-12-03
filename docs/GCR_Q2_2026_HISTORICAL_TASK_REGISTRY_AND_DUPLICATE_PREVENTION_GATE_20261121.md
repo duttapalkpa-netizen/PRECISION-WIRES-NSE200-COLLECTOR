@@ -1849,3 +1849,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | WSM Samoa | Country-specific semantic Library searches plus recursive inspection of /DGCIS Trade Data, /Trade Data, /Trade_Data, /TradeData; generic IMPORT_HS8.xlsx excluded as ZAMBIA | PATH_CHECKED only; no four-file pair, HS8 ranking or issuer attribution | Reopen only on a new Samoa-labelled country file/folder, distinct Library path or official source receipt. Do not use generic Zambia/other-country files. |
 - Detail report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_PATH_CHECK_FIXED63_INVENTORY_CLOSEOUT_20261203.md.
+
+
+## Continuation 421 — WSM Samoa trade-overlay route fingerprint / fixed-63 closeout (2026-12-03)
+| Country | Evidence / route | Status | Duplicate decision / reopen only if |
+|---|---|---|---|
+| WSM Samoa | Samoa/Western Samoa semantic searches for import/export HS8 value/quantity; recursive inspection of /DGCIS Trade Data, /Trade Data, /Trade_Data and /TradeData. Generic IMPORT_HS8.xlsx rejected as Country Name ZAMBIA. | PATH_CHECKED only; no Samoa-specific file/folder in inspected scope; pair and HS8 NOT_TESTED; issuer link NOT_ESTABLISHED. | Do not repeat unchanged searches/root scans. Reopen only on new Samoa-labelled file/folder, validated country-labelled generic extract, official source receipt or new extraction. Existing Samoa BOP C295-C297 remains separate and is not a trade-overlay pass. |
+- Detail: docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_PATH_CHECK_FIXED63_INVENTORY_CLOSEOUT_20261203.md.
+- Fixed-63 inventory closeout: 63 rows, NOT_INVENTORIED=0; full product/issuer comparison still has open gates.
