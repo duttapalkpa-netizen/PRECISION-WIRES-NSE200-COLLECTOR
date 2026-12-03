@@ -2398,3 +2398,14 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Poland first-pass PARTIAL / NOT_FULLY_ACCEPTED; market panel UNKNOWN; no rank or stock signal.
 - Next: inspect fixed-63 inventory and prior country artifacts, then choose next country with available source files and uncompleted issuer/materiality bridge; do not assume alphabetical order or repeat PASS.
 - ₹0, free official sources; fixed cohort, CORE-672 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuation 444 — Research Verification 80 Part 4: Argentina Commercial Materiality First Pass (2026-12-04)
+- Report: `docs/GCR_CONTINUATION444_RESEARCH_VERIFICATION80_PART4_ARGENTINA_COMMERCIAL_MATERIALITY_FIRST_PASS_20261204.md`; commit `554c35f512a6a8e31315955b7989c667908b925d`.
+- Preflight re-fetched Master Ledger, GCR Priority Queue and fixed-63 inventory. Reused accepted Argentina pair QA (Import 300/300; Export 2,482/2,482); zero unmatched/duplicate/description/country mismatches. Did not rerun PASS. Reused C441 Peru, C442 Philippines, C443 Poland and C389 Albania history without repeating them.
+- Four Library FY25-26 workbooks inspected and SHA-256 recorded in C444 report. India imports USD4,955,007,431; exports USD1,013,061,378; combined USD5,968,068,809; deficit USD3,941,946,053.
+- Imports led by crude soybean oil HS15071000 USD2,848.081m (57.48%), unwrought gold HS71081290 USD902.063m (18.21%), crude sunflower oil HS15121110 USD817.570m (16.50%); top three 92.18%. Exports led by automotive diesel HS27101944 USD176.496m (17.42%), motorcycles HS87112029 USD48.959m (4.83%), herbicides HS38089399 USD41.082m (4.06%), diesel engine parts HS84099941 USD30.541m (3.01%).
+- Strict HS8: Import 283/300 (17 non8); Export 2,442/2,482 (40 non8). Raw source codes retained; no padding. Quantity units preserved. Source receipt/filter, authenticated extraction timestamp/timezone and effective HS vintage UNKNOWN.
+- Public issuer/product channels: Bajaj Auto Argentina motorcycle growth disclosure; TVS Argentina motorcycle/scooter distributor/product presence; UPL Argentina crop-protection subsidiaries and Advanta seed subsidiary; KABIL Argentina lithium exploration; ONGC Videsh–YPF upstream MoU. These are channel/strategic evidence, not exact customs allocation. Largest edible-oil and gold importers not issuer-attributed. Exact HS8 shipment/revenue allocation UNKNOWN; synchronized market panel UNKNOWN.
+- Argentina first-pass PARTIAL / NOT_FULLY_ACCEPTED; no rank/composite/stock signal. ₹0; official/free sources; fixed cohort and all V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+- Next: select the next unfinished fixed-63 country from live inventory; do not repeat accepted PASS work.
