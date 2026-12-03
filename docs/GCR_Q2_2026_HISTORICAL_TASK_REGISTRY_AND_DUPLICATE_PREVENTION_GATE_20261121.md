@@ -1868,3 +1868,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | Fixed-63 country × product × listed issuer evidence bridge | C372 initial 12-country product screen plus C386/C403/C409/C413/C415/C419/C420 and other country audits; current 63-row manifest | Stage 1 evidence matrix compiled; inventory selection closed (0 NOT_INVENTORIED) but full matrix NOT_CERTIFIED. Verified country/product channels include AWL-Ukraine sunflower oil, Ashapura-Guinea bauxite, Hindalco-Peru copper origin, PPL/Chambal/Tata Chemicals-Morocco phosphate, UPL/M&M-Paraguay, TVS/Bajaj/Balaxi-El Salvador, TVS/Bajaj/M&M/Escorts-Tanzania, Dr Reddy/Spark Minda-Uzbekistan, Bajaj/Sun Pharma-Brazil. | Reuse existing country QA and issuer evidence. Do not repeat unchanged product arithmetic. Reopen only on new source receipts/vintage, official HS correction, shipment-level counterparty/contract evidence, or new issuer financial materiality disclosure. No score/rank/stock signal until comparable 63-country evidence accepted. |
 - C422 report docs/GCR_CONTINUATION422_RESEARCH_VERIFICATION76_PART5_FIXED63_CROSS_COUNTRY_PRODUCT_ISSUER_EVIDENCE_BRIDGE_STAGE1_20261203.md.
+
+
+## Continuation 423 — MAR Morocco provenance fingerprint (2026-12-03)
+| Country | New evidence | Status / duplicate decision |
+|---|---|---|
+| MAR Morocco | Raw hashes of combined Import/Export workbooks; AUDIT tabs list 320/320 and 2,566/2,566 row counts, unique-code counts, 12/53 non8 counts and source filename tokens dated 2026-12-01. XLSX core creator=openpyxl, created/modified 11:10:21/22 timezone-naive. | Reuse C403 pair QA/C422 issuer bridge. Filename tokens and core properties are not authenticated source receipts/extraction timestamps. Source URL/filter/query/timezone/effective HS vintage remain UNKNOWN; no vintage PASS. Reopen only on original DGCIS receipt, portal query/filter or mapping-vintage evidence. |
+- C423 report docs/GCR_CONTINUATION423_RESEARCH_VERIFICATION76_PART5_MOROCCO_AUDIT_TAB_PROVENANCE_AND_WORKBOOK_METADATA_20261203.md. Do not repeat unchanged pair QA.
