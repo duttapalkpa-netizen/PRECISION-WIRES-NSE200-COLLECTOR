@@ -1638,3 +1638,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|---|
 | CRI Costa Rica | Four FY25-26 Library Data workbooks; exact HS string joins | Import 136/136; Export 1,364/1,364; zero unmatched/duplicates/description/country mismatches; non-8-digit 1/23; blank Unit Name 0/2; pair PASS, strict HS8 PARTIAL; workbook totals USD391.496m, aligned with PIB rounded FY25-26 bilateral USD391m; MEA country-presence companies named, HS8 issuer link not established | CLOSED for unchanged pair QA | New raw file version, official TIA/DGCIS filter/export receipt, extraction timestamp/effective mapping vintage, source mismatch, or issuer-specific executed shipment/contract/product allocation evidence |
 - Report `docs/GCR_CONTINUATION383_RESEARCH_VERIFICATION76_PART2_COSTA_RICA_FOUR_FILE_HS8_PAIR_AND_ISSUER_GATE_20261203.md`; manifest updated. Continue next NOT_INVENTORIED row; no rank/composite/stock signal.
+
+
+## Continuation 384 — GEO Georgia fixed-63 trade inventory gate (2026-12-03)
+| Country | Evidence | Result | Duplicate decision | Reopen only if |
+|---|---|---|---|---|
+| GEO Georgia | Four FY25-26 Library Data workbooks; exact HS string joins | Import 92/92; Export 1,658/1,658; zero unmatched/duplicates/description/country mismatches; strict non8 2/85; blank descriptions/units 0/0; pair PASS, strict HS8 PARTIAL; workbook total USD432.200m close to MEA relayed FY25-26 USD432.21m; export non8 USD79.844m incl seven-digit frozen bovine meat USD70.224m; KEC country-level project verified, HS8 issuer mapping not established | CLOSED for unchanged pair QA | New raw version, official TIA/DGCIS filter/export receipt, extraction timestamp/effective mapping vintage, 7-digit HS official correction, or issuer-specific executed shipment/contract/product allocation evidence |
+- Report `docs/GCR_CONTINUATION384_RESEARCH_VERIFICATION76_PART3_GEORGIA_FOUR_FILE_HS8_PAIR_PRODUCT_AND_ISSUER_GATE_20261203.md`; manifest updated. Continue next NOT_INVENTORIED row; no rank/composite/stock signal.
