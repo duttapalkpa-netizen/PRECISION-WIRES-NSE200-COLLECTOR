@@ -2114,3 +2114,9 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Dr. Reddy's Laboratories (NSE: DRREDDY) remains an Embassy-named Ukraine pharma representative-office channel. Strict-HS8 HS30 export subtotal USD61.227m, including HS30049099 USD20.322m and HS30042099 USD7.577m; no transaction-level allocation to Dr Reddy's.
 - “Sun Group” in the Embassy source is not silently resolved to Sun Pharma; Ranbaxy is not treated as a separate current listed issuer. Exact issuer-to-HS8 shipment attribution remains NOT_ESTABLISHED.
 - Updated C419 detail report docs/GCR_CONTINUATION419_RESEARCH_VERIFICATION76_PART5_UKRAINE_THREE_FILE_PARTIAL_HS8_ISSUER_GATE_20261203.md (amendment commit 4ca9ce861486bc8ebc6c0304dfc962d4a467fb8b); fixed-63 manifest issuer field updated. Import quantity still missing; C419 remains EXCEPTION_AUDITED_PARTIAL; provenance/vintage UNKNOWN; no GCR rank or stock signal.
+
+
+## UKR fixed-63 manifest synchronization (2026-12-03)
+- Corrected the UKR manifest row to match accepted C416/C419 evidence: three Library files exist (Import Value, Export Value, Export Quantity); only Import Quantity is missing.
+- Export quantity is present in /Trade_Data/UKRAINE/EXPORT_HS8 and pairs 1,474/1,474 with export value. The prior manifest row incorrectly omitted this file and mislabeled the export pair as value-only.
+- No new trade audit or continuation number assigned; existing C416/C419 reports remain authoritative. UKR stays EXCEPTION_AUDITED_PARTIAL because the import quantity pair is missing and HS8/provenance exceptions remain.
