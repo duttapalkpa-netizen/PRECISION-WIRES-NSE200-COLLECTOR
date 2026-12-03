@@ -3279,3 +3279,8 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Totals import USD26.259m/export USD188.221m; Embassy FY25-26 values 26.26m/188.22m match.
 - UPL (NSE UPL) Paraguay crop-protection presence; fungicide HS38089260+38089299 USD16.683m product-level candidate. M&M (NSE M&M) Paraguay vehicle/tractor channel; HS8701 exports USD3.659m. No exact shipment allocation.
 - HS38089362 workbook description conflicts with official code classification; USD12.949m quarantined from product mapping. Report docs/GCR_CONTINUATION409_RESEARCH_VERIFICATION76_PART5_PARAGUAY_TWO_WORKBOOK_FOUR_TAB_HS8_UPL_MAHINDRA_GATE_20261203.md; next ROU Romania.
+## GCR Continuation 410 — Romania ROU (2026-12-03)
+- Exact pair Import 851/851, Export 2,110/2,110; strict HS8 848/851 and 2,055/2,110; non8 totals USD0.179m / USD13.599m; blank units 2/2.
+- Workbook totals Import USD250.699m / Export USD808.353m. Embassy May-2026 official FY25-26 values import USD250.70m / export USD974.77m; later TradeStat-derived 29-Oct-2026 summary reports export ~USD808m/import ~USD251m. Export scope conflict USD166.417m remains OPEN; do not promote.
+- Gravita India (NSE GRAVITA) has Romania operations and recycler business; workbook Romania-origin aluminium scrap USD3.747m, but no importer/counterparty evidence. No exact issuer link.
+- Report docs/GCR_CONTINUATION410_RESEARCH_VERIFICATION76_PART5_ROMANIA_FOUR_FILE_HS8_AND_EXPORT_SCOPE_ISSUER_GATE_20261203.md; next RWA Rwanda.
