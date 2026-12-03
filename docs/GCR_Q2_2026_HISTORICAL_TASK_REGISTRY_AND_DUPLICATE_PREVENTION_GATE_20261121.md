@@ -1803,3 +1803,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | TZA Tanzania | TANZANIA_REP_IMPORT_QUANTITY.xlsx (310 rows) and TANZANIA_REP_EXPORT_QUANTITY.xlsx (5,909 rows); raw SHA-256 in C417 report | Quantity-only partial; strict HS8 270/310 import, 5,700/5,909 export; 40/209 non8; blank descriptions 0/29; blank units 2/3; no value files; no pair or issuer linkage; FY25-26 and FY26-27 months mixed | Reuse quantity-only audit. Reopen only on matching value files for both directions from same extraction, source receipt/filter, timestamp, HS mapping vintage or source-backed correction. Keep non8 unchanged and units separate. |
 - Detail report docs/GCR_CONTINUATION417_RESEARCH_VERIFICATION76_PART5_TANZANIA_QUANTITY_ONLY_HS8_INVENTORY_AUDIT_20261203.md.
+
+
+## Continuation 415 — TZA Tanzania merchandise HS8 route fingerprint (2026-12-03)
+| Country | Evidence / exact file set | Status | Duplicate decision / reopen only if |
+|---|---|---|---|
+| TZA Tanzania | TANZANIA_REP_IMPORT_VALUE_INR_USD.xlsx + TANZANIA_REP_IMPORT_QUANTITY.xlsx (310 rows each); TANZANIA_REP_EXPORT_VALUE_INR_USD.xlsx + TANZANIA_REP_EXPORT_QUANTITY.xlsx (5,909 rows each); raw SHA-256 in C415 report; Country Name = TANZANIA REP | Pair PASS (310/310; 5,909/5,909); strict HS8 Import 270/310, Export 5,700/5,909 PARTIAL; 40/209 non8; 29 blank export descriptions; blank units 2 import / 3 export; FY25-26 12 months; combined USD9.022712bn matches HCI rounded USD9.02bn; source receipt/timestamp/HS vintage UNKNOWN; product-country channels TVS/Bajaj/M&M/Escorts/Hester verified but exact HS8 shipment NOT_ESTABLISHED | Reuse unchanged exact-pair QA. Reopen only on new raw file version, official filter/query receipt, extract timestamp, HS mapping vintage, source correction for non8/blank fields, or named importer/exporter/consignee shipment allocation. Do not repeat TZA C266 BOP net-only route. |
+- Detail report: `docs/GCR_CONTINUATION415_RESEARCH_VERIFICATION76_PART5_TANZANIA_FOUR_FILE_HS8_COPPER_PETROLEUM_AND_ISSUER_GATE_20261203.md`.
