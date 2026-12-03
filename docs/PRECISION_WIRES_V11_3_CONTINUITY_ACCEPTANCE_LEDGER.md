@@ -2235,3 +2235,11 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Hindalco official copper due-diligence report (1-Aug-2024 to 30-Sep-2025) lists Peru among copper sourcing countries; no Peru-specific volume/value/supplier/HS8 importer allocation or earnings materiality. Country-origin link only.
 - PER remains active highest-priority queue task; no higher-ranked independent task authorized. Parent PER BLOCKED / NOT_ACCEPTED; fixed-63 Top-HS8 matrix, 40/25/20/10/5 composite, country rank, issuer materiality and synchronized market response remain NOT_COMPUTED/NOT_CERTIFIED. GCR NOT_COMPLETE; no stock signal.
 - Next gate: official Peru-specific TIA/TRADESTAT extraction receipt with filters/timestamp/original bytes; FY25-26 missing monthly payloads; FY26-27 mapping effective-vintage; issuer shipment/procurement allocation. ₹0; fixed cohort and all production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 78 — Part 4 / GCR Continuation 431 — Peru TIA filter contract (2026-12-03)
+- C431 report: `docs/GCR_CONTINUATION431_RESEARCH_VERIFICATION78_PART4_PERU_TIA_FILTER_CONTRACT_AND_EXECUTION_BOUNDARY_20261203.md`.
+- Re-fetched current ledger, queue, registry and C430; reused all existing Peru annual/V3 pair QA, mapping, market-impact matrix and FY26-27 Apr–Sep files. No PASS work rerun.
+- Inspected live official TIA Data Extraction controls: FY/CY, months, PERU country, Import/Export/Both, HS8, Value/Volume and USD/INR display units; official manual confirms CSV/XLSX export. Portal says current data use FY2026-27 mapping but lists downloadable mappings only through FY2025-26; imports/exports include re-import/re-export and unspecified-country caveats.
+- Form was not submitted and no filtered Peru download/receipt/raw bytes were returned. Therefore no new data admitted; FY25-26 monthly imports/exports, query receipt and FY26-27 effective mapping proof remain open. Parent PER BLOCKED / NOT_ACCEPTED; GCR NOT_COMPLETE / NOT_CERTIFIED.
+- PER remains active highest-priority task; no country switch. Fixed cohort and all production invariants unchanged; ₹0; UNKNOWN neither PASS nor FAIL.
