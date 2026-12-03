@@ -1922,3 +1922,10 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 |---|---|---|---|---|---|
 | C430 | PER — official TIA mapping-vintage context + Library delta | Rechecked live official TIA portal/FAQ, Hindalco country-origin disclosure, current Peru Library tree and targeted searches for missing monthly payloads and receipts. | Bounded audit COMPLETED; parent Peru task BLOCKED / NOT_ACCEPTED; GCR NOT_COMPLETE. | Reuse C426-C429, existing FY25-26 annual files/mapping/V3 pair QA, FY26-27 Apr-Sep four files, C429 market-impact matrix. No pair QA rerun; duplicate search hits not new bytes. | Peru-specific TIA/TRADESTAT receipt; FY25-26 March Export and complete monthly Import Value/Quantity; official FY26-27 mapping file/effective date; issuer shipment/procurement materiality; later synchronized market panel. |
 - C430 report: `docs/GCR_CONTINUATION430_RESEARCH_VERIFICATION78_PART3_PERU_TIA_OFFICIAL_VINTAGE_AND_LIBRARY_DELTA_20261203.md` (commit `b76df0c306d29990e3863d60bbee93d97ac75fa5`).
+
+
+## Continuation 431 — duplicate-prevention registry entry (2026-12-03)
+| Continuation | Country / scope | Work performed | Acceptance | Reuse / do not repeat | Open dependency |
+|---|---|---|---|---|---|
+| C431 | PER — official TIA Data Extraction filter contract | Inspected official live TIA form and user manual; recorded exact query dimensions and data caveats. | Bounded UI-contract audit COMPLETED; no query submission/download; parent PER BLOCKED / NOT_ACCEPTED. | Reuse C426-C430 and all existing Peru annual/V3 pair QA, mapping, matrix and FY26-27 Apr–Sep files. Do not rerun PASS QA or treat UI controls as source receipt. | Submit Peru FY25-26 monthly HS8 Import/Export Value/Volume queries; preserve filter receipt, timestamp, original CSV/XLSX and hashes; obtain FY26-27 mapping file/effective date; issuer shipment materiality. |
+- C431 report: `docs/GCR_CONTINUATION431_RESEARCH_VERIFICATION78_PART4_PERU_TIA_FILTER_CONTRACT_AND_EXECUTION_BOUNDARY_20261203.md`.
