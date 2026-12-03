@@ -3160,3 +3160,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Source/filter receipts, extraction timestamps, effective mapping vintage and issuer source/contract evidence remain NOT_CAPTURED. Poland not FULL_PASS; fixed-63 matrix NOT_CERTIFIED.
 - Report docs/GCR_CONTINUATION376_RESEARCH_VERIFICATION75_PART3_POLAND_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md commit 3c4a84c47d08976c5a9ed2108db43a5e4d0bef40; manifest commit ff5a14b14209e5e86592d64f12fa57824e7f1108.
 - Next: continue remaining NOT_INVENTORIED cohort countries, then official provenance/vintage and issuer evidence. ₹0; fixed cohort and production invariants unchanged; UNKNOWN is neither PASS nor FAIL.
+
+
+## GCR Continuation 377 — Argentina ARG Library four-file HS8 pairing gate (2026-12-03)
+- Argentina FY2025-26 Import Value/Quantity exact join 300/300; Export Value/Quantity 2,482/2,482; zero unmatched/duplicate/description/country mismatches; non-8-digit codes 17 Import / 40 Export; pair PASS, strict-HS8 PARTIAL; provenance/vintage UNKNOWN; issuer materiality NOT_ESTABLISHED.
+- Strict-HS8 annual USD leaders and four raw-file SHA-256 values recorded in `docs/GCR_CONTINUATION377_RESEARCH_VERIFICATION75_PART4_ARGENTINA_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md`.
+- Do not repeat unchanged Argentina pair QA. Reopen only on new raw file version, source/filter receipt, mapping-vintage proof, or issuer executed shipment/contract evidence. Continue remaining NOT_INVENTORIED fixed-cohort countries. No composite/rank/stock signal; ₹0; UNKNOWN neither PASS nor FAIL.
