@@ -2186,3 +2186,8 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Source filter/export receipt, authenticated extraction timestamp/timezone and effective FY25-26 HS mapping vintage remain UNKNOWN. Issuer financial materiality, national HS8 customs allocation and synchronized NSE/sector/FX/copper/VIX/FPI-DII and matured H+1/H+3/H+5 panels remain NOT_CAPTURED. No GCR rank or stock signal authorized.
 - Next: investigate the CHL row-count discrepancy only if prior raw version/receipt becomes available; recover TIA/DGCIS filter/source/vintage; seek KCL Chile-origin procurement value/volume and segment materiality from official filings; keep HINDCOPPER exploratory status separate. Continue next unfinished country/product gate.
 - ₹0; no production change, workflow dispatch, or trading rule modification. Fixed 63 cohort, Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Fixed-63 inventory status after GCR C425 (2026-12-03)
+- Current fixed-63 manifest read-back: 63 rows / 63 unique codes; PATH_CHECKED 28; FILES_FOUND_PAIRING_PASS_COVERAGE_EXCEPTION_OPEN 18; FILES_FOUND_PAIRING_PASS 9; EXCEPTION_AUDITED_PARTIAL 6; FILES_FOUND_PATH_ALIAS_UNRESOLVED 2; NOT_INVENTORIED 0.
+- This supersedes the C422/C421 snapshot counts (29 PATH_CHECKED / 17 pairing-pass coverage-exception) because CHL advanced after C425's current raw-file pair audit. No country has been promoted to FULL_PASS by this status-count update. Provenance/vintage, issuer shipment allocation, financial materiality and market response remain separate gates.
