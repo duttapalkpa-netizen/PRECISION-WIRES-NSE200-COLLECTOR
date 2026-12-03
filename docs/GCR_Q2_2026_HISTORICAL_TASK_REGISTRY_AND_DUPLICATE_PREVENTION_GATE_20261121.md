@@ -1653,3 +1653,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | GEO Georgia | Four FY25-26 Library workbooks | Import 92/92; Export 1,658/1,658; strict HS8 90/92 and 1,573/1,658; workbook total USD432.200m close to MEA 432.21m; non8 export USD79.844m incl 7-digit frozen meat USD70.224m; KEC country project only | CLOSED unchanged pair QA | New raw version, source filter receipt/vintage, official correction of 7-digit code, or issuer-specific shipment/contract/product disclosure |
 | BLR Belarus | Four FY25-26 Library workbooks | Import 105/105; Export 765/765; strict HS8 105/105 and 750/765; workbook total USD124.017m matches Embassy/DoC 124.02m; non8 export USD12.461m incl 3049900 USD10.921m; BHEL historic Grodno project only | CLOSED unchanged pair QA | New raw version, source filter receipt/vintage, official classification correction, or issuer-specific shipment/contract/product disclosure |
 - Reports C384 and C385; fixed-63 manifest updated. Continue next NOT_INVENTORIED row; no rank/composite/stock signal.
+
+
+## Continuation 386 — GIN Guinea fixed-63 trade and issuer-product gate (2026-12-03)
+| Country | Evidence | Result | Duplicate decision | Reopen only if |
+|---|---|---|---|---|
+| GIN Guinea | Four FY25-26 Library Data workbooks; exact HS string joins | Import 30/30; Export 2,675/2,675; strict HS8 29/30 and 2,563/2,675; no unmatched/duplicates/description/country mismatch; totals USD2,414.012m match Embassy/DoC 2,414.01m; non8 import 8013100 cashew USD138.529m, non8 export USD9.520m; Ashapura Minechem listed Guinea bauxite operations verified but India-bound shipment not established | CLOSED unchanged pair QA | New raw version, official filter/vintage receipt, official HS correction for cashew code, Ashapura destination/bill-of-entry/customer evidence, or gold importer identity evidence |
+- Report C386 `docs/GCR_CONTINUATION386_RESEARCH_VERIFICATION76_PART3_GUINEA_FOUR_FILE_HS8_PAIR_AND_LISTED_ISSUER_PRODUCT_GATE_20261203.md`; manifest updated. Continue next NOT_INVENTORIED row; no country rank/composite/stock signal.
