@@ -1660,3 +1660,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|---|
 | GIN Guinea | Four FY25-26 Library Data workbooks; exact HS string joins | Import 30/30; Export 2,675/2,675; strict HS8 29/30 and 2,563/2,675; no unmatched/duplicates/description/country mismatch; totals USD2,414.012m match Embassy/DoC 2,414.01m; non8 import 8013100 cashew USD138.529m, non8 export USD9.520m; Ashapura Minechem listed Guinea bauxite operations verified but India-bound shipment not established | CLOSED unchanged pair QA | New raw version, official filter/vintage receipt, official HS correction for cashew code, Ashapura destination/bill-of-entry/customer evidence, or gold importer identity evidence |
 - Report C386 `docs/GCR_CONTINUATION386_RESEARCH_VERIFICATION76_PART3_GUINEA_FOUR_FILE_HS8_PAIR_AND_LISTED_ISSUER_PRODUCT_GATE_20261203.md`; manifest updated. Continue next NOT_INVENTORIED row; no country rank/composite/stock signal.
+
+
+## Continuation 387 — MNG trade-overlay route fingerprint (2026-12-03)
+| Country | Evidence / exact file set | Status | Duplicate decision / reopen only if |
+|---|---|---|---|
+| MNG Mongolia | Four Library files: MONGOLIA_IMPORT_HS8_VALUE.xlsx + MONGOLIA_IMPORT_HS8_QUANTITY.xlsx; MONGOLIA_EXPORT_HS8_VALUE.xlsx + MONGOLIA_EXPORT_HS8_QUANTITY.xlsx; FY2025-26 label; raw SHA-256 recorded in C387 report | Pairing PASS (10/10 import; 476/476 export); strict HS8 import 10/10 PASS, export 464/476 PARTIAL; import monthly coverage PARTIAL (April absent, 10 rows); provenance/vintage UNKNOWN; exact listed issuer-HS8 link NOT_ESTABLISHED | Reuse accepted pair QA; do not repeat unchanged file matching. Reopen only on a new import workbook with missing April/full scope, official filter receipt/query parameters, extract timestamp, HS mapping vintage, or transaction-level exporter/consignee/contract evidence. Keep seven-digit strings unchanged. |
+- Separate national BOP MNG route history C179–C235 remains PARTIAL/BLOCKED; no repeat of known inaccessible PxWeb/API URLs through the same reader. Trade overlay does not close BOP portfolio-flow validation.
