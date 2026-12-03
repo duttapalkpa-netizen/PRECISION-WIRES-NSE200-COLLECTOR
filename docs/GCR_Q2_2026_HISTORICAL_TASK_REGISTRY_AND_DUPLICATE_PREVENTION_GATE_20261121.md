@@ -1631,3 +1631,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|---|
 | ECU Ecuador | Four FY25-26 Library Data workbooks; exact HS string joins | Import 108/108; Export 1,976/1,976; zero unmatched/duplicates/description/country mismatches; non-8-digit 6/21; blank Unit Name 0/2; pair PASS, strict HS8 PARTIAL; workbook USD totals Import 126.738m / Export 447.421m; MEA FY24-25 bilateral USD668.53m and crude oil >50% of trade in last two FYs, no crude leader in workbook; country-level company presence known, HS8 attribution not established | CLOSED for unchanged pair QA; COVERAGE_EXCEPTION_OPEN | New raw file version, official TIA/DGCIS filter/export receipt, extraction timestamp/effective mapping vintage, crude-oil/full-period reconciliation, or issuer-specific executed shipment/contract/product allocation evidence |
 - Report `docs/GCR_CONTINUATION382_RESEARCH_VERIFICATION76_PART2_ECUADOR_FOUR_FILE_HS8_PAIR_AND_ISSUER_GATE_20261203.md`; manifest updated. Continue next NOT_INVENTORIED row; no rank/composite/stock signal.
+
+
+## Continuation 383 — CRI Costa Rica fixed-63 trade inventory gate (2026-12-03)
+| Country | Evidence | Result | Duplicate decision | Reopen only if |
+|---|---|---|---|---|
+| CRI Costa Rica | Four FY25-26 Library Data workbooks; exact HS string joins | Import 136/136; Export 1,364/1,364; zero unmatched/duplicates/description/country mismatches; non-8-digit 1/23; blank Unit Name 0/2; pair PASS, strict HS8 PARTIAL; workbook totals USD391.496m, aligned with PIB rounded FY25-26 bilateral USD391m; MEA country-presence companies named, HS8 issuer link not established | CLOSED for unchanged pair QA | New raw file version, official TIA/DGCIS filter/export receipt, extraction timestamp/effective mapping vintage, source mismatch, or issuer-specific executed shipment/contract/product allocation evidence |
+- Report `docs/GCR_CONTINUATION383_RESEARCH_VERIFICATION76_PART2_COSTA_RICA_FOUR_FILE_HS8_PAIR_AND_ISSUER_GATE_20261203.md`; manifest updated. Continue next NOT_INVENTORIED row; no rank/composite/stock signal.
