@@ -3541,3 +3541,12 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Acceptance: four source workbooks inspected; 14/14 exception rows paired; source-description completeness 0/14; official SUNAT resolution search facility identified but result-level search pending; DGCIS FY26-27 master directory/version NOT_VERIFIED; bilateral concordance NOT_LOCATED; certified mappings 0/14; Peru parent BLOCKED / NOT_ACCEPTED; GCR Peru NOT_COMPLETE / NOT_CERTIFIED.
 - Next: obtain item-level commercial invoice/packing-list/technical descriptions for the 14 affected lines, or equivalent official customs line data; search SUNAT resolution portal against those actual descriptions; independently obtain the DGCIS 2024/2026 current 8-digit schedule and effective-date evidence. Only then escalate the irreducible product-specific cases for SUNAT clarification. No external contact made.
 - Controls: ₹0 research spend; fixed 63-country cohort; V11.3 production selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged; UNKNOWN neither PASS nor FAIL; no trade value redistribution, issuer exposure, country rank or stock signal.
+
+
+## Continuation 439 — Fixed-63 trade-to-issuer preflight / stop-rule reaffirmation (2026-12-03)
+- Latest fixed-63 inventory has 63 rows: 28 PATH_CHECKED, 18 FILES_FOUND_PAIRING_PASS_COVERAGE_EXCEPTION_OPEN, 9 FILES_FOUND_PAIRING_PASS, 6 EXCEPTION_AUDITED_PARTIAL, 2 FILES_FOUND_PATH_ALIAS_UNRESOLVED. This is not a completed product/issuer ranking; market_panel_status remains UNKNOWN_NOT_CAPTURED for all 63.
+- Fresh Library search found no new Peru invoice descriptions/specifications/CAS, TIA receipt, or FY26-27 DGCIS mapping version/effective-date proof. Existing C435/C437 files only.
+- PER remains BLOCKED / NOT_ACCEPTED. C438/C439 confirm the missing evidence boundary. No external contact made.
+- Queue stop rule remains: do not switch country until an updated queue explicitly ranks an independent task above PER. This continuation did not authorize a country switch.
+- Full 63-country product/issuer matrix NOT_COMPUTED / NOT_CERTIFIED; no GCR rank or stock signal.
+- Detail: docs/GCR_CONTINUATION439_FIXED63_TRADE_TO_ISSUER_PREFLIGHT_AND_PERU_BLOCKER_20261203.md.
