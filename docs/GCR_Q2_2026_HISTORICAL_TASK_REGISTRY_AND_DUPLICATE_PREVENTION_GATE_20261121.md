@@ -1791,11 +1791,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Detail report docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_TAJIKISTAN_FOUR_FILE_HS8_PERIOD_AND_AJANTPHARM_GATE_20261203.md.
 
 
-## Continuation 414 — SLV raw-file row-coverage duplicate-prevention correction (2026-12-03)
+## C413-R1 — SLV raw-file row-coverage duplicate-prevention correction (2026-12-03)
 | Country | Evidence / corrected status | Duplicate decision / reopen only if |
 |---|---|---|
 | SLV El Salvador | Exact same export value/quantity raw hashes; both 1,087 rows and exact ordered HS-string joins. Strict HS8 1,077/1,087 both; ten non8; two blank units. Export monthly sum USD184.421340m, import USD3.899354m; official FY25-26 benchmark mismatch remains OPEN. | Supersedes C413 927/996/69-quantity-only claim; do not rerun unchanged raw QA. Reopen only on new raw bytes, official DGCIS/TIA receipt/filter/extract timestamp/HS vintage, official correction of the aggregate mismatch, or transaction-level exporter/consignee shipment evidence. |
-- C414 correction report: docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_RAW_FILE_ROW_COVERAGE_CORRECTION_20261203.md.
+- C413-R1 correction report: docs/GCR_CONTINUATION413A_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_RAW_FILE_ROW_COVERAGE_CORRECTION_20261203.md.
 
 
 ## Continuation 415 — TZA Tanzania merchandise HS8 route fingerprint (2026-12-03)
