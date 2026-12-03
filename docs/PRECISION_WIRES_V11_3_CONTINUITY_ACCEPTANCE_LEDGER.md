@@ -1850,3 +1850,11 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Source/filter receipts, extraction timestamps, effective mapping vintage and issuer source/contract evidence remain NOT_CAPTURED. Poland not FULL_PASS; fixed-63 matrix NOT_CERTIFIED.
 - Report docs/GCR_CONTINUATION376_RESEARCH_VERIFICATION75_PART3_POLAND_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md commit 3c4a84c47d08976c5a9ed2108db43a5e4d0bef40; manifest commit ff5a14b14209e5e86592d64f12fa57824e7f1108.
 - Next: continue remaining NOT_INVENTORIED cohort countries, then official provenance/vintage and issuer evidence. ₹0; fixed cohort and production invariants unchanged; UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 75 — Part 4 / GCR Continuation 377 (2026-12-03)
+- Mandatory preflight: reopened current Ledger, GCR Priority Queue, Historical Task Registry, RV75 Part-1/2/3 reports and fixed-63 inventory. Reused accepted PASS/exception work; no repeat of MYS/KAZ/POL or C373 CHN/IDN/THA/VNM/PHL exception audits. Fixed cohort remains 63 unique codes.
+- Argentina (ARG) selected from NOT_INVENTORIED after Library semantic search located four FY2025-26 workbooks. Import Value/Quantity exact HS string join 300/300; Export Value/Quantity 2,482/2,482. Zero unmatched, duplicate, blank-HS, shared-description or country-label mismatches. Quantity files have no blank Unit Name.
+- Strict numeric HS8: Import 283/300 (17 non-8-digit); Export 2,442/2,482 (40 non-8-digit). Pairing PASS for both legs; strict-HS8 PARTIAL. No padding/fuzzy/parent substitution/unit conversion. Raw SHA-256 and top-10 strict-HS8 USD leaders recorded in the Part-4 report.
+- Product leaders are descriptive bilateral trade only; source/filter receipts, extraction timestamp and mapping vintage NOT_CAPTURED; issuer materiality NOT_ESTABLISHED; market panel UNKNOWN. No country rank/composite/stock signal.
+- Report `docs/GCR_CONTINUATION377_RESEARCH_VERIFICATION75_PART4_ARGENTINA_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md`; fixed-63 manifest updated. Next: continue remaining NOT_INVENTORIED country rows, then source-vintage and issuer evidence. ₹0; fixed cohort and all production invariants unchanged; UNKNOWN is neither PASS nor FAIL.
