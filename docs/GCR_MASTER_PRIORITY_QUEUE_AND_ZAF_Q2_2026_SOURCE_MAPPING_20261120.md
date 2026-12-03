@@ -3439,3 +3439,11 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Queue stop rule: switch only to independent tasks explicitly ranked above PER if official inputs inaccessible. No such higher-ranked independent task found in the current fetched queue; do not switch countries or invent a completion.
 - Fixed-63 comparable Top-HS8 matrix remains NOT_COMPUTED / NOT_CERTIFIED; 40/25/20/10/5 score, country ranking, issuer materiality and synchronized market response remain NOT_COMPUTED/UNKNOWN. No GCR completion claim or stock signal.
 - Detail: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLETION_PREFLIGHT_AND_PERU_SOURCE_BLOCKER_20261203.md. Next trigger: official Peru source receipts/raw monthly payloads and applicable mapping-vintage proof, or a newly ranked higher-priority independent task. ₹0; cohort and all production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## C429 queue status update (2026-12-03)
+- PER remains the active highest-priority country task under the C428 stop-rule snapshot; no independent task is authorized above PER. Do not switch countries absent a newly fetched queue explicitly changing that priority.
+- C429 completed a bounded read-back of the existing FY25-26 Peru Market Impact Matrix against the V3 mapped workbook. This closes only the read-back subtask, not the parent country gate.
+- PER remains BLOCKED / NOT_ACCEPTED pending official TIA filter/export receipt and extraction timestamp, FY26-27 mapping effective-vintage proof, missing FY25-26 monthly payloads and issuer shipment/counterparty materiality. Existing pair QA remains reused; no rerun.
+- Next action: wait for/inspect new official source receipts or original monthly files in Library; then validate only the newly arrived evidence and proceed to issuer and synchronized market-response gates. No country ranking or stock signal.
+- C429 report: `docs/GCR_CONTINUATION429_RESEARCH_VERIFICATION78_PART2_PERU_MARKET_IMPACT_MATRIX_READBACK_AND_ISSUER_GATE_20261203.md` (commit `43bc4622fa7282c6cd7ec9d7c58a7132d7554d58`).
