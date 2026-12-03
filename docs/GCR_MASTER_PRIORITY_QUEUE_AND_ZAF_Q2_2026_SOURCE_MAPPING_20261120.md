@@ -3323,3 +3323,11 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Import files only contain four FY25-26 month columns (Dec–Mar) plus five FY26-27 months; four-month subtotal USD0.791819m equals rounded Embassy annual import USD0.79m but missing eight months remain unverified. Export has all 12 FY25-26 months plus six FY26-27; FY25-26 sum USD58.120273m aligns official USD58.12m.
 - Export leaders: HS30049099 retail medicines USD18.084m, HS17011490 cane sugar USD3.042m, HS30042019 cephalosporins USD2.104m, HS69072100 tiles USD1.430m. Non8 USD7.975m incl 2023000 frozen bovine meat USD7.175m.
 - Historical Ajanta Pharma pharma plant reference is not current shipment attribution. Exact issuer-HS8 link NOT_ESTABLISHED. Report docs/GCR_CONTINUATION401_RESEARCH_VERIFICATION76_PART5_TAJIKISTAN_FOUR_FILE_MIXED_VINTAGE_HS8_ISSUER_GATE_20261203.md. Next fixed-63 country TLS.
+
+
+## GCR Continuation 414 — Tajikistan TJK four-file FY2025-26 trade overlay (2026-12-03)
+- Four Library workbooks found: Import 5 rows, Export 641 rows. Exact source HS-code cell pair joins PASS 5/5 and 641/641; zero unmatched/duplicates/country mismatch. Strict HS8 import 5/5; export 609/641 (32 non8 unchanged); three blank export descriptions; two whitespace-only export quantity units.
+- Import only has four FY25-26 monthly columns (USD0.791819m visible subtotal) plus FY26-27 columns. Export has twelve FY25-26 columns (USD58.120273m) plus FY26-27 columns. Official Embassy/PIB FY25-26 export USD58.12m and import USD0.79m; export reconciles; import month coverage remains partial.
+- Top export HS30049099 retail medicines USD18.084188m; HS2023000 seven-digit frozen bovine meat USD7.175414m; sugar HS17011490 USD3.041579m; cephalosporins HS30042019 USD2.103654m. Import visible 4-month HS13019013 asafoetida USD0.791819m.
+- Ajanta Pharma (NSE AJANTPHARM) is a historic Tajik pharma-plant/country-sector lead per MEA, but current HS8 shipment allocation is NOT_ESTABLISHED. Source receipt, extraction timestamp and HS mapping vintage UNKNOWN.
+- Report docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_TAJIKISTAN_FOUR_FILE_HS8_PERIOD_AND_AJANTPHARM_GATE_20261203.md. C240 BOP route is separate and not repeated. Next fixed-63 NOT_INVENTORIED member TLS Timor-Leste after fresh preflight; no country rank/composite/stock signal.
