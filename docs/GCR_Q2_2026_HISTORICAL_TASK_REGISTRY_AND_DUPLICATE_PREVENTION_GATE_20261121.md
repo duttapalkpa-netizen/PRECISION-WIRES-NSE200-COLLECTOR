@@ -1731,3 +1731,8 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | PAN Panama Republic | Four generic-named workbooks; all rows country label PANAMA REPUBLIC; hashes in C408 report | Pair PASS (154/154; 1,900/1,900); strict HS8 import 154/154, export 1,825/1,900; unit blanks 1/2; source-vintage and shipment-origin/issuer link UNKNOWN | New source version, filter receipt, mapping vintage, shipment origin/consignee or exporter/invoice allocation |
 - Detail docs/GCR_CONTINUATION408_RESEARCH_VERIFICATION76_PART5_PANAMA_FOUR_FILE_HS8_TRADE_AND_ISSUER_GATE_20261203.md; do not re-run unchanged pair QA or assign company flows without evidence.
+## Continuation 409 — PRY Paraguay duplicate-prevention fingerprint (2026-12-03)
+| Country | Evidence | Result | Reopen only if |
+|---|---|---|---|
+| PRY Paraguay | PARAGUAY_IMPORT_HS8.xlsx and PARAGUAY_EXPORT_HS8.xlsx; Value/Quantity/Combined/Validation tabs | Pair PASS 48/48 and 1,190/1,190; strict import 48/48, export 1,186/1,190; 4 non8; 2 blank export units; HS38089362 description conflict; UPL/M&M product-country channel only | New workbook/source correction for HS38089362, source receipt/HS vintage, exporter/invoice/consignee allocation |
+- Detail docs/GCR_CONTINUATION409_RESEARCH_VERIFICATION76_PART5_PARAGUAY_TWO_WORKBOOK_FOUR_TAB_HS8_UPL_MAHINDRA_GATE_20261203.md. Do not rerun unchanged pairing or map HS38089362 to Pethidine/UPL without source correction.
