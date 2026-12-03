@@ -1589,3 +1589,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|---|
 | POL Poland | Four FY25-26 Import/Export Value/Quantity workbooks | Import 1,938/1,938; Export 3,451/3,451; zero unmatched/duplicate/description/country mismatches; non-8-digit 32/109; Quantity files each have one blank Unit Name; pair PASS, strict HS8 PARTIAL; provenance/vintage UNKNOWN | CLOSED for current unchanged four-file pair QA | New raw file version, source receipt/filter proof, mapping vintage, or discovered source mismatch |
 - Report docs/GCR_CONTINUATION376_RESEARCH_VERIFICATION75_PART3_POLAND_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md commit 3c4a84c47d08976c5a9ed2108db43a5e4d0bef40; manifest commit ff5a14b14209e5e86592d64f12fa57824e7f1108.
+
+
+## Continuation 377 — ARG Argentina fixed-63 trade inventory gate (2026-12-03)
+| Country | Evidence | Result | Duplicate decision | Reopen only if |
+|---|---|---|---|---|
+| ARG Argentina | Four FY25-26 Import/Export Value/Quantity Library workbooks; exact HS string joins | Import 300/300; Export 2,482/2,482; zero unmatched/duplicates/description/country mismatches; non-8-digit 17/40; pair PASS, strict HS8 PARTIAL; source receipt/vintage UNKNOWN; issuer materiality NOT_ESTABLISHED | CLOSED for current unchanged four-file pair QA | New raw file version, official TIA filter/export receipt, mapping vintage proof, source mismatch or issuer executed shipment/contract evidence |
+- Report `docs/GCR_CONTINUATION377_RESEARCH_VERIFICATION75_PART4_ARGENTINA_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md`. Continue remaining NOT_INVENTORIED cohort rows; do not infer country absence from missing file hits.
