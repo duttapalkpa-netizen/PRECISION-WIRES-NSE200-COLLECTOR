@@ -1667,3 +1667,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | MNG Mongolia | Four Library files: MONGOLIA_IMPORT_HS8_VALUE.xlsx + MONGOLIA_IMPORT_HS8_QUANTITY.xlsx; MONGOLIA_EXPORT_HS8_VALUE.xlsx + MONGOLIA_EXPORT_HS8_QUANTITY.xlsx; FY2025-26 label; raw SHA-256 recorded in C387 report | Pairing PASS (10/10 import; 476/476 export); strict HS8 import 10/10 PASS, export 464/476 PARTIAL; import monthly coverage PARTIAL (April absent, 10 rows); provenance/vintage UNKNOWN; exact listed issuer-HS8 link NOT_ESTABLISHED | Reuse accepted pair QA; do not repeat unchanged file matching. Reopen only on a new import workbook with missing April/full scope, official filter receipt/query parameters, extract timestamp, HS mapping vintage, or transaction-level exporter/consignee/contract evidence. Keep seven-digit strings unchanged. |
 - Separate national BOP MNG route history C179–C235 remains PARTIAL/BLOCKED; no repeat of known inaccessible PxWeb/API URLs through the same reader. Trade overlay does not close BOP portfolio-flow validation.
+
+
+## Continuations 388–389 — fixed-63 country trade route fingerprint (2026-12-03)
+| Country | Evidence / file set | Status | Duplicate decision / reopen only if |
+|---|---|---|---|
+| AGO Angola | Exact-name/semantic Library searches; recursive inspection of /DGCIS Trade Data, /Trade Data, /Trade_Data, /TradeData; no Angola country folder/file in inspected roots | PATH_CHECKED; not proof of absence/no trade | Reopen on new Angola country folder/files, official extract receipt or distinct Library path; do not use proxies |
+| ALB Albania | Four CSVs under /Trade Data/ALBANIA: PAIR_B import value/volume (13 rows); PAIR_A export value/volume (701 rows) | Pair PASS 13/13 and 701/701; strict HS8 PASS both directions; 2 blank export units; export rounded-line USD26k residual; source filter/timestamp/HS vintage UNKNOWN; exact listed issuer-HS8 NOT_ESTABLISHED | Reuse unchanged pair QA. Reopen only on new raw file version, source receipt/filter, extract timestamp, mapping vintage, source-supported correction of blank units/rounding, or named issuer shipment/contract attribution |
+- C388–C389 detail: docs/GCR_CONTINUATIONS388_389_RESEARCH_VERIFICATION76_PART5_ANGOLA_PATH_CHECK_ALBANIA_FOUR_FILE_HS8_ISSUER_GATE_20261203.md.
