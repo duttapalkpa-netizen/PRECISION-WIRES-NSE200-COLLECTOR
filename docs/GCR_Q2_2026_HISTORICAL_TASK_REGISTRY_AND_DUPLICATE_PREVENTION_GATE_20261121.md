@@ -1582,3 +1582,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | MYS Malaysia | Four FY25-26 Import/Export Value/Quantity workbooks found by semantic Library search; exact code joins and strict-HS8 filter | Import 3,224/3,224 matched, Export 5,475/5,475 matched; zero unmatched/duplicate/description/country mismatches; non-8-digit 24/283; pair PASS, HS8 PARTIAL; provenance/vintage UNKNOWN | CLOSED for current four-file pair QA; do not rerun unchanged workbook pair audit | New raw files, official TIA filter/export receipts, mapping-vintage proof, source mismatch, or issuer executed shipment evidence |
 | KAZ Kazakhstan | Country folder contains two Import Quantity files and Export Value/Quantity; no Import Value located | Import Quantity files cell-content identical 113x17 but raw-byte hashes differ; Import Value remains missing | CLOSED for unchanged cell comparison; do not rerun; files are not independent content evidence | New distinct Import Value file/official source route or changed raw file |
 - Malaysia report docs/GCR_CONTINUATION375_RESEARCH_VERIFICATION75_PART2_MALAYSIA_KAZAKHSTAN_TRADE_PAIR_AUDIT_20261203.md; commit bc23cadfefa72576a453005b027e3b624591b4fb. Fixed-63 manifest commit 9db3c830eba961c5ba2e47ad1365e6b3b8a20d1c.
+
+
+## Continuation 376 — Poland Library four-file pairing gate (2026-12-03)
+| Country | Evidence | Result | Duplicate decision | Reopen only if |
+|---|---|---|---|---|
+| POL Poland | Four FY25-26 Import/Export Value/Quantity workbooks | Import 1,938/1,938; Export 3,451/3,451; zero unmatched/duplicate/description/country mismatches; non-8-digit 32/109; Quantity files each have one blank Unit Name; pair PASS, strict HS8 PARTIAL; provenance/vintage UNKNOWN | CLOSED for current unchanged four-file pair QA | New raw file version, source receipt/filter proof, mapping vintage, or discovered source mismatch |
+- Report docs/GCR_CONTINUATION376_RESEARCH_VERIFICATION75_PART3_POLAND_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md commit 3c4a84c47d08976c5a9ed2108db43a5e4d0bef40; manifest commit ff5a14b14209e5e86592d64f12fa57824e7f1108.
