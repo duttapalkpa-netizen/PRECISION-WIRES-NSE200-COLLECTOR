@@ -3383,3 +3383,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Corrected the UKR manifest row to match accepted C416/C419 evidence: three Library files exist (Import Value, Export Value, Export Quantity); only Import Quantity is missing.
 - Export quantity is present in /Trade_Data/UKRAINE/EXPORT_HS8 and pairs 1,474/1,474 with export value. The prior manifest row incorrectly omitted this file and mislabeled the export pair as value-only.
 - No new trade audit or continuation number assigned; existing C416/C419 reports remain authoritative. UKR stays EXCEPTION_AUDITED_PARTIAL because the import quantity pair is missing and HS8/provenance exceptions remain.
+
+
+## GCR Continuation 421 — Samoa WSM bounded trade-file path check (2026-12-03)
+- WSM was final NOT_INVENTORIED fixed-63 member after UZB C420. Exact/semantic Library searches for Samoa/Western Samoa HS8 trade files and recursive checks of four established roots found no country-specific workbook/folder.
+- Mark WSM PATH_CHECKED only, not "no trade". No proxy or mirror data substituted. Report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_BOUNDED_LIBRARY_HS8_TRADE_PATH_CHECK_20261203.md.
+- All 63 inventory rows now have a status; unresolved country product comparisons, source coverage, provenance, issuer attribution and ranking gates remain open. Do not claim 63 FULL_PASS or create GCR rank until the required evidence gates pass.
