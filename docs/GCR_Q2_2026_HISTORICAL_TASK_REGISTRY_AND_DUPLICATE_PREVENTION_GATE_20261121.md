@@ -1755,3 +1755,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | SLB Solomon Islands | Exact-name/semantic Library searches for FY2025-26 HS8 import/export value/quantity; one-level inspected roots /DGCIS Trade Data, /Trade Data, /Trade_Data, /TradeData | PATH_CHECKED only; no country-specific trade file set in inspected roots; import/export pair and HS8 NOT_TESTED | Do not repeat unchanged searches/folder checks. Reopen only on a new Solomon Islands-specific file/folder, validated country-labelled generic extract, official source receipt, extract timestamp or HS mapping vintage. Prior BOP C99/C132/C232 is separate and not a trade-overlay pass. |
 - Detail: docs/GCR_CONTINUATION412_RESEARCH_VERIFICATION76_PART5_SOLOMON_ISLANDS_BOUNDED_LIBRARY_HS8_TRADE_PATH_CHECK_20261203.md. Next: SLV.
+
+
+## Continuation 390 — SLV El Salvador trade-overlay route fingerprint (2026-12-03)
+| Country | Evidence / exact file set | Status | Duplicate decision / reopen only if |
+|---|---|---|---|
+| SLV El Salvador | EL_SALVADOR_IMPORT_HS8_VALUE.xlsx + EL_SALVADOR_IMPORT_HS8_QUANTITY.xlsx (31 rows each); EL_SALVADOR_EXPORT_HS8_VALUE.xlsx + EL_SALVADOR_EXPORT_HS8_QUANTITY.xlsx (1,087 rows each); 12 monthly columns; raw SHA-256 recorded in C390 report | Pair PASS 31/31 and 1,087/1,087; strict HS8 Import 31/31 PASS, Export 1,077/1,087 PARTIAL; two whitespace-only export quantity units; workbook sums differ from Embassy FY25-26 DGCIS/DGFT totals; source vintage UNKNOWN; TVS country/product-sector presence verified but exact HS8 shipment NOT_ESTABLISHED | Reuse unchanged pair QA; reopen only for new raw version, official filter/query receipt, extract timestamp, effective HS vintage, source explanation for USD20.131m combined mismatch, official correction for 10 non8 strings, unit evidence, or named shipment/contract/customer attribution |
+- Report C390: `docs/GCR_CONTINUATION390_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_FOUR_FILE_HS8_AND_LISTED_ISSUER_GATE_20261203.md`. Do not promote SLV to FULL_PASS or rank until open gates are resolved.
