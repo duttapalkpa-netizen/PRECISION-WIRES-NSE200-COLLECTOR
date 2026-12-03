@@ -3364,3 +3364,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Strict HS8: import value 354/364, export 1,393/1,474; non8 10/81 retained; blank descriptions 2/10; export blank units 2. FY25-26 totals Import USD850.674m / Export USD220.136m; close to HCI official USD851.03m / USD220.14m.
 - Top import sunflower oil HS15121110 USD780.094m. Top exports medicines HS30049099 USD20.322m, steel billets HS72071920 USD13.025m, food preparations HS21069099 USD11.141m. HCI names Dr Reddy's/Ranbaxy/Sun Group pharma presence; exact issuer HS8 shipment NOT_ESTABLISHED.
 - Report docs/GCR_CONTINUATION419_RESEARCH_VERIFICATION76_PART5_UKRAINE_THREE_FILE_PARTIAL_HS8_ISSUER_GATE_20261203.md. Next UZB.
+
+
+## C419 Ukraine issuer-source amendment (2026-12-03)
+- AWL Agri Business Limited (NSE AWL) Investor Day 2026 lists Ukraine as a crude sunflower-oil sourcing origin; Ukraine import HS15121110 is USD780.094m. This is a verified listed-issuer/country/product sourcing channel, not shipment attribution; do not assign the national amount to AWL.
+- Dr. Reddy's Laboratories (NSE DRREDDY) is Embassy-named as a Ukraine pharma representative-office channel; HS30 exports USD61.227m strict-HS8 subtotal, but no transaction-level company allocation. Sun Group is not silently resolved to Sun Pharma.
+- C419 detail report amended at commit 4ca9ce861486bc8ebc6c0304dfc962d4a467fb8b; import quantity remains missing, exact HS8 shipment attribution NOT_ESTABLISHED, source vintage UNKNOWN.
