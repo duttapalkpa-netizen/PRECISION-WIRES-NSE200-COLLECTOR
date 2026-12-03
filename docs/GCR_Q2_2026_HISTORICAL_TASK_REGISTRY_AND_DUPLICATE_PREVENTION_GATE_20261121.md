@@ -1861,3 +1861,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 ## C419-R1 — Ukraine AWL crude-sunflower product-country source correction (2026-12-03)
 - AWL Agri Business Limited (NSE: AWL) official Investor Day presentation filed with NSE identifies Ukraine, Russia and Argentina as crude-sunflower-oil sourcing origins. This verifies the company/product/country sourcing channel matching HS15121110, but does not allocate the national USD780.094m import line to AWL. Exact shipment allocation remains NOT_ESTABLISHED.
 - C419 canonical report: docs/GCR_CONTINUATION419_RESEARCH_VERIFICATION76_PART5_UKRAINE_THREE_FILE_PARTIAL_HS8_ISSUER_GATE_20261203.md. Reuse prior QA; reopen only on transaction-level importer/bill-of-entry/purchase-order evidence or new raw data.
+
+
+## Continuation 422 — fixed-63 cross-country issuer-product bridge duplicate-prevention fingerprint (2026-12-03)
+| Scope | Evidence source | Result | Duplicate decision / reopen only if |
+|---|---|---|---|
+| Fixed-63 country × product × listed issuer evidence bridge | C372 initial 12-country product screen plus C386/C403/C409/C413/C415/C419/C420 and other country audits; current 63-row manifest | Stage 1 evidence matrix compiled; inventory selection closed (0 NOT_INVENTORIED) but full matrix NOT_CERTIFIED. Verified country/product channels include AWL-Ukraine sunflower oil, Ashapura-Guinea bauxite, Hindalco-Peru copper origin, PPL/Chambal/Tata Chemicals-Morocco phosphate, UPL/M&M-Paraguay, TVS/Bajaj/Balaxi-El Salvador, TVS/Bajaj/M&M/Escorts-Tanzania, Dr Reddy/Spark Minda-Uzbekistan, Bajaj/Sun Pharma-Brazil. | Reuse existing country QA and issuer evidence. Do not repeat unchanged product arithmetic. Reopen only on new source receipts/vintage, official HS correction, shipment-level counterparty/contract evidence, or new issuer financial materiality disclosure. No score/rank/stock signal until comparable 63-country evidence accepted. |
+- C422 report docs/GCR_CONTINUATION422_RESEARCH_VERIFICATION76_PART5_FIXED63_CROSS_COUNTRY_PRODUCT_ISSUER_EVIDENCE_BRIDGE_STAGE1_20261203.md.
