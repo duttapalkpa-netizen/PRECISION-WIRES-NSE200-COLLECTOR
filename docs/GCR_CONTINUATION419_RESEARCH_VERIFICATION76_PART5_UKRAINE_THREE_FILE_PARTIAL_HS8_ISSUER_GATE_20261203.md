@@ -113,3 +113,7 @@ Overall: AWL's Ukraine crude-sunflower-oil sourcing and Dr. Reddy's Ukraine phar
 - Existing Ukraine national BOP C257/C258 gates were reused; no BOP re-query or workflow dispatch.
 - ₹0 spend, no paid APIs, no external contact, no production changes.
 - CORE-672, Engines A–E, production selector, RANKING_SCORE, +1 PRESSURE_FADE and IPO-PLX V2.0 unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Manifest synchronization note (2026-12-03)
+The fixed-63 inventory row was synchronized to the three-file evidence documented here: UKRAINE_EXPORT_QUANTITY.xlsx is present and the export value/quantity pair is PASS 1,474/1,474; only UKRAINE_IMPORT_QUANTITY.xlsx is missing. This is an administrative manifest correction, not a new audit or new raw-file version. UKR remains EXCEPTION_AUDITED_PARTIAL.
