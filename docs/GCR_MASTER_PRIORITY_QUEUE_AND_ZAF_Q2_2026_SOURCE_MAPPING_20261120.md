@@ -3316,3 +3316,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Workbook import USD3.899m/export USD155.432m vs Embassy FY25-26 import USD3.60m/export USD164.59m; aggregate reconciliation open.
 - TVS Motor official exclusive distributor, Bajaj official distributor and Balaxi FY26 El Salvador market presence verified. Motorcycle/scooter HS8 USD32.882m; retail medicine HS8 USD17.083m. No exact exporter allocation.
 - Report docs/GCR_CONTINUATION413_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_FOUR_FILE_HS8_PAIR_COVERAGE_AND_ISSUER_GATE_20261203.md; next TJK Tajikistan.
+
+
+## Continuation 401 — Tajikistan TJK four-file mixed-vintage HS8 overlay (2026-12-03)
+- Exact joins PASS: Import 5/5, Export 641/641; no unmatched/duplicates/description/country mismatch. Strict HS8 Import 5/5, Export 609/641; 32 non8 strings unchanged; two blank export units.
+- Import files only contain four FY25-26 month columns (Dec–Mar) plus five FY26-27 months; four-month subtotal USD0.791819m equals rounded Embassy annual import USD0.79m but missing eight months remain unverified. Export has all 12 FY25-26 months plus six FY26-27; FY25-26 sum USD58.120273m aligns official USD58.12m.
+- Export leaders: HS30049099 retail medicines USD18.084m, HS17011490 cane sugar USD3.042m, HS30042019 cephalosporins USD2.104m, HS69072100 tiles USD1.430m. Non8 USD7.975m incl 2023000 frozen bovine meat USD7.175m.
+- Historical Ajanta Pharma pharma plant reference is not current shipment attribution. Exact issuer-HS8 link NOT_ESTABLISHED. Report docs/GCR_CONTINUATION401_RESEARCH_VERIFICATION76_PART5_TAJIKISTAN_FOUR_FILE_MIXED_VINTAGE_HS8_ISSUER_GATE_20261203.md. Next fixed-63 country TLS.
