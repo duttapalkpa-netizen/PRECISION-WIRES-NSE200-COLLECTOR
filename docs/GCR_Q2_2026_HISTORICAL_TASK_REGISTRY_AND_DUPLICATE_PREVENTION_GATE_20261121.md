@@ -1822,3 +1822,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | UKR Ukraine | UKRAINE_IMPORT_VALUE.xlsx (364 rows); UKRAINE_EXPORT_VALUE.xlsx + UKRAINE_EXPORT_QUANTITY.xlsx (1,474 rows each); no import quantity companion in inspected /Trade_Data/UKRAINE/IMPORT_HS8 folder or targeted searches; raw SHA-256 in C416 report | Import quantity missing; import pair NOT_TESTED; export exact pair PASS 1,474/1,474; strict HS8 import 354/364, export 1,393/1,474; 10/81 non8; import 2 blank descriptions; export 10 blank descriptions and 2 blank units; official aggregate reconciliation rounded PASS; source receipt/timestamp/HS vintage UNKNOWN; pharma sector country link Dr Reddy's/Ranbaxy only, exact HS8 shipment NOT_ESTABLISHED | Reuse unchanged export pair QA. Reopen only on new raw files, missing import quantity workbook, official filter/query receipt, extraction timestamp, HS vintage, source corrections for non8/blank fields, or named importer/exporter/consignee shipment evidence. |
 - Detail report: `docs/GCR_CONTINUATION416_RESEARCH_VERIFICATION76_PART5_UKRAINE_THREE_FILE_HS8_SUNFLOWER_PHARMA_ISSUER_GATE_20261203.md`.
+
+
+## Continuation 419 — UKR Ukraine partial trade-overlay fingerprint (2026-12-03)
+| Country | Evidence / file set | Status | Duplicate decision / reopen only if |
+|---|---|---|---|
+| UKR Ukraine | /Trade_Data/UKRAINE: UKRAINE_IMPORT_VALUE.xlsx; UKRAINE_EXPORT_VALUE.xlsx; UKRAINE_EXPORT_QUANTITY.xlsx. No UKRAINE_IMPORT_QUANTITY.xlsx surfaced. | Export pair PASS 1,474/1,474; import pair NOT_TESTED; strict HS8 import 354/364, export 1,393/1,474; value totals close HCI rounded figures; issuer pharma presence only; exact HS8 attribution NOT_ESTABLISHED | Reuse export pair QA. Reopen import pairing only on a country-specific import quantity file from the same FY2025-26 extraction; reopen other gates only on new raw version, official receipt/filter/timestamp/mapping vintage, source-backed corrections or named shipment/customer/contract evidence. |
+- Detail report docs/GCR_CONTINUATION419_RESEARCH_VERIFICATION76_PART5_UKRAINE_THREE_FILE_PARTIAL_HS8_ISSUER_GATE_20261203.md.
