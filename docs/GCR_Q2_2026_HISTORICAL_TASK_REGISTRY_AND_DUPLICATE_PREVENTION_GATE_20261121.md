@@ -1816,14 +1816,6 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | TZA Tanzania | Four generic-root files, all Country Name TANZANIA REP; hashes in C415 report | Pair PASS 310/310 and 5,909/5,909; strict HS8 partial 270/310, 5,700/5,909; non8 40/209; blank descriptions 29; blank units 2/3; aggregate FY25-26 reconciles; TVS/Bajaj/M&M channel only | New raw version, official filter receipt, HS vintage/correction, exporter/consignee/invoice or importer allocation |
 - Detail docs/GCR_CONTINUATION415_RESEARCH_VERIFICATION76_PART5_TANZANIA_FOUR_FILE_HS8_AND_LISTED_ISSUER_CHANNEL_GATE_20261203.md. Do not rerun unchanged pair QA or assign petroleum/copper flows to a company without transaction evidence.
 
-
-## Continuation 416 — UKR Ukraine merchandise HS8 route fingerprint (2026-12-03)
-| Country | Evidence / exact file set | Status | Duplicate decision / reopen only if |
-|---|---|---|---|
-| UKR Ukraine | UKRAINE_IMPORT_VALUE.xlsx (364 rows); UKRAINE_EXPORT_VALUE.xlsx + UKRAINE_EXPORT_QUANTITY.xlsx (1,474 rows each); no import quantity companion in inspected /Trade_Data/UKRAINE/IMPORT_HS8 folder or targeted searches; raw SHA-256 in C416 report | Import quantity missing; import pair NOT_TESTED; export exact pair PASS 1,474/1,474; strict HS8 import 354/364, export 1,393/1,474; 10/81 non8; import 2 blank descriptions; export 10 blank descriptions and 2 blank units; official aggregate reconciliation rounded PASS; source receipt/timestamp/HS vintage UNKNOWN; pharma sector country link Dr Reddy's/Ranbaxy only, exact HS8 shipment NOT_ESTABLISHED | Reuse unchanged export pair QA. Reopen only on new raw files, missing import quantity workbook, official filter/query receipt, extraction timestamp, HS vintage, source corrections for non8/blank fields, or named importer/exporter/consignee shipment evidence. |
-- Detail report: `docs/GCR_CONTINUATION416_RESEARCH_VERIFICATION76_PART5_UKRAINE_THREE_FILE_HS8_SUNFLOWER_PHARMA_ISSUER_GATE_20261203.md`.
-
-
 ## Continuation 419 — UKR Ukraine partial trade-overlay fingerprint (2026-12-03)
 | Country | Evidence / file set | Status | Duplicate decision / reopen only if |
 |---|---|---|---|
