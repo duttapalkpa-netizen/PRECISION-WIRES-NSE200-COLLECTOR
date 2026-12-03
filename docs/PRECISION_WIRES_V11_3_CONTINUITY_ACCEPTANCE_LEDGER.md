@@ -2216,3 +2216,13 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - PER remains active highest-priority queue task; no higher-ranked independent task authorized. PER BLOCKED / NOT_ACCEPTED. Fixed-63 comparable matrix, 40/25/20/10/5 composite, country rank, issuer materiality and synchronized market-response panel remain NOT_COMPUTED/UNKNOWN. GCR NOT COMPLETE; no stock signal.
 - Reopen only on new official receipts/mapping vintage/missing monthly payloads/issuer shipment evidence or a newly authorized queue change. ₹0; fixed cohort and production invariants unchanged; UNKNOWN neither PASS nor FAIL.
 - Detail: docs/GCR_CONTINUATION428_RESEARCH_VERIFICATION77_PART7_PERU_LIBRARY_DELTA_AND_QUEUE_STOP_20261203.md.
+
+
+## Continuation 429 — Research Verification 78 Part 2: Peru market-impact matrix read-back (2026-12-03)
+- Report: `docs/GCR_CONTINUATION429_RESEARCH_VERIFICATION78_PART2_PERU_MARKET_IMPACT_MATRIX_READBACK_AND_ISSUER_GATE_20261203.md`; commit `43bc4622fa7282c6cd7ec9d7c58a7132d7554d58`.
+- Read back the current Peru Library tree: FY25-26 Import/Export raw Value+Quantity, FY25-26 mapping, V2/V3 mapped and QA workbooks, FY26-27 Apr-Sep four raw files, and existing Market Impact Matrix.
+- Reused existing pair QA; did not rerun PASS work. V3 Import: 154/154 exact paired rows, USD8,870,464,667, PARTIAL_PASS with 17 description mismatches and one unit mismatch. V3 Export: 2,646/2,646 exact paired rows, USD1,149,132,060, PARTIAL_PASS with one unresolved code, 265 description mismatches and 28 unit mismatches.
+- Existing Market Impact Matrix totals reconcile to V3; gold HS71081290 USD7,920,945,963 (89.2957%), copper HS26030000 USD720,592,696 (8.1235%), tin HS80011090 USD64,784,327 (0.7303%). FY25-26 import+export total USD10.0196bn; aggregate scale aligns with Embassy FY25-26 USD10.02bn but does not certify HS8 lines/vintage.
+- Hindalco Peru copper country-origin sourcing is supported for 1-Aug-2024 to 30-Sep-2025; no Peru-specific quantity/value/HS8 importer allocation or earnings materiality. Gold issuer links remain sector-watch only. Other listed issuer allocation and synchronized NSE response remain UNKNOWN/NOT_COMPUTED.
+- Source filter/export receipt, authenticated extraction timestamp/timezone, FY26-27 effective mapping proof, missing FY25-26 March export and full 12-month import series remain open. Parent PER task remains BLOCKED / NOT_ACCEPTED; GCR NOT_COMPLETE; no rank/stock signal.
+- Fixed-63 cohort, ₹0, official/free-only, UNKNOWN-not-PASS and all V11.3 production invariants unchanged.
