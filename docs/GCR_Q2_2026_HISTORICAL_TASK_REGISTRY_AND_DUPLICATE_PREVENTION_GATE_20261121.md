@@ -1816,3 +1816,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | TLS Timor-Leste | Country-specific semantic Library searches and recursive checks of four trade roots; generic search results labelled U K/other country excluded | PATH_CHECKED only | Reopen on new Timor-Leste country file/folder, official source receipt or distinct Library path |
 | TUR Türkiye | Four files: TURKEY_IMPORT_HS8_VALUE_INR_USD_2025-26_2026-12-02.xlsx, TURKEY_IMPORT_HS8_QUANTITY_2025-26_2026-12-02.xlsx, TURKEY_EXPORT_HS8_VALUE_INR_USD_2025-26_2026-12-02.xlsx, TURKEY_EXPORT_HS8_QUANTITY_2025-26_2026-12-02.xlsx | Pair PASS 3,111/3,111 and 4,884/4,884; strict HS8 3,055/3,111 and 4,757/4,884; blank units 4/2; close aggregate check with source narrative/table discrepancy; Motherson country/product presence only, exact HS8 link NOT_ESTABLISHED | Reuse unchanged pair QA. Reopen only on new raw files, official filter/receipt, extraction timestamp/mapping vintage, official correction of non8/blank units, source reconciliation of import discrepancy, or named shipment/contract attribution |
 - Detail report: docs/GCR_CONTINUATIONS402_403_RESEARCH_VERIFICATION76_PART5_TIMOR_LESTE_PATH_CHECK_TURKIYE_FOUR_FILE_HS8_ISSUER_GATE_20261203.md.
+
+
+## Continuation 415 — TLS Timor-Leste duplicate-prevention fingerprint (2026-12-03)
+| Country | Evidence | Result | Reopen only if |
+|---|---|---|---|
+| TLS Timor-Leste | Exact-name/semantic search for Timor-Leste FY25-26 import/export HS8 value/quantity; one-level inspected roots /DGCIS Trade Data, /Trade Data, /Trade_Data, /TradeData | PATH_CHECKED only; no TLS country-labelled file set/folder in inspected paths | New Timor-Leste-specific file/folder, validated TLS-labelled generic workbook, official source receipt, extraction timestamp or HS mapping vintage |
+- Report docs/GCR_CONTINUATION415_RESEARCH_VERIFICATION76_PART5_TIMOR_LESTE_BOUNDED_LIBRARY_HS8_PATH_CHECK_20261203.md. Do not repeat unchanged bounded path checks.
