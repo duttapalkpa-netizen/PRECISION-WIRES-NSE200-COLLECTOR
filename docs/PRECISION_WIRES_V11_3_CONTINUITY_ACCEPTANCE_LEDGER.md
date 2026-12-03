@@ -2136,3 +2136,12 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - WSM status PATH_CHECKED only; no Samoa trade, value/quantity pair, HS8 ranking or issuer attribution inferred.
 - The fixed-63 manifest now has an explicit inventory status for all 63 rows; NOT_INVENTORIED = 0. This closes the inventory selection pass, not the underlying trade/issuer research. PATH_CHECKED, partial, alias-unresolved and coverage-exception rows remain open.
 - Report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_PATH_CHECK_FIXED63_INVENTORY_CLOSEOUT_20261203.md (commit cc58e0e47a8a35b089d790e6b941bf8239b1183a). ₹0, no paid APIs, no external contact, no workflow or production changes; UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 76 — Part 5 / GCR Continuation 421 — Samoa and fixed-63 inventory closeout (2026-12-03)
+- Reopened the latest Master Ledger, GCR Priority Queue, Historical Task Registry and fixed-63 HS8 trade manifest after UZB C420. Samoa (WSM) was the final NOT_INVENTORIED cohort row.
+- Targeted Samoa/Western Samoa import/export HS8 value/quantity searches and recursive checks of /DGCIS Trade Data, /Trade Data, /Trade_Data and /TradeData surfaced no Samoa-specific file or folder in the inspected Library roots. A generic IMPORT_HS8.xlsx false match was inspected and rejected because its visible Country Name is ZAMBIA. Other Saudi Arabia, Hong Kong, Singapore, Philippines and Peru files were excluded.
+- WSM is PATH_CHECKED only. Four-file pairing, strict HS8, totals, product ranking and issuer mapping remain NOT_TESTED / UNKNOWN / NOT_ESTABLISHED. This is not evidence of zero trade or Library-wide absence. Existing Samoa BOP C295-C297 is separate and was not repeated.
+- Fixed-63 manifest read-back: 63 rows; PATH_CHECKED 29, FILES_FOUND_PAIRING_PASS_COVERAGE_EXCEPTION_OPEN 17, FILES_FOUND_PAIRING_PASS 9, EXCEPTION_AUDITED_PARTIAL 6, FILES_FOUND_PATH_ALIAS_UNRESOLVED 2; NOT_INVENTORIED 0.
+- This closes the country inventory selection pass only. The cross-country product/issuer comparison is not FULL_PASS: coverage exceptions, strict-HS8 exceptions, missing companion files, provenance/vintage and issuer shipment attribution remain open. Continue with the registered open gates; do not publish country ranks or stock signals until their evidence gates pass.
+- Detail report: docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_PATH_CHECK_FIXED63_INVENTORY_CLOSEOUT_20261203.md. ₹0; no external contact; no workflow or production changes; UNKNOWN is neither PASS nor FAIL.
