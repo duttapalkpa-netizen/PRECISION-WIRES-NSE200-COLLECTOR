@@ -3253,3 +3253,6 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 ## Continuations 395–398 — CPV/DOM/GMB/HND bounded path checks (2026-12-03)
 - CPV Cabo Verde, DOM Dominican Republic, GMB Gambia and HND Honduras: exact-name/title and semantic Library searches plus recursive inspection of the four trade roots found no country-specific files/folders. Status PATH_CHECKED only, not zero trade or no-data conclusion.
 - Report docs/GCR_CONTINUATIONS395_398_RESEARCH_VERIFICATION76_PART5_CPV_DOM_GMB_HND_BOUNDED_LIBRARY_PATH_CHECKS_20261203.md. Continue next NOT_INVENTORIED member IND India; reopen only on new country files/folder/official source receipt. No proxy rows, no rank or stock signal.
+## Continuations 399–402 — IND/KOS/LAO/LSO bounded path checks (2026-12-03)
+- India, Kosovo, Lao PDR and Lesotho: exact-name/title/semantic Library searches and root/folder checks found no country-specific HS8 file sets. One unrelated generic workbook contained Kazakhstan rows only and was rejected. PATH_CHECKED only, not no-trade.
+- Report docs/GCR_CONTINUATIONS399_402_RESEARCH_VERIFICATION76_PART5_IND_KOS_LAO_LSO_BOUNDED_LIBRARY_PATH_CHECKS_20261203.md. Next is Morocco MAR; two direction-specific workbooks found, quantity layer to be checked. No proxy data or ranking.
