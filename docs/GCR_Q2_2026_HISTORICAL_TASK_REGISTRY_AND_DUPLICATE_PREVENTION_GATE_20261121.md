@@ -1566,3 +1566,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - Next unfinished actions: resolve CHN/IDN/THA/VNM/PHL mismatches; inspect SAU/ZAF/NPL/LKA combined files; repair KAZ and search MYS aliases; inventory remaining 45 countries; capture source receipts/vintage; issuer and market gates thereafter. Fixed cohort, ₹0/free-source policy and all production invariants unchanged. UNKNOWN is neither PASS nor FAIL.
 
 - Report correction read-back commit `99c5d5bcfaf8aad5cf3d6285cb7cdccd8d4c9a27` supersedes initial report commit `058dbe79d4374b2517b5a9330e9d0c58392fbc43`: five raw 7-digit codes are preserved exactly without leading-zero padding; no metric or acceptance status changed.
+
+
+## Continuation 373 — Part 4 five-country raw HS8 exception audit (2026-12-03)
+- Scope: CHN/IDN/THA/VNM/PHL FY25-26 raw Import/Export Value/Quantity four-file pairs. Re-read current Ledger, Queue, Registry, C372 and 63-row manifest. Reused all prior PASS work.
+- Strict exact code-set QA: Quantity-only counts CHN 296/184, IDN 121/166, THA 361/322, VNM 321/326, PHL 3/141. Total 2,241. Zero duplicate keyed codes; no shared-code description mismatch in CHN/IDN/THA/VNM; one PHL Import mismatch HS 35069999; PHL Import quantity-only 84162000/12071090/33069000; one blank HS-code raw row in PHL Export Value. Further blank descriptions/units and country labels are in exception register.
+- PHL validated import quantity workbook is byte-identical to original; duplicate file alias. No source receipt, extraction timestamp or mapping-vintage evidence captured.
+- Exception register commit `4a2397adbb59091f7b61e4ad1f190a689f4d0902`; fixed-63 manifest update commit `f821c2322815b20ed9f35b56f96ba5774b130624`; report C373 commit `35e109681f833fb2be6f7da2e3db658c1821f159`.
+- Pair gates remain FAIL/PARTIAL/NOT_ACCEPTED; this is an audit, not a PASS. Next unfinished tasks: source receipts/new official extracts, SAU/ZAF/NPL/LKA combined files, KAZ, MYS, remaining cohort. No cohort/production change; ₹0; UNKNOWN never PASS.
