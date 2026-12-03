@@ -1885,3 +1885,12 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - C425 detail: docs/GCR_CONTINUATION425_RESEARCH_VERIFICATION77_PART3_CHILE_COPPER_KUTCH_COPPER_ISSUER_BRIDGE_20261203.md.
 - CHL source filter/query receipt, authenticated extraction timestamp/timezone, FY25-26 HS mapping vintage, KCL Chile-specific import allocation, issuer materiality and synchronized market response remain UNKNOWN / NOT_CAPTURED. No GCR score/rank/stock signal.
 - Reopen only on a new current raw-file version, original DGCIS/TIA receipt or mapping vintage, importer/bill-of-entry/shipment evidence, KCL-specific procurement disclosure, or matured synchronized NSE outcome. Fixed 63 cohort unchanged; no BOP/BCCh/IMF rerun; ₹0; production invariants unchanged.
+
+
+## Continuation 426 — GCR full-completion request / Peru evidence blocker (2026-12-03)
+| Work item | Reopened evidence | Outcome | Duplicate-prevention / reopen trigger |
+|---|---|---|---|
+| GCR full-completion preflight | Master Ledger, Priority Queue, Historical Task Registry, fixed-63 manifest, /Peru Library and prior C422–C425 / C353-series reports | PER remains active highest-priority blocker; no new official mapping-vintage proof, TIA receipt, FY25-26 March Export or complete monthly Import files. Full 63-country comparable matrix remains NOT_CERTIFIED. | Reuse C353/C355/C363/C365/C366/C367/C368/C369/C370/C371 and C422–C425. Do not rerun pair QA or switch countries absent a newly ranked independent higher-priority task. Reopen only on official source receipts/raw monthly payloads/mapping-vintage evidence or a changed queue. |
+| Library delta scan | Existing FY25-26 annual files/mapping/V3 and FY26-27 Apr-Sep four-file set | No qualifying new source bytes or receipts; existing pair QA closed. | New raw hashes/receipt or source revision only. |
+| Issuer materiality | Hindalco Peru copper-origin disclosure; Adani/Kutch Peru reported plans | Country-origin only; Peru-specific volume, spend, shipment allocation and earnings materiality UNKNOWN; reported plans are not execution. | New official executed contract/shipment and quantified issuer disclosure. |
+Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLETION_PREFLIGHT_AND_PERU_SOURCE_BLOCKER_20261203.md. No rank/signal; ₹0; production invariants unchanged.
