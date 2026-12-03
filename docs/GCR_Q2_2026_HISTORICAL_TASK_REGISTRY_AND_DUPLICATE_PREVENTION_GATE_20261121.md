@@ -1821,3 +1821,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | UKR Ukraine | /Trade_Data/UKRAINE: UKRAINE_IMPORT_VALUE.xlsx; UKRAINE_EXPORT_VALUE.xlsx; UKRAINE_EXPORT_QUANTITY.xlsx. No UKRAINE_IMPORT_QUANTITY.xlsx surfaced. | Export pair PASS 1,474/1,474; import pair NOT_TESTED; strict HS8 import 354/364, export 1,393/1,474; value totals close HCI rounded figures; issuer pharma presence only; exact HS8 attribution NOT_ESTABLISHED | Reuse export pair QA. Reopen import pairing only on a country-specific import quantity file from the same FY2025-26 extraction; reopen other gates only on new raw version, official receipt/filter/timestamp/mapping vintage, source-backed corrections or named shipment/customer/contract evidence. |
 - Detail report docs/GCR_CONTINUATION419_RESEARCH_VERIFICATION76_PART5_UKRAINE_THREE_FILE_PARTIAL_HS8_ISSUER_GATE_20261203.md.
+
+
+## Continuation 419 — UKR issuer-product amendment / duplicate-prevention note (2026-12-03)
+| Country | Additional official issuer evidence | Status / duplicate decision |
+|---|---|---|
+| UKR Ukraine | AWL Agri Business (NSE AWL) Investor Day 2026 explicitly lists Ukraine as a crude-sunflower-oil sourcing origin; Dr. Reddy's Laboratories (NSE DRREDDY) named by Embassy as a pharma representative-office channel. | Country/product sourcing relevance VERIFIED; AWL HS15121110 national USD780.094m line and Dr Reddy's HS30 export values are NOT attributed to either issuer. Reuse C419 pair QA; reopen only on import quantity file, new source receipt/vintage, or named importer/exporter shipment evidence. |
+- C419 report amended at commit 4ca9ce861486bc8ebc6c0304dfc962d4a467fb8b. No unchanged QA rerun.
