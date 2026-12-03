@@ -43,10 +43,10 @@ Value totals are sums of the USD column in the current Library value workbooks; 
 
 | Direction | USD | INR |
 |---|---:|---:|
-| India imports from Chile | 5,034,865,724 |  — |
-| India exports to Chile | 1,220,326,802 |  — |
-| Two-way total | 6,255,192,526 |  — |
-| India balance (exports less imports) | -3,814,538,922 |  — |
+| India imports from Chile | 5,034,865,724 | 448,042,672,359 |
+| India exports to Chile | 1,220,326,802 | 107,688,659,587 |
+| Two-way total | 6,255,192,526 | 555,731,331,946 |
+| India balance (exports less imports) | -3,814,538,922 | -340,354,012,772 |
 
 The exact INR sums are preserved in the raw files; this report focuses on USD comparison. No FX conversion is performed.
 
