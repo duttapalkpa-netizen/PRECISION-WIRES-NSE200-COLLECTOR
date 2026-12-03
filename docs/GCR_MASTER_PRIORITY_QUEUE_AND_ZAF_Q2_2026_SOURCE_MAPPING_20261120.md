@@ -3274,3 +3274,8 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Import top five: copper ores, crude oil, teak, other waste/scrap, aluminium scrap = USD226.079m (93.27%). Export led by passenger cars, cotton apparel, medicines. Colon Free Zone re-export means origin/consignment/end-use must be separated.
 - M&M Panama farm-equipment presence is country channel only; no exact issuer shipment. No automaker or copper/oil importer attribution.
 - Report docs/GCR_CONTINUATION408_RESEARCH_VERIFICATION76_PART5_PANAMA_FOUR_FILE_HS8_TRADE_AND_ISSUER_GATE_20261203.md; next PRY Paraguay.
+## GCR Continuation 409 — Paraguay PRY (2026-12-03)
+- Import pair 48/48; export pair 1,190/1,190; zero unmatched/duplicates/blank descriptions. Strict HS8 import 48/48; export 1,186/1,190; four non8 USD346,527; export blank units 2.
+- Totals import USD26.259m/export USD188.221m; Embassy FY25-26 values 26.26m/188.22m match.
+- UPL (NSE UPL) Paraguay crop-protection presence; fungicide HS38089260+38089299 USD16.683m product-level candidate. M&M (NSE M&M) Paraguay vehicle/tractor channel; HS8701 exports USD3.659m. No exact shipment allocation.
+- HS38089362 workbook description conflicts with official code classification; USD12.949m quarantined from product mapping. Report docs/GCR_CONTINUATION409_RESEARCH_VERIFICATION76_PART5_PARAGUAY_TWO_WORKBOOK_FOUR_TAB_HS8_UPL_MAHINDRA_GATE_20261203.md; next ROU Romania.
