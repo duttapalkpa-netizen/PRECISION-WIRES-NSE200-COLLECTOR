@@ -13,21 +13,21 @@ Fixed cohort: 63 countries; denominator unchanged.
 |---|---|---:|---:|---|
 | Import Value | EL_SALVADOR_IMPORT_HS8_VALUE.xlsx | 31 | 11,466 | 07880ef9294ac412462573bd07372d57f22f86ee4f9a58540c27365ca70b1df7 |
 | Import Quantity | EL_SALVADOR_IMPORT_HS8_QUANTITY.xlsx | 31 | 10,011 | e48d267b8878c5eef8810c96367916d3aa0dd5a2ec7da9d4d86d176dffca3b99 |
-| Export Value | EL_SALVADOR_EXPORT_HS8_VALUE.xlsx | 927 | 154,603 | b2c139f335da30abba58c462856674ad247f69c1e4b40505e32e12af944742a1 |
-| Export Quantity | EL_SALVADOR_EXPORT_HS8_QUANTITY.xlsx | 996 | 101,286 | 4e96de572e3ec32de56516290fb2fd008edefb18b9335025a700e1f8a426396d |
+| Export Value | EL_SALVADOR_EXPORT_HS8_VALUE.xlsx | 1,087 | 154,603 | b2c139f335da30abba58c462856674ad247f69c1e4b40505e32e12af944742a1 |
+| Export Quantity | EL_SALVADOR_EXPORT_HS8_QUANTITY.xlsx | 1,087 | 101,286 | 4e96de572e3ec32de56516290fb2fd008edefb18b9335025a700e1f8a426396d |
 
 ## 3. Pairing, coverage and strict-HS8 QA
 - Import Value/Quantity ordered HS-string, description and country sequence: 31/31 exact; 0 unmatched, duplicates or blank descriptions. Strict numeric HS8 31/31. Quantity units KGS 19, NOS 11, CBM 1; no blank units.
-- Export Value has 927 rows; Export Quantity has 996. The first 927 rows match exactly in ordered HS string, description and country. There are 69 additional quantity-only records with no corresponding value row; no value is imputed and no assumption of zero value is made.
-- Export Value strict numeric HS8: 918/927; nine non8 strings sum USD459,722 and are excluded from strict ranking. Export Quantity strict HS8: 986/996; ten non8 strings. Quantity units: KGS 667, NOS 284, CTM 7, MTR 3, KG 2, PRS 2, SQM 27, TON 1, CRT 1, plus 2 blank.
-- No duplicates or blank descriptions in either direction. Exact four-file pair status remains PARTIAL because of 69 quantity-only rows.
+- Export Value and Export Quantity each contain 1,087 product rows. Full ordered HS-string, description and country sequences match exactly 1,087/1,087; zero unmatched rows, duplicates, description mismatches or country-label mismatches. No quantity-only or value-only records.
+- Export Value strict numeric HS8: 1,077/1,087; ten original non8 strings sum USD459,736 and are excluded from strict-HS8 ranking. Export Quantity strict HS8: 1,077/1,087; the same ten non8 strings remain unchanged. Quantity units: KGS 726, NOS 314, SQM 27, CTM 7, MTR 5, KG 2, PRS 2, TON 1, CRT 1, plus 2 blank (HS99930010 SAMPLES; HS99930090 SPECIAL TRANSACTIONS N.E.S.).
+- No duplicates or blank descriptions in either direction. Import and export value/quantity pair gates PASS. Separate coverage exceptions remain: ten non8 export codes, two blank export units and unresolved aggregate/source-vintage reconciliation.
 
 ## 4. FY2025-26 values and official reconciliation
 | Direction | Workbook USD | Official Embassy FY25-26 USD | Difference |
 |---|---:|---:|---:|
 | India imports from El Salvador | 3,899,354 | 3,600,000 | +299,354 |
-| India exports to El Salvador | 155,431,810 | 164,590,000 | -9,158,190 |
-| Combined | 159,331,164 | 168,190,000 | -8,858,836 |
+| India exports to El Salvador | 184,421,340 | 164,590,000 | +19,831,340 |
+| Combined | 188,320,694 | 168,190,000 | +20,130,694 |
 
 Embassy of India Guatemala's official commerce page lists FY2025-26 El Salvador exports USD164.59m, imports USD3.60m and total trade USD168.19m, sourced to DGCIS/DGFT. Workbook totals differ; keep aggregate coverage reconciliation OPEN. Source: https://audit.indemguatemala.gov.in/eoi_pages/MTU3.
 
@@ -50,6 +50,7 @@ Embassy of India Guatemala's official commerce page lists FY2025-26 El Salvador 
 |---|---|---:|
 | 87112029 | Motorcycles, engine capacity >75cc and ≤250cc | 28,981,994 |
 | 30049099 | Other retail medicines | 13,907,094 |
+| 21011110 | Instant coffee, flavoured | 9,479,806 |
 | 69072100 | Ceramic tiles, water absorption ≤0.5% | 8,944,000 |
 | 87032199 | Other spark-ignition passenger cars ≤1,000cc | 7,274,066 |
 | 72106100 | Flat-rolled iron/non-alloy steel coated with aluminium-zinc alloys | 6,024,853 |
@@ -57,9 +58,8 @@ Embassy of India Guatemala's official commerce page lists FY2025-26 El Salvador 
 | 84295900 | Other mechanical shovels, excavators and shovel loaders | 4,897,392 |
 | 87112019 | Scooters, engine capacity >75cc and ≤250cc | 3,900,116 |
 | 30049079 | Other antihypertensive medicines | 3,175,705 |
-| 87032191 | Spark-ignition passenger cars ≤1,000cc | 2,960,802 |
 
-The two motorcycle/scooter HS8 rows sum USD32,882,110 (about 21.16% of workbook export value). The two retail-medicine rows HS30049099 + HS30049079 sum USD17,082,799 (about 10.99%). Nine non8 value rows sum USD459,722; their original strings remain unchanged.
+The two motorcycle/scooter HS8 rows sum USD32,882,110 (about 17.83% of the corrected USD184.421m export workbook sum). The two retail-medicine rows HS30049099 + HS30049079 sum USD17,082,799 (about 9.27%). Ten non8 value rows sum USD459,736; their original strings remain unchanged.
 
 ## 7. Listed Indian issuer / product-country relevance
 ### TVS Motor Company Limited (NSE TVSMOTOR; BSE 532343)
@@ -81,12 +81,12 @@ The two motorcycle/scooter HS8 rows sum USD32,882,110 (about 21.16% of workbook 
 |---|---|---|
 | Four files found | PASS | All four rows country-labelled EL SALVADOR |
 | Import value/quantity pair | PASS | 31/31 exact |
-| Export value/quantity pair | PARTIAL | 927 value rows; 996 quantity rows; 69 quantity-only |
+| Export value/quantity pair | PASS | 1,087/1,087 exact ordered HS strings; no unmatched rows |
 | Import strict HS8 | PASS | 31/31 |
-| Export strict HS8 | PARTIAL | 918/927 value rows; 9 non8 |
+| Export strict HS8 | PARTIAL | 1,077/1,087 value and quantity rows; 10 non8 |
 | Blank descriptions / country labels | PASS | Zero |
 | Blank quantity units | PARTIAL | Export 2; Import 0 |
-| FY25-26 aggregate reconciliation | OPEN | Workbook USD155.432m export / USD3.899m import vs Embassy USD164.59m / USD3.60m |
+| FY25-26 aggregate reconciliation | OPEN | Corrected workbook USD184.421m export / USD3.899m import vs Embassy USD164.59m / USD3.60m |
 | Source receipt/filter/query parameters | UNKNOWN | Not present |
 | Extraction timestamp | UNKNOWN | Not independently verified |
 | Effective HS mapping vintage | UNKNOWN | Not supplied |
@@ -96,9 +96,21 @@ The two motorcycle/scooter HS8 rows sum USD32,882,110 (about 21.16% of workbook 
 
 ## 9. Next action
 - Keep SLV at FILES_FOUND_PAIRING_PASS_COVERAGE_EXCEPTION_OPEN; do not promote FULL_PASS.
-- Recover missing value records for the 69 quantity-only HS codes and reconcile export/import totals to DGCIS/DGFT official source extract.
+- Reconcile the corrected full 1,087-row export sum (USD184.421m) to the Embassy/DGCIS FY25-26 export benchmark (USD164.59m); the prior 927-row slice was incomplete. Recover source filter receipt, extraction timestamp and HS vintage.
 - Obtain source filter receipt, extraction timestamp and effective HS vintage; seek exporter/consignee evidence before allocating trade values to TVS, Bajaj or Balaxi.
 - Continue next fixed-63 NOT_INVENTORIED member, Tajikistan (TJK), after fresh preflight.
 
 ## 10. Constraints
 ₹0 spend; free official sources only; no external contact; no production integration or workflow dispatch. CORE-672, Engines A–E, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## C414 — Post-audit raw-file row-coverage correction (2026-12-03)
+A second raw-byte verification found that the earlier C413 write-up had inadvertently truncated the export workbook row count at 927 and the quantity workbook at 996, even though the exact same SHA-256 files each contain 1,087 product rows. This amendment supersedes the earlier export pair count, export total and product ranking above.
+- Re-read the exact Library files by raw bytes; export value SHA-256 b2c139f335da30abba58c462856674ad247f69c1e4b40505e32e12af944742a1 and export quantity SHA-256 4e96de572e3ec32de56516290fb2fd008edefb18b9335025a700e1f8a426396d.
+- Both export files contain 1,087 rows; exact ordered HS code, description and country sequence matches 1,087/1,087. No quantity-only/value-only rows; no duplicate codes, blank descriptions or country-label mismatch. Strict HS8 1,077/1,087 in both files; ten non8 codes retained unchanged.
+- Corrected export quantity units: KGS 726, NOS 314, SQM 27, CTM 7, MTR 5, KG 2, PRS 2, TON 1, CRT 1, plus two blank units at HS99930010 and HS99930090.
+- Corrected export monthly USD sum across all 1,087 rows is USD184,421,340; strict-HS8 rows sum USD183,961,604; ten non8 rows sum USD459,736. Import remains USD3,899,354. Combined workbook sum USD188,320,694.
+- Compared with Embassy of India Guatemala FY25-26 El Salvador figures (exports USD164.59m, imports USD3.60m), corrected workbook export is +USD19.831m and import +USD0.299m; aggregate reconciliation remains OPEN. Do not infer a corrected official national total or choose between versions without source receipt/vintage.
+- The previous 927-row subtotal was USD155,431,987 from the first 927 data rows; the earlier report's USD155,431,810 was USD177 lower than even that subtotal. Rows 928–1,087 contain 160 additional country-labelled HS rows with USD28,989,353. These are not excluded or zero-filled; full workbook data are retained.
+- Updated top export list now includes HS21011110 instant coffee USD9.480m as the third-largest line; all ranks are based on full 1,087-row workbook.
+- TVS, Bajaj Auto and Balaxi remain country/product-channel research leads only; no transaction-level shipment attribution. No company is assigned the national HS line value.
