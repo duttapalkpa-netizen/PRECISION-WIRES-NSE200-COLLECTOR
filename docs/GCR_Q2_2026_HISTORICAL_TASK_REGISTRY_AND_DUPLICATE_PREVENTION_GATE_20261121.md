@@ -1645,3 +1645,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|---|
 | GEO Georgia | Four FY25-26 Library Data workbooks; exact HS string joins | Import 92/92; Export 1,658/1,658; zero unmatched/duplicates/description/country mismatches; strict non8 2/85; blank descriptions/units 0/0; pair PASS, strict HS8 PARTIAL; workbook total USD432.200m close to MEA relayed FY25-26 USD432.21m; export non8 USD79.844m incl seven-digit frozen bovine meat USD70.224m; KEC country-level project verified, HS8 issuer mapping not established | CLOSED for unchanged pair QA | New raw version, official TIA/DGCIS filter/export receipt, extraction timestamp/effective mapping vintage, 7-digit HS official correction, or issuer-specific executed shipment/contract/product allocation evidence |
 - Report `docs/GCR_CONTINUATION384_RESEARCH_VERIFICATION76_PART3_GEORGIA_FOUR_FILE_HS8_PAIR_PRODUCT_AND_ISSUER_GATE_20261203.md`; manifest updated. Continue next NOT_INVENTORIED row; no rank/composite/stock signal.
+
+
+## Continuations 384–385 — GEO Georgia and BLR Belarus duplicate-prevention gates (2026-12-03)
+| Country | Evidence | Result | Duplicate decision | Reopen only if |
+|---|---|---|---|---|
+| GEO Georgia | Four FY25-26 Library workbooks | Import 92/92; Export 1,658/1,658; strict HS8 90/92 and 1,573/1,658; workbook total USD432.200m close to MEA 432.21m; non8 export USD79.844m incl 7-digit frozen meat USD70.224m; KEC country project only | CLOSED unchanged pair QA | New raw version, source filter receipt/vintage, official correction of 7-digit code, or issuer-specific shipment/contract/product disclosure |
+| BLR Belarus | Four FY25-26 Library workbooks | Import 105/105; Export 765/765; strict HS8 105/105 and 750/765; workbook total USD124.017m matches Embassy/DoC 124.02m; non8 export USD12.461m incl 3049900 USD10.921m; BHEL historic Grodno project only | CLOSED unchanged pair QA | New raw version, source filter receipt/vintage, official classification correction, or issuer-specific shipment/contract/product disclosure |
+- Reports C384 and C385; fixed-63 manifest updated. Continue next NOT_INVENTORIED row; no rank/composite/stock signal.
