@@ -3143,3 +3143,11 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - No FULL_PASS or 63-country ranking. Source/filter receipts, extraction timestamps and mapping vintage remain missing. KAZ import Value / duplicate quantity and MYS alternate alias tasks remain open; C373 exceptions unchanged.
 - Report docs/GCR_CONTINUATION374_RESEARCH_VERIFICATION75_PART1_FIXED63_COMBINED_WORKBOOK_AND_COUNTRY_GATE_AUDIT_20261203.md commit f957904264da52939d2167b2e155032132ebdfe6.
 - Next: verify raw source-code fidelity and official receipts/vintage for SAU/ZAF/NPL/LKA; resolve KAZ/MYS; then inventory remaining cohort. No production changes; ₹0; UNKNOWN is neither PASS nor FAIL.
+
+
+## GCR Continuation 375 — RV75 Part 2 Malaysia and Kazakhstan trade audit (2026-12-03)
+- Malaysia: all four FY25-26 bilateral Value/Quantity workbooks located via Library semantic search despite missing /MALAYSIA folder. Import 3,224/3,224 and Export 5,475/5,475 exact HS-code joins; zero unmatched/duplicates/description/country mismatches; non-8-digit 24 Import / 283 Export. Pairing PASS, strict HS8 PARTIAL, receipts/vintage UNKNOWN.
+- Strict-HS8 annual USD descriptive leaders: Malaysia imports to India — crude palm oil $2.948bn, petroleum crude $578.05m, digital IC $514.62m; India exports to Malaysia — turbo-jets $444.37m, distillate oil $363.08m, automotive diesel $315.42m. No issuer or stock signal.
+- Kazakhstan: two Import Quantity files have identical cell content (113x17) but different raw bytes/SHA-256; not independent evidence. Import Value absent in country folder and not found in bounded search. Remains BLOCKED.
+- Report docs/GCR_CONTINUATION375_RESEARCH_VERIFICATION75_PART2_MALAYSIA_KAZAKHSTAN_TRADE_PAIR_AUDIT_20261203.md commit bc23cadfefa72576a453005b027e3b624591b4fb; manifest commit 9db3c830eba961c5ba2e47ad1365e6b3b8a20d1c.
+- Next: Malaysia source receipts/vintage and issuer transmission; KAZ Import Value; continue remaining 63-country inventory. No production changes; ₹0; UNKNOWN is neither PASS nor FAIL.
