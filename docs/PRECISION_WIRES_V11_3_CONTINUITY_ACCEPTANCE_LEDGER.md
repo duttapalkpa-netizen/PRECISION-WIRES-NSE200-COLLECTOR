@@ -2367,3 +2367,9 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Issuer channels: Sun Pharma Philippines subsidiary/product channel verified; Bajaj Auto distributor network and TVS Motor Philippines presence verified. Exact HS8 customs attribution UNKNOWN. Copper/gold/electronics issuer sourcing UNKNOWN.
 - Philippines first-pass PARTIAL / NOT_FULLY_ACCEPTED; market panel UNKNOWN; no stock signal.
 - Next: next unfinished fixed-63 country; ₹0, free official sources; all production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Next selected task after C442 — Poland (POL), QUEUED
+- Fixed-63 inventory already records four FY2025-26 source files for Poland and accepted exact HS-key pair QA: Import 1,938/1,938; Export 3,451/3,451; zero unmatched/duplicates/description/country mismatches; non-8-digit exceptions 32 Import / 109 Export and one blank Unit Name in each quantity workbook. Reuse this PASS; do not rerun pair QA.
+- Next continuation C443: compute product leaders and basket shares from the existing four Poland workbooks; preserve native quantity units; verify issuer-country product channels using official public evidence; distinguish company-country presence from exact HS8 shipment/revenue attribution.
+- Status: QUEUED / NOT_STARTED for commercial materiality bridge; source pair PASS remains inherited, not a C443 result.
