@@ -3425,3 +3425,8 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - C425 report docs/GCR_CONTINUATION425_RESEARCH_VERIFICATION77_PART3_CHILE_COPPER_KUTCH_COPPER_ISSUER_BRIDGE_20261203.md (commit cc33d809be1b7bb35d1948a0c5a1924aa8c647f2); fixed-63 CHL row updated (commit 9898dd81a0f14f3227446f7334ab11e0936b2e8d).
 - CHL source receipt/filter, authenticated extraction timestamp/timezone, FY25-26 HS vintage, KCL procurement allocation and financial materiality remain UNKNOWN/NOT_CAPTURED. No market panel, matured outcomes, country score/rank or stock signal.
 - Next unfinished actions: (1) recover CHL TIA/DGCIS query/export receipt and effective FY25-26 HS vintage; (2) obtain KCL official Chile-specific procurement volume/value and copper-segment materiality; (3) resolve old 996 vs current 2,713 export-row discrepancy only if old raw version/receipt appears; (4) continue next unclosed fixed-63 issuer/product gate without repeating PASS work. No production change; ₹0; UNKNOWN neither PASS nor FAIL.
+
+
+## Fixed-63 inventory status after C425 (2026-12-03)
+- Current fixed-63 manifest read-back: 63 rows / 63 unique codes; PATH_CHECKED 28; FILES_FOUND_PAIRING_PASS_COVERAGE_EXCEPTION_OPEN 18; FILES_FOUND_PAIRING_PASS 9; EXCEPTION_AUDITED_PARTIAL 6; FILES_FOUND_PATH_ALIAS_UNRESOLVED 2; NOT_INVENTORIED 0.
+- This supersedes the C422/C421 snapshot counts (29 PATH_CHECKED / 17 pairing-pass coverage-exception) because CHL advanced after C425's current raw-file pair audit. No country has been promoted to FULL_PASS by this status-count update. Provenance/vintage, issuer shipment allocation, financial materiality and market response remain separate gates.
