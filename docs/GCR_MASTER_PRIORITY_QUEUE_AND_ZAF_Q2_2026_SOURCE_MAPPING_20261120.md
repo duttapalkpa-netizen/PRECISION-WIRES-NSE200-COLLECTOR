@@ -3290,3 +3290,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Rwanda was the next NOT_INVENTORIED fixed-63 member after C410. Fresh ledger/queue/registry/manifest preflight completed.
 - Exact-name/semantic searches and one-level listings of /DGCIS Trade Data, /Trade Data, /Trade_Data and /TradeData found no Rwanda folder or country-specific HS8 import/export four-file set in inspected roots. Generic workbooks labelled Kazakhstan/Uganda and a Turks and Caicos README were explicitly rejected as unrelated.
 - Inventory PATH_CHECKED only, not no-trade/Library-wide absence. Pairing and strict HS8 NOT_TESTED; source vintage UNKNOWN; issuer link NOT_ESTABLISHED. Report docs/GCR_CONTINUATION411_RESEARCH_VERIFICATION76_PART5_RWANDA_BOUNDED_LIBRARY_HS8_PATH_CHECK_20261203.md. Next SLB Solomon Islands.
+
+
+## GCR Continuation 412 — SLB Solomon Islands fixed-63 trade overlay path check (2026-12-03)
+- Reopened latest Master Ledger, Queue, Registry and fixed-63 manifest. SLB was next NOT_INVENTORIED after C411 Rwanda.
+- Targeted Library searches found no Solomon Islands-specific import/export HS8 value/quantity files. One-level checks of /DGCIS Trade Data, /Trade Data, /Trade_Data and /TradeData found no Solomon Islands folder in the inspected roots. PATH_CHECKED only; no inference of zero trade or full Library absence.
+- Prior BOP C99/C132/C232 is separate and remains PARTIAL; no repeat of the same unsupported CBSI XLSX route, no IMF query or BOP arithmetic.
+- Report: docs/GCR_CONTINUATION412_RESEARCH_VERIFICATION76_PART5_SOLOMON_ISLANDS_BOUNDED_LIBRARY_HS8_TRADE_PATH_CHECK_20261203.md. Next fixed-63 NOT_INVENTORIED member: SLV El Salvador. No rank/composite/stock signal; ₹0; production invariants unchanged.
