@@ -2001,3 +2001,10 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Workbook 12-month sums: Import USD250.699m, Export USD808.353m. Embassy Bucharest official May-2026 brief gives FY25-26 Import USD250.70m but Export USD974.77m; export discrepancy USD166.417m. Later TradeStat-derived summary (29-Oct-2026) reports approx USD808m export / USD251m import, matching workbook. India Briefing lists arms/ammunition category USD167.42m in earlier export summary; workbook has one Chapter93 HS93069000 row USD1.002m only. Potential scope/coverage conflict, not reconciled.
 - Gravita India (NSE GRAVITA) listed recycler with Romania operations; workbook includes aluminium scrap HS76020010 USD3.747m plus other scrap lines. This is only a country/product research lead; no importer attribution.
 - Detail docs/GCR_CONTINUATION410_RESEARCH_VERIFICATION76_PART5_ROMANIA_FOUR_FILE_HS8_AND_EXPORT_SCOPE_ISSUER_GATE_20261203.md; manifest updated. Next NOT_INVENTORIED Rwanda (RWA). No production changes; ₹0; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 76 — Part 5 / GCR Continuation 411 (2026-12-03)
+- Rwanda (RWA) was next NOT_INVENTORIED after C410 Romania. Fresh preflight reopened current ledger, queue, registry and fixed-63 manifest.
+- Exact-name/semantic Library searches for Rwanda FY2025-26 import/export HS8 value/quantity and one-level folder inspection of /DGCIS Trade Data, /Trade Data, /Trade_Data and /TradeData found no Rwanda country folder/four-file set in inspected roots. Unrelated generic workbook labelled KAZAKHSTAN, UGANDA workbooks and Turks and Caicos README were rejected as non-Rwanda.
+- Recorded PATH_CHECKED only; no proxy data, no inference of zero trade or Library-wide absence. Pairing/HS8 NOT_TESTED; provenance UNKNOWN; issuer link NOT_ESTABLISHED.
+- Report docs/GCR_CONTINUATION411_RESEARCH_VERIFICATION76_PART5_RWANDA_BOUNDED_LIBRARY_HS8_PATH_CHECK_20261203.md (commit e08bf3de2bc4e3e8719f49fb968ac211c60eaf17). Next NOT_INVENTORIED fixed-63 member: Solomon Islands (SLB). ₹0; no production/workflow changes; UNKNOWN neither PASS nor FAIL.
