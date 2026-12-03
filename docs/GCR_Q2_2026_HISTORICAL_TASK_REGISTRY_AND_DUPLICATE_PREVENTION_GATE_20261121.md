@@ -1574,3 +1574,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 - PHL validated import quantity workbook is byte-identical to original; duplicate file alias. No source receipt, extraction timestamp or mapping-vintage evidence captured.
 - Exception register commit `4a2397adbb59091f7b61e4ad1f190a689f4d0902`; fixed-63 manifest update commit `f821c2322815b20ed9f35b56f96ba5774b130624`; report C373 commit `35e109681f833fb2be6f7da2e3db658c1821f159`.
 - Pair gates remain FAIL/PARTIAL/NOT_ACCEPTED; this is an audit, not a PASS. Next unfinished tasks: source receipts/new official extracts, SAU/ZAF/NPL/LKA combined files, KAZ, MYS, remaining cohort. No cohort/production change; ₹0; UNKNOWN never PASS.
+
+
+## Continuation 375 — Malaysia and Kazakhstan Library alias/duplicate audit (2026-12-03)
+| Country | Evidence | Result | Duplicate decision | Reopen only if |
+|---|---|---|---|---|
+| MYS Malaysia | Four FY25-26 Import/Export Value/Quantity workbooks found by semantic Library search; exact code joins and strict-HS8 filter | Import 3,224/3,224 matched, Export 5,475/5,475 matched; zero unmatched/duplicate/description/country mismatches; non-8-digit 24/283; pair PASS, HS8 PARTIAL; provenance/vintage UNKNOWN | CLOSED for current four-file pair QA; do not rerun unchanged workbook pair audit | New raw files, official TIA filter/export receipts, mapping-vintage proof, source mismatch, or issuer executed shipment evidence |
+| KAZ Kazakhstan | Country folder contains two Import Quantity files and Export Value/Quantity; no Import Value located | Import Quantity files cell-content identical 113x17 but raw-byte hashes differ; Import Value remains missing | CLOSED for unchanged cell comparison; do not rerun; files are not independent content evidence | New distinct Import Value file/official source route or changed raw file |
+- Malaysia report docs/GCR_CONTINUATION375_RESEARCH_VERIFICATION75_PART2_MALAYSIA_KAZAKHSTAN_TRADE_PAIR_AUDIT_20261203.md; commit bc23cadfefa72576a453005b027e3b624591b4fb. Fixed-63 manifest commit 9db3c830eba961c5ba2e47ad1365e6b3b8a20d1c.
