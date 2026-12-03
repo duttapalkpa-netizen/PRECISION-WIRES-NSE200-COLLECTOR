@@ -2126,7 +2126,7 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - After C420 Uzbekistan, WSM Samoa was the final NOT_INVENTORIED row. Reopened current ledger, queue, registry and fixed-63 manifest.
 - Exact/semantic searches for Samoa/Western Samoa HS8 import/export value/quantity and recursive checks of /DGCIS Trade Data (8 items), /Trade Data (36), /Trade_Data (140) and /TradeData (12) surfaced no Samoa-specific country trade folder or workbook.
 - WSM is marked PATH_CHECKED only. This is bounded to inspected roots/searches and is not evidence of no trade or Library-wide absence. No proxy data or mirror country substituted.
-- Detail report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_BOUNDED_LIBRARY_HS8_TRADE_PATH_CHECK_20261203.md (commit 4ca59003b7629568d4183ac3e07baabc3d2d0c1b). This removes the last NOT_INVENTORIED row but does not make all 63 countries FULL_PASS.
+- Detail report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_PATH_CHECK_FIXED63_INVENTORY_CLOSEOUT_20261203.md (commit 4ca59003b7629568d4183ac3e07baabc3d2d0c1b). This removes the last NOT_INVENTORIED row but does not make all 63 countries FULL_PASS.
 - ₹0; no production/workflow changes; UNKNOWN is neither PASS nor FAIL.
 
 
