@@ -2386,3 +2386,15 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Poland first-pass PARTIAL / NOT_FULLY_ACCEPTED; no country rank/GCR composite/stock signal.
 - Next: select next country from live inventory/source availability and accepted gates; skip PASS.
 - ₹0; free official/public sources; fixed cohort and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuation 443 — Research Verification 80 Part 3: Poland Commercial Materiality First Pass (2026-12-03)
+- Report: `docs/GCR_CONTINUATION443_RESEARCH_VERIFICATION80_PART3_POLAND_COMMERCIAL_MATERIALITY_FIRST_PASS_20261203.md`; commit `7c47b1a9dec4039da2dac2f3f254b95f28326ffa`.
+- Reused pre-existing Poland FY25-26 pair QA PASS: Import 1,938/1,938; Export 3,451/3,451; zero unmatched/duplicates/description/country mismatches. Not rerun. Non-8-digit exceptions remain 32 import / 109 export; one blank unit in each quantity file.
+- Four Library files directly inspected; import USD1,250,164,792; export USD2,796,273,922; combined USD4,046,438,714; India surplus USD1,546,109,130. DGCIS TIA rounded FY25-26 YTD $1.25bn import / $2.8bn export corroborates.
+- Imports led by coke HS27040090 USD239.988m (19.20%), whey protein USD62.600m, turbojets USD56.995m, aluminium alloy plates USD52.455m, steel scrap USD48.577m, synthetic rubber USD37.440m. Source literal code 8081000 for apples retained without padding.
+- Exports led by cotton T-shirts HS61091000 USD70.255m, ceramic tiles HS69072100 USD65.424m, retail medicaments HS30049099 USD64.849m, granite USD50.264m, instant coffee USD41.212m, optical fibre USD40.505m, agricultural tyres USD37.266m, coated flat steel USD34.681m, vehicle parts USD31.029m.
+- Glenmark FY24-25 report verifies wholly-owned Poland pharmaceutical subsidiary; HS30049099 customs/revenue allocation UNKNOWN. Infosys Poland 100% subsidiary verifies services presence only. Uflex report lists Poland subsidiary but notes PlasticFix Europa not commenced; no shipment/revenue link. Coke, scrap, aluminium and rubber importer-to-listed-issuer assignments remain unverified.
+- Poland first-pass PARTIAL / NOT_FULLY_ACCEPTED; market panel UNKNOWN; no rank or stock signal.
+- Next: inspect fixed-63 inventory and prior country artifacts, then choose next country with available source files and uncompleted issuer/materiality bridge; do not assume alphabetical order or repeat PASS.
+- ₹0, free official sources; fixed cohort, CORE-672 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
