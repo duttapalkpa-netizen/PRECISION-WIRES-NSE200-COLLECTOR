@@ -3214,3 +3214,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - GEO: Import exact pair 92/92; Export 1,658/1,658; strict HS8 90/92 and 1,573/1,658; no unmatched/duplicates/description/country mismatch. Workbook total USD432.200m closely matches MEA FY25-26 432.21m. Export non8 USD79.844m incl seven-digit frozen bovine meat USD70.224m. KEC Georgia overhead-line tender is country project only, not HS8 product link.
 - BLR: Import exact pair 105/105; Export 765/765; strict HS8 105/105 and 750/765; no unmatched/duplicates/description/country mismatch. Workbook total USD124.017m matches Embassy Minsk/DoC FY25-26 124.02m. Export non8 USD12.461m incl code 3049900 "OTHER" USD10.921m. Historic BHEL Grodno power project is not HS8 trade link.
 - Reports C384/C385 and manifest updated. Source receipts/timestamps/mapping vintages UNKNOWN; no HS8 issuer mapping or ranking. Continue next NOT_INVENTORIED row; do not repeat unchanged QA; ₹0; production invariants unchanged.
+
+
+## GCR Continuation 386 — Guinea GIN fixed-63 HS8 and issuer-product gate (2026-12-03)
+- Guinea FY25-26 Import Value/Quantity exact pair 30/30; Export 2,675/2,675; zero unmatched/duplicates/description/country mismatches; strict HS8 29/30 and 2,563/2,675; blank descriptions/units 0. Pair PASS both directions; strict-HS8 PARTIAL.
+- Workbook totals Import USD1,472.079m / Export USD941.933m / combined USD2,414.012m match Embassy Conakry/DoC official rounded FY25-26 USD1,472.08m / 941.93m / 2,414.01m. Non8 import cashew HS string 8013100 USD138.529m; non8 export 112 rows USD9.520m; no padding.
+- Ashapura Minechem (NSE ASHAPURMIN) disclosed Guinea bauxite mining/export and Q1 FY25-26 export 2.05 MMT; this is direct issuer-country-product link. But destination of Ashapura bauxite to India and allocation to HS26060010 India imports USD470.076m are NOT_ESTABLISHED. Gold importer issuer not identified. Report C386; manifest updated. No ranking/stock signal; ₹0.
