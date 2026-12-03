@@ -1874,7 +1874,7 @@ No production code, selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12)
 - Re-read current ledger, queue, 63-country registry and SRB C104/C109/C110/C111; C112 not found as a distinct SRB report in current repo docs or Library search. September-vintage May legs/arithmetic and NBS/IMF method semantics remain PASS; not repeated.
 - Official NBS Bulletin archive only exposes generic Select/Input/Show controls; XLS link leads to general Statistics landing page. July issue chronology is confirmed but no July Table 2.3 header/May leg capture. Known July PDF direct URL remains closed after C109–C111 timeout; no duplicate fetch.
 - SRB July-vintage May legs NOT_VERIFIED; July-to-September revision NOT_DONE; raw bytes/hash NOT_CAPTURED; national scope and USD/EUR bridge NOT_ESTABLISHED. SRB PARTIAL / NOT PASS; aggregate NOT_AUTHORIZED.
-- Detail: ${reportPath}; report commit ${created.result.commit_sha}. Resume only with supported browser DOM/download or a genuinely new official byte route. ₹0; no IMF re-query/cohort rebuild; no production changes; UNKNOWN never PASS.
+- Detail: docs/GCR_CONTINUATION433_RESEARCH_VERIFICATION78_PART6_PERU_NANDINA_CROSSWALK_AND_FY25_26_MAPPING_QA_20261203.md; report commit ${created.result.commit_sha}. Resume only with supported browser DOM/download or a genuinely new official byte route. ₹0; no IMF re-query/cohort rebuild; no production changes; UNKNOWN never PASS.
 
 
 ## Continuation 234 — Mongolia MNG official Open Data API contract advance (2026-11-25)
@@ -3476,4 +3476,4 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Completed the Peru Arancel 2022 10-digit→8-digit NANDINA parent crosswalk; preserved 8,017 source rows, descriptions and AD VALOREM, with 7,672 parents and 206 multi-child parents. Output saved under `/Peru/QA/`.
 - Reused Import/Export mapped V2 files and audited Value/Volume dimensions. Exact-key intersections against Peru NANDINA parents are diagnostic only because the files carry India-side ITCHS8, not Peru national 10-digit codes. Direct mapping QA cannot be certified without official India ITCHS↔NANDINA concordance.
 - FY2025-26 amendment gate PARTIAL_PASS: MEF confirms current Arancel 2022; DS 338-2025-EF updates selected price-band tables effective 2026-01-01; complete dated code-level amendment concordance remains open.
-- Peru parent remains BLOCKED / NOT_ACCEPTED; no GCR completion, stock signal or production change. C433 report: `${reportPath}`.
+- Peru parent remains BLOCKED / NOT_ACCEPTED; no GCR completion, stock signal or production change. C433 report: `docs/GCR_CONTINUATION433_RESEARCH_VERIFICATION78_PART6_PERU_NANDINA_CROSSWALK_AND_FY25_26_MAPPING_QA_20261203.md`.
