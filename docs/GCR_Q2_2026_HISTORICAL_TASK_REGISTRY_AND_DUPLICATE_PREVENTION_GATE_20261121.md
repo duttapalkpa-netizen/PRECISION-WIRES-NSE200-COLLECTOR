@@ -1789,3 +1789,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | TJK Tajikistan | TAJIKISTAN_IMPORT_HS8_Value_INR_USD.xlsx + TAJIKISTAN_IMPORT_HS8_Quantity.xlsx (5 rows each); TAJIKISTAN_EXPORT_HS8_Value_INR_USD.xlsx + TAJIKISTAN_EXPORT_HS8_Quantity.xlsx (641 rows each) | Pair PASS 5/5 and 641/641; strict HS8 import 5/5, export 609/641 PARTIAL; import period coverage only four FY25-26 months; export twelve FY25-26 months; 3 blank export descriptions, 2 whitespace-only export units; source vintage UNKNOWN; Ajanta Pharma historical sector link only, current HS8 shipment NOT_ESTABLISHED | Reuse unchanged pair QA. Reopen only on a complete FY25-26 import monthly extract, new raw file version, official source filter/receipt, extraction timestamp, mapping vintage, source-backed correction of 32 non8/3 blank descriptions/2 units, or named issuer shipment/contract attribution. Keep FY26-27 columns separate and do not pad non8 codes. |
 - Detail report docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_TAJIKISTAN_FOUR_FILE_HS8_PERIOD_AND_AJANTPHARM_GATE_20261203.md.
+
+
+## Continuation 414 — SLV raw-file row-coverage duplicate-prevention correction (2026-12-03)
+| Country | Evidence / corrected status | Duplicate decision / reopen only if |
+|---|---|---|
+| SLV El Salvador | Exact same export value/quantity raw hashes; both 1,087 rows and exact ordered HS-string joins. Strict HS8 1,077/1,087 both; ten non8; two blank units. Export monthly sum USD184.421340m, import USD3.899354m; official FY25-26 benchmark mismatch remains OPEN. | Supersedes C413 927/996/69-quantity-only claim; do not rerun unchanged raw QA. Reopen only on new raw bytes, official DGCIS/TIA receipt/filter/extract timestamp/HS vintage, official correction of the aggregate mismatch, or transaction-level exporter/consignee shipment evidence. |
+- C414 correction report: docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_RAW_FILE_ROW_COVERAGE_CORRECTION_20261203.md.
