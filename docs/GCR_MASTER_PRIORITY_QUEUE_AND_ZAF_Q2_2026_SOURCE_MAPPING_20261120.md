@@ -3370,3 +3370,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - AWL Agri Business Limited (NSE AWL) Investor Day 2026 lists Ukraine as a crude sunflower-oil sourcing origin; Ukraine import HS15121110 is USD780.094m. This is a verified listed-issuer/country/product sourcing channel, not shipment attribution; do not assign the national amount to AWL.
 - Dr. Reddy's Laboratories (NSE DRREDDY) is Embassy-named as a Ukraine pharma representative-office channel; HS30 exports USD61.227m strict-HS8 subtotal, but no transaction-level company allocation. Sun Group is not silently resolved to Sun Pharma.
 - C419 detail report amended at commit 4ca9ce861486bc8ebc6c0304dfc962d4a467fb8b; import quantity remains missing, exact HS8 shipment attribution NOT_ESTABLISHED, source vintage UNKNOWN.
+
+
+## Continuation 420 — Uzbekistan UZB four-file HS8 trade overlay (2026-12-03)
+- Exact pairing PASS: Import 105/105; Export 2,154/2,154; zero unmatched/duplicates/description/country mismatches. Strict HS8 94/105 import, 2,095/2,154 export; 11/59 non8 retained; blank descriptions 1/12; blank units 1/2.
+- FY25-26 sums Import USD14.637118m / Export USD657.914099m / total USD672.551217m; matches TradeStat-derived rounded USD14.64m/USD657.91m. FY26-27 excluded; source receipt/filter, timestamp and HS vintage UNKNOWN.
+- Export non8 is USD401.567m (61.0%), led by HS2023000 frozen bovine meat USD301.133m and HS8039010 bananas USD83.882m. HS8 export leaders: medicines HS30049099 USD35.455m, NSAIDs USD7.746m, biologicals USD7.395m, vehicle parts USD6.490m.
+- Dr Reddy's pharma and Spark Minda auto-parts country/product presence; exact HS8 shipment NOT_ESTABLISHED. Report docs/GCR_CONTINUATION420_RESEARCH_VERIFICATION76_PART5_UZBEKISTAN_FOUR_FILE_HS8_ISSUER_GATE_20261203.md. Next WSM.
