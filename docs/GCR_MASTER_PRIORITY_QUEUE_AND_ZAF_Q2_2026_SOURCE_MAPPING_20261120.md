@@ -3331,3 +3331,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Top export HS30049099 retail medicines USD18.084188m; HS2023000 seven-digit frozen bovine meat USD7.175414m; sugar HS17011490 USD3.041579m; cephalosporins HS30042019 USD2.103654m. Import visible 4-month HS13019013 asafoetida USD0.791819m.
 - Ajanta Pharma (NSE AJANTPHARM) is a historic Tajik pharma-plant/country-sector lead per MEA, but current HS8 shipment allocation is NOT_ESTABLISHED. Source receipt, extraction timestamp and HS mapping vintage UNKNOWN.
 - Report docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_TAJIKISTAN_FOUR_FILE_HS8_PERIOD_AND_AJANTPHARM_GATE_20261203.md. C240 BOP route is separate and not repeated. Next fixed-63 NOT_INVENTORIED member TLS Timor-Leste after fresh preflight; no country rank/composite/stock signal.
+
+
+## Continuation 414 — El Salvador SLV raw-file row-coverage correction (2026-12-03)
+- C414 supersedes C413 export row-count claim: exact same raw Library export value/quantity hashes each contain 1,087 rows; ordered HS strings/descriptions/country labels match 1,087/1,087. No quantity-only rows; no unmatched or duplicate codes. Strict HS8 1,077/1,087 in both; ten seven-digit strings unchanged; two blank export units HS99930010 and HS99930090.
+- Corrected export sum USD184.421340m; strict HS8 USD183.961604m; non8 USD459,736; import USD3.899354m; combined USD188.320694m. Embassy FY25-26 values USD164.59m export / USD3.60m import / USD168.19m combined; aggregate mismatch OPEN. The earlier first-927-row export slice was incomplete and must not be reused.
+- C413 detail report amended; C414 correction report docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_RAW_FILE_ROW_COVERAGE_CORRECTION_20261203.md. SLV remains coverage-exception open, no issuer shipment allocation, no country rank or stock signal. Next TJK after fresh preflight.
