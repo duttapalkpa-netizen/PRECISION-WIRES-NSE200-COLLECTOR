@@ -3359,16 +3359,6 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - TVS, Bajaj, M&M have official Tanzania product/distributor channels; HS87112029 motorcycle USD89.790m, HS87032120 three-wheeler USD28.699m, HS8701 tractor USD27.328m. No exact exporter allocation; no petroleum or copper issuer assigned.
 - Report docs/GCR_CONTINUATION415_RESEARCH_VERIFICATION76_PART5_TANZANIA_FOUR_FILE_HS8_AND_LISTED_ISSUER_CHANNEL_GATE_20261203.md; next UKR Ukraine value-only files.
 
-
-## GCR Continuation 416 — Ukraine UKR partial four-layer HS8 trade overlay (2026-12-03)
-- Three country-specific Library files found: Import Value 364 rows; Export Value and Quantity 1,474 rows each. No Import Quantity companion found in inspected Ukraine folder/targeted searches; import pair NOT_TESTED. Export exact HS-string pair PASS 1,474/1,474, zero unmatched/duplicates/description/country mismatch.
-- Strict HS8 Import Value 354/364 (10 non8; 2 blank descriptions); Export 1,393/1,474 (81 non8; 10 blank descriptions; 2 blank units). Twelve FY25-26 monthly columns present; six FY26-27 columns separated.
-- FY25-26 import USD850.674273m, export USD220.136109m, combined USD1.070810382bn; HCI Kyiv/DoC official import USD851.03m, export USD220.14m, total USD1,071.17m, rounded aggregate reconciliation PASS only.
-- Import dominated by crude sunflower oil HS15121110 USD780.093729m (~91.7%). Export leaders include medicines HS30049099 USD20.321566m, steel billets HS72071920 USD13.025490m, food preparations USD11.141468m, instant coffee USD8.045178m and antibiotics USD7.577185m.
-- HCI identifies pharma as majority of Indian exports and names Dr Reddy's/Ranbaxy representative offices. Product-country sector link only; exact shipment attribution NOT_ESTABLISHED. No sunflower-oil importer assigned.
-- Report `docs/GCR_CONTINUATION416_RESEARCH_VERIFICATION76_PART5_UKRAINE_THREE_FILE_HS8_SUNFLOWER_PHARMA_ISSUER_GATE_20261203.md`; manifest updated. Keep missing import quantity and provenance/vintage gates open; no GCR rank/score. ₹0; production unchanged.
-
-
 ## Continuation 419 — Ukraine UKR three-file partial trade overlay (2026-12-03)
 - Three files found: Import Value 364 rows, Export Value 1,474 rows, Export Quantity 1,474 rows; Import Quantity missing. Export exact pair PASS 1,474/1,474, no unmatched/duplicates/description/country mismatches. Import pair NOT_TESTED.
 - Strict HS8: import value 354/364, export 1,393/1,474; non8 10/81 retained; blank descriptions 2/10; export blank units 2. FY25-26 totals Import USD850.674m / Export USD220.136m; close to HCI official USD851.03m / USD220.14m.
