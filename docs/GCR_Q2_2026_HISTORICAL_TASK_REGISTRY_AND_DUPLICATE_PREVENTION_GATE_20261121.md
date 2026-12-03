@@ -1709,3 +1709,8 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | LAO Lao PDR | Search; unrelated generic workbook inspected and Country Name rows were Kazakhstan | PATH_CHECKED only | New Lao PDR country-specific files/folder/official receipt |
 | LSO Lesotho | Exact-name/title/semantic search and root/folder checks | PATH_CHECKED only | New country-specific HS8 files/folder/official receipt |
 - Detail report docs/GCR_CONTINUATIONS399_402_RESEARCH_VERIFICATION76_PART5_IND_KOS_LAO_LSO_BOUNDED_LIBRARY_PATH_CHECKS_20261203.md; do not infer zero trade or use unrelated files.
+## Continuation 403 — MAR Morocco duplicate-prevention fingerprint (2026-12-03)
+| Country | Evidence | Result | Reopen only if |
+|---|---|---|---|
+| MAR Morocco | MOROCCO_IMPORT_HS8.xlsx (VALUE/QUANTITY/AUDIT) and MOROCCO_EXPORT_HS8.xlsx (VALUE/QUANTITY/AUDIT); raw SHA-256 in C403 report | Pair PASS (320/320; 2,566/2,566); strict HS8 partial (308/320; 2,513/2,566); unit blanks 1/2; provenance/vintage UNKNOWN; PPL product-country link verified but shipment allocation not established | Reopen on new workbook version, official source filter/receipt and mapping vintage, official code correction, or bill-of-entry/invoice/importer allocation |
+- Detail docs/GCR_CONTINUATION403_RESEARCH_VERIFICATION76_PART5_MOROCCO_FOUR_TAB_HS8_AND_PARADEEP_ISSUER_GATE_20261203.md. Do not re-run unchanged pairing or allocate all Morocco phosphate imports to PPL.
