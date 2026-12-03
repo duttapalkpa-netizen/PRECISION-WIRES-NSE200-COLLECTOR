@@ -3395,3 +3395,11 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Country-specific Library searches and recursive checks of four known trade roots found no Samoa-labelled trade files/folder. Generic IMPORT_HS8.xlsx was checked and excluded because Country Name = ZAMBIA.
 - WSM PATH_CHECKED only; not proof of no trade or Library-wide absence. Fixed-63 manifest now has zero NOT_INVENTORIED rows; inventory selection pass closed, while all partial/exception/vintage/issuer gates remain open as recorded.
 - Report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_PATH_CHECK_FIXED63_INVENTORY_CLOSEOUT_20261203.md.
+
+
+## GCR Continuation 421 — WSM Samoa and fixed-63 inventory closeout (2026-12-03)
+- WSM was the final NOT_INVENTORIED member. Country-specific Samoa/Western Samoa Library searches and recursive checks of the four known trade roots found no Samoa-labelled import/export HS8 file or folder in the inspected scope. Generic Zambia, Saudi Arabia, Hong Kong, Singapore, Philippines and Peru matches were rejected.
+- WSM PATH_CHECKED only; no inference of zero trade. Existing BOP C295-C297 was reused for duplicate prevention, not repeated.
+- Fixed-63 manifest read-back: 63/63 rows have a status; NOT_INVENTORIED=0. Counts: PATH_CHECKED 29; FILES_FOUND_PAIRING_PASS_COVERAGE_EXCEPTION_OPEN 17; FILES_FOUND_PAIRING_PASS 9; EXCEPTION_AUDITED_PARTIAL 6; FILES_FOUND_PATH_ALIAS_UNRESOLVED 2.
+- Country inventory pass is closed; full GCR product/issuer comparison is not. Next priority is to close open data/provenance gates: missing value/quantity companions, non8 HS source corrections, source receipt/filter parameters, extraction timestamps, HS mapping vintages and issuer-specific shipment/contract evidence. No ranking/composite/stock signal until gates pass.
+- Report: docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_PATH_CHECK_FIXED63_INVENTORY_CLOSEOUT_20261203.md. ₹0; production invariants unchanged; UNKNOWN neither PASS nor FAIL.
