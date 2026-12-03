@@ -3136,3 +3136,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - PHL alternate validated Import Quantity file is byte-identical to the original; no independent repair evidence. No fuzzy joins, code padding, unit conversion or value imputation.
 - Exception register `docs/evidence/trade_overlay/2026Q2_C372_FIVE_COUNTRY_HS8_PAIR_EXCEPTIONS_20261203.csv` commit `4a2397adbb59091f7b61e4ad1f190a689f4d0902`; 63-row manifest update commit `f821c2322815b20ed9f35b56f96ba5774b130624`; report C373 commit `35e109681f833fb2be6f7da2e3db658c1821f159`.
 - Status remains FAIL/PARTIAL/NOT_ACCEPTED for five countries; no source receipts/vintage. Full fixed-63 comparable matrix and issuer/market composite remain NOT_CERTIFIED/NOT_COMPUTED. Next: fresh official receipts/extracts, combined-file audits SAU/ZAF/NPL/LKA, KAZ and MYS, then remaining countries. No PASS work rerun; production invariants unchanged.
+
+
+## GCR Continuation 374 — RV75 Part 1 combined workbook audit (2026-12-03)
+- Reused C372/C373 and prior PASS country work. Reviewed existing Library audits for SAU, ZAF, NPL and LKA. Pair alignment is supported in the combined/two-workbook outputs, but strict HS8/provenance remains PARTIAL: SAU non-8-digit 17/268; ZAF 40/194; NPL 21/292 plus one export description mismatch; LKA original 7-digit codes normalized in outputs (100 import / 324 export), raw-code fidelity pending.
+- No FULL_PASS or 63-country ranking. Source/filter receipts, extraction timestamps and mapping vintage remain missing. KAZ import Value / duplicate quantity and MYS alternate alias tasks remain open; C373 exceptions unchanged.
+- Report docs/GCR_CONTINUATION374_RESEARCH_VERIFICATION75_PART1_FIXED63_COMBINED_WORKBOOK_AND_COUNTRY_GATE_AUDIT_20261203.md commit f957904264da52939d2167b2e155032132ebdfe6.
+- Next: verify raw source-code fidelity and official receipts/vintage for SAU/ZAF/NPL/LKA; resolve KAZ/MYS; then inventory remaining cohort. No production changes; ₹0; UNKNOWN is neither PASS nor FAIL.
