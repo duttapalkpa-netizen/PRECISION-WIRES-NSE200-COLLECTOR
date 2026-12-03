@@ -1835,3 +1835,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | UZB Uzbekistan | Four Library files: UZBEKISTAN_IMPORT_Value_INR_USD.xlsx, UZBEKISTAN_IMPORT_Quantity_QTY.xlsx, UZBEKISTAN_EXPORT_Value_INR_USD.xlsx, UZBEKISTAN_EXPORT_Quantity_QTY.xlsx; raw hashes and row counts in C420 report | Pair PASS 105/105 import, 2,154/2,154 export; strict HS8 94/105 and 2,095/2,154; non8 11/59; blank descriptions 1/12; blank units 1/2; rounded TradeStat cross-check; exact issuer-HS8 NOT_ESTABLISHED | Reuse unchanged pair QA. Reopen only on new raw version, source receipt/filter/timestamp/mapping vintage, source-backed HS/description/unit correction, or named exporter/consignee/contract shipment evidence |
 - Detail report docs/GCR_CONTINUATION420_RESEARCH_VERIFICATION76_PART5_UZBEKISTAN_FOUR_FILE_HS8_ISSUER_GATE_20261203.md.
+
+
+## Continuation 421 — WSM Samoa bounded Library trade path fingerprint (2026-12-03)
+| Country | Evidence | Status | Duplicate decision / reopen only if |
+|---|---|---|---|
+| WSM Samoa | Exact/semantic searches for Samoa/Western Samoa trade files; recursive checks of /DGCIS Trade Data, /Trade Data, /Trade_Data and /TradeData returned no country-specific trade workbook/folder | PATH_CHECKED only; no HS8 pairing or product/issuer gate possible | Do not rerun unchanged searches. Reopen only on a new Samoa/Western Samoa trade file/folder, official DGCIS receipt or source-vintage record. No proxy/mirror data. |
+- Report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_BOUNDED_LIBRARY_HS8_TRADE_PATH_CHECK_20261203.md.
