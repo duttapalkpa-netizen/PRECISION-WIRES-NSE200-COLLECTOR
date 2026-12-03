@@ -3576,3 +3576,15 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 
 ### Updated execution rule after C440
 A blocked confidential / difficult item-level evidence gate must not block a supported aggregate or product-level first-pass for that country. Keep the blocked detail in a separate exception/deferred-evidence register and proceed to the next unfinished cohort country. Do not change cohort membership, denominator, or accept unsupported code mapping.
+
+
+## Continuation 442 — Research Verification 80 Part 1: Philippines Commercial Materiality First Pass (2026-12-03)
+- Report: `docs/GCR_CONTINUATION442_RESEARCH_VERIFICATION80_PART1_PHILIPPINES_COMMERCIAL_MATERIALITY_FIRST_PASS_20261203.md`; commit `c078afcb610527e0d0d5b98a130d802d8d5ecb55`.
+- Reused Philippines FY2025-26 validation report dated 2026-12-02. Existing HS8 Value/Quantity pair QA PASS: Export 3,782/3,782; Import 908/908; no duplicate or blank HS codes; descriptions match; all country labels PHILIPPINES. Seven-digit numeric HS values had already been zero-padded in the validated output; no re-QA or re-padding.
+- Four validated monthly workbooks inspected. USD totals: India imports from Philippines USD1,568,381,702; India exports to Philippines USD2,332,312,711; total USD3,900,694,413; India surplus USD763,931,009. DGCIS TIA rounded totals and PIB FY26 bilateral total USD3.9bn independently corroborate.
+- Import leaders: gold HS71081290 USD218.248m; copper ores HS26030000 USD109.982m; unrefined copper/anodes HS74020090 USD95.443m; phosphoric acid HS28092010 USD70.234m; digital ICs HS85423100 USD68.059m; office-machine parts HS84734090 USD61.192m; blister copper HS74020010 USD55.215m.
+- Export leaders: frozen boneless bovine meat HS02023000 USD176.597m; retail medicaments HS30049099 USD175.806m; motorcycles HS87112029 USD98.651m; special-purpose vehicles HS87059090 USD76.990m; frozen potatoes HS20041000 USD62.255m; passenger cars HS87032191 USD57.113m; 3-wheeler chassis HS87060031 USD47.118m.
+- Issuer channels: Sun Pharma Philippines Inc. subsidiary financial statements establish India-origin pharmaceutical group channel and FY25 subsidiary revenue PHP652.634m; exact HS8 attribution UNKNOWN. Bajaj Auto official Philippine distributors and TVS Motor official Philippines presence establish product-country channels; exact HS8 allocation UNKNOWN. Copper/gold/electronics importer-to-listed-issuer allocation UNKNOWN.
+- Philippines first-pass PARTIAL / NOT_FULLY_ACCEPTED; synchronized market panel UNKNOWN; no rank/composite/stock signal.
+- Next: proceed to next unfinished fixed-63 country; reuse accepted PASS work.
+- ₹0, free official sources; fixed cohort and all V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
