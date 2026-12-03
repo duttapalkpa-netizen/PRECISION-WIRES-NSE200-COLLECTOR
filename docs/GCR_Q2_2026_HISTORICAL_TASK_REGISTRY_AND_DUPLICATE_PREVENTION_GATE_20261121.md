@@ -1842,3 +1842,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | WSM Samoa | Exact/semantic searches for Samoa/Western Samoa trade files; recursive checks of /DGCIS Trade Data, /Trade Data, /Trade_Data and /TradeData returned no country-specific trade workbook/folder | PATH_CHECKED only; no HS8 pairing or product/issuer gate possible | Do not rerun unchanged searches. Reopen only on a new Samoa/Western Samoa trade file/folder, official DGCIS receipt or source-vintage record. No proxy/mirror data. |
 - Report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_BOUNDED_LIBRARY_HS8_TRADE_PATH_CHECK_20261203.md.
+
+
+## Continuation 421 — WSM Samoa final path-check fingerprint (2026-12-03)
+| Country | Evidence / search scope | Status | Duplicate decision / reopen only if |
+|---|---|---|---|
+| WSM Samoa | Country-specific semantic Library searches plus recursive inspection of /DGCIS Trade Data, /Trade Data, /Trade_Data, /TradeData; generic IMPORT_HS8.xlsx excluded as ZAMBIA | PATH_CHECKED only; no four-file pair, HS8 ranking or issuer attribution | Reopen only on a new Samoa-labelled country file/folder, distinct Library path or official source receipt. Do not use generic Zambia/other-country files. |
+- Detail report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_PATH_CHECK_FIXED63_INVENTORY_CLOSEOUT_20261203.md.
