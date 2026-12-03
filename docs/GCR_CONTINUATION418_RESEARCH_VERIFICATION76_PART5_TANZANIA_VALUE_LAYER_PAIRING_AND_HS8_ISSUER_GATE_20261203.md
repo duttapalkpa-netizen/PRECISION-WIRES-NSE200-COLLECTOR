@@ -45,7 +45,9 @@ All four files label Country Name as TANZANIA REP.
 | 71081290 | Other unwrought gold | 128,102,757 |
 | 71101119 | Other unwrought/platinum in powder form | 89,506,039 |
 | 52010024 | Foreign cotton, staple length >=30mm | 52,093,557 |
-| 26070000 | Lead ores and concentrates | 2,? |
+| 27011920 | Steam coal | 44,900,479 |
+| 44089090 | Other wood sheets | 37,408,927 |
+| 78019920 | Unrefined lead | 27,395,080 |
 
 - Strict-HS8 import subtotal USD2,857.861502m; non8 import USD744.745966m.
 - Major non8 import exceptions: HS string 8013100 cashew nuts in shell USD390.582849m; 7136000 pigeon peas USD203.731384m; 7132020 Bengal gram USD98.333268m; 8044000 avocados USD34.559085m. These seven-digit strings are not padded or treated as strict HS8.
