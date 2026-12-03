@@ -65,10 +65,25 @@ All three files identify Country Name as UKRAINE. Both value files contain 12 FY
 - The import basket is highly concentrated in crude sunflower-seed oil (USD780.094m), while the export basket is led by retail medicines (USD20.322m), steel billets and processed food. This is a trade-flow observation, not issuer revenue attribution.
 
 ## 6. Listed Indian issuer / product linkage
-- Embassy of India Kyiv says pharmaceuticals account for the majority of Indian exports to Ukraine and identifies Dr. Reddy's Laboratories, Ranbaxy and “Sun Group” among companies with representative offices in Ukraine. Dr. Reddy's Laboratories is a listed Indian issuer (NSE: DRREDDY) and is a defensible country/product-channel research lead.
-- The source does not allocate HS30049099 or other pharmaceutical HS8 rows to Dr. Reddy's, Ranbaxy or Sun Group. Ranbaxy is not treated as a standalone current listed issuer; “Sun Group” is not silently resolved to a listed company.
-- Exact listed issuer-to-HS8 shipment attribution remains NOT_ESTABLISHED. No company revenue, market share, order book, margin or stock signal is inferred from national HS8 totals.
 
+### AWL Agri Business Limited (NSE: AWL) — crude sunflower oil
+- AWL's official 2026 Investor Day presentation identifies Ukraine, Russia and Argentina as sourcing origins for crude sunflower oil. NSE filings confirm AWL Agri Business Limited is listed under symbol AWL.
+- The Ukraine import-value workbook's leading HS8 item is crude sunflower-seed oil HS15121110 at USD780.094m (about 91.70% of observed Ukraine imports in this workbook). This is a strong listed-issuer / country / product sourcing-channel match.
+- The workbook does not name the importer, bill of entry, supplier, consignee or AWL purchase order. Therefore the USD780.094m national HS8 line is NOT attributed to AWL; exact AWL shipment allocation remains NOT_ESTABLISHED.
+- Sources: https://nsearchives.nseindia.com/corporate/AWL_21052026101548_AWL_Investor_Day_2026_-_vF1.pdf; https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_204991_27102026183415_iXBRL_WEB.html.
+
+### Dr. Reddy's Laboratories Limited (NSE: DRREDDY) — pharmaceutical export channel
+- Embassy of India Kyiv says pharmaceuticals account for the majority of Indian exports to Ukraine and identifies Dr. Reddy's Laboratories among Indian pharma companies with representative offices in Ukraine. NSE filing confirms Dr. Reddy's listed identity and symbol DRREDDY.
+- Strict-HS8 pharmaceutical exports in the workbook include HS30049099 retail medicines USD20.322m and HS30042099 other retail antibiotic medicines USD7.577m; the full strict-HS8 HS30 chapter subtotal is USD61.227m (27.81% of the observed export workbook total).
+- These are country/product-sector matches only. No exporter, consignee, invoice or customer identifier allocates any HS30 row to Dr. Reddy's or another issuer.
+- Sources: https://www.eoiukraine.gov.in/economy.php; https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_177011_22072026182517_iXBRL_WEB.html.
+
+### Other named references
+- The Embassy page also names Ranbaxy and “Sun Group”. Ranbaxy is not treated as a separate current listed issuer, and “Sun Group” is not silently resolved to Sun Pharmaceutical Industries without a source explicitly making that identification.
+- No listed issuer is assigned the national sunflower-oil or pharmaceutical HS8 values. No company revenue, market share, margin, order book, stock signal or GCR rank is inferred.
+
+Overall: AWL's Ukraine crude-sunflower-oil sourcing and Dr. Reddy's Ukraine pharma presence are verified issuer-country-product channels; exact issuer-to-HS8 shipment attribution remains NOT_ESTABLISHED.
+ 
 ## 7. Acceptance matrix
 | Gate | Result |
 |---|---|
