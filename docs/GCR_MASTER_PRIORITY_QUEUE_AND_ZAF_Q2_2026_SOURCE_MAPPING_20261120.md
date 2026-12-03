@@ -3352,3 +3352,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - FY25-26 only (12 months; FY26-27 excluded): import USD3,602.607468m, export USD5,420.104517m, total USD9,022.711985m, close to HCI rounded USD3.60bn/USD5.42bn/USD9.02bn.
 - Copper HS8 import concentration USD2,365.571208m (65.66%). Export leads diesel USD1,782.750m, gasoline USD1,119.283m, medicines USD116.708m, motorcycles USD89.790m.
 - HCI names listed issuer product channels M&M/Escorts/Ashok Leyland/Eicher/Bajaj/TVS/Hester; no exact HS8 shipment attribution. Source receipt/filter, timestamp and HS vintage UNKNOWN. C418 report docs/GCR_CONTINUATION418_RESEARCH_VERIFICATION76_PART5_TANZANIA_VALUE_LAYER_PAIRING_AND_HS8_ISSUER_GATE_20261203.md. Next UKR.
+## GCR Continuation 415 — Tanzania TZA (2026-12-03)
+- Exact import pair 310/310; export pair 5,909/5,909; zero unmatched/duplicates. Strict HS8 import 270/310, export 5,700/5,909; non8 USD744.746m import / USD15.900m export; blank descriptions 29 export; blank units 2/3.
+- FY25-26 totals import USD3.603bn, export USD5.420bn; High Commission rounded totals 3.60bn/5.42bn match.
+- Imports led by copper blister/anodes/ores/cathodes; non8 cashew, pigeon peas, Bengal gram significant. Exports led by diesel/gasoline, pharma, motorcycles, tankers, sugar and vehicles. Fuel export total USD2.971bn.
+- TVS, Bajaj, M&M have official Tanzania product/distributor channels; HS87112029 motorcycle USD89.790m, HS87032120 three-wheeler USD28.699m, HS8701 tractor USD27.328m. No exact exporter allocation; no petroleum or copper issuer assigned.
+- Report docs/GCR_CONTINUATION415_RESEARCH_VERIFICATION76_PART5_TANZANIA_FOUR_FILE_HS8_AND_LISTED_ISSUER_CHANNEL_GATE_20261203.md; next UKR Ukraine value-only files.
