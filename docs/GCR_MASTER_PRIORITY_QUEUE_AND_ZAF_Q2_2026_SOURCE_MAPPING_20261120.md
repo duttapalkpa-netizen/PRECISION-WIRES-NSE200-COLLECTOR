@@ -3128,3 +3128,11 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Next: resolve pair exceptions, inspect combined structures, complete remaining country inventory, obtain official receipts/vintage, then issuer and synchronized market gates. No PASS work rerun. All production and fixed-cohort invariants unchanged; ₹0; UNKNOWN never PASS.
 
 - C372 report amended at commit `99c5d5bcfaf8aad5cf3d6285cb7cdccd8d4c9a27` after final code-fidelity review: five non-8-digit source codes now display exactly as supplied (3061740, 8013100, 8028090, 6022090, 5040059); no padding or normalized mapping was applied. Manifest commit unchanged.
+
+
+## GCR Continuation 373 — RV74 Part 4 five-country HS8 exception audit (2026-12-03)
+- Preflight complete; C372 and current Ledger/Queue/Registry/63-country manifest re-read. Prior accepted country pair work C353/C360/C361/C362/C363 reused, not rerun.
+- Raw Import/Export Value/Quantity files reopened for CHN, IDN, THA, VNM, PHL. Quantity-only HS code counts: CHN 296/184, IDN 121/166, THA 361/322, VNM 321/326, PHL 3/141 (Import/Export); total 2,241. One PHL Import shared-code description mismatch (35069999), three PHL Import quantity-only codes (84162000, 12071090, 33069000), one blank-HS Value row in PHL Export. Country-label, blank-unit and blank-description exceptions recorded.
+- PHL alternate validated Import Quantity file is byte-identical to the original; no independent repair evidence. No fuzzy joins, code padding, unit conversion or value imputation.
+- Exception register `docs/evidence/trade_overlay/2026Q2_C372_FIVE_COUNTRY_HS8_PAIR_EXCEPTIONS_20261203.csv` commit `4a2397adbb59091f7b61e4ad1f190a689f4d0902`; 63-row manifest update commit `f821c2322815b20ed9f35b56f96ba5774b130624`; report C373 commit `35e109681f833fb2be6f7da2e3db658c1821f159`.
+- Status remains FAIL/PARTIAL/NOT_ACCEPTED for five countries; no source receipts/vintage. Full fixed-63 comparable matrix and issuer/market composite remain NOT_CERTIFIED/NOT_COMPUTED. Next: fresh official receipts/extracts, combined-file audits SAU/ZAF/NPL/LKA, KAZ and MYS, then remaining countries. No PASS work rerun; production invariants unchanged.
