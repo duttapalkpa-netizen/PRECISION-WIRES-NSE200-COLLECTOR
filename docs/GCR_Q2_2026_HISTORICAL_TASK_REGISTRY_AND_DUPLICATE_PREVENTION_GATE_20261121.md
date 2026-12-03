@@ -1721,3 +1721,8 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | MKD North Macedonia | Macedonia_IMPORT_HS8.xlsx and Macedonia_EXPORT_HS8.xlsx; VALUE/QUANTITY/AUDIT tabs | Pair PASS (79/79, 479/479); strict import 77/79 due two already-padded source codes; export 479/479; blank units 1/1; Mahindra product-country channel verified but shipment attribution not | New original unmodified import source rows, source filter receipt, HS vintage or bill-of-entry/exporter allocation |
 | MNE Montenegro | Exact-name/title/semantic search; /MONTENEGRO and /Montenegro absent; unrelated Kazakhstan workbook rejected | PATH_CHECKED only | New country files/folder/official source receipt |
 - Detail docs/GCR_CONTINUATIONS404_406_RESEARCH_VERIFICATION76_PART5_MOLDOVA_NORTH_MACEDONIA_MONTENEGRO_20261203.md. Do not rerun unchanged pair QA or accept padded import strings as source-native HS8.
+## Continuation 407 — PAK Pakistan IR duplicate-prevention fingerprint (2026-12-03)
+| Country | Evidence | Result | Reopen only if |
+|---|---|---|---|
+| PAK Pakistan IR | Four files IMPORT_VALUE_2025-26.xlsx, IMPORT_QUANTITY_2025-26.xlsx, EXPORT_VALUE_2025-26.xlsx, EXPORT_QUANTITY_2025-26.xlsx; hashes in C407 report | Import pair 4/4, export 460/460; strict import 4/4, export 455/460; legal import timing gate open; issuer shipment link not established | New source version, monthly import transaction dates, legal approval/exception evidence, source filter receipt, HS vintage or exporter/consignee identifiers |
+- Detail docs/GCR_CONTINUATION407_RESEARCH_VERIFICATION76_PART5_PAKISTAN_IR_FOUR_FILE_HS8_POLICY_AND_ISSUER_GATE_20261203.md; no repeated unchanged QA and no inferred pharma issuer attribution.
