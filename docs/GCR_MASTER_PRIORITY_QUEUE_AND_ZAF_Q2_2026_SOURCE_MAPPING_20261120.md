@@ -3377,3 +3377,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - FY25-26 sums Import USD14.637118m / Export USD657.914099m / total USD672.551217m; matches TradeStat-derived rounded USD14.64m/USD657.91m. FY26-27 excluded; source receipt/filter, timestamp and HS vintage UNKNOWN.
 - Export non8 is USD401.567m (61.0%), led by HS2023000 frozen bovine meat USD301.133m and HS8039010 bananas USD83.882m. HS8 export leaders: medicines HS30049099 USD35.455m, NSAIDs USD7.746m, biologicals USD7.395m, vehicle parts USD6.490m.
 - Dr Reddy's pharma and Spark Minda auto-parts country/product presence; exact HS8 shipment NOT_ESTABLISHED. Report docs/GCR_CONTINUATION420_RESEARCH_VERIFICATION76_PART5_UZBEKISTAN_FOUR_FILE_HS8_ISSUER_GATE_20261203.md. Next WSM.
+
+
+## UKR fixed-63 manifest synchronization (2026-12-03)
+- Corrected the UKR manifest row to match accepted C416/C419 evidence: three Library files exist (Import Value, Export Value, Export Quantity); only Import Quantity is missing.
+- Export quantity is present in /Trade_Data/UKRAINE/EXPORT_HS8 and pairs 1,474/1,474 with export value. The prior manifest row incorrectly omitted this file and mislabeled the export pair as value-only.
+- No new trade audit or continuation number assigned; existing C416/C419 reports remain authoritative. UKR stays EXCEPTION_AUDITED_PARTIAL because the import quantity pair is missing and HS8/provenance exceptions remain.
