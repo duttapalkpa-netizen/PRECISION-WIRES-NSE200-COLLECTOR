@@ -3345,3 +3345,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Copper import top four HS8 lines USD2.365571bn (65.66%); selected petroleum export HS27 lines USD3.019948bn (55.72%). Import non8 leaders cashew HS8013100 USD390.583m, pigeon peas HS7136000 USD203.731m, Bengal gram HS7132020 USD98.333m, avocado HS8044000 USD34.559m. Export product leads diesel/gasoline, medicines, motorcycles, tankers, sugar, three-wheelers and tractors.
 - HCI official page lists TVS/Bajaj motorcycles and three-wheelers, M&M/Escorts/Sonalika tractors and Hester animal vaccines in Tanzania. Product-country channel evidence only; exact HS8 shipment allocation NOT_ESTABLISHED. No copper importer or petroleum exporter attribution.
 - Report `docs/GCR_CONTINUATION415_RESEARCH_VERIFICATION76_PART5_TANZANIA_FOUR_FILE_HS8_COPPER_PETROLEUM_AND_ISSUER_GATE_20261203.md`; manifest updated. Keep provenance/vintage UNKNOWN and all coverage exceptions open. Do not rank/score. TZA C266 BOP remains separate. ₹0; production unchanged.
+
+
+## Continuation 418 — Tanzania TZA value-layer completion after C417 quantity-only audit (2026-12-03)
+- New value files found and paired with C417 quantities: Import 310/310; Export 5,909/5,909 exact HS-string matches; zero unmatched/duplicates/description/country mismatches. Strict HS8 import 270/310, export 5,700/5,909; non8 unchanged; blank descriptions 0/29; blank units 2/3.
+- FY25-26 only (12 months; FY26-27 excluded): import USD3,602.607468m, export USD5,420.104517m, total USD9,022.711985m, close to HCI rounded USD3.60bn/USD5.42bn/USD9.02bn.
+- Copper HS8 import concentration USD2,365.571208m (65.66%). Export leads diesel USD1,782.750m, gasoline USD1,119.283m, medicines USD116.708m, motorcycles USD89.790m.
+- HCI names listed issuer product channels M&M/Escorts/Ashok Leyland/Eicher/Bajaj/TVS/Hester; no exact HS8 shipment attribution. Source receipt/filter, timestamp and HS vintage UNKNOWN. C418 report docs/GCR_CONTINUATION418_RESEARCH_VERIFICATION76_PART5_TANZANIA_VALUE_LAYER_PAIRING_AND_HS8_ISSUER_GATE_20261203.md. Next UKR.
