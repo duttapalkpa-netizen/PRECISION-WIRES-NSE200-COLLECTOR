@@ -1828,3 +1828,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|
 | UKR Ukraine | AWL Agri Business (NSE AWL) Investor Day 2026 explicitly lists Ukraine as a crude-sunflower-oil sourcing origin; Dr. Reddy's Laboratories (NSE DRREDDY) named by Embassy as a pharma representative-office channel. | Country/product sourcing relevance VERIFIED; AWL HS15121110 national USD780.094m line and Dr Reddy's HS30 export values are NOT attributed to either issuer. Reuse C419 pair QA; reopen only on import quantity file, new source receipt/vintage, or named importer/exporter shipment evidence. |
 - C419 report amended at commit 4ca9ce861486bc8ebc6c0304dfc962d4a467fb8b. No unchanged QA rerun.
+
+
+## Continuation 420 — UZB Uzbekistan duplicate-prevention fingerprint (2026-12-03)
+| Country | Evidence / exact file set | Status | Duplicate decision / reopen only if |
+|---|---|---|---|
+| UZB Uzbekistan | Four Library files: UZBEKISTAN_IMPORT_Value_INR_USD.xlsx, UZBEKISTAN_IMPORT_Quantity_QTY.xlsx, UZBEKISTAN_EXPORT_Value_INR_USD.xlsx, UZBEKISTAN_EXPORT_Quantity_QTY.xlsx; raw hashes and row counts in C420 report | Pair PASS 105/105 import, 2,154/2,154 export; strict HS8 94/105 and 2,095/2,154; non8 11/59; blank descriptions 1/12; blank units 1/2; rounded TradeStat cross-check; exact issuer-HS8 NOT_ESTABLISHED | Reuse unchanged pair QA. Reopen only on new raw version, source receipt/filter/timestamp/mapping vintage, source-backed HS/description/unit correction, or named exporter/consignee/contract shipment evidence |
+- Detail report docs/GCR_CONTINUATION420_RESEARCH_VERIFICATION76_PART5_UZBEKISTAN_FOUR_FILE_HS8_ISSUER_GATE_20261203.md.
