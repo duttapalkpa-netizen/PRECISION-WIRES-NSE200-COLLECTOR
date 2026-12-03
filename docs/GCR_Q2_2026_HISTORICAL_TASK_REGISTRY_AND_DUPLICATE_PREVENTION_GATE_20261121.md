@@ -1894,3 +1894,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | Library delta scan | Existing FY25-26 annual files/mapping/V3 and FY26-27 Apr-Sep four-file set | No qualifying new source bytes or receipts; existing pair QA closed. | New raw hashes/receipt or source revision only. |
 | Issuer materiality | Hindalco Peru copper-origin disclosure; Adani/Kutch Peru reported plans | Country-origin only; Peru-specific volume, spend, shipment allocation and earnings materiality UNKNOWN; reported plans are not execution. | New official executed contract/shipment and quantified issuer disclosure. |
 Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLETION_PREFLIGHT_AND_PERU_SOURCE_BLOCKER_20261203.md. No rank/signal; ₹0; production invariants unchanged.
+
+
+## Continuation 427 — PER Peru no-new-source delta fingerprint (2026-12-03)
+| Scope | Evidence / result | Duplicate decision / reopen trigger |
+|---|---|---|
+| Peru source-vintage and monthly coverage gate | Repeated targeted Library searches returned previously inventoried FY25-26 annual files/mapping/V3 audit and same FY26-27 Apr-Sep files; no new official mapping/effective-vintage proof, TIA receipt/filter, FY25-26 March Export or complete monthly Import Value/Quantity payloads. | Reuse C426 and prior Peru QA; do not repeat pair QA or treat duplicate indexed workbook copies as new bytes. Reopen only on new official source receipt/mapping/monthly payload or issuer shipment evidence. Current queue still ranks PER highest; no country switch authorized. |
+- C427 report: docs/GCR_CONTINUATION427_RESEARCH_VERIFICATION77_PART6_PERU_NO_NEW_SOURCE_DELTA_AND_FIXED63_STOP_RULE_20261203.md. GCR remains NOT_COMPLETE / NOT_CERTIFIED.
