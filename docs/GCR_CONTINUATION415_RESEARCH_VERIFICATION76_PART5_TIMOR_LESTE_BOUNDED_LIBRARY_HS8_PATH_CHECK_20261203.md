@@ -1,39 +1,16 @@
-# GCR Continuation 415 — Timor-Leste (TLS) bounded Library HS8 trade-file path check
+# SUPERSEDED DUPLICATE ARTIFACT — Timor-Leste (TLS) bounded Library path check
 Date: 2026-12-03 (Asia/Kolkata)
-Period target: FY2025-26
-Fixed cohort: 63 countries; denominator unchanged.
 
-## 1. Preflight and duplicate prevention
-- Reopened the current Master Continuity Ledger, GCR Priority Queue, Historical Task Registry and fixed-63 trade inventory.
-- C413/C414 El Salvador four-file audit and raw-row correction were reused; no repeat.
-- Timor-Leste (TLS) was the next NOT_INVENTORIED country after Tajikistan (TJK) in the latest manifest snapshot.
+## Canonical record
+This file was initially created with the continuation number C415 by mistake. The canonical fixed-63 inventory already records Timor-Leste as PATH_CHECKED under the earlier C402 report:
+- Canonical report: the C402 Timor-Leste path-check report recorded in the current fixed-63 inventory and Master Continuity Ledger.
+- C415 is assigned to Tanzania (TZA); C418 is the subsequent Tanzania value-layer completion. This artifact is not a valid numbered continuation and must not be cited as C415.
+- No inventory state, ledger state, priority-queue state or country status should be derived from this duplicate artifact. Reuse the C402 result and do not repeat unchanged TLS path checks.
 
-## 2. Library search and bounded path inspection
-- Exact-name and semantic searches for Timor-Leste FY2025-26 India import/export HS8 value and quantity files, TIMOR_LESTE_IMPORT, TIMOR_LESTE_EXPORT, and Timor-Leste import/export value/quantity.
-- Search results did not return a Timor-Leste-labelled HS8 value/quantity four-file set. Results surfaced files named for Turkey, Egypt, Greece, Hungary and other unrelated countries; these were not accepted as TLS data.
-- One-level folder listings under /DGCIS Trade Data, /Trade Data, /Trade_Data and /TradeData:
-  - /DGCIS Trade Data: Afghanistan; Afghanistan - Direction Pending
-  - /Trade Data: ALBANIA; BRITISH INDIAN; CANADA; COLOMBIA; SAUDI ARAB
-  - /Trade_Data: BELIZE; BOLIVIA; CAMBODIA; CHILE; CHINA; COUNTRY_EXCEPTIONS; COUNTRY_LABEL_REVIEW; CROATIA; DEMOCRATIC_REPUBLIC_OF_THE_CONGO; EGYPT_A_RP; IRAN; ISRAEL; KENYA; KYRGYZSTAN; LITHUANIA; MALAYSIA; NEW_ZEALAND; SLOVENIA; SUDAN; Sweden; UKRAINE; UNITED_KINGDOM; VENEZUELA; ZAMBIA
-  - /TradeData: GERMANY; MACAO
-- No TLS-named folder or validated country-labelled generic workbook was found in the inspected roots/search results.
+## Original bounded observations retained only for audit trail
+- Exact-name/semantic searches for Timor-Leste FY2025-26 import/export HS8 value/quantity and one-level checks of /DGCIS Trade Data, /Trade Data, /Trade_Data and /TradeData found no TLS-labelled four-file set or TLS folder in inspected roots.
+- Unrelated Turkey, Egypt, Greece and Hungary files were rejected.
+- These observations were a bounded path check only, not proof of no trade or Library-wide absence.
 
-## 3. Acceptance state
-| Gate | Result |
-|---|---|
-| Country-specific four-file set found | NOT_FOUND_IN_INSPECTED_PATHS |
-| Import value/quantity pairing | NOT_TESTED |
-| Export value/quantity pairing | NOT_TESTED |
-| Strict HS8 validation | NOT_TESTED |
-| Source receipt / extraction timestamp / HS mapping vintage | UNKNOWN |
-| Listed Indian issuer-to-HS8 shipment mapping | NOT_ESTABLISHED |
-| Inventory status | PATH_CHECKED |
-
-This is a bounded Library path check only, not evidence of zero bilateral trade or absence of files throughout the entire Library. No unrelated country workbook was used as a proxy; no trade values, product rows or issuer relationships were inferred.
-
-## 4. Next action
-- Reopen TLS only on new country-specific files, a validated TLS-labelled generic workbook, or official DGCIS filter/export receipt and source metadata.
-- Next NOT_INVENTORIED fixed-63 country: Türkiye (TUR), after fresh preflight.
-
-## 5. Constraints
-₹0 spend; free official sources only; no external contact; no production selector, CORE-672, Engine A–E, RANKING_SCORE, +1 PRESSURE_FADE, IPO-PLX or workflow changes. UNKNOWN is neither PASS nor FAIL.
+## Instruction
+Treat this file as superseded. Continue the fixed-63 queue from the current canonical manifest: Ukraine (UKR) is the next NOT_INVENTORIED country after Tanzania C418.
