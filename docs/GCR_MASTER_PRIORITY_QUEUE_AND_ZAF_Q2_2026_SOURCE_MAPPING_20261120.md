@@ -3241,3 +3241,11 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - BLZ Belize: two workbooks with VALUE/QUANTITY tabs; exact pairs Import 13/13 and Export 484/484; strict HS8 13/13 and 478/484; 6 non8 export strings and one blank export unit. Workbook sums Import USD1.220316m / Export USD16.079834m. Embassy CY2025 figures not same FY; coverage/provenance open.
 - BOL Bolivia: four files; exact pairs Import 46/46 and Export 812/812; strict HS8 46/46 and 798/812; 14 non8 export strings USD39,232 and 2 blank units. Totals USD1,257.809523m imports / USD55.990253m exports match rounded FY25-26 country brief. Gold lines USD1,253.544038m (99.66% of imports). No issuer link established.
 - Detail report docs/GCR_CONTINUATIONS390_393_RESEARCH_VERIFICATION76_PART5_BURUNDI_BOSNIA_PATH_CHECK_BELIZE_BOLIVIA_TRADE_AUDIT_20261203.md. Continue next NOT_INVENTORIED member; no ranking or stock signal.
+
+
+## Continuation 394 — Colombia COL FY2025-26 HS8 merchandise overlay (2026-12-03)
+- Preflight re-opened current Ledger/Queue/Registry/manifest and prior COL C151/C152/C162/C248 reports. BOP portfolio A/L remains BLOCKED/NOT PASS; known 502/dashboard route not retried. Merchandise trade overlay is separate.
+- Two workbooks, Import 230 rows and Export 2,852 rows, each containing merged monthly value/quantity columns. In-row serial/description alignment PASS; zero duplicates; all HS codes strict 8-digit; blank units 1 import / 3 export. Totals import USD2,902.756m, export USD1,805.720m; official Embassy rounded USD2.9bn/1.8bn/4.7bn cross-check PASS.
+- Imports led by crude oil USD1,565.616m and unwrought gold USD805.597m; exports led by motorcycles 75–250cc USD493.906m, passenger cars USD131.907m, motorcycle parts USD65.210m and medicines USD50.557m.
+- Hero MotoCorp Colombia manufacturing and model launches; Bajaj Auto Colombia market-share growth; TVS Motor Colombia launch/export presence verify country-product links. Exact HS8 shipment attribution remains NOT_ESTABLISHED. Source receipt, extract timestamp, mapping vintage UNKNOWN.
+- Report docs/GCR_CONTINUATION394_RESEARCH_VERIFICATION76_PART5_COLOMBIA_TWO_WORKBOOK_HS8_TRADE_AND_ISSUER_GATE_20261203.md. Continue next NOT_INVENTORIED member; no stock signal/ranking.
