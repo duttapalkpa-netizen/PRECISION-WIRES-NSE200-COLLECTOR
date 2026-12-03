@@ -1936,3 +1936,10 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 |---|---|---|---|---|---|
 | C432 | PER — user-supplied Import HS8 Value receipt metadata | Checked current attachments/Library for exact CSV and re-fetched ledger/queue/registry; evaluated reporter/flow/partner scope and integrity fields. | Metadata only; exact CSV NOT_FOUND; SHA placeholder invalid; no bytes/data admitted; parent PER BLOCKED / NOT_ACCEPTED. | Do not overwrite or merge with existing Peru Import Value XLSX/V3 workbook. Reuse C431 and existing QA; no PASS reruns. | Upload original CSV; exact SHA-256; exact SUNAT or UN Comtrade endpoint/dataset/vintage; NANDINA→HS8 crosswalk; validate 12 months/keys/CIF-FOB. Separately obtain India↔Peru bilateral reporter/partner data for issuer exposure. |
 - C432 report: `docs/GCR_CONTINUATION432_RESEARCH_VERIFICATION78_PART5_PERU_IMPORT_HS8_VALUE_PROVISIONAL_RECEIPT_GATE_20261203.md`.
+
+
+## Continuation 433 — duplicate-prevention registry entry (2026-12-03)
+| Continuation | Country / scope | Work performed | Acceptance | Reuse / do not repeat | Open dependency |
+|---|---|---|---|---|---|
+| C433 | PER — Peru Arancel 2022 10D→NANDINA8 and FY25-26 four-measure audit | Built 8,017-row parent-child crosswalk; retained original descriptions and ad valorem; checked official tariff vintage/amendment evidence; audited Value/Volume in existing Import/Export V2 workbooks. | Crosswalk PASS; multi-child and source-field retention PASS; FY amendment PARTIAL_PASS; direct four-measure India ITCHS↔Peru NANDINA mapping NOT_CERTIFIED; parent PER BLOCKED / NOT_ACCEPTED. | Reuse C429–C432, existing Peru V2/V3 mapping/QA and this new crosswalk. Do not repeat tariff structural QA or overwrite source workbooks. | Obtain official India ITCHS↔NANDINA concordance and precise raw source/vintage receipts; finish dated FY25-26 code amendment concordance and issuer materiality. |
+- C433 report: `docs/GCR_CONTINUATION433_RESEARCH_VERIFICATION78_PART6_PERU_NANDINA_CROSSWALK_AND_FY25_26_MAPPING_QA_20261203.md`.
