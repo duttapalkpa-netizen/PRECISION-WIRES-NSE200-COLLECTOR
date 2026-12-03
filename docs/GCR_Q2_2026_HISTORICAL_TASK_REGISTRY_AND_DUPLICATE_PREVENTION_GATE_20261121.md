@@ -1714,3 +1714,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | MAR Morocco | MOROCCO_IMPORT_HS8.xlsx (VALUE/QUANTITY/AUDIT) and MOROCCO_EXPORT_HS8.xlsx (VALUE/QUANTITY/AUDIT); raw SHA-256 in C403 report | Pair PASS (320/320; 2,566/2,566); strict HS8 partial (308/320; 2,513/2,566); unit blanks 1/2; provenance/vintage UNKNOWN; PPL product-country link verified but shipment allocation not established | Reopen on new workbook version, official source filter/receipt and mapping vintage, official code correction, or bill-of-entry/invoice/importer allocation |
 - Detail docs/GCR_CONTINUATION403_RESEARCH_VERIFICATION76_PART5_MOROCCO_FOUR_TAB_HS8_AND_PARADEEP_ISSUER_GATE_20261203.md. Do not re-run unchanged pairing or allocate all Morocco phosphate imports to PPL.
+## Continuations 404–406 — duplicate-prevention fingerprints (2026-12-03)
+| Country | Evidence | Result | Reopen only if |
+|---|---|---|---|
+| MDA Moldova | Exact-name/title/semantic search; /MOLDOVA and /Moldova absent | PATH_CHECKED only | New country files/folder/official source receipt |
+| MKD North Macedonia | Macedonia_IMPORT_HS8.xlsx and Macedonia_EXPORT_HS8.xlsx; VALUE/QUANTITY/AUDIT tabs | Pair PASS (79/79, 479/479); strict import 77/79 due two already-padded source codes; export 479/479; blank units 1/1; Mahindra product-country channel verified but shipment attribution not | New original unmodified import source rows, source filter receipt, HS vintage or bill-of-entry/exporter allocation |
+| MNE Montenegro | Exact-name/title/semantic search; /MONTENEGRO and /Montenegro absent; unrelated Kazakhstan workbook rejected | PATH_CHECKED only | New country files/folder/official source receipt |
+- Detail docs/GCR_CONTINUATIONS404_406_RESEARCH_VERIFICATION76_PART5_MOLDOVA_NORTH_MACEDONIA_MONTENEGRO_20261203.md. Do not rerun unchanged pair QA or accept padded import strings as source-native HS8.
