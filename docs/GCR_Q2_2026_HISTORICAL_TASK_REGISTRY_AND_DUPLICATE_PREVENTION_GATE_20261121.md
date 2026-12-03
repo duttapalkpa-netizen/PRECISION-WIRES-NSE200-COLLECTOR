@@ -1603,3 +1603,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|---|
 | MEX Mexico | Four FY25-26 Import/Export Value/Quantity Library Data workbooks; exact HS string joins | Import 1,283/1,283; Export 3,671/3,671; zero unmatched/duplicates/blank-HS/shared-description/country-label mismatches; non-8-digit 6/65; Export HS 29143950 blank description; Export Quantity HS 68021000 blank Unit Name; pair PASS, strict HS8 PARTIAL; source receipt/vintage UNKNOWN; issuer materiality NOT_ESTABLISHED | CLOSED for unchanged current four-file pair QA | New raw file version, official filter/export receipt, mapping-vintage proof, source mismatch or issuer executed shipment/contract evidence |
 - Report `docs/GCR_CONTINUATION378_RESEARCH_VERIFICATION75_PART5_MEXICO_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md`. Continue remaining NOT_INVENTORIED rows.
+
+
+## Continuation 379 — HUN Hungary fixed-63 trade inventory gate (2026-12-03)
+| Country | Evidence | Result | Duplicate decision | Reopen only if |
+|---|---|---|---|---|
+| HUN Hungary | Four FY25-26 Import/Export Value/Quantity Library Data workbooks; exact HS string joins | Import 972/972; Export 1,614/1,614; zero unmatched/duplicates/blank-HS/shared-description/country-label mismatches; non-8-digit 5/17; one Import Quantity blank description; no blank units; pair PASS, strict HS8 PARTIAL; source receipt/vintage UNKNOWN; issuer materiality NOT_ESTABLISHED | CLOSED for unchanged current four-file pair QA | New raw file version, official filter/export receipt, mapping-vintage proof, source mismatch or issuer executed shipment/contract evidence |
+- Report `docs/GCR_CONTINUATION379_RESEARCH_VERIFICATION75_PART6_HUNGARY_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md`. Continue remaining NOT_INVENTORIED rows.
