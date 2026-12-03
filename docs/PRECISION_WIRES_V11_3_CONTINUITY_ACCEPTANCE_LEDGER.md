@@ -2120,3 +2120,11 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Corrected the UKR manifest row to match accepted C416/C419 evidence: three Library files exist (Import Value, Export Value, Export Quantity); only Import Quantity is missing.
 - Export quantity is present in /Trade_Data/UKRAINE/EXPORT_HS8 and pairs 1,474/1,474 with export value. The prior manifest row incorrectly omitted this file and mislabeled the export pair as value-only.
 - No new trade audit or continuation number assigned; existing C416/C419 reports remain authoritative. UKR stays EXCEPTION_AUDITED_PARTIAL because the import quantity pair is missing and HS8/provenance exceptions remain.
+
+
+## Research Verification 76 — Part 5 / GCR Continuation 421 — Samoa (WSM) final bounded Library trade path check (2026-12-03)
+- After C420 Uzbekistan, WSM Samoa was the final NOT_INVENTORIED row. Reopened current ledger, queue, registry and fixed-63 manifest.
+- Exact/semantic searches for Samoa/Western Samoa HS8 import/export value/quantity and recursive checks of /DGCIS Trade Data (8 items), /Trade Data (36), /Trade_Data (140) and /TradeData (12) surfaced no Samoa-specific country trade folder or workbook.
+- WSM is marked PATH_CHECKED only. This is bounded to inspected roots/searches and is not evidence of no trade or Library-wide absence. No proxy data or mirror country substituted.
+- Detail report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_BOUNDED_LIBRARY_HS8_TRADE_PATH_CHECK_20261203.md (commit 4ca59003b7629568d4183ac3e07baabc3d2d0c1b). This removes the last NOT_INVENTORIED row but does not make all 63 countries FULL_PASS.
+- ₹0; no production/workflow changes; UNKNOWN is neither PASS nor FAIL.
