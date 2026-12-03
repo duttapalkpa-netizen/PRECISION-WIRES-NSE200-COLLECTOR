@@ -1953,3 +1953,15 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - No Peru-specific TIA extraction submitted; no filter receipt/query ID/authenticated export timestamp/raw-download hash. FY25-26 missing March Export and complete 12-month monthly Import Value/Quantity remain open.
 - C434 bounded audit COMPLETED; parent PER BLOCKED / NOT_ACCEPTED; India ITCHS↔Peru NANDINA concordance NOT_CERTIFIED; GCR NOT_COMPLETE. Fixed-63 comparable matrix, score/rank, issuer materiality and synchronized NSE response remain NOT_COMPUTED/UNKNOWN; no stock signal.
 - Next: inspect DGFT annexures against bilateral Peru HS8 code keys, then obtain official FY26-27 DGCIS mapping/effective date and genuine TIA receipt. ₹0; fixed cohort and production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuation 435 — Research Verification 79 Part 2: Peru FY2026-27 Code-Level Exception Matrix (2026-12-03)
+- Report: `docs/GCR_CONTINUATION435_RESEARCH_VERIFICATION79_PART2_PERU_FY26_27_CODE_LEVEL_EXCEPTION_MATRIX_20261203.md`; commit `1bead07bc00bc279a59fbe3330be8d5eff5415c7`.
+- Reused the four existing FY26-27 Apr-Sep India-side Peru bilateral HS8 workbooks and C433 NANDINA crosswalk; no PASS work rerun. Import Value/Quantity: 136 unique keys each, exact key-set match, zero duplicates (PASS). Export Value/Quantity: 2,240 unique keys each, exact key-set match, zero duplicates (PASS).
+- Exact direction-specific DGFT overlap: 5 Import Schedule-I code matches (08104020, 08119092, 08119099, 13021939, 84219990); 9 Export Schedule-II matches (13021921, 13021925, 13021939, 29242999, 29333999, 39232999, 84159090, 84219910, 84219990). 14 directional rows / 12 distinct HS8 codes.
+- Matched six-month values: India imports from Peru USD5,541,173; India exports to Peru USD1,369,170. These are source-file USD sums, not issuer materiality or stock returns. Quantities retained by native unit; KGS and NOS not combined.
+- All 14 matched bilateral source rows have blank HS Description cells; notification descriptions are used only as labels. Six Import Notification 24 Annexure-II description-revision codes (29171970, 29333700, 73051119, 73051219, 73051919, 73061919) had zero exact matches in the four files.
+- Critical limitation: India-side ITC(HS) bilateral HS8 keys are not Peru-reporter national 10-digit codes. Official India ITCHS↔Peru NANDINA concordance, FY26-27 DGCIS mapping version/effective date and Peru-specific TIA receipt remain missing. Therefore overlap is DIAGNOSTIC ONLY; no old-parent values redistributed; no mapping PASS.
+- C435 bounded exception audit COMPLETED; parent PER BLOCKED / NOT_ACCEPTED; GCR NOT_COMPLETE / NOT_CERTIFIED; no issuer-level materiality, market-response panel, country rank or stock signal.
+- Workbook: `PERU_C435_FY2026-27_CODE_LEVEL_EXCEPTION_MATRIX.xlsx`; SHA-256 `564b1dcc89d84f652313e3006d26d7ba3431b3d7ab0efc4cf4294b0c1778355f`.
+- Next: obtain official FY26-27 DGCIS mapping/version and India ITCHS↔Peru NANDINA concordance; then re-open only the affected HS8 code rows and issuer evidence. ₹0; fixed-63 cohort and all V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL.
