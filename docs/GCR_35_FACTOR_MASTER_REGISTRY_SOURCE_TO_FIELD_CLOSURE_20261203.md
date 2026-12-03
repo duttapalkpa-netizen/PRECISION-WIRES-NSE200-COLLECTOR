@@ -33,3 +33,23 @@ Registry file: `data/gcr/GCR_35_FACTOR_MASTER_REGISTRY_20261203.csv`
 - H+1/H+3/H+5 backtest: NOT RUN / UNKNOWN.
 - GCR: NOT COMPLETE / NOT CERTIFIED.
 - Project invariants unchanged: ₹0; free official sources only; no external contact; UNKNOWN neither PASS nor FAIL; no production selector/ranking/threshold/CORE-672/Engines A-E/IPO-PLX changes.
+
+
+## Bounded verification tranche 1 — U.S. Treasury F01-F04 (2026-12-03)
+Official Treasury XML feed documentation was inspected directly.
+- Common XML endpoint: `https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml`.
+- Nominal dataset key: `daily_treasury_yield_curve`; year parameter: `field_tdr_date_value={yyyy}`; available history begins in 1990.
+- Real dataset key: `daily_treasury_real_yield_curve`; same year parameter; available history begins in 2003.
+- F01 = nominal 10Y column; F02 = nominal 2Y column. F03 = real 10Y TIPS column; F04 = real 5Y TIPS column.
+- Treasury documents NY market inputs at/near 15:30 local time. The current-year pages exposed different publication timestamps in inspected examples (e.g. 16:10 UTC and 20:46 UTC); therefore a fixed D+1 morning release rule is not supported. Capture the actual per-vintage published/retrieved timestamp and do not backdate availability.
+- The XML documentation specifies GET/XML, standard HTTP response codes, year/month/all-time parameters and zero-based pagination; page 0 is first and 300 rows are returned by default. The documented historical start dates are 1990 nominal and 2003 real.
+- 2021-12-06 nominal/real yield-curve methodology transition to monotone-convex spline is documented; retain methodology-regime metadata in raw manifest.
+- This closes the **official endpoint identity, dataset key, tenor field, native daily frequency, and published history-start-date** sub-gates for F01-F04. It does NOT close publication-time PIT proof, terms/licence review, raw-byte manifest, checksum, or historical vintage reconstruction. Accordingly all four factor statuses remain TO_VERIFY; none is promoted to VERIFIED.
+
+Evidence:
+- Treasury XML feed specification: https://home.treasury.gov/treasury-daily-interest-rate-xml-feed
+- Treasury interest-rate definitions/methodology: https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics
+- Nominal current-year table and displayed publication timestamp: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
+- Real current-year table and displayed publication timestamp: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve
+
+Updated tranche result: F01-F04 endpoint/field/history sub-gates = 4/4; fully VERIFIED factors = 0/4. No raw series ingestion or backtest performed.
