@@ -3344,3 +3344,11 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Strict HS8 quantity codes: Import 270/310, Export 5,700/5,909; non8 retained. Blank descriptions 0/29; blank/whitespace units 2/3. FY25-26 and FY26-27 columns interleaved. No quantity aggregation across units.
 - No value pair, USD product ranking, official bilateral reconciliation or listed issuer link. Source receipt/filter, extract timestamp and HS vintage UNKNOWN.
 - Report docs/GCR_CONTINUATION417_RESEARCH_VERIFICATION76_PART5_TANZANIA_QUANTITY_ONLY_HS8_INVENTORY_AUDIT_20261203.md. Next fixed-63 NOT_INVENTORIED UKR Ukraine; no ranking/stock signal.
+
+
+## GCR Continuation 415 — Tanzania TZA fixed-63 four-file HS8 trade overlay (2026-12-03)
+- Four Library workbooks: Import Value/Quantity 310 rows each; Export Value/Quantity 5,909 rows each. Exact HS-string joins PASS 310/310 and 5,909/5,909; zero unmatched, duplicate, description or country mismatch. Strict HS8 Import 270/310; Export 5,700/5,909; 40 and 209 non8 source strings retained unchanged. Export 29 blank descriptions; blank quantity units Import 2 / Export 3.
+- All 12 FY25-26 monthly columns present; six FY26-27 columns separated. FY25-26 Import USD3.602607468bn, Export USD5.420104517bn, combined USD9.022711985bn; HCI official bilateral total USD9.02bn, rounded aggregate reconciliation only.
+- Copper import top four HS8 lines USD2.365571bn (65.66%); selected petroleum export HS27 lines USD3.019948bn (55.72%). Import non8 leaders cashew HS8013100 USD390.583m, pigeon peas HS7136000 USD203.731m, Bengal gram HS7132020 USD98.333m, avocado HS8044000 USD34.559m. Export product leads diesel/gasoline, medicines, motorcycles, tankers, sugar, three-wheelers and tractors.
+- HCI official page lists TVS/Bajaj motorcycles and three-wheelers, M&M/Escorts/Sonalika tractors and Hester animal vaccines in Tanzania. Product-country channel evidence only; exact HS8 shipment allocation NOT_ESTABLISHED. No copper importer or petroleum exporter attribution.
+- Report `docs/GCR_CONTINUATION415_RESEARCH_VERIFICATION76_PART5_TANZANIA_FOUR_FILE_HS8_COPPER_PETROLEUM_AND_ISSUER_GATE_20261203.md`; manifest updated. Keep provenance/vintage UNKNOWN and all coverage exceptions open. Do not rank/score. TZA C266 BOP remains separate. ₹0; production unchanged.
