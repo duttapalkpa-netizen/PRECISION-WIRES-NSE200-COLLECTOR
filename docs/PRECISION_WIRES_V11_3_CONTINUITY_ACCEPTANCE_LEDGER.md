@@ -2128,3 +2128,11 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - WSM is marked PATH_CHECKED only. This is bounded to inspected roots/searches and is not evidence of no trade or Library-wide absence. No proxy data or mirror country substituted.
 - Detail report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_BOUNDED_LIBRARY_HS8_TRADE_PATH_CHECK_20261203.md (commit 4ca59003b7629568d4183ac3e07baabc3d2d0c1b). This removes the last NOT_INVENTORIED row but does not make all 63 countries FULL_PASS.
 - ₹0; no production/workflow changes; UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 76 — Part 5 / GCR Continuation 421 — Samoa final path check and fixed-63 inventory closeout (2026-12-03)
+- Samoa (WSM) was the final NOT_INVENTORIED cohort row. Country-specific semantic searches and recursive inspection of /DGCIS Trade Data, /Trade Data, /Trade_Data and /TradeData found no Samoa country file/folder in inspected roots.
+- Generic IMPORT_HS8.xlsx was excluded because visible Country Name rows identify ZAMBIA; other generic hits were Saudi Arabia, Hong Kong, Singapore, Philippines and Peru.
+- WSM status PATH_CHECKED only; no Samoa trade, value/quantity pair, HS8 ranking or issuer attribution inferred.
+- The fixed-63 manifest now has an explicit inventory status for all 63 rows; NOT_INVENTORIED = 0. This closes the inventory selection pass, not the underlying trade/issuer research. PATH_CHECKED, partial, alias-unresolved and coverage-exception rows remain open.
+- Report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_PATH_CHECK_FIXED63_INVENTORY_CLOSEOUT_20261203.md (commit cc58e0e47a8a35b089d790e6b941bf8239b1183a). ₹0, no paid APIs, no external contact, no workflow or production changes; UNKNOWN is neither PASS nor FAIL.
