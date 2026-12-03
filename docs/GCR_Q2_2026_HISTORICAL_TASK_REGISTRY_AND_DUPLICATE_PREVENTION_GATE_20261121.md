@@ -1775,3 +1775,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | SLV El Salvador | Four generic-root files verified all rows Country Name EL SALVADOR; hashes in C413 report | Import pair PASS 31/31; export pair PARTIAL 927 value/996 quantity (69 quantity-only); strict HS8 import 31/31, export 918/927; 9 non8; blank units 0/2; aggregate reconciliation open; TVS/Bajaj/Balaxi product-country channels only | New value file for 69 quantity-only codes, official DGCIS reconciliation, source receipt/HS vintage, exporter/invoice/consignee evidence |
 - Detail docs/GCR_CONTINUATION413_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_FOUR_FILE_HS8_PAIR_COVERAGE_AND_ISSUER_GATE_20261203.md; do not impute values to 69 quantity-only codes or allocate to TVS/Bajaj/Balaxi without transaction evidence.
+
+
+## Continuation 401 — TJK Tajikistan mixed-vintage route fingerprint (2026-12-03)
+| Country | Evidence / exact file set | Status | Duplicate decision / reopen only if |
+|---|---|---|---|
+| TJK Tajikistan | Four Library workbooks: TAJIKISTAN_IMPORT_HS8_Value_INR_USD.xlsx + TAJIKISTAN_IMPORT_HS8_Quantity.xlsx; TAJIKISTAN_EXPORT_HS8_Value_INR_USD.xlsx + TAJIKISTAN_EXPORT_HS8_Quantity.xlsx | Pair PASS 5/5 and 641/641; strict HS8 5/5 and 609/641; export 32 non8, 2 blank units; import period PARTIAL (only 4 FY25-26 month columns), export FY25-26 full 12 months; official rounded totals match only export aggregate with import coverage unresolved; exact listed issuer-HS8 NOT_ESTABLISHED | Reuse unchanged pair QA. Reopen only on complete 12-month FY25-26 import extract or official receipt proving omitted months, new raw file, source filter/timestamp/mapping vintage, official HS correction/unit source, or named exporter/consignee/contract evidence. |
+- Detail report: docs/GCR_CONTINUATION401_RESEARCH_VERIFICATION76_PART5_TAJIKISTAN_FOUR_FILE_MIXED_VINTAGE_HS8_ISSUER_GATE_20261203.md.
