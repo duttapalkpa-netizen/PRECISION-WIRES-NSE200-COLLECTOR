@@ -3337,3 +3337,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - C414 supersedes C413 export row-count claim: exact same raw Library export value/quantity hashes each contain 1,087 rows; ordered HS strings/descriptions/country labels match 1,087/1,087. No quantity-only rows; no unmatched or duplicate codes. Strict HS8 1,077/1,087 in both; ten seven-digit strings unchanged; two blank export units HS99930010 and HS99930090.
 - Corrected export sum USD184.421340m; strict HS8 USD183.961604m; non8 USD459,736; import USD3.899354m; combined USD188.320694m. Embassy FY25-26 values USD164.59m export / USD3.60m import / USD168.19m combined; aggregate mismatch OPEN. The earlier first-927-row export slice was incomplete and must not be reused.
 - C413 detail report amended; C414 correction report docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_RAW_FILE_ROW_COVERAGE_CORRECTION_20261203.md. SLV remains coverage-exception open, no issuer shipment allocation, no country rank or stock signal. Next TJK after fresh preflight.
+
+
+## GCR Continuation 417 — Tanzania TZA quantity-only partial trade inventory (2026-12-03)
+- Library has two country-labelled quantity files only: Import 310 rows, Export 5,909 rows; no matching value files surfaced. Both Country Name TANZANIA REP; zero duplicate codes.
+- Strict HS8 quantity codes: Import 270/310, Export 5,700/5,909; non8 retained. Blank descriptions 0/29; blank/whitespace units 2/3. FY25-26 and FY26-27 columns interleaved. No quantity aggregation across units.
+- No value pair, USD product ranking, official bilateral reconciliation or listed issuer link. Source receipt/filter, extract timestamp and HS vintage UNKNOWN.
+- Report docs/GCR_CONTINUATION417_RESEARCH_VERIFICATION76_PART5_TANZANIA_QUANTITY_ONLY_HS8_INVENTORY_AUDIT_20261203.md. Next fixed-63 NOT_INVENTORIED UKR Ukraine; no ranking/stock signal.
