@@ -1726,3 +1726,8 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | PAK Pakistan IR | Four files IMPORT_VALUE_2025-26.xlsx, IMPORT_QUANTITY_2025-26.xlsx, EXPORT_VALUE_2025-26.xlsx, EXPORT_QUANTITY_2025-26.xlsx; hashes in C407 report | Import pair 4/4, export 460/460; strict import 4/4, export 455/460; legal import timing gate open; issuer shipment link not established | New source version, monthly import transaction dates, legal approval/exception evidence, source filter receipt, HS vintage or exporter/consignee identifiers |
 - Detail docs/GCR_CONTINUATION407_RESEARCH_VERIFICATION76_PART5_PAKISTAN_IR_FOUR_FILE_HS8_POLICY_AND_ISSUER_GATE_20261203.md; no repeated unchanged QA and no inferred pharma issuer attribution.
+## Continuation 408 — PAN Panama duplicate-prevention fingerprint (2026-12-03)
+| Country | Evidence | Result | Reopen only if |
+|---|---|---|---|
+| PAN Panama Republic | Four generic-named workbooks; all rows country label PANAMA REPUBLIC; hashes in C408 report | Pair PASS (154/154; 1,900/1,900); strict HS8 import 154/154, export 1,825/1,900; unit blanks 1/2; source-vintage and shipment-origin/issuer link UNKNOWN | New source version, filter receipt, mapping vintage, shipment origin/consignee or exporter/invoice allocation |
+- Detail docs/GCR_CONTINUATION408_RESEARCH_VERIFICATION76_PART5_PANAMA_FOUR_FILE_HS8_TRADE_AND_ISSUER_GATE_20261203.md; do not re-run unchanged pair QA or assign company flows without evidence.
