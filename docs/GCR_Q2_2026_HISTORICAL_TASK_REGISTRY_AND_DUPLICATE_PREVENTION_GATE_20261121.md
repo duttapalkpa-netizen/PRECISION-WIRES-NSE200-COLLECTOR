@@ -1803,3 +1803,8 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | SLV El Salvador | Four exact Library files; raw SHA-256 identical to C390 and C413 | Import exact pair 31/31; Export exact pair 1,087/1,087; strict HS8 31/31 and 1,077/1,087; 10 non8 export USD459,736; 2 blank export units; workbook totals USD3.899354m import / USD184.421340m export; Embassy FY25-26 mismatch OPEN | C413 927/996 prefix row count and 69 quantity-only claim are superseded. Reuse C390/C414 full-file QA; do not repeat unchanged bytes. Reopen only on new SHA/version, source receipt/filter, timestamp, HS mapping vintage, aggregate reconciliation, unit evidence or named shipment/contract attribution. |
 - C414 detail: docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_C413_ROW_COUNT_TRUNCATION_CORRECTION_20261203.md. Next fixed-63 NOT_INVENTORIED member: TJK.
+## Continuation 414 — TJK Tajikistan duplicate-prevention fingerprint (2026-12-03)
+| Country | Evidence | Result | Reopen only if |
+|---|---|---|---|
+| TJK Tajikistan | Four files under /Tajikistan/IMPORT_HS8 and /EXPORT_HS8; hashes in C414 report | Pair PASS 5/5 and 641/641; import strict 5/5 but only 4/12 months; export strict 609/641; 32 non8; blank descriptions 3; blank units 2; Ajanta historical sector link only | New full 12-month import files, source filter receipt/vintage, official non8 code correction, exporter/invoice/consignee allocation |
+- Detail docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_TAJIKISTAN_FOUR_FILE_HS8_COVERAGE_AND_AJANTA_PRODUCT_SECTOR_GATE_20261203.md; do not infer missing eight import months as zero or allocate pharma exports to Ajanta without shipment evidence.
