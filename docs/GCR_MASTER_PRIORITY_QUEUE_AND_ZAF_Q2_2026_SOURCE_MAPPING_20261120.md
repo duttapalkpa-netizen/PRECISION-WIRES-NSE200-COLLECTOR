@@ -3389,3 +3389,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - WSM was final NOT_INVENTORIED fixed-63 member after UZB C420. Exact/semantic Library searches for Samoa/Western Samoa HS8 trade files and recursive checks of four established roots found no country-specific workbook/folder.
 - Mark WSM PATH_CHECKED only, not "no trade". No proxy or mirror data substituted. Report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_BOUNDED_LIBRARY_HS8_TRADE_PATH_CHECK_20261203.md.
 - All 63 inventory rows now have a status; unresolved country product comparisons, source coverage, provenance, issuer attribution and ranking gates remain open. Do not claim 63 FULL_PASS or create GCR rank until the required evidence gates pass.
+
+
+## Continuation 421 — Samoa WSM final inventory path check (2026-12-03)
+- Country-specific Library searches and recursive checks of four known trade roots found no Samoa-labelled trade files/folder. Generic IMPORT_HS8.xlsx was checked and excluded because Country Name = ZAMBIA.
+- WSM PATH_CHECKED only; not proof of no trade or Library-wide absence. Fixed-63 manifest now has zero NOT_INVENTORIED rows; inventory selection pass closed, while all partial/exception/vintage/issuer gates remain open as recorded.
+- Report docs/GCR_CONTINUATION421_RESEARCH_VERIFICATION76_PART5_SAMOA_PATH_CHECK_FIXED63_INVENTORY_CLOSEOUT_20261203.md.
