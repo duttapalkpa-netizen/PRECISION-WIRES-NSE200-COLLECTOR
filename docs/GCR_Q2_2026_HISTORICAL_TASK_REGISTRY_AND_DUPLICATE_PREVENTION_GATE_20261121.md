@@ -1808,3 +1808,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | TJK Tajikistan | Four files under /Tajikistan/IMPORT_HS8 and /EXPORT_HS8; hashes in C414 report | Pair PASS 5/5 and 641/641; import strict 5/5 but only 4/12 months; export strict 609/641; 32 non8; blank descriptions 3; blank units 2; Ajanta historical sector link only | New full 12-month import files, source filter receipt/vintage, official non8 code correction, exporter/invoice/consignee allocation |
 - Detail docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_TAJIKISTAN_FOUR_FILE_HS8_COVERAGE_AND_AJANTA_PRODUCT_SECTOR_GATE_20261203.md; do not infer missing eight import months as zero or allocate pharma exports to Ajanta without shipment evidence.
+
+
+## Continuations 402–403 — duplicate-prevention fingerprints (2026-12-03)
+| Country | Evidence / exact file set | Status | Duplicate decision / reopen only if |
+|---|---|---|---|
+| TLS Timor-Leste | Country-specific semantic Library searches and recursive checks of four trade roots; generic search results labelled U K/other country excluded | PATH_CHECKED only | Reopen on new Timor-Leste country file/folder, official source receipt or distinct Library path |
+| TUR Türkiye | Four files: TURKEY_IMPORT_HS8_VALUE_INR_USD_2025-26_2026-12-02.xlsx, TURKEY_IMPORT_HS8_QUANTITY_2025-26_2026-12-02.xlsx, TURKEY_EXPORT_HS8_VALUE_INR_USD_2025-26_2026-12-02.xlsx, TURKEY_EXPORT_HS8_QUANTITY_2025-26_2026-12-02.xlsx | Pair PASS 3,111/3,111 and 4,884/4,884; strict HS8 3,055/3,111 and 4,757/4,884; blank units 4/2; close aggregate check with source narrative/table discrepancy; Motherson country/product presence only, exact HS8 link NOT_ESTABLISHED | Reuse unchanged pair QA. Reopen only on new raw files, official filter/receipt, extraction timestamp/mapping vintage, official correction of non8/blank units, source reconciliation of import discrepancy, or named shipment/contract attribution |
+- Detail report: docs/GCR_CONTINUATIONS402_403_RESEARCH_VERIFICATION76_PART5_TIMOR_LESTE_PATH_CHECK_TURKIYE_FOUR_FILE_HS8_ISSUER_GATE_20261203.md.
