@@ -1701,3 +1701,11 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 | GMB Gambia | Same bounded Library search/path check | PATH_CHECKED only; no country-specific files/folders surfaced | Reopen on new country files/folder/official receipt or distinct Library path |
 | HND Honduras | Same bounded Library search/path check | PATH_CHECKED only; no country-specific files/folders surfaced | Reopen on new country files/folder/official receipt or distinct Library path |
 - Detail: docs/GCR_CONTINUATIONS395_398_RESEARCH_VERIFICATION76_PART5_CPV_DOM_GMB_HND_BOUNDED_LIBRARY_PATH_CHECKS_20261203.md. Do not infer zero trade or treat PATH_CHECKED as FULL_PASS.
+## Continuations 399–402 — fixed-63 duplicate-prevention fingerprints (2026-12-03)
+| Country | Evidence | Result | Reopen only if |
+|---|---|---|---|
+| IND India | Exact-name/title/semantic search; /India and /INDIA absent; /India-Afghanistan Trade Data empty | PATH_CHECKED only | New country-specific HS8 files/folder/official receipt |
+| KOS Kosovo | Exact-name/title/semantic search and root/folder checks | PATH_CHECKED only | New country-specific HS8 files/folder/official receipt |
+| LAO Lao PDR | Search; unrelated generic workbook inspected and Country Name rows were Kazakhstan | PATH_CHECKED only | New Lao PDR country-specific files/folder/official receipt |
+| LSO Lesotho | Exact-name/title/semantic search and root/folder checks | PATH_CHECKED only | New country-specific HS8 files/folder/official receipt |
+- Detail report docs/GCR_CONTINUATIONS399_402_RESEARCH_VERIFICATION76_PART5_IND_KOS_LAO_LSO_BOUNDED_LIBRARY_PATH_CHECKS_20261203.md; do not infer zero trade or use unrelated files.
