@@ -1796,3 +1796,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|
 | SLV El Salvador | Exact same export value/quantity raw hashes; both 1,087 rows and exact ordered HS-string joins. Strict HS8 1,077/1,087 both; ten non8; two blank units. Export monthly sum USD184.421340m, import USD3.899354m; official FY25-26 benchmark mismatch remains OPEN. | Supersedes C413 927/996/69-quantity-only claim; do not rerun unchanged raw QA. Reopen only on new raw bytes, official DGCIS/TIA receipt/filter/extract timestamp/HS vintage, official correction of the aggregate mismatch, or transaction-level exporter/consignee shipment evidence. |
 - C414 correction report: docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_RAW_FILE_ROW_COVERAGE_CORRECTION_20261203.md.
+
+
+## Continuation 414 — SLV El Salvador C413 audit truncation correction / duplicate gate (2026-12-03)
+| Country | Evidence | Corrected result | Duplicate decision / reopen only if |
+|---|---|---|---|
+| SLV El Salvador | Four exact Library files; raw SHA-256 identical to C390 and C413 | Import exact pair 31/31; Export exact pair 1,087/1,087; strict HS8 31/31 and 1,077/1,087; 10 non8 export USD459,736; 2 blank export units; workbook totals USD3.899354m import / USD184.421340m export; Embassy FY25-26 mismatch OPEN | C413 927/996 prefix row count and 69 quantity-only claim are superseded. Reuse C390/C414 full-file QA; do not repeat unchanged bytes. Reopen only on new SHA/version, source receipt/filter, timestamp, HS mapping vintage, aggregate reconciliation, unit evidence or named shipment/contract attribution. |
+- C414 detail: docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_C413_ROW_COUNT_TRUNCATION_CORRECTION_20261203.md. Next fixed-63 NOT_INVENTORIED member: TJK.
