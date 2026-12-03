@@ -2066,13 +2066,6 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Manifest row SLV corrected; inventory remains FILES_FOUND_PAIRING_PASS_COVERAGE_EXCEPTION_OPEN. Next NOT_INVENTORIED country remains TJK Tajikistan. ₹0; no production or workflow changes; UNKNOWN is neither PASS nor FAIL.
 
 
-## Research Verification 76 — Part 5 / GCR Continuation 417 — Tanzania quantity-only inventory (2026-12-03)
-- Two Library files only: TANZANIA_REP_IMPORT_QUANTITY.xlsx (310 rows, SHA-256 2239ec28a98cbe2aafb5679e8690eb66c45155a73760bcdca03e12ae255c41e8) and TANZANIA_REP_EXPORT_QUANTITY.xlsx (5,909 rows, SHA-256 1f4a7204f10806968bd3386388f249c6e420a97b98337dbe5da548c3b9a4fcb2). Both Country Name = TANZANIA REP; zero duplicate codes.
-- Strict numeric HS8 quantity rows: Import 270/310 (40 non8), Export 5,700/5,909 (209 non8); non8 unchanged. Blank descriptions 0 import / 29 export; blank/whitespace units 2 import / 3 export. Quantity units are heterogeneous and not aggregated. FY2025-26 and FY2026-27 monthly columns interleaved.
-- Matching value files not found. No value/quantity pair, USD product ranking, bilateral total reconciliation or listed-issuer linkage can be established. Source receipt/filter, extract timestamp and HS vintage UNKNOWN.
-- Detail report docs/GCR_CONTINUATION417_RESEARCH_VERIFICATION76_PART5_TANZANIA_QUANTITY_ONLY_HS8_INVENTORY_AUDIT_20261203.md (commit 05537569fcc0c448ab9bd49ff55fad9e53c21a01). Fixed-63 manifest updated. Continue with UKR Ukraine, where only value-side files surfaced so far. ₹0; no production changes; UNKNOWN neither PASS nor FAIL.
-
-
 ## Research Verification 76 — Part 5 / GCR Continuation 415 (2026-12-03)
 - Tanzania (TZA) four Library workbooks: Import 310/310 and Export 5,909/5,909 exact HS-string pairs; zero unmatched/duplicates/description/country mismatch. Strict HS8 Import 270/310 and Export 5,700/5,909; 40 import and 209 export non8 strings retained. Export has 29 blank descriptions; blank units Import 2 / Export 3.
 - FY25-26 all 12 monthly columns; FY26-27 six additional columns kept separate. Import USD3.602607468bn (strict HS8 2.857861502bn; non8 744.745966m); Export USD5.420104517bn (strict HS8 5.404204344bn; non8 15.900173m); combined USD9.022711985bn. High Commission of India Dar es Salaam reports FY25-26 bilateral USD9.02bn; aggregate total reconciles at rounded level only.
