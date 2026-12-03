@@ -2323,3 +2323,15 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Acceptance: four source workbooks inspected; 14/14 exception rows paired; source-description completeness 0/14; official SUNAT resolution search facility identified but result-level search pending; DGCIS FY26-27 master directory/version NOT_VERIFIED; bilateral concordance NOT_LOCATED; certified mappings 0/14; Peru parent BLOCKED / NOT_ACCEPTED; GCR Peru NOT_COMPLETE / NOT_CERTIFIED.
 - Next: obtain item-level commercial invoice/packing-list/technical descriptions for the 14 affected lines, or equivalent official customs line data; search SUNAT resolution portal against those actual descriptions; independently obtain the DGCIS 2024/2026 current 8-digit schedule and effective-date evidence. Only then escalate the irreducible product-specific cases for SUNAT clarification. No external contact made.
 - Controls: ₹0 research spend; fixed 63-country cohort; V11.3 production selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged; UNKNOWN neither PASS nor FAIL; no trade value redistribution, issuer exposure, country rank or stock signal.
+
+
+## Continuation 439 — Fixed-63 trade-to-listed-issuer preflight / Peru dependency boundary (2026-12-03)
+- Re-fetched current ledger (pre-task blob ef9f3b5fdf77e9891027a832535bfba0130ea938), GCR Master Priority Queue (pre-task blob df3267f0e0e9671456796b96b649f9481be00712), and fixed-63 trade inventory manifest (blob 8800e958386fde5d655e691fbf8f9c3ddb8270c3).
+- Reused C372-C438 and accepted PASS work; no accepted pair QA, cohort/BOP work, or issuer bridge was repeated.
+- Fixed inventory remains 63 rows. Status distribution: PATH_CHECKED 28; FILES_FOUND_PAIRING_PASS_COVERAGE_EXCEPTION_OPEN 18; FILES_FOUND_PAIRING_PASS 9; EXCEPTION_AUDITED_PARTIAL 6; FILES_FOUND_PATH_ALIAS_UNRESOLVED 2. This is inventory status, not 63 completed product/issuer comparisons. Market panel remains UNKNOWN_NOT_CAPTURED for all 63.
+- Fresh Library searches for Peru item-level invoice/packing-list descriptions, specifications/CAS, official TIA receipt and DGCIS FY26-27 mapping version/effective date surfaced only existing C435/C437 workbooks; no new admissible raw source evidence.
+- C438 remains current: Peru's 14 affected directional rows have 0/14 populated source descriptions; C436 certified 0/14 one-to-one India ITC(HS)↔Peru NANDINA mappings. PER remains BLOCKED / NOT_ACCEPTED.
+- Current queue still designates PER as active and requires explicit queue update before switching countries. No new higher-ranked independent task/authorization was present; no country switch made.
+- 63-country comparable product/issuer matrix NOT_COMPUTED / NOT_CERTIFIED; issuer materiality and synchronized market panel UNKNOWN. No ranking, composite GCR score or stock signal.
+- Report: docs/GCR_CONTINUATION439_FIXED63_TRADE_TO_ISSUER_PREFLIGHT_AND_PERU_BLOCKER_20261203.md.
+- ₹0, free official sources only, no external contact; fixed 63 cohort and all production invariants unchanged; UNKNOWN neither PASS nor FAIL.
