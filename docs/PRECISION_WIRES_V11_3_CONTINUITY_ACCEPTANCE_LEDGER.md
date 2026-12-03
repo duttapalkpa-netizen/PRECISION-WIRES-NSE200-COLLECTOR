@@ -2243,3 +2243,11 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Inspected live official TIA Data Extraction controls: FY/CY, months, PERU country, Import/Export/Both, HS8, Value/Volume and USD/INR display units; official manual confirms CSV/XLSX export. Portal says current data use FY2026-27 mapping but lists downloadable mappings only through FY2025-26; imports/exports include re-import/re-export and unspecified-country caveats.
 - Form was not submitted and no filtered Peru download/receipt/raw bytes were returned. Therefore no new data admitted; FY25-26 monthly imports/exports, query receipt and FY26-27 effective mapping proof remain open. Parent PER BLOCKED / NOT_ACCEPTED; GCR NOT_COMPLETE / NOT_CERTIFIED.
 - PER remains active highest-priority task; no country switch. Fixed cohort and all production invariants unchanged; ₹0; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 78 — Part 5 / GCR Continuation 432 — Peru Import HS8 Value provisional receipt (2026-12-03)
+- User supplied metadata for `peru_import_hs8_value_fy25_26_raw.csv`: Peru reporter, Import, World partner, monthly FY25-26, HS8 derived from 10-digit NANDINA, USD/CIF (FOB if available), net weight KG, claimed 1,048,576 bytes, timestamp 2026-12-03T11:31:00Z.
+- Exact file not found in current attachments/Library. SHA-256 field is a literal placeholder, not a digest. No raw bytes, row data or checksum admitted; metadata only.
+- Scope caution: Peru reporter + Import + World describes Peru imports from world, not India's imports from Peru. Preserve this as a Peru domestic-import profile only until validated; separately capture reporter India/partner Peru or reporter Peru/export/partner India for bilateral exposure.
+- Source provenance ambiguous (“SUNAT Peru / UN Comtrade”); exact endpoint/dataset/vintage and 10-digit NANDINA→HS8 crosswalk required. CIF/FOB must remain separate; do not mix KG with other units.
+- Report: `docs/GCR_CONTINUATION432_RESEARCH_VERIFICATION78_PART5_PERU_IMPORT_HS8_VALUE_PROVISIONAL_RECEIPT_GATE_20261203.md`. PER remains BLOCKED / NOT_ACCEPTED; no PASS promotion, country switch, GCR completion or stock signal. Fixed cohort and production invariants unchanged; UNKNOWN neither PASS nor FAIL.
