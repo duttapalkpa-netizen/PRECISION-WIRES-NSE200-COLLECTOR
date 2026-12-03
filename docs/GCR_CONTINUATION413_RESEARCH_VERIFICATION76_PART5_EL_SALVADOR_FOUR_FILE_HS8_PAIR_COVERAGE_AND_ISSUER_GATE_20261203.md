@@ -104,7 +104,7 @@ The two motorcycle/scooter HS8 rows sum USD32,882,110 (about 17.83% of the corre
 ₹0 spend; free official sources only; no external contact; no production integration or workflow dispatch. CORE-672, Engines A–E, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. UNKNOWN is neither PASS nor FAIL.
 
 
-## C414 — Post-audit raw-file row-coverage correction (2026-12-03)
+## C413-R1 — Post-audit raw-file row-coverage correction (2026-12-03)
 A second raw-byte verification found that the earlier C413 write-up had inadvertently truncated the export workbook row count at 927 and the quantity workbook at 996, even though the exact same SHA-256 files each contain 1,087 product rows. This amendment supersedes the earlier export pair count, export total and product ranking above.
 - Re-read the exact Library files by raw bytes; export value SHA-256 b2c139f335da30abba58c462856674ad247f69c1e4b40505e32e12af944742a1 and export quantity SHA-256 4e96de572e3ec32de56516290fb2fd008edefb18b9335025a700e1f8a426396d.
 - Both export files contain 1,087 rows; exact ordered HS code, description and country sequence matches 1,087/1,087. No quantity-only/value-only rows; no duplicate codes, blank descriptions or country-label mismatch. Strict HS8 1,077/1,087 in both files; ten non8 codes retained unchanged.
@@ -119,4 +119,4 @@ A second raw-byte verification found that the earlier C413 write-up had inadvert
 ---
 
 ## C414 correction notice (2026-12-03)
-The C413 export row counts (927 value / 996 quantity), 69 quantity-only claim, nine-non8 count and USD155.431810m export total are superseded. Raw file SHA-256 values are unchanged from C390/C413; full Data-sheet counts are 1,087 export value and 1,087 export quantity rows, exact ordered HS-string/description/country pairing 1,087/1,087. Correct export strict HS8 is 1,077/1,087 with 10 non8 strings totaling USD459,736; two blank export units remain. Correct full export workbook sum is USD184.421340m. See C414 correction report: docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_C413_ROW_COUNT_TRUNCATION_CORRECTION_20261203.md. C390 full-workbook result is corroborated.
+The C413 export row counts (927 value / 996 quantity), 69 quantity-only claim, nine-non8 count and USD155.431810m export total are superseded. Raw file SHA-256 values are unchanged from C390/C413; full Data-sheet counts are 1,087 export value and 1,087 export quantity rows, exact ordered HS-string/description/country pairing 1,087/1,087. Correct export strict HS8 is 1,077/1,087 with 10 non8 strings totaling USD459,736; two blank export units remain. Correct full export workbook sum is USD184.421340m. See C413-R1 correction report: docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_C413_ROW_COUNT_TRUNCATION_CORRECTION_20261203.md. C390 full-workbook result is corroborated.
