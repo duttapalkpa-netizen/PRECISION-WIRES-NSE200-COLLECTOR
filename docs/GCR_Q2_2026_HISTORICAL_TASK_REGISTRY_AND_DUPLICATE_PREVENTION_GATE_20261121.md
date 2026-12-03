@@ -1915,3 +1915,10 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 |---|---|---|---|---|---|
 | C429 | PER — FY25-26 HS8 market-impact matrix read-back | Reconciled existing V3 Import/Export QA totals and top commodity lines against the existing Peru India Stock Market Impact Matrix; inspected Library inventory and issuer bridge. | Bounded read-back COMPLETED; parent Peru task BLOCKED / NOT_ACCEPTED; GCR NOT_COMPLETE. | Reuse existing pair QA (Import 154/154; Export 2,646/2,646), mapping workbook, raw file hashes, C337/C353/C355/C422-C428 reports. Do not rerun unchanged pair QA or repeat prior source probes. | Official TIA filter/export receipt and timestamp; FY26-27 mapping effective-vintage; missing FY25-26 March Export and complete monthly Import Value/Quantity; issuer shipment/counterparty materiality; synchronized NSE response. |
 - Report path: `docs/GCR_CONTINUATION429_RESEARCH_VERIFICATION78_PART2_PERU_MARKET_IMPACT_MATRIX_READBACK_AND_ISSUER_GATE_20261203.md`; commit `43bc4622fa7282c6cd7ec9d7c58a7132d7554d58`.
+
+
+## Continuation 430 — duplicate-prevention registry entry (2026-12-03)
+| Continuation | Country / scope | Work performed | Acceptance | Reuse / do not repeat | Open dependency |
+|---|---|---|---|---|---|
+| C430 | PER — official TIA mapping-vintage context + Library delta | Rechecked live official TIA portal/FAQ, Hindalco country-origin disclosure, current Peru Library tree and targeted searches for missing monthly payloads and receipts. | Bounded audit COMPLETED; parent Peru task BLOCKED / NOT_ACCEPTED; GCR NOT_COMPLETE. | Reuse C426-C429, existing FY25-26 annual files/mapping/V3 pair QA, FY26-27 Apr-Sep four files, C429 market-impact matrix. No pair QA rerun; duplicate search hits not new bytes. | Peru-specific TIA/TRADESTAT receipt; FY25-26 March Export and complete monthly Import Value/Quantity; official FY26-27 mapping file/effective date; issuer shipment/procurement materiality; later synchronized market panel. |
+- C430 report: `docs/GCR_CONTINUATION430_RESEARCH_VERIFICATION78_PART3_PERU_TIA_OFFICIAL_VINTAGE_AND_LIBRARY_DELTA_20261203.md` (commit `b76df0c306d29990e3863d60bbee93d97ac75fa5`).
