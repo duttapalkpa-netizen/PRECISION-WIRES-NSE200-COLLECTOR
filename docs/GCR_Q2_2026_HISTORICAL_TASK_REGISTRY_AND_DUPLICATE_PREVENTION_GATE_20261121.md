@@ -1741,3 +1741,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | ROU Romania | Four ROMANIA_IMPORT/EXPORT_HS8 value/quantity files; hashes in C410 report | Pair PASS 851/851 and 2,110/2,110; strict HS8 partial 848/851, 2,055/2,110; blank units 2/2; import total reconciles, export total conflict open; Gravita product-country lead only | New source version, DGCIS/TradeStat filter receipt and scope, official vintage, export reconciliation or importer/counterparty allocation |
 - Detail docs/GCR_CONTINUATION410_RESEARCH_VERIFICATION76_PART5_ROMANIA_FOUR_FILE_HS8_AND_EXPORT_SCOPE_ISSUER_GATE_20261203.md; do not repeat unchanged pair QA or assign scrap imports to Gravita without transaction evidence.
+
+
+## Continuation 411 — RWA Rwanda duplicate-prevention fingerprint (2026-12-03)
+| Country | Evidence | Result | Reopen only if |
+|---|---|---|---|
+| RWA Rwanda | Exact-name/semantic Library search; one-level inspected roots /DGCIS Trade Data, /Trade Data, /Trade_Data, /TradeData; unrelated Kazakhstan/Uganda/Turks and Caicos sources rejected | PATH_CHECKED only; no Rwanda country-specific file set found in inspected paths; no inference of zero trade | New Rwanda-specific import/export HS8 files/folder, validated country-labelled generic workbook, official filter/export receipt, extract timestamp or HS mapping vintage |
+- Report docs/GCR_CONTINUATION411_RESEARCH_VERIFICATION76_PART5_RWANDA_BOUNDED_LIBRARY_HS8_PATH_CHECK_20261203.md. Do not repeat unchanged bounded path search; next SLB.
