@@ -1617,3 +1617,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|---|
 | ARM Armenia | Four FY25-26 Library Data workbooks; exact HS string joins | Import 36/36; Export 939/939; zero unmatched/duplicates/description/country mismatches; non-8-digit 2/35; Export Quantity 2 blank Unit Name; pair PASS, strict HS8 PARTIAL; source receipt/vintage UNKNOWN; BEL country-level export link only, no HS8 issuer attribution | CLOSED for unchanged current four-file pair QA | New raw file version, official TIA/DGCIS filter/export receipt, extraction timestamp/effective mapping vintage, source mismatch, or issuer-specific executed shipment/contract/product allocation evidence |
 - Report `docs/GCR_CONTINUATION380_RESEARCH_VERIFICATION76_PART2_ARMENIA_FOUR_FILE_HS8_PAIR_AND_PRODUCT_ISSUER_GATE_20261203.md`; manifest updated. Continue next NOT_INVENTORIED fixed-cohort row; no rank/composite/stock signal.
+
+
+## Continuation 381 — AZE Azerbaijan fixed-63 trade inventory gate (2026-12-03)
+| Country | Evidence | Result | Duplicate decision | Reopen only if |
+|---|---|---|---|---|
+| AZE Azerbaijan | Four FY25-26 Library Data workbooks; exact HS string joins | Import 48/48; Export 842/842; zero unmatched/duplicates/description/country mismatches; non-8-digit 1/35; blank Unit Name 1/2; pair PASS, strict HS8 PARTIAL; workbook USD totals Import 1.844m / Export 67.705m; Embassy 2025 calendar-year imports USD 175m mostly crude oil / exports USD 226m, creating material coverage warning; ONGC country-level OVL asset exposure verified, HS8 issuer link not established | CLOSED for unchanged pair QA; COVERAGE_EXCEPTION_OPEN | New raw file version, official TIA/DGCIS filter/export receipt, extraction timestamp/effective mapping vintage, crude-oil/full-period reconciliation, or issuer-specific executed shipment/contract/product allocation evidence |
+- Report `docs/GCR_CONTINUATION381_RESEARCH_VERIFICATION76_PART2_AZERBAIJAN_FOUR_FILE_HS8_PAIR_AND_COUNTRY_ISSUER_GATE_20261203.md`; manifest updated. Continue next NOT_INVENTORIED row; no rank/composite/stock signal.
