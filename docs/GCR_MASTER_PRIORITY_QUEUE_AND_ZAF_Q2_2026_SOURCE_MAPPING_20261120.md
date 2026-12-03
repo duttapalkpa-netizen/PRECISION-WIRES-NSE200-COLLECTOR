@@ -3166,3 +3166,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Argentina FY2025-26 Import Value/Quantity exact join 300/300; Export Value/Quantity 2,482/2,482; zero unmatched/duplicate/description/country mismatches; non-8-digit codes 17 Import / 40 Export; pair PASS, strict-HS8 PARTIAL; provenance/vintage UNKNOWN; issuer materiality NOT_ESTABLISHED.
 - Strict-HS8 annual USD leaders and four raw-file SHA-256 values recorded in `docs/GCR_CONTINUATION377_RESEARCH_VERIFICATION75_PART4_ARGENTINA_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md`.
 - Do not repeat unchanged Argentina pair QA. Reopen only on new raw file version, source/filter receipt, mapping-vintage proof, or issuer executed shipment/contract evidence. Continue remaining NOT_INVENTORIED fixed-cohort countries. No composite/rank/stock signal; ₹0; UNKNOWN neither PASS nor FAIL.
+
+
+## GCR Continuation 378 — Mexico MEX Library four-file HS8 pairing gate (2026-12-03)
+- Mexico FY25-26 Import Value/Quantity exact join 1,283/1,283; Export Value/Quantity 3,671/3,671; zero unmatched/duplicate/blank-HS/shared-description/country-label mismatches. Strict HS8: 6 Import / 65 Export non-8-digit. Export HS 29143950 blank description in both files; Export Quantity HS 68021000 blank Unit Name. Pair PASS both directions; strict-HS8 PARTIAL; source receipt/vintage UNKNOWN; issuer materiality NOT_ESTABLISHED.
+- Strict-HS8 annual USD leaders and raw SHA-256 values recorded in `docs/GCR_CONTINUATION378_RESEARCH_VERIFICATION75_PART5_MEXICO_FOUR_FILE_HS8_PAIR_AND_PRODUCT_AUDIT_20261203.md`.
+- Do not repeat unchanged Mexico pair QA. Reopen only on new raw file version, official filter/export receipt, mapping-vintage proof, source mismatch or issuer executed shipment/contract evidence. Continue remaining NOT_INVENTORIED fixed-cohort countries. No composite/rank/stock signal; ₹0; UNKNOWN neither PASS nor FAIL.
