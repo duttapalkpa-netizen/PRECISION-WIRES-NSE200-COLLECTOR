@@ -3249,3 +3249,7 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Imports led by crude oil USD1,565.616m and unwrought gold USD805.597m; exports led by motorcycles 75–250cc USD493.906m, passenger cars USD131.907m, motorcycle parts USD65.210m and medicines USD50.557m.
 - Hero MotoCorp Colombia manufacturing and model launches; Bajaj Auto Colombia market-share growth; TVS Motor Colombia launch/export presence verify country-product links. Exact HS8 shipment attribution remains NOT_ESTABLISHED. Source receipt, extract timestamp, mapping vintage UNKNOWN.
 - Report docs/GCR_CONTINUATION394_RESEARCH_VERIFICATION76_PART5_COLOMBIA_TWO_WORKBOOK_HS8_TRADE_AND_ISSUER_GATE_20261203.md. Continue next NOT_INVENTORIED member; no stock signal/ranking.
+
+## Continuations 395–398 — CPV/DOM/GMB/HND bounded path checks (2026-12-03)
+- CPV Cabo Verde, DOM Dominican Republic, GMB Gambia and HND Honduras: exact-name/title and semantic Library searches plus recursive inspection of the four trade roots found no country-specific files/folders. Status PATH_CHECKED only, not zero trade or no-data conclusion.
+- Report docs/GCR_CONTINUATIONS395_398_RESEARCH_VERIFICATION76_PART5_CPV_DOM_GMB_HND_BOUNDED_LIBRARY_PATH_CHECKS_20261203.md. Continue next NOT_INVENTORIED member IND India; reopen only on new country files/folder/official source receipt. No proxy rows, no rank or stock signal.
