@@ -3350,3 +3350,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Export annual USD58.120m reconciles to Embassy/DoC; import partial subtotal matches rounded Embassy USD0.79m but missing eight months remain unresolved.
 - Exports led by retail medicines USD18.084m, cephalosporins USD2.104m, vaccines/biologicals USD1.354m and other pharma. Ajanta Pharma (NSE AJANTPHARM) historic Tajikistan pharmaceutical plant link; exact shipments not allocated.
 - Report docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_TAJIKISTAN_FOUR_FILE_HS8_COVERAGE_AND_AJANTA_PRODUCT_SECTOR_GATE_20261203.md; next TLS Timor-Leste.
+
+
+## Continuations 402–403 — Timor-Leste path check and Türkiye trade overlay (2026-12-03)
+- TLS: bounded semantic search and recursive inspection of four known trade roots found no Timor-Leste country files/folder; PATH_CHECKED only.
+- TUR: Import exact pair 3,111/3,111; Export 4,884/4,884; zero unmatched/duplicates/description/country mismatches. Strict HS8 3,055/3,111 and 4,757/4,884; 56/127 non8 strings retained; blank units 4/2. FY25-26 workbook totals Import USD2,342.298m / Export USD4,544.876m closely reconcile Embassy table 2,342.78m / 4,544.88m; Embassy narrative import USD3.78bn conflicts with its table.
+- Product leads: import crude oil USD351.104m, turbojets USD292.611m, marble USD184.194m; export smartphones USD213.697m, auto parts USD137.810m, ferro-silico-manganese USD130.509m. Motherson Turkey auto-component presence is country/product lead, not exact HS8 shipment evidence.
+- Report docs/GCR_CONTINUATIONS402_403_RESEARCH_VERIFICATION76_PART5_TIMOR_LESTE_PATH_CHECK_TURKIYE_FOUR_FILE_HS8_ISSUER_GATE_20261203.md. Next TZA Tanzania.
