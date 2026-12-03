@@ -3284,3 +3284,9 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Workbook totals Import USD250.699m / Export USD808.353m. Embassy May-2026 official FY25-26 values import USD250.70m / export USD974.77m; later TradeStat-derived 29-Oct-2026 summary reports export ~USD808m/import ~USD251m. Export scope conflict USD166.417m remains OPEN; do not promote.
 - Gravita India (NSE GRAVITA) has Romania operations and recycler business; workbook Romania-origin aluminium scrap USD3.747m, but no importer/counterparty evidence. No exact issuer link.
 - Report docs/GCR_CONTINUATION410_RESEARCH_VERIFICATION76_PART5_ROMANIA_FOUR_FILE_HS8_AND_EXPORT_SCOPE_ISSUER_GATE_20261203.md; next RWA Rwanda.
+
+
+## GCR Continuation 411 — Rwanda RWA bounded Library path check (2026-12-03)
+- Rwanda was the next NOT_INVENTORIED fixed-63 member after C410. Fresh ledger/queue/registry/manifest preflight completed.
+- Exact-name/semantic searches and one-level listings of /DGCIS Trade Data, /Trade Data, /Trade_Data and /TradeData found no Rwanda folder or country-specific HS8 import/export four-file set in inspected roots. Generic workbooks labelled Kazakhstan/Uganda and a Turks and Caicos README were explicitly rejected as unrelated.
+- Inventory PATH_CHECKED only, not no-trade/Library-wide absence. Pairing and strict HS8 NOT_TESTED; source vintage UNKNOWN; issuer link NOT_ESTABLISHED. Report docs/GCR_CONTINUATION411_RESEARCH_VERIFICATION76_PART5_RWANDA_BOUNDED_LIBRARY_HS8_PATH_CHECK_20261203.md. Next SLB Solomon Islands.
