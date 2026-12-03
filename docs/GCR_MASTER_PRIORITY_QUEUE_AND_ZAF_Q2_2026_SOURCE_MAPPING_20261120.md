@@ -3477,3 +3477,13 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Reused Import/Export mapped V2 files and audited Value/Volume dimensions. Exact-key intersections against Peru NANDINA parents are diagnostic only because the files carry India-side ITCHS8, not Peru national 10-digit codes. Direct mapping QA cannot be certified without official India ITCHS↔NANDINA concordance.
 - FY2025-26 amendment gate PARTIAL_PASS: MEF confirms current Arancel 2022; DS 338-2025-EF updates selected price-band tables effective 2026-01-01; complete dated code-level amendment concordance remains open.
 - Peru parent remains BLOCKED / NOT_ACCEPTED; no GCR completion, stock signal or production change. C433 report: `docs/GCR_CONTINUATION433_RESEARCH_VERIFICATION78_PART6_PERU_NANDINA_CROSSWALK_AND_FY25_26_MAPPING_QA_20261203.md`.
+
+
+## Continuation 434 — Research Verification 79 Part 1: Peru FY2026-27 ITC(HS) amendment and source-vintage gate (2026-12-03)
+- Report: `docs/GCR_CONTINUATION434_RESEARCH_VERIFICATION79_PART1_PERU_FY26_27_ITC_HS_AMENDMENT_AND_VINTAGE_GATE_20261203.md`; commit `ac44de96fd78c5e9cc584178c2686bcff3a9e0f2`.
+- Reused C429-C433, existing crosswalk/V2/V3 QA and four FY2026-27 Apr-Sep India-side bilateral HS8 Library files (Import Value/Quantity; Export Value/Quantity). No PASS QA rerun; no duplicate source bytes admitted.
+- Official TIA states current DGCIS classification uses FY2026-27 mapping, but public downloadable mapping list ends at FY2025-26. FY2026-27 mapping file/version/effective date and code-change concordance remain NOT_CAPTURED.
+- New official DGFT evidence: Notification 24/2026-27 (22-Jul-2026) amends ITC(HS) Schedule-I Import Policy; Notification 26/2026-27 (27-Jul-2026) amends Schedule-II Export Policy. Both are immediate-effect amendments with inserted/deleted/amended/split/merged codes and/or descriptions. Code-by-code impact against Peru HS8 file keys not yet audited.
+- No Peru-specific TIA extraction submitted; no filter receipt/query ID/authenticated export timestamp/raw-download hash. FY25-26 missing March Export and complete 12-month monthly Import Value/Quantity remain open.
+- C434 bounded audit COMPLETED; parent PER BLOCKED / NOT_ACCEPTED; India ITCHS↔Peru NANDINA concordance NOT_CERTIFIED; GCR NOT_COMPLETE. Fixed-63 comparable matrix, score/rank, issuer materiality and synchronized NSE response remain NOT_COMPUTED/UNKNOWN; no stock signal.
+- Next: inspect DGFT annexures against bilateral Peru HS8 code keys, then obtain official FY26-27 DGCIS mapping/effective date and genuine TIA receipt. ₹0; fixed cohort and production invariants unchanged; UNKNOWN neither PASS nor FAIL.
