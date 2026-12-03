@@ -2087,3 +2087,10 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Export FY25-26 12-month sum USD58.120273m matches Embassy DoC USD58.12m. Import four-month subtotal USD0.791819m matches Embassy rounded USD0.79m but full-year coverage not proven.
 - Government of India identifies drug formulations and biologicals as leading exports to Tajikistan. Ajanta Pharma (NSE AJANTPHARM) has historical Tajikistan pharmaceutical plant project association; this is product-sector evidence, not exact shipment attribution. Other KEC/BHEL/Kalpataru/Tata Power links are country projects only.
 - Detail docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_TAJIKISTAN_FOUR_FILE_HS8_COVERAGE_AND_AJANTA_PRODUCT_SECTOR_GATE_20261203.md; manifest updated. Next NOT_INVENTORIED TLS Timor-Leste. ₹0; no production changes; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 76 — Part 5 / GCR Continuation 415 (2026-12-03)
+- Timor-Leste (TLS) was next NOT_INVENTORIED after Tajikistan in the current fixed-63 manifest. Fresh preflight reopened current ledger, queue, registry and manifest.
+- Exact-name/semantic searches for Timor-Leste FY2025-26 import/export HS8 value/quantity and one-level checks of /DGCIS Trade Data, /Trade Data, /Trade_Data and /TradeData found no TLS-labelled four-file set or TLS folder in inspected roots. Search surfaced unrelated Turkey, Egypt, Greece and Hungary files; these were not accepted as TLS data.
+- Recorded PATH_CHECKED only; not proof of no trade or Library-wide absence. Pairing/HS8 NOT_TESTED; provenance UNKNOWN; issuer link NOT_ESTABLISHED.
+- Report docs/GCR_CONTINUATION415_RESEARCH_VERIFICATION76_PART5_TIMOR_LESTE_BOUNDED_LIBRARY_HS8_PATH_CHECK_20261203.md (commit 837c4639c5b38d20103a8734f0236109bb152664). Next NOT_INVENTORIED fixed-63 member: Türkiye (TUR). ₹0; no production/workflow changes; UNKNOWN neither PASS nor FAIL.
