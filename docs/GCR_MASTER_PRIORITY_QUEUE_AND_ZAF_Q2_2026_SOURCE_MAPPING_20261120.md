@@ -3462,3 +3462,10 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - The form was not submitted; no Peru-specific download, extraction receipt or raw bytes were captured. This closes only the UI-contract audit, not the Peru data gate.
 - Parent PER remains BLOCKED / NOT_ACCEPTED; monthly FY25-26 payloads, extraction receipt, FY26-27 mapping effective-vintage and issuer shipment materiality remain open. GCR NOT_COMPLETE / NOT_CERTIFIED.
 - C431 report: `docs/GCR_CONTINUATION431_RESEARCH_VERIFICATION78_PART4_PERU_TIA_FILTER_CONTRACT_AND_EXECUTION_BOUNDARY_20261203.md`. No PASS reruns, country switch, stock signal or production change.
+
+
+## C432 queue status update (2026-12-03)
+- PER remains active highest-priority task; no country switch.
+- New user metadata describes Peru reporter / Import / World partner monthly FY25-26 HS8 Value, but exact CSV is absent from current attachments/Library and SHA-256 is a placeholder. Record as metadata-only, not raw capture.
+- This scope measures Peru imports from the world, not India's imports from Peru. Require separate bilateral India↔Peru extract before Indian issuer attribution. Exact source endpoint/vintage and 10-digit NANDINA→HS8 crosswalk also unresolved.
+- Parent PER remains BLOCKED / NOT_ACCEPTED; GCR NOT_COMPLETE / NOT_CERTIFIED. C432 report: `docs/GCR_CONTINUATION432_RESEARCH_VERIFICATION78_PART5_PERU_IMPORT_HS8_VALUE_PROVISIONAL_RECEIPT_GATE_20261203.md`. No production or cohort changes.
