@@ -3588,3 +3588,9 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Philippines first-pass PARTIAL / NOT_FULLY_ACCEPTED; synchronized market panel UNKNOWN; no rank/composite/stock signal.
 - Next: proceed to next unfinished fixed-63 country; reuse accepted PASS work.
 - ₹0, free official sources; fixed cohort and all V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Next selected task after C442 — Poland (POL), QUEUED
+- Fixed-63 inventory already records four FY2025-26 source files for Poland and accepted exact HS-key pair QA: Import 1,938/1,938; Export 3,451/3,451; zero unmatched/duplicates/description/country mismatches; non-8-digit exceptions 32 Import / 109 Export and one blank Unit Name in each quantity workbook. Reuse this PASS; do not rerun pair QA.
+- Next continuation C443: compute product leaders and basket shares from the existing four Poland workbooks; preserve native quantity units; verify issuer-country product channels using official public evidence; distinguish company-country presence from exact HS8 shipment/revenue attribution.
+- Status: QUEUED / NOT_STARTED for commercial materiality bridge; source pair PASS remains inherited, not a C443 result.
