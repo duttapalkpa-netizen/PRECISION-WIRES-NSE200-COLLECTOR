@@ -1736,3 +1736,8 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | PRY Paraguay | PARAGUAY_IMPORT_HS8.xlsx and PARAGUAY_EXPORT_HS8.xlsx; Value/Quantity/Combined/Validation tabs | Pair PASS 48/48 and 1,190/1,190; strict import 48/48, export 1,186/1,190; 4 non8; 2 blank export units; HS38089362 description conflict; UPL/M&M product-country channel only | New workbook/source correction for HS38089362, source receipt/HS vintage, exporter/invoice/consignee allocation |
 - Detail docs/GCR_CONTINUATION409_RESEARCH_VERIFICATION76_PART5_PARAGUAY_TWO_WORKBOOK_FOUR_TAB_HS8_UPL_MAHINDRA_GATE_20261203.md. Do not rerun unchanged pairing or map HS38089362 to Pethidine/UPL without source correction.
+## Continuation 410 — ROU Romania duplicate-prevention fingerprint (2026-12-03)
+| Country | Evidence | Result | Reopen only if |
+|---|---|---|---|
+| ROU Romania | Four ROMANIA_IMPORT/EXPORT_HS8 value/quantity files; hashes in C410 report | Pair PASS 851/851 and 2,110/2,110; strict HS8 partial 848/851, 2,055/2,110; blank units 2/2; import total reconciles, export total conflict open; Gravita product-country lead only | New source version, DGCIS/TradeStat filter receipt and scope, official vintage, export reconciliation or importer/counterparty allocation |
+- Detail docs/GCR_CONTINUATION410_RESEARCH_VERIFICATION76_PART5_ROMANIA_FOUR_FILE_HS8_AND_EXPORT_SCOPE_ISSUER_GATE_20261203.md; do not repeat unchanged pair QA or assign scrap imports to Gravita without transaction evidence.
