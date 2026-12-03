@@ -2200,3 +2200,11 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Current queue stop-rule permits switching only to an independent task explicitly ranked above Peru; none found. Therefore PER remains BLOCKED / NOT_ACCEPTED and no country switch or unsupported GCR completion claim is made.
 - Fixed-63 comparable Top-HS8 matrix, normalized 40/25/20/10/5 score, country ranking, issuer materiality composite and synchronized market panel remain NOT_COMPUTED / NOT_CERTIFIED. No stock signal. Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLETION_PREFLIGHT_AND_PERU_SOURCE_BLOCKER_20261203.md.
 - ₹0; fixed cohort 63; CORE-672 (56×12), Engines A–E, Production Selector, RANKING_SCORE, +1 PRESSURE_FADE and IPO-PLX V2.0 unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 77 — Part 6 / GCR Continuation 427 — Peru no-new-source delta (2026-12-03)
+- Re-fetched current Master Ledger, GCR Priority Queue and Historical Task Registry; targeted Library searches found no new official Peru FY26-27 QE/PC mapping/effective-vintage proof, TIA/TRADESTAT filter/export receipt, FY25-26 March Export payload or complete monthly Import Value/Quantity payloads.
+- Reused C426 and Peru C353/C355/C363/C365/C367-C371 plus C422-C425. Existing FY26-27 Apr-Sep pair QA not repeated. Duplicate indexed copies of V3 workbook are not new evidence.
+- PER remains active highest-priority queue task; no higher-ranked independent task authorized. PER remains BLOCKED / NOT_ACCEPTED; fixed-63 comparable Top-HS8 matrix, 40/25/20/10/5 composite, country ranking, issuer materiality and synchronized market-response panel remain NOT_COMPUTED/UNKNOWN. GCR NOT COMPLETE; no stock signal.
+- Reopen only on official Peru source receipt/filter, applicable mapping-vintage proof, missing FY25-26 monthly payloads, shipment-level issuer evidence, or newly authorized higher-priority queue task. ₹0; cohort and production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+- Detail: docs/GCR_CONTINUATION427_RESEARCH_VERIFICATION77_PART6_PERU_NO_NEW_SOURCE_DELTA_AND_FIXED63_STOP_RULE_20261203.md.
