@@ -3256,3 +3256,7 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 ## Continuations 399–402 — IND/KOS/LAO/LSO bounded path checks (2026-12-03)
 - India, Kosovo, Lao PDR and Lesotho: exact-name/title/semantic Library searches and root/folder checks found no country-specific HS8 file sets. One unrelated generic workbook contained Kazakhstan rows only and was rejected. PATH_CHECKED only, not no-trade.
 - Report docs/GCR_CONTINUATIONS399_402_RESEARCH_VERIFICATION76_PART5_IND_KOS_LAO_LSO_BOUNDED_LIBRARY_PATH_CHECKS_20261203.md. Next is Morocco MAR; two direction-specific workbooks found, quantity layer to be checked. No proxy data or ranking.
+## GCR Continuation 403 — Morocco MAR (2026-12-03)
+- Two country workbooks, four logical tabs. Import exact pair 320/320; Export 2,566/2,566. Strict HS8 import 308/320, export 2,513/2,566; 12/53 non8 exceptions retained; blank quantity units 1/2. No unmatched, duplicates, blank descriptions or country mismatch.
+- Import USD2,896.861m, export USD1,067.530m; top five phosphate/fertilizer import HS8 products USD2,832.093m (97.76%). PPL (NSE PARADEEP) official OCP rock-phosphate and phosphoric-acid contracts establish listed issuer/product/country relevance; no exact transaction allocation. DAP/superphosphate not assigned to PPL.
+- Detail docs/GCR_CONTINUATION403_RESEARCH_VERIFICATION76_PART5_MOROCCO_FOUR_TAB_HS8_AND_PARADEEP_ISSUER_GATE_20261203.md; next MDA Moldova. Source filters and HS vintage UNKNOWN. No composite GCR ranking/stock signal.
