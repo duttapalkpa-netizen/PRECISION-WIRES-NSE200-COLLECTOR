@@ -75,3 +75,6 @@ Obtain item-level commercial invoice descriptions, packing-list descriptions, pr
 - DGFT Notification 24/2026-27: https://egazette.gov.in/WriteReadData/2026/274921.pdf
 - DGFT Notification 26/2026-27: https://apeda.gov.in/sites/default/files/dgft_notifications/26_2026_27_Notification.pdf
 - Department of Commerce TradeStat Help: https://tradestat.commerce.gov.in/meidb/help
+
+## Attached audit workbook
+- `PERU_C438_OFFICIAL_EVIDENCE_GAP_AND_PRODUCT_LEVEL_RECOVERY_AUDIT.xlsx` (generated as a conversation attachment; SHA-256 `4fd203bf77ac3765176b23a801ac3a5c324650a0e45a6baa41deddbbdf85975e`).
