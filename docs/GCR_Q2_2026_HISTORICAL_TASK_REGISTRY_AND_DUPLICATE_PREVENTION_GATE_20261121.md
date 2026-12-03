@@ -1929,3 +1929,10 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 |---|---|---|---|---|---|
 | C431 | PER — official TIA Data Extraction filter contract | Inspected official live TIA form and user manual; recorded exact query dimensions and data caveats. | Bounded UI-contract audit COMPLETED; no query submission/download; parent PER BLOCKED / NOT_ACCEPTED. | Reuse C426-C430 and all existing Peru annual/V3 pair QA, mapping, matrix and FY26-27 Apr–Sep files. Do not rerun PASS QA or treat UI controls as source receipt. | Submit Peru FY25-26 monthly HS8 Import/Export Value/Volume queries; preserve filter receipt, timestamp, original CSV/XLSX and hashes; obtain FY26-27 mapping file/effective date; issuer shipment materiality. |
 - C431 report: `docs/GCR_CONTINUATION431_RESEARCH_VERIFICATION78_PART4_PERU_TIA_FILTER_CONTRACT_AND_EXECUTION_BOUNDARY_20261203.md`.
+
+
+## Continuation 432 — duplicate-prevention registry entry (2026-12-03)
+| Continuation | Country / scope | Work performed | Acceptance | Reuse / do not repeat | Open dependency |
+|---|---|---|---|---|---|
+| C432 | PER — user-supplied Import HS8 Value receipt metadata | Checked current attachments/Library for exact CSV and re-fetched ledger/queue/registry; evaluated reporter/flow/partner scope and integrity fields. | Metadata only; exact CSV NOT_FOUND; SHA placeholder invalid; no bytes/data admitted; parent PER BLOCKED / NOT_ACCEPTED. | Do not overwrite or merge with existing Peru Import Value XLSX/V3 workbook. Reuse C431 and existing QA; no PASS reruns. | Upload original CSV; exact SHA-256; exact SUNAT or UN Comtrade endpoint/dataset/vintage; NANDINA→HS8 crosswalk; validate 12 months/keys/CIF-FOB. Separately obtain India↔Peru bilateral reporter/partner data for issuer exposure. |
+- C432 report: `docs/GCR_CONTINUATION432_RESEARCH_VERIFICATION78_PART5_PERU_IMPORT_HS8_VALUE_PROVISIONAL_RECEIPT_GATE_20261203.md`.
