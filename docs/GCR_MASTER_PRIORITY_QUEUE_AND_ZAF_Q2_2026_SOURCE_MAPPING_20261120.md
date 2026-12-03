@@ -3337,3 +3337,11 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - C414 supersedes C413 export row-count claim: exact same raw Library export value/quantity hashes each contain 1,087 rows; ordered HS strings/descriptions/country labels match 1,087/1,087. No quantity-only rows; no unmatched or duplicate codes. Strict HS8 1,077/1,087 in both; ten seven-digit strings unchanged; two blank export units HS99930010 and HS99930090.
 - Corrected export sum USD184.421340m; strict HS8 USD183.961604m; non8 USD459,736; import USD3.899354m; combined USD188.320694m. Embassy FY25-26 values USD164.59m export / USD3.60m import / USD168.19m combined; aggregate mismatch OPEN. The earlier first-927-row export slice was incomplete and must not be reused.
 - C413 detail report amended; C414 correction report docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_RAW_FILE_ROW_COVERAGE_CORRECTION_20261203.md. SLV remains coverage-exception open, no issuer shipment allocation, no country rank or stock signal. Next TJK after fresh preflight.
+
+
+## GCR Continuation 414 — SLV El Salvador C413 row-count correction (2026-12-03)
+- Raw hashes in C390 and C413 are identical. Reopened the four exact Library workbooks. Correct rows: Import pair 31/31; Export pair 1,087/1,087 exact ordered match. No unmatched, duplicate, description or country mismatches.
+- C413 prefix truncation and 69 quantity-only claim withdrawn; 160 value rows and 91 quantity rows were omitted from its comparison. Correct strict HS8 export 1,077/1,087; 10 non8 USD459,736; two blank export units.
+- Correct workbook totals Import USD3.899354m / Export USD184.421340m / combined USD188.320694m. Official Embassy/DGCIS-DGFT FY25-26 USD3.60m / USD164.59m / USD168.19m remains unreconciled; source filter, extraction timestamp and HS vintage UNKNOWN.
+- TVS Motor country/product channel verified; exact exporter/shipment allocation NOT_ESTABLISHED. C390 full-workbook QA corroborated; C413 truncated figures superseded by C414.
+- Report: docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_C413_ROW_COUNT_TRUNCATION_CORRECTION_20261203.md. Continue next NOT_INVENTORIED fixed-63 country TJK after fresh preflight; no ranking/stock signal; ₹0.
