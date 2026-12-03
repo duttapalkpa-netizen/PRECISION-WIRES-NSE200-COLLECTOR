@@ -1901,3 +1901,10 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 |---|---|---|
 | Peru source-vintage and monthly coverage gate | Repeated targeted Library searches returned previously inventoried FY25-26 annual files/mapping/V3 audit and same FY26-27 Apr-Sep files; no new official mapping/effective-vintage proof, TIA receipt/filter, FY25-26 March Export or complete monthly Import Value/Quantity payloads. | Reuse C426 and prior Peru QA; do not repeat pair QA or treat duplicate indexed workbook copies as new bytes. Reopen only on new official source receipt/mapping/monthly payload or issuer shipment evidence. Current queue still ranks PER highest; no country switch authorized. |
 - C427 report: docs/GCR_CONTINUATION427_RESEARCH_VERIFICATION77_PART6_PERU_NO_NEW_SOURCE_DELTA_AND_FIXED63_STOP_RULE_20261203.md. GCR remains NOT_COMPLETE / NOT_CERTIFIED.
+
+
+## Continuation 428 — PER Peru Library delta fingerprint (2026-12-03)
+| Scope | Evidence / result | Duplicate decision / reopen trigger |
+|---|---|---|
+| Peru Library and source-vintage gate | Targeted searches returned the same FY25-26 annual mapping/V3 workbook and FY26-27 Apr-Sep files; no new official mapping-vintage proof, TIA/TRADESTAT receipt/filter, FY25-26 March Export or complete monthly Import Value/Quantity payloads. | Reuse C426-C427 and earlier Peru QA. Do not rerun accepted pairs or treat duplicate index hits as new source bytes. Reopen only on official receipt/mapping/monthly payload or issuer shipment evidence. Queue still ranks PER highest; no country switch authorized. |
+- C428 report: docs/GCR_CONTINUATION428_RESEARCH_VERIFICATION77_PART7_PERU_LIBRARY_DELTA_AND_QUEUE_STOP_20261203.md. GCR remains NOT_COMPLETE / NOT_CERTIFIED.
