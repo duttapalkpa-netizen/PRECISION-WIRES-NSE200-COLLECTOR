@@ -3336,7 +3336,7 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 ## Continuation 414 — El Salvador SLV raw-file row-coverage correction (2026-12-03)
 - C414 supersedes C413 export row-count claim: exact same raw Library export value/quantity hashes each contain 1,087 rows; ordered HS strings/descriptions/country labels match 1,087/1,087. No quantity-only rows; no unmatched or duplicate codes. Strict HS8 1,077/1,087 in both; ten seven-digit strings unchanged; two blank export units HS99930010 and HS99930090.
 - Corrected export sum USD184.421340m; strict HS8 USD183.961604m; non8 USD459,736; import USD3.899354m; combined USD188.320694m. Embassy FY25-26 values USD164.59m export / USD3.60m import / USD168.19m combined; aggregate mismatch OPEN. The earlier first-927-row export slice was incomplete and must not be reused.
-- C413 detail report amended; C414 correction report docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_RAW_FILE_ROW_COVERAGE_CORRECTION_20261203.md. SLV remains coverage-exception open, no issuer shipment allocation, no country rank or stock signal. Next TJK after fresh preflight.
+- C413 detail report amended; C413-R1 correction report docs/GCR_CONTINUATION413A_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_RAW_FILE_ROW_COVERAGE_CORRECTION_20261203.md. SLV remains coverage-exception open, no issuer shipment allocation, no country rank or stock signal. Next TJK after fresh preflight.
 
 
 ## GCR Continuation 415 — Tanzania TZA fixed-63 four-file HS8 trade overlay (2026-12-03)
