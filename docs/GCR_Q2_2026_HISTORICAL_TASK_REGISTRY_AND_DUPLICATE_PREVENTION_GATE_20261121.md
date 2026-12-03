@@ -1748,3 +1748,10 @@ Free official sources only; ₹0; no IMF re-query/cohort rebuild; no synthetic d
 |---|---|---|---|
 | RWA Rwanda | Exact-name/semantic Library search; one-level inspected roots /DGCIS Trade Data, /Trade Data, /Trade_Data, /TradeData; unrelated Kazakhstan/Uganda/Turks and Caicos sources rejected | PATH_CHECKED only; no Rwanda country-specific file set found in inspected paths; no inference of zero trade | New Rwanda-specific import/export HS8 files/folder, validated country-labelled generic workbook, official filter/export receipt, extract timestamp or HS mapping vintage |
 - Report docs/GCR_CONTINUATION411_RESEARCH_VERIFICATION76_PART5_RWANDA_BOUNDED_LIBRARY_HS8_PATH_CHECK_20261203.md. Do not repeat unchanged bounded path search; next SLB.
+
+
+## Continuation 412 — SLB trade-overlay route fingerprint (2026-12-03)
+| Country | Evidence / route | Status | Duplicate decision / reopen only if |
+|---|---|---|---|
+| SLB Solomon Islands | Exact-name/semantic Library searches for FY2025-26 HS8 import/export value/quantity; one-level inspected roots /DGCIS Trade Data, /Trade Data, /Trade_Data, /TradeData | PATH_CHECKED only; no country-specific trade file set in inspected roots; import/export pair and HS8 NOT_TESTED | Do not repeat unchanged searches/folder checks. Reopen only on a new Solomon Islands-specific file/folder, validated country-labelled generic extract, official source receipt, extract timestamp or HS mapping vintage. Prior BOP C99/C132/C232 is separate and not a trade-overlay pass. |
+- Detail: docs/GCR_CONTINUATION412_RESEARCH_VERIFICATION76_PART5_SOLOMON_ISLANDS_BOUNDED_LIBRARY_HS8_TRADE_PATH_CHECK_20261203.md. Next: SLV.
