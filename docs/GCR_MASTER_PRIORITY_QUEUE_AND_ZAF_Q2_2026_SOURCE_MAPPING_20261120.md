@@ -3345,3 +3345,8 @@ Execution decision: MDA national-source gate remains open / NOT_DONE for dual-le
 - Correct workbook totals Import USD3.899354m / Export USD184.421340m / combined USD188.320694m. Official Embassy/DGCIS-DGFT FY25-26 USD3.60m / USD164.59m / USD168.19m remains unreconciled; source filter, extraction timestamp and HS vintage UNKNOWN.
 - TVS Motor country/product channel verified; exact exporter/shipment allocation NOT_ESTABLISHED. C390 full-workbook QA corroborated; C413 truncated figures superseded by C414.
 - Report: docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_EL_SALVADOR_C413_ROW_COUNT_TRUNCATION_CORRECTION_20261203.md. Continue next NOT_INVENTORIED fixed-63 country TJK after fresh preflight; no ranking/stock signal; ₹0.
+## GCR Continuation 414 — Tajikistan TJK (2026-12-03)
+- Import exact pair 5/5, strict 5/5, but only 4/12 FY25-26 months; USD0.792m partial. Export exact pair 641/641; strict HS8 609/641, 32 non8 USD7.975m; 3 blank descriptions and 2 blank units. No code padding; source Excel cells numeric.
+- Export annual USD58.120m reconciles to Embassy/DoC; import partial subtotal matches rounded Embassy USD0.79m but missing eight months remain unresolved.
+- Exports led by retail medicines USD18.084m, cephalosporins USD2.104m, vaccines/biologicals USD1.354m and other pharma. Ajanta Pharma (NSE AJANTPHARM) historic Tajikistan pharmaceutical plant link; exact shipments not allocated.
+- Report docs/GCR_CONTINUATION414_RESEARCH_VERIFICATION76_PART5_TAJIKISTAN_FOUR_FILE_HS8_COVERAGE_AND_AJANTA_PRODUCT_SECTOR_GATE_20261203.md; next TLS Timor-Leste.
