@@ -3637,3 +3637,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Issuer channels: Bajaj Auto Nigeria 2W/3W; TVS product catalogue with historic dispatch-pause caveat; IOCL–NNPC historical contract only; UFlex Nigeria subsidiary with FY26 turnover INR60,863.91 lakh and PAT INR8,142.78 lakh. Exact HS8 shipment allocation remains UNKNOWN.
 - Next Nigeria gate: official DGCIS raw query/filter/period/mapping-vintage receipt; reconcile USD0.517930m export residual; company-specific public sales/dispatch data. No confidential customs data, external contact or paid source.
 - Report: `docs/GCR_CONTINUATION446_RESEARCH_VERIFICATION81_PART3_NIGERIA_EXPORT_VALUE_CORRECTION_AND_ISSUER_BRIDGE_20261204.md`; ₹0; fixed cohort and production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 81 — Part 4 / C447 — Nigeria provenance gate closed as UNKNOWN; Tanzania next issuer bridge candidate (2026-12-04)
+- Report: `docs/GCR_CONTINUATION447_RESEARCH_VERIFICATION81_PART4_NIGERIA_DGCIS_PROVENANCE_AND_ISSUER_EVIDENCE_20261204.md`; commit `9bee0e04573c31a517b9ba919914e91c079259eb`.
+- Nigeria source workflow and DGCIS mapping/period caveats now documented; raw country-specific receipt/filter/vintage not captured. HCI vs Library export residual USD0.517930m remains unexplained; no forced reconciliation.
+- UFlex audited Nigeria subsidiary and 45,000 MTPA packaging-film capacity verified; Bajaj distributor channel verified; TVS current catalogue but FY26 dispatch UNKNOWN; IOC-NNPC historical channel only. Exact HS8 attribution UNKNOWN; Nigeria FULL_PASS=NO.
+- Close repetitive generic Nigeria issuer searches for this pass. Reopen only on new official raw DGCIS extract or new issuer filing with FY26 Nigeria sales/dispatch/shipment data.
+- Provisional next selection in the separate 40/25/20/10/5 trade-to-issuer lane: **Tanzania (TZA)**. Existing C415 four-file pair PASS and product analysis are already recorded; skip all pair QA. Execute only a bounded public official petroleum exporter/issuer evidence check. This provisional selection is not a normalized score or production rank and does not change upstream 63-country BOP/FX queue order.
+- ₹0; free official sources; fixed 63-country denominator and V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL.
