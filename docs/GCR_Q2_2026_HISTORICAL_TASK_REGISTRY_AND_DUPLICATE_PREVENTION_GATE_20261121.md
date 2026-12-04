@@ -2027,3 +2027,15 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Product leaders: crude HS27090010 USD4.089bn; LNG HS27111100 USD1.191bn; export retail medicines HS30049099 USD224.696m; motorcycles HS87112029 USD186.994m; three-wheelers HS87032120 USD128.947m.
 - Issuer channels: Bajaj Nigeria 2W/3W; TVS Nigeria products with historical dispatch-pause caveat; IOCL–NNPC historical term contract only; UFlex Flex Films Africa Nigeria 100%-owned step-down subsidiary with FY26 turnover INR60,863.91 lakh and PAT INR8,142.78 lakh. No HS8 shipment attribution.
 - NGA fixed-63 row updated. No GCR composite/rank/stock signal; exact issuer shipment and synchronized market panel UNKNOWN. ₹0; invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 81 — Part 4 / C447 — Nigeria DGCIS provenance and issuer evidence (2026-12-04)
+- Report: `docs/GCR_CONTINUATION447_RESEARCH_VERIFICATION81_PART4_NIGERIA_DGCIS_PROVENANCE_AND_ISSUER_EVIDENCE_20261204.md`; commit `9bee0e04573c31a517b9ba919914e91c079259eb`.
+- C446 Import pair PASS 373/373 and corrected Export pair PASS 4,965/4,965 reused; no repeat pairing QA.
+- Official TIA extraction workflow, required filters, CAPTCHA/download steps, YTD definition, 2026-27 current mapping note, and EIDB/MEIDB period-state distinctions documented. Nigeria-specific raw extraction receipt, filter snapshot, download timestamp and applicable FY25-26 mapping vintage NOT_CAPTURED / UNKNOWN.
+- HCI FY25-26 exports USD3,132.34m vs Library USD3,131.822070m; unexplained residual USD0.517930m (0.0165%). Imports differ USD0.000229m. No forced reconciliation.
+- UFlex Nigeria packaging-film capacity 45,000 MTPA; Flex Films Africa Nigeria 100% step-down; audited FY26 turnover INR60,863.91 lakh / NGN89,112.60m and PAT INR8,142.78 lakh / NGN11,922.08m. This is operating-country evidence, not national HS8 shipment allocation.
+- Bajaj distributor/product channel; TVS current catalogue/service but historic dispatch-pause caveat; IOC-NNPC historical contract only. Exact FY26 dispatch values and issuer-to-HS8 allocation remain UNKNOWN.
+- Nigeria status remains PARTIAL / FULL_PASS=NO; no rank/score/market panel/stock signal. Do not repeat generic issuer searches absent new official filing.
+- Provisional next issuer-materiality lane candidate: Tanzania (TZA), using existing C415 evidence and pair-QA PASS; task limited to public petroleum exporter/issuer attribution, not repeat pair QA. No weighted score assigned.
+- Controls: ₹0; fixed 63-country denominator and production invariants unchanged; UNKNOWN neither PASS nor FAIL; no external contact or restricted records.
