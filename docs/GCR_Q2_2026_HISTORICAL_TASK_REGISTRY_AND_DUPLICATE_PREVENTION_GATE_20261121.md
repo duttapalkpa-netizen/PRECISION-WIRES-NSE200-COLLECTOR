@@ -2017,3 +2017,13 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Fixed-63 inventory MEX row updated to `FILES_FOUND_PAIRING_PASS_MATERIALITY_PARTIAL`; no cohort membership/denominator change.
 - Next: bounded public issuer filing search for Mexico-specific revenue/volume/registration only; if absent retain UNKNOWN and proceed to the next highest-priority unfinished fixed-cohort bridge. Closed CHN C264 SAFE/IMF routes remain closed absent new official raw evidence.
 - ₹0; official/free sources only; no confidential/legal-restricted data or external contact; production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 81 — Part 3 / GCR Continuation 446 — Nigeria correction and issuer bridge (2026-12-04)
+- Report: `docs/GCR_CONTINUATION446_RESEARCH_VERIFICATION81_PART3_NIGERIA_EXPORT_VALUE_CORRECTION_AND_ISSUER_BRIDGE_20261204.md` (report amended blob SHA `3b220976811efb012055ad5dc08b36e542b547ce`).
+- Mandatory preflight completed; C362 Import pair PASS reused. C362 export 996-row / USD541.144m count is superseded after full raw Library file inspection.
+- Export Value/Quantity raw files both 4,965 rows, 4,965 unique keys, 4,965/4,965 exact pair; 4,788 strict HS8, 177 non8. Import remains 373/373, 357 strict HS8, 16 non8.
+- Corrected all-file totals: import USD5,895.839771m; export USD3,131.822070m; combined USD9,027.661841m. HCI aggregate is near match; USD0.517930m export residual and TIA FY25-26 YTD period/vintage ambiguity retained.
+- Product leaders: crude HS27090010 USD4.089bn; LNG HS27111100 USD1.191bn; export retail medicines HS30049099 USD224.696m; motorcycles HS87112029 USD186.994m; three-wheelers HS87032120 USD128.947m.
+- Issuer channels: Bajaj Nigeria 2W/3W; TVS Nigeria products with historical dispatch-pause caveat; IOCL–NNPC historical term contract only; UFlex Flex Films Africa Nigeria 100%-owned step-down subsidiary with FY26 turnover INR60,863.91 lakh and PAT INR8,142.78 lakh. No HS8 shipment attribution.
+- NGA fixed-63 row updated. No GCR composite/rank/stock signal; exact issuer shipment and synchronized market panel UNKNOWN. ₹0; invariants unchanged; UNKNOWN neither PASS nor FAIL.
