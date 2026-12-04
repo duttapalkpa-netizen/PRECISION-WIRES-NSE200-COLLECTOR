@@ -2007,3 +2007,13 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Acceptance: four source workbooks inspected; 14/14 exception rows paired; source-description completeness 0/14; official SUNAT resolution search facility identified but result-level search pending; DGCIS FY26-27 master directory/version NOT_VERIFIED; bilateral concordance NOT_LOCATED; certified mappings 0/14; Peru parent BLOCKED / NOT_ACCEPTED; GCR Peru NOT_COMPLETE / NOT_CERTIFIED.
 - Next: obtain item-level commercial invoice/packing-list/technical descriptions for the 14 affected lines, or equivalent official customs line data; search SUNAT resolution portal against those actual descriptions; independently obtain the DGCIS 2024/2026 current 8-digit schedule and effective-date evidence. Only then escalate the irreducible product-specific cases for SUNAT clarification. No external contact made.
 - Controls: ₹0 research spend; fixed 63-country cohort; V11.3 production selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged; UNKNOWN neither PASS nor FAIL; no trade value redistribution, issuer exposure, country rank or stock signal.
+
+
+## Research Verification 81 — Part 2 / GCR Continuation 445 — Mexico issuer-materiality bridge (2026-12-04)
+- Report: `docs/GCR_CONTINUATION445_RESEARCH_VERIFICATION81_PART2_MEXICO_ISSUER_MATERIALITY_BRIDGE_20261204.md`; commit `25dc9731ab8894822b0309c37e63e3942a0ccb74`.
+- Preflight: current Master Ledger, GCR Priority Queue, India Trade Exposure Overlay, fixed-63 inventory and C378/C422/C444 reused. Mexico Import 1,283/1,283 and Export 3,671/3,671 pair PASS retained; no repeat.
+- Issuer channels: UPL Mexico manufacturing/R&D; UFlex Flex Americas and UFlex Woven Bags subsidiaries; Hero MotoCorp historic Grupo Salinas distribution agreement; Embassy-reported Indian pharma presence including Dr Reddy's and Sun Pharma.
+- Exact HS8 shipment/counterparty, company-country revenue/cost share, source extraction receipt/timestamp/mapping vintage and synchronized market panel remain UNKNOWN. No issuer allocation, score, country rank or stock signal.
+- Fixed-63 inventory MEX row updated to `FILES_FOUND_PAIRING_PASS_MATERIALITY_PARTIAL`; no cohort membership/denominator change.
+- Next: bounded public issuer filing search for Mexico-specific revenue/volume/registration only; if absent retain UNKNOWN and proceed to the next highest-priority unfinished fixed-cohort bridge. Closed CHN C264 SAFE/IMF routes remain closed absent new official raw evidence.
+- ₹0; official/free sources only; no confidential/legal-restricted data or external contact; production invariants unchanged; UNKNOWN neither PASS nor FAIL.
