@@ -80,13 +80,13 @@ Top strict-HS8 lines:
 - LNG: national import value is material, but a named Indian LNG importer / Nigerian supplier / cargo counterparty is not established here.
 - Urea: product lines are present, but no listed Indian fertilizer company's Nigeria-specific importer or shipment share is established.
 - Pharmaceuticals: India export HS30 lines are material; country-level Indian pharma presence is reported by the High Commission, but no company-specific HS8 export allocation is accepted.
-- UFlex's FY2025-26 Annual Report lists Flex Films Africa Private Limited in Nigeria; this establishes a company-country subsidiary footprint only, not a link to any Nigerian HS8 import/export line.
+- UFlex's FY2025-26 Annual Report lists Flex Films Africa Private Limited, Nigeria, as a 100%-owned step-down subsidiary. Its subsidiary financial statement reports turnover INR60,863.91 lakh (₹608.64 crore) and profit after tax INR8,142.78 lakh (₹81.43 crore), with the reporting currency shown as Nigerian Naira and the statement's INR equivalent. This is direct company-country revenue/profit evidence and upgrades UFlex from presence-only to financial-materiality channel verified; it still does not prove allocation to any national HS8 export/import line.
 
 ## 6. GCR priority decision
 - Nigeria is a high-priority fixed-cohort country because bilateral trade is about USD9.03bn on the High Commission's published FY2025-26 table and the observed import basket is exceptionally concentrated in crude petroleum and LNG.
 - Product-country channels with evidence: Bajaj Auto Nigeria 2W/3W product/distributor presence; TVS Nigeria product/service presence with a historic dispatch pause caveat; IndianOil–NNPC historical term-contract channel; UFlex Nigeria subsidiary presence.
 - Exact HS8-to-issuer shipment/revenue allocation remains UNKNOWN for all named issuers. No issuer materiality PASS, no normalized 40/25/20/10/5 country score, no GCR rank, no synchronized NSE/sector/FX/crude/LNG/INR/VIX/final FPI-DII panel, no 1–5 session edge and no stock signal.
-- Nigeria status: IMPORT_PAIR_PASS inherited; EXPORT_PAIR_PASS corrected at 4,965/4,965; STRICT_HS8_PARTIAL (Import 357/373; Export 4,788/4,965); AGGREGATE_NEAR_MATCH_WITH_PERIOD/VINTAGE_BOUNDARY; ISSUER_CHANNELS_PARTIAL; EXACT_SHIPMENT_ATTRIBUTION_UNKNOWN; MARKET_PANEL_UNKNOWN; FULL_PASS=NO.
+- Nigeria status: IMPORT_PAIR_PASS inherited; EXPORT_PAIR_PASS corrected at 4,965/4,965; STRICT_HS8_PARTIAL (Import 357/373; Export 4,788/4,965); AGGREGATE_NEAR_MATCH_WITH_PERIOD/VINTAGE_BOUNDARY; BAJAJ_PRODUCT/DISTRIBUTOR_CHANNEL_VERIFIED; TVS_PRODUCT_CHANNEL_WITH_HISTORIC_DISPATCH_PAUSE; IOCL_NNPC_HISTORICAL_CONTRACT; UFLEX_NIGERIA_SUBSIDIARY_FINANCIALS_VERIFIED; EXACT_HS8_SHIPMENT_ATTRIBUTION_UNKNOWN; MARKET_PANEL_UNKNOWN; FULL_PASS=NO.
 - Next Nigeria gate: recover official DGCIS export/import query receipt, filter scope, period definition and HS mapping vintage; reconcile the USD0.518m export residual without forcing it; obtain public company-specific country revenue/dispatch/product registration evidence; otherwise retain UNKNOWN and proceed to the next unfinished country.
 - Do not repeat accepted import pair QA. Do not reuse C362's erroneous export row count or USD541.144m total.
 
@@ -101,4 +101,4 @@ Top strict-HS8 lines:
 - TVS Motor official Nigeria product catalogue: https://www.tvsmotor.com/en/ng
 - TVS Motor management discussion (13-Sep-2022) on Nigeria dispatch pause: https://www.tvsmotor.com/-/media/89eede0275954900b9f7e2ebc129c354.ashx
 - IndianOil historical Nigerian crude term contract (22-Jan-2016): https://iocl.com/MediaDetails/38196
-- UFlex FY2025-26 Annual Report: https://www.uflexltd.com/pdf/financials/annual-reports/UFLEX-AR-2025-26.pdf
+- UFlex FY2025-26 Annual Report: https://beta.uflexltd.com/media/pdf/financials/annual-reports/UFLEX-AR-2025-26.pdf
