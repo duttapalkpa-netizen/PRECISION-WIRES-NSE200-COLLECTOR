@@ -3628,3 +3628,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Bajaj, TVS, UPL, KABIL and ONGC Videsh public Argentina product/strategic channels identified; no exact national HS8 customs allocation or revenue link. Oilseed/gold importer attribution UNKNOWN; market panel UNKNOWN.
 - Report: `docs/GCR_CONTINUATION444_RESEARCH_VERIFICATION80_PART4_ARGENTINA_COMMERCIAL_MATERIALITY_FIRST_PASS_20261204.md`. Do not rerun pairing QA; retain 17 import and 40 export non8 rows without padding; source vintage/receipt/timestamp UNKNOWN.
 - Next: choose next unfinished country from live fixed-63 inventory, reusing PASS work.
+
+
+## India Trade Exposure / GCR country-to-issuer overlay — Continuation 446 selection (2026-12-04)
+- Separate research lane under the user-directed 40/25/20/10/5 research-priority policy; this does not reorder or override the upstream 63-country BOP/FX source-validation queue and does not change production weights.
+- Current selected country: **Nigeria (NGA)**. Reason: High Commission of India reports FY2025-26 bilateral trade USD9.02818bn; crude petroleum and LNG represent ~89.55% of the current Library import Value-file total. Four FY25-26 Library workbooks exist and pair gates are now established.
+- C446 corrects C362's export Value/Quantity row count from 996 to 4,965 and export value from USD541.144m to USD3,131.822070m. Export pair 4,965/4,965 PASS; strict HS8 4,788/4,965 PARTIAL. Import PASS retained at 373/373; no repeat.
+- Issuer channels: Bajaj Auto Nigeria 2W/3W; TVS product catalogue with historic dispatch-pause caveat; IOCL–NNPC historical contract only; UFlex Nigeria subsidiary with FY26 turnover INR60,863.91 lakh and PAT INR8,142.78 lakh. Exact HS8 shipment allocation remains UNKNOWN.
+- Next Nigeria gate: official DGCIS raw query/filter/period/mapping-vintage receipt; reconcile USD0.517930m export residual; company-specific public sales/dispatch data. No confidential customs data, external contact or paid source.
+- Report: `docs/GCR_CONTINUATION446_RESEARCH_VERIFICATION81_PART3_NIGERIA_EXPORT_VALUE_CORRECTION_AND_ISSUER_BRIDGE_20261204.md`; ₹0; fixed cohort and production invariants unchanged; UNKNOWN neither PASS nor FAIL.
