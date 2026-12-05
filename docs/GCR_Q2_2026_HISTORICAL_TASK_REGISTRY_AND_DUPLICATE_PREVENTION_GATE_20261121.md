@@ -2063,3 +2063,11 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Issuer channels: Tata Power Indonesian coal imports/assets; Adani Enterprises coal sourcing; AWL crude palm oil sourced from Indonesia; TVS Motor Indonesia manufacturing base. Exact bilateral issuer-HS8 shipment/value allocation UNKNOWN.
 - Report: docs/GCR_CONTINUATION451_RESEARCH_VERIFICATION82_PART1_INDONESIA_VALUE_SCREEN_AND_ISSUER_MATERIALITY_20261205.md; commit 3c2c879ac87304cd4e71bb22daf25a8055ba89ab. Reopen row discrepancy only with raw version/hash evidence or a justified new audit; no repeated generic pairing.
 - Next: South Africa product/issuer bridge; reuse C374 paired workbook audit; ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuation 452 — Research Verification 82 Part 1: South Africa product and issuer bridge (2026-12-05)
+- Reused C374 combined-workbook audit; no pair QA rerun. Import 1,216/1,216, Export 5,335/5,335, zero unmatched. Strict HS8 Import 1,176/1,216; Export 5,141/5,335. Source provenance/vintage UNKNOWN.
+- FY25-26 Library totals: imports USD8.560bn; exports USD7.008bn; combined USD15.569bn. Main import lines gold, steam coal, diamonds, dissolving wood pulp, manganese ore. Main export lines passenger cars, diesel, gasoline, medicines.
+- Company-country channels: Adani Enterprises South Africa coal sourcing; Maruti South Africa passenger-vehicle exports; MOIL manganese price/import-parity transmission. Exact HS8 shipment/value allocation UNKNOWN.
+- Report: docs/GCR_CONTINUATION452_RESEARCH_VERIFICATION82_PART1_SOUTH_AFRICA_PRODUCT_ISSUER_MATERIALITY_20261205.md; commit eea529001040f9e900c860366c13a9d0813b1d10. Reopen only on new source/version or company shipment evidence.
+- Next: Thailand value-side product/issuer bridge; reuse C373 exception audit, do not rerun unchanged pair QA. ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
