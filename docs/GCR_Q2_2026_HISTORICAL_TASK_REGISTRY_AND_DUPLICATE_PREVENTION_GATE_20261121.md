@@ -2055,3 +2055,11 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Company/product channels: IOC–Saudi Aramco crude/LPG; Coromandel–Ma'aden DAP; SUNLITE copper scrap from Saudi; LT Foods Saudi Basmati sales; Maruti Saudi passenger-vehicle exports. Exact issuer-to-HS8 shipment values UNKNOWN.
 - Report: docs/GCR_CONTINUATION450_RESEARCH_VERIFICATION82_PART1_SAUDI_ARABIA_PRODUCT_ISSUER_MATERIALITY_20261205.md; commit 0aa2db0e53317ee13ca34c8882c79c63e428394e. Reopen only on new raw version, official source receipt/vintage, or issuer shipment/counterparty evidence.
 - Next: Indonesia value-side product materiality and issuer bridge; reuse C373 exception audit and do not rerun unchanged pair QA. ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuation 451 — Research Verification 82 Part 1: Indonesia provisional value and issuer screen (2026-12-05)
+- Reused C373 exception audit; no pair QA rerun. Existing C373 pair status: Import 876/997 with 121 quantity-only; Export 831/997 with 166 quantity-only and export country-label variant. Current Library Value rows are Import 2,381 and Export 4,434, conflicting with C373; cause UNKNOWN. Keep pair status open and do not infer PASS.
+- Current Value totals USD20.292bn imports and USD4.491bn exports. Strict HS8 current Value rows: 2,310/2,381 Import; 4,339/4,434 Export. Exact source filter/receipt, timestamp and FY25-26 mapping vintage UNKNOWN.
+- Issuer channels: Tata Power Indonesian coal imports/assets; Adani Enterprises coal sourcing; AWL crude palm oil sourced from Indonesia; TVS Motor Indonesia manufacturing base. Exact bilateral issuer-HS8 shipment/value allocation UNKNOWN.
+- Report: docs/GCR_CONTINUATION451_RESEARCH_VERIFICATION82_PART1_INDONESIA_VALUE_SCREEN_AND_ISSUER_MATERIALITY_20261205.md; commit 3c2c879ac87304cd4e71bb22daf25a8055ba89ab. Reopen row discrepancy only with raw version/hash evidence or a justified new audit; no repeated generic pairing.
+- Next: South Africa product/issuer bridge; reuse C374 paired workbook audit; ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
