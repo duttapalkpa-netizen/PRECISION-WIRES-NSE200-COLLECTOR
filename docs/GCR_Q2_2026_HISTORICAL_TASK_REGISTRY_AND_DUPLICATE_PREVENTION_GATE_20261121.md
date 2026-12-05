@@ -2047,3 +2047,11 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Direct company-country evidence: WAAREEENER solar-cell/component China sourcing; MEIL raw-material/CRGO China import and supply disruption; APEX shrimp China market channel. Exact issuer-HS8 shipment allocation UNKNOWN. Do not assign semiconductor/telecom/lithium-ion lines to listed electronics/battery companies absent company source evidence.
 - Reopen only on new raw-file version, official source receipt/vintage, or shipment/counterparty evidence. Pair QA need not be repeated for unchanged current files.
 - Report: docs/GCR_CONTINUATION449_RESEARCH_VERIFICATION82_PART1_CHINA_VALUE_RECONCILIATION_AND_ISSUER_MATERIALITY_20261205.md; commit d2899831c2f6557ffbdebfaf85a019ea3bdd5963. ₹0; fixed 63; V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuation 450 — Research Verification 82 Part 1: Saudi Arabia product and listed-issuer materiality (2026-12-05)
+- Saudi current Library multi-tab workbooks and C374 audit inspected. Reuse existing Pair-QA PASS: Import 1,067/1,067, Export 5,808/5,808; no rerun. Strict HS8 remains partial (1,050/1,067 Import; 5,540/5,808 Export); provenance/vintage UNKNOWN.
+- FY25-26 Library totals: import USD30.790bn; export USD10.281bn; combined USD41.071bn. Top import lines include crude, DAP, LPG and copper scrap; top export lines include passenger cars, copper wire and Basmati rice.
+- Company/product channels: IOC–Saudi Aramco crude/LPG; Coromandel–Ma'aden DAP; SUNLITE copper scrap from Saudi; LT Foods Saudi Basmati sales; Maruti Saudi passenger-vehicle exports. Exact issuer-to-HS8 shipment values UNKNOWN.
+- Report: docs/GCR_CONTINUATION450_RESEARCH_VERIFICATION82_PART1_SAUDI_ARABIA_PRODUCT_ISSUER_MATERIALITY_20261205.md; commit 0aa2db0e53317ee13ca34c8882c79c63e428394e. Reopen only on new raw version, official source receipt/vintage, or issuer shipment/counterparty evidence.
+- Next: Indonesia value-side product materiality and issuer bridge; reuse C373 exception audit and do not rerun unchanged pair QA. ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
