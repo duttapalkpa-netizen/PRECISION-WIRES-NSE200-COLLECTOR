@@ -2117,3 +2117,12 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Evidence grade: AEL Copper segment financial materiality VERIFIED; Chile/Codelco-specific financial materiality UNKNOWN. Direct Codelco→KCL supply relationship VERIFIED (C425); 2025/2026 exploration MoUs are non-binding; KCL Chile-origin procurement tonnes/value/share and national HS8 importer allocation NOT_ESTABLISHED.
 - CHL filter receipt, extraction timestamp/timezone and FY25-26 HS mapping vintage UNKNOWN. No country score/rank, stock signal or market response.
 - C457 report docs/GCR_CONTINUATION457_RESEARCH_VERIFICATION83_PART1_CHILE_COPPER_ISSUER_FINANCIAL_MATERIALITY_20261205.md; commit 1d3324eb0c2a2afddef58d04f1fc2daadff359bc; blob b4a24443516a271c467d03be345ed924def5ff9f. Reopen only on new official source-specific contract/procurement or TIA receipt/vintage evidence.
+
+
+## Continuation 458 — CHL procurement coverage / KCL exposure (2026-12-05)
+- C425/C457 accepted Chile pair QA, trade overlay and issuer financial materiality reused; no duplicate pair QA or BOP route.
+- Codelco official 21-Nov-2025 confirms an earlier 2025 agreement to supply copper concentrates for Mundra. Contract volume/value/term/pricing/delivery and Chile-origin feedstock share remain undisclosed.
+- ET 06-Nov-2026 management-call report: KCL had ~50–60% long-term concentrate procurement and another ~20% short-term contracted (~70–80% reported total cover). NSE filing confirms Q2 call audio was submitted; audio not independently transcribed. Not attributable to Codelco or Chile.
+- Kaburkaala exploration MoU remains non-binding exploration; no production/output/offtake evidence.
+- CHL issuer gate: overall KCL procurement cover REPORTED; Chile-specific volume/value/share UNKNOWN; national HS8 importer allocation NOT_ESTABLISHED; Chile-specific earnings attribution UNKNOWN. No market response or stock signal.
+- Report docs/GCR_CONTINUATION458_RESEARCH_VERIFICATION83_PART2_CHILE_COPPER_PROCUREMENT_COVER_AND_KCL_EXPOSURE_20261205.md; commit 87730267c96b6e14dc8b7afb674346fea470505c. PER remains upstream active highest-priority queue blocker; C458 is bounded CHL continuation, not country switch.
