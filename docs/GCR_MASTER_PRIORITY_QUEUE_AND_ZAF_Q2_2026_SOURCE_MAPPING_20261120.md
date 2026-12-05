@@ -3699,3 +3699,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Report: docs/GCR_CONTINUATION454_RESEARCH_VERIFICATION82_PART1_VIETNAM_VALUE_SCREEN_AND_ISSUER_COMPETITION_BRIDGE_20261205.md; commit 5572c08972c6b24ef1711236dae7a517567bc5e9.
 - Next: select next unfinished fixed-63 country only after live inventory/priority/duplicate preflight; skip PASS work.
 - ₹0; official/free sources; fixed cohort and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 82 — Part 1 / C455 — Bangladesh HS8 and issuer bridge (2026-12-05)
+- Current raw Import pair PASS 1,077/1,077; Export pair PASS 5,804/5,804; zero unmatched/duplicates/description/country mismatches. Strict HS8 partial; raw hashes and exceptions in C455.
+- FY25-26 values imports USD1.780bn, exports USD10.587bn, total USD12.368bn. Exports led by electricity, diesel, parboiled rice, cotton yarn/raw cotton and motorcycle parts; imports by cotton garments, areca nuts, cotton rags, footwear and jute.
+- Issuer channels: NTPC/NVVN cross-border power supply; BPCL subsidiary NRL HSD via IBFPL; Marico Bangladesh FY26 revenue ₹1,470cr; Dabur Bangladesh subsidiary. Exact issuer-HS8 value allocation UNKNOWN.
+- Report: docs/GCR_CONTINUATION455_RESEARCH_VERIFICATION82_PART1_BANGLADESH_HS8_AND_ISSUER_BRIDGE_20261205.md; commit b298fab4d9e5b3d4d5c207307b32e3757b51d4eb.
+- Next country selection only after fresh inventory/priority/duplicate preflight; skip Nepal C343 and all accepted PASS work.
+- ₹0; official/free sources; fixed 63 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
