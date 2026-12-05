@@ -2126,3 +2126,13 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Kaburkaala exploration MoU remains non-binding exploration; no production/output/offtake evidence.
 - CHL issuer gate: overall KCL procurement cover REPORTED; Chile-specific volume/value/share UNKNOWN; national HS8 importer allocation NOT_ESTABLISHED; Chile-specific earnings attribution UNKNOWN. No market response or stock signal.
 - Report docs/GCR_CONTINUATION458_RESEARCH_VERIFICATION83_PART2_CHILE_COPPER_PROCUREMENT_COVER_AND_KCL_EXPOSURE_20261205.md; commit 87730267c96b6e14dc8b7afb674346fea470505c. PER remains upstream active highest-priority queue blocker; C458 is bounded CHL continuation, not country switch.
+
+
+## Continuation 459 — PER standardized product/issuer bridge and copper cluster (2026-12-06)
+- Reused accepted Peru FY25-26 raw pair QA and existing mapping/classification exception audits. No PASS rerun.
+- FY25-26 Import USD8,870.465m / Export USD1,149.132m. Gold 89.30% of Peru import basket; copper concentrate 8.12%. Export leaders: cars, motorcycles, cotton yarn, three-wheelers, coir pith, medicines.
+- Hindalco's official copper due-diligence report explicitly includes Peru as sourcing country; no Peru-specific quantity/value disclosed. Adani/KCL Peru sourcing is reported as planned/early-stage, not verified actual shipments. No Peru-specific gold-jeweller issuer exposure.
+- CY2025 WITS/UN Comtrade common HS6 copper cluster added; Peru ranks third among listed origins for India at USD668.599m, 12.70% of India total value, behind Chile and Australia. Keep CY2025 HS6 distinct from FY25-26 HS8.
+- PER parent remains BLOCKED / NOT_ACCEPTED; receipt/vintage, classification exceptions, source-specific issuer materiality and market panel unresolved. No score/rank/signal.
+- Fixed-63 inventory PER status corrected to FILES_FOUND_PAIRING_PASS_MATERIALITY_PARTIAL_PROVENANCE_OPEN.
+- C459 report docs/GCR_CONTINUATION459_RESEARCH_VERIFICATION83_PART3_PERU_STANDARDIZED_COUNTRY_PRODUCT_ISSUER_BRIDGE_AND_COPPER_CLUSTER_20261206.md; commit ca69eabfb833f6db6b3df06f0bbbedd4b0b316e6. PER remains highest-priority queue task.
