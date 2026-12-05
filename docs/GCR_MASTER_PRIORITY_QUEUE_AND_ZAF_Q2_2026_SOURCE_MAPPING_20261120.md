@@ -3690,3 +3690,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Report: docs/GCR_CONTINUATION453_RESEARCH_VERIFICATION82_PART1_THAILAND_VALUE_SCREEN_AND_ISSUER_BRIDGE_20261205.md; commit 9530ee4a0d36eb49f5a3863386ab269c124e4085.
 - Next: Vietnam (VNM) after preflight; reuse existing pair/issuer reports; do not repeat PASS work.
 - ₹0; official/free sources; fixed 63 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 82 — Part 1 / C454 — Vietnam value screen and issuer competition bridge (2026-12-05)
+- C373 pair exceptions reused; no pair QA rerun: Import 321 quantity-only, Export 326 quantity-only; blank descriptions 6/8 and one blank Import unit. Current Value rows 3,055/4,788 differ from C373 matched/value-side counts; cause UNKNOWN; no pair PASS.
+- Current Library Value totals imports USD11.614bn and exports USD6.666bn; official DGCIS Apr-Dec 2025 provisional totals imports USD8.59610bn/exports USD4.76038bn provide directional nine-month check only.
+- Import leaders telecom parts, cameras, copper tubes, OLED, PV modules; export leaders bovine meat, Vannamei shrimp, aluminium ingots. Issuer/sector channels: APEX Vietnam shrimp tariff competition; SCODATUBES Vietnam welded-pipe import competition; solar PV Vietnam source share. Exact HS8 company allocation UNKNOWN.
+- Report: docs/GCR_CONTINUATION454_RESEARCH_VERIFICATION82_PART1_VIETNAM_VALUE_SCREEN_AND_ISSUER_COMPETITION_BRIDGE_20261205.md; commit 5572c08972c6b24ef1711236dae7a517567bc5e9.
+- Next: select next unfinished fixed-63 country only after live inventory/priority/duplicate preflight; skip PASS work.
+- ₹0; official/free sources; fixed cohort and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
