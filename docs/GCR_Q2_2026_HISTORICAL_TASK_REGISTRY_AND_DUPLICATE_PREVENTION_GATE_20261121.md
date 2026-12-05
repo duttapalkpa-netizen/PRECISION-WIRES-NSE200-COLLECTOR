@@ -2039,3 +2039,11 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Nigeria status remains PARTIAL / FULL_PASS=NO; no rank/score/market panel/stock signal. Do not repeat generic issuer searches absent new official filing.
 - Provisional next issuer-materiality lane candidate: Tanzania (TZA), using existing C415 evidence and pair-QA PASS; task limited to public petroleum exporter/issuer attribution, not repeat pair QA. No weighted score assigned.
 - Controls: ₹0; fixed 63-country denominator and production invariants unchanged; UNKNOWN neither PASS nor FAIL; no external contact or restricted records.
+
+
+## Continuation 449 — Research Verification 82 Part 1: China current Library raw snapshot and issuer bridge (2026-12-05)
+- Re-read current China four raw Library workbooks. Current Import exact pair PASS 7,912/7,912; Export PASS 5,104/5,104; zero unmatched/duplicates/shared-code description/country mismatches. Current hashes and row QA are recorded in C449 report. C373 historical pair counts conflict with present bytes; cause UNKNOWN; preserve historical C373 and use C449 for current snapshot.
+- Current FY25-26 value sums: imports USD131.620bn; exports USD19.471bn; combined USD151.091bn. Strict HS8 Import 7,809/7,912; Export 4,947/5,104. Source filter receipt, extraction timestamp and mapping vintage UNKNOWN.
+- Direct company-country evidence: WAAREEENER solar-cell/component China sourcing; MEIL raw-material/CRGO China import and supply disruption; APEX shrimp China market channel. Exact issuer-HS8 shipment allocation UNKNOWN. Do not assign semiconductor/telecom/lithium-ion lines to listed electronics/battery companies absent company source evidence.
+- Reopen only on new raw-file version, official source receipt/vintage, or shipment/counterparty evidence. Pair QA need not be repeated for unchanged current files.
+- Report: docs/GCR_CONTINUATION449_RESEARCH_VERIFICATION82_PART1_CHINA_VALUE_RECONCILIATION_AND_ISSUER_MATERIALITY_20261205.md; commit d2899831c2f6557ffbdebfaf85a019ea3bdd5963. ₹0; fixed 63; V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL.
