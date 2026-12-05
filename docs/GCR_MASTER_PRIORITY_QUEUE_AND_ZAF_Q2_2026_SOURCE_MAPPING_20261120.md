@@ -3646,3 +3646,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Close repetitive generic Nigeria issuer searches for this pass. Reopen only on new official raw DGCIS extract or new issuer filing with FY26 Nigeria sales/dispatch/shipment data.
 - Provisional next selection in the separate 40/25/20/10/5 trade-to-issuer lane: **Tanzania (TZA)**. Existing C415 four-file pair PASS and product analysis are already recorded; skip all pair QA. Execute only a bounded public official petroleum exporter/issuer evidence check. This provisional selection is not a normalized score or production rank and does not change upstream 63-country BOP/FX queue order.
 - ₹0; free official sources; fixed 63-country denominator and V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 82 — Part 1 / C449 — China current raw trade and issuer bridge (2026-12-05)
+- China is Tier-0 in the India Trade Exposure overlay and fixed-63 cohort. Current Library raw files re-read; Import pair PASS 7,912/7,912; Export pair PASS 5,104/5,104. This supersedes C373 pair counts only for the current four raw Library files; C373 historical record preserved and discrepancy cause UNKNOWN.
+- FY25-26 workbook values: imports USD131.620bn; exports USD19.471bn; combined USD151.091bn. Product leaders and current hashes are recorded in C449 and the updated fixed-63 inventory.
+- Waaree China PV-cell/component sourcing, Mangal Electrical China raw-material/CRGO exposure, and Apex China shrimp-market channel verified at company-country/product-channel level. Exact HS8 shipment allocation UNKNOWN; provenance/vintage UNKNOWN; no normalized score, rank or stock signal.
+- Report: docs/GCR_CONTINUATION449_RESEARCH_VERIFICATION82_PART1_CHINA_VALUE_RECONCILIATION_AND_ISSUER_MATERIALITY_20261205.md; commit d2899831c2f6557ffbdebfaf85a019ea3bdd5963.
+- Next candidate within fixed cohort: Saudi Arabia (SAU), Tier-0. First inspect existing combined workbooks, current Library folder, and old reports; skip accepted BOP/FX routes and all PASS tasks. Do not include non-cohort USA/UAE/Russia/Iraq in fixed-63 denominator.
+- ₹0; official/free sources; all V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL.
