@@ -2569,3 +2569,14 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Brazil Import Value/Quantity 1,630/1,630 and Export 3,750/3,750 exact sequence PASS; zero duplicate keys, unmatched, description/country mismatch; one blank Export Quantity Unit Name. Strict numeric HS8 all rows. Raw hashes and USD totals remain in C333 Part-2.
 - Inventory BRA row corrected to PASS_1630_MATCHED / PASS_3750_MATCHED, with strict-HS8 and provenance/materiality exceptions retained. Brazil BOP/BCB gate remains BLOCKED separately; no BOP route reopened.
 - C333 Part-2 report remains controlling; no change to fixed cohort, production logic or scoring.
+
+
+## Research Verification 83 — Part 1 / GCR Continuation 457 — Chile copper issuer financial-materiality update (2026-12-05)
+- Preflight re-read this current Ledger, GCR Master Priority Queue, Historical Task Registry, fixed-63 HS8 inventory, C425 Chile copper/Kutch Copper issuer bridge, C335 Chile trade overlay and C456 Malaysia report. Reused accepted Chile four-file Pair-QA; no pair rerun, no BOP/BCCh/IMF work.
+- C425's official Codelco→Kutch Copper concentrate supply channel and 2025/2026 exploration MoUs remain VERIFIED; exploration MoUs are non-binding and do not prove mine production or incremental offtake. Chile national HS8 customs values remain unallocated to KCL.
+- New official AEL Q2/H1 FY27 disclosures (28-Oct-2026) quantify Copper business: Q2 revenue ₹14,843cr, Q2 EBITDA ₹1,283cr, Q2 copper sales 80.6KT and 64% utilisation; H1 Copper EBITDA ₹2,033cr vs AEL consolidated H1 EBITDA ₹11,958cr (~17.0%). This establishes AEL Copper segment financial materiality, not Chile/Codelco-specific earnings attribution.
+- CHL FY25-26 DGCIS/TIA filter receipt, authenticated extraction timestamp/timezone and mapping vintage remain UNKNOWN. KCL Chile-origin procurement tonnes/value/share, Codelco-specific feedstock contribution, national HS8 importer allocation and Chile-specific revenue/EBITDA sensitivity remain UNKNOWN / NOT_ESTABLISHED.
+- CHL fixed-63 inventory row updated with issuer financial-materiality disclosure; no cohort/BOP status promotion. CHL remains PARTIAL / NOT FULL PASS; national BOP vintage PENDING, FULL_PASS=NO, aggregate NOT_AUTHORIZED. No GCR rank, stock signal or matured market response.
+- Report: docs/GCR_CONTINUATION457_RESEARCH_VERIFICATION83_PART1_CHILE_COPPER_ISSUER_FINANCIAL_MATERIALITY_20261205.md; report commit 1d3324eb0c2a2afddef58d04f1fc2daadff359bc; blob SHA b4a24443516a271c467d03be345ed924def5ff9f.
+- Next: only new official KCL/AEL/Codelco source-specific procurement/contract tonnes/value/term or Chile-origin share; recover TIA receipt/filter/mapping vintage; do not repeat pair QA, C335, C425 or BOP routes.
+- ₹0; official/free sources; fixed 63 and all V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL.
