@@ -3681,3 +3681,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Report: docs/GCR_CONTINUATION452_RESEARCH_VERIFICATION82_PART1_SOUTH_AFRICA_PRODUCT_ISSUER_MATERIALITY_20261205.md; commit eea529001040f9e900c860366c13a9d0813b1d10.
 - Next fixed-63 candidate: Thailand (THA), reuse C373 exception audit; do not rerun pair QA; conduct value-side product materiality and bounded issuer bridge, keeping all existing exceptions.
 - ₹0; official/free sources; fixed cohort and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 82 — Part 1 / C453 — Thailand value screen and issuer bridge (2026-12-05)
+- C327 Thailand macro/policy trade-to-equity audit reused; no duplicate. C373 pair exceptions reused, not rerun: 361 Import quantity-only and 322 Export quantity-only; blank descriptions 5/4. Current Value row counts 3,833/5,509 conflict with C373 matched/value-side counts; reason UNKNOWN; no pair PASS.
+- Current Value totals USD16.427bn imports and USD5.059bn exports, combined USD21.485bn; aggregate aligns rounded PIB USD21.49bn and IBEF USD21.47bn. Product leaders include CPO, platinum-group products, cut diamonds, engines, squid and capsicum.
+- Issuer channels: KIRLOSBROS Thailand pump assembly/orderbook; SHYAM spices market; TVSMOTOR local market; BAJAJ-AUTO Thailand engineering centre. Exact HS8 shipment allocation UNKNOWN.
+- Report: docs/GCR_CONTINUATION453_RESEARCH_VERIFICATION82_PART1_THAILAND_VALUE_SCREEN_AND_ISSUER_BRIDGE_20261205.md; commit 9530ee4a0d36eb49f5a3863386ab269c124e4085.
+- Next: Vietnam (VNM) after preflight; reuse existing pair/issuer reports; do not repeat PASS work.
+- ₹0; official/free sources; fixed 63 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
