@@ -3672,3 +3672,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Report: docs/GCR_CONTINUATION451_RESEARCH_VERIFICATION82_PART1_INDONESIA_VALUE_SCREEN_AND_ISSUER_MATERIALITY_20261205.md; commit 3c2c879ac87304cd4e71bb22daf25a8055ba89ab.
 - Next candidate: South Africa (ZAF) for value-side product materiality and listed-issuer bridge; reuse C374 paired-workbook evidence and skip accepted BOP/FX routes.
 - ₹0; official/free sources; fixed 63 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 82 — Part 1 / C452 — South Africa product and issuer bridge (2026-12-05)
+- Reused C374 combined-workbook Pair-QA PASS: Import 1,216/1,216; Export 5,335/5,335. No pair rerun. Strict HS8 remains partial; provenance/vintage UNKNOWN.
+- FY25-26 values: imports USD8.560bn, exports USD7.008bn, combined USD15.569bn. Main imports gold, steam coal, diamonds, dissolving pulp and manganese ore; main exports passenger cars, diesel, gasoline and medicines.
+- Issuer channels: Adani Enterprises South Africa coal sourcing; Maruti South Africa vehicle exports; MOIL manganese price/import-parity transmission. Exact issuer-HS8 allocation UNKNOWN.
+- Report: docs/GCR_CONTINUATION452_RESEARCH_VERIFICATION82_PART1_SOUTH_AFRICA_PRODUCT_ISSUER_MATERIALITY_20261205.md; commit eea529001040f9e900c860366c13a9d0813b1d10.
+- Next fixed-63 candidate: Thailand (THA), reuse C373 exception audit; do not rerun pair QA; conduct value-side product materiality and bounded issuer bridge, keeping all existing exceptions.
+- ₹0; official/free sources; fixed cohort and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
