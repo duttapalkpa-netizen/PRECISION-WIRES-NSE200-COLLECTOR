@@ -3716,3 +3716,11 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - AWL FY24-25 annual report directly names Malaysia/Indonesia as crude palm-oil sources and says >70% palm oil is sourced from Wilmar International. AWL Malaysia-only share and exact HS8 value UNKNOWN. Other issuer-HS8 allocations UNKNOWN.
 - Report: docs/GCR_CONTINUATION456_RESEARCH_VERIFICATION82_PART1_MALAYSIA_VALUE_SCREEN_AND_ISSUER_MATERIALITY_20261205.md; commit 9032ade4011dbd3ad262233caae8ff3eee86a3f0.
 - Do not repeat MYS C375 pair QA, C326 trade overlay or C299 BOP/FX/IMF. MYS BOP vintage PENDING; FULL_PASS NO; aggregate NOT_AUTHORIZED. ₹0; fixed 63 and V11.3 invariants unchanged.
+
+
+## Continuation 457 — CHL Chile copper issuer financial-materiality reopen (2026-12-05)
+- Reopened the Chile issuer-materiality gate only because new official AEL Q2/H1 FY27 results now quantify Copper segment operations. Existing C425 current raw four-file Pair-QA and Codelco→KCL supply relationship are reused; no repeat pair QA.
+- AEL official Q2 FY27 Copper revenue ₹14,843cr / EBITDA ₹1,283cr; H1 FY27 Copper EBITDA ₹2,033cr versus AEL consolidated H1 EBITDA ₹11,958cr (~17.0%). Q2 copper sales 80.6KT; utilisation 64%. This proves parent Copper segment operating/financial materiality, not Chile-specific procurement or earnings.
+- Chile→Codelco→KCL→ADANIENT remains a verified direct supply-chain channel. KCL/Codelco exploration MoUs remain non-binding; Chile-origin feedstock tonnes/value/share, national HS8 customs allocation, Chile-specific segment revenue/EBITDA and DGCIS/TIA receipt/vintage remain UNKNOWN.
+- C457 report: docs/GCR_CONTINUATION457_RESEARCH_VERIFICATION83_PART1_CHILE_COPPER_ISSUER_FINANCIAL_MATERIALITY_20261205.md (commit 1d3324eb0c2a2afddef58d04f1fc2daadff359bc; blob b4a24443516a271c467d03be345ed924def5ff9f).
+- Do not repeat C335/C425 trade or pair-QA work, CHL BOP/BCCh/IMF routes, or Codelco exploration MoU discovery. Reopen only on official KCL/AEL/Codelco source-specific procurement volume/value/term/origin-share evidence or TIA receipt/mapping-vintage evidence. No GCR score/rank or stock signal.
