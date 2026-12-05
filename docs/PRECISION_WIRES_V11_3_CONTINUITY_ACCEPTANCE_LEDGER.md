@@ -1,5 +1,5 @@
 # PRECISION-WIRES V11.3 — Continuity & Acceptance Ledger
-Last reconciled: 2026-11-23 (Asia/Kolkata)
+Last reconciled: 2026-12-05 (Asia/Kolkata)
 Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR
 
 ## 1. Non-negotiable project invariants
@@ -2448,3 +2448,14 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Bajaj Nigeria distributor award/catalogue retained; TVS catalogue/service pages current but 2022 dispatch-pause caveat means FY26 dispatch UNKNOWN; IOC-NNPC term contract historical only. No company-specific FY26 Nigeria export value/volume or exact HS8 customs allocation found in bounded official-public search.
 - Nigeria remains PARTIAL / FULL_PASS=NO; market panel, weighted score, country rank, GCR composite and stock signal not produced. ₹0; fixed cohort and all V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
 - Bounded Nigeria issuer search closed for this pass; no repeated generic searches. Provisional next country for the separate issuer-materiality lane: Tanzania (TZA), reusing C415 pair PASS and four existing workbooks; next task is public petroleum exporter/issuer attribution only, no repeat pair QA. This is not a weighted score or production rank.
+
+
+## Pre-82 Continuity Recovery Audit — 2026-12-05
+- Audit report: `docs/CONTINUITY_RECOVERY_AUDIT_PRE_82_20261205.md`; report commit `4d4926533d2387217b54cd02f66710249eec5675`.
+- Reconciled Library Archive 1–81 against this Ledger, GCR Master Priority Queue, India Trade Exposure / Equity Market Country Priority Overlay, Historical Task Registry, C446 and C447.
+- Archive 1–81 is a continuity summary, not a verbatim export. Its Continuation 81 Part 4 note is superseded by GitHub C447 (04-Dec-2026); archive addendum required for full synchronization.
+- Ledger body includes C447 through 04-Dec-2026; the former Last reconciled header date was stale and is updated to 05-Dec-2026.
+- Current separate trade-to-issuer next candidate: Tanzania (TZA), using existing C415 pair-QA PASS; do not rerun pair QA. This does not reorder the upstream 63-country BOP/FX queue.
+- Latest prospective watchlist Run 47412026853 failed at Step 18 because the official NSE session spine or manifest was missing; artifact upload is not a PASS.
+- Full ChatGPT account export is NOT_VERIFIED; conversations 1–81 are NOT_CLEARED_FOR_DELETION. Request and verify the account export and attachment coverage before any deletion.
+- No production logic, selector, ranking, engine, cohort denominator, or trade rule changed.
