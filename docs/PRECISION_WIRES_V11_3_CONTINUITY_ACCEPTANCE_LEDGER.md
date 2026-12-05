@@ -2562,3 +2562,10 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - AWL (NSE: AWL) FY24-25 official annual report directly states crude palm oil source countries Malaysia and Indonesia, palm/sunflower oils almost entirely imported, and >70% palm oil sourced from Wilmar International. Malaysia HS15111000 national import value USD2.948bn; AWL Malaysia-only volume/value and national-line share UNKNOWN. Other semiconductor, petroleum, metals, rubber and aerospace issuer HS8 allocations remain UNKNOWN.
 - Source filter/receipt, extraction timestamp and FY25-26 mapping vintage UNKNOWN; MYS BOP asset/liability PASS, vintage PENDING, FULL_PASS=NO, aggregate NOT_AUTHORIZED unchanged. No score/rank/composite/stock signal.
 - Fixed-63 MYS inventory row updated. No MYS BOP/FX/IMF, C326 overlay or C375 pair QA repeated. ₹0; official/free sources; fixed cohort and all V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuity correction — BRA fixed-63 inventory state reconciled to accepted C333 Part-2 evidence (2026-12-05)
+- Fixed-63 inventory BRA row previously showed CODESET_MATCH_PRELIM despite accepted C333 Part-2 report. Re-read C333 Part-2 and reused its accepted exact Value/Quantity alignment; no pair QA rerun.
+- Brazil Import Value/Quantity 1,630/1,630 and Export 3,750/3,750 exact sequence PASS; zero duplicate keys, unmatched, description/country mismatch; one blank Export Quantity Unit Name. Strict numeric HS8 all rows. Raw hashes and USD totals remain in C333 Part-2.
+- Inventory BRA row corrected to PASS_1630_MATCHED / PASS_3750_MATCHED, with strict-HS8 and provenance/materiality exceptions retained. Brazil BOP/BCB gate remains BLOCKED separately; no BOP route reopened.
+- C333 Part-2 report remains controlling; no change to fixed cohort, production logic or scoring.
