@@ -3708,3 +3708,11 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Report: docs/GCR_CONTINUATION455_RESEARCH_VERIFICATION82_PART1_BANGLADESH_HS8_AND_ISSUER_BRIDGE_20261205.md; commit b298fab4d9e5b3d4d5c207307b32e3757b51d4eb.
 - Next country selection only after fresh inventory/priority/duplicate preflight; skip Nepal C343 and all accepted PASS work.
 - ₹0; official/free sources; fixed 63 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 82 — Part 1 / C456 — Malaysia product-value and issuer bridge (2026-12-05)
+- Reused C375 exact pair-QA PASS: Import 3,224/3,224, Export 5,475/5,475; strict HS8 partial (24/283 non8); no pair rerun. Current Value raw hashes captured in C456.
+- FY25-26 values: imports USD14.174bn; exports USD6.826bn; combined USD21.000bn; matches C326/IBEF rounded Indian FY series. Import leaders crude palm oil USD2.948bn, crude petroleum USD578m, digital IC USD515m, processing units USD388m, safety glass USD333m. Export leaders frozen bovine meat raw 7-digit 2023000 USD632m, turbojets USD444m, distillate oil USD363m, diesel USD315m, ATF USD247m.
+- AWL FY24-25 annual report directly names Malaysia/Indonesia as crude palm-oil sources and says >70% palm oil is sourced from Wilmar International. AWL Malaysia-only share and exact HS8 value UNKNOWN. Other issuer-HS8 allocations UNKNOWN.
+- Report: docs/GCR_CONTINUATION456_RESEARCH_VERIFICATION82_PART1_MALAYSIA_VALUE_SCREEN_AND_ISSUER_MATERIALITY_20261205.md; commit 9032ade4011dbd3ad262233caae8ff3eee86a3f0.
+- Do not repeat MYS C375 pair QA, C326 trade overlay or C299 BOP/FX/IMF. MYS BOP vintage PENDING; FULL_PASS NO; aggregate NOT_AUTHORIZED. ₹0; fixed 63 and V11.3 invariants unchanged.
