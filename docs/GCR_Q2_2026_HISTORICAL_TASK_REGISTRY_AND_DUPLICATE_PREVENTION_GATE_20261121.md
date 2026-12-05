@@ -2071,3 +2071,11 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Company-country channels: Adani Enterprises South Africa coal sourcing; Maruti South Africa passenger-vehicle exports; MOIL manganese price/import-parity transmission. Exact HS8 shipment/value allocation UNKNOWN.
 - Report: docs/GCR_CONTINUATION452_RESEARCH_VERIFICATION82_PART1_SOUTH_AFRICA_PRODUCT_ISSUER_MATERIALITY_20261205.md; commit eea529001040f9e900c860366c13a9d0813b1d10. Reopen only on new source/version or company shipment evidence.
 - Next: Thailand value-side product/issuer bridge; reuse C373 exception audit, do not rerun unchanged pair QA. ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuation 453 — Research Verification 82 Part 1: Thailand value screen and issuer bridge (2026-12-05)
+- C327 macro/policy audit reused. C373 pair exceptions retained; no pair QA rerun: 361 Import quantity-only, 322 Export quantity-only, blank descriptions 5/4. Current Value row counts 3,833/5,509 conflict with C373 matched/value-side counts; cause UNKNOWN. No pair PASS.
+- Current Value totals imports USD16.427bn, exports USD5.059bn, combined USD21.485bn; aggregate falls between C327 PIB and IBEF rounded summaries. Current Value strict HS8 Import 3,746/3,833; Export 5,284/5,509.
+- Issuer channels: KIRLOSBROS Thailand pump assembly/orderbook; SHYAM Thailand spice market; TVSMOTOR Thailand market presence; BAJAJ-AUTO Thailand engineering centre. Exact issuer-HS8 allocation UNKNOWN.
+- Report: docs/GCR_CONTINUATION453_RESEARCH_VERIFICATION82_PART1_THAILAND_VALUE_SCREEN_AND_ISSUER_BRIDGE_20261205.md; commit 9530ee4a0d36eb49f5a3863386ab269c124e4085. Reopen only on new source/version or company shipment evidence.
+- Next: Vietnam value-side product/issuer bridge after preflight; reuse existing pair/issuer work. ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
