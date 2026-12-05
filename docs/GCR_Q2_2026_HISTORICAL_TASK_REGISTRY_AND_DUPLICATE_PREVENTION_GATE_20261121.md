@@ -2087,3 +2087,11 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Competitive/sector links: Apex shrimp management discussion cites Vietnam's EU tariff/testing advantage; Scoda Tubes annual report reports Vietnam ~41% of Indian welded-pipe import volume FY24; CRISIL-based industry data shows Vietnam ~11% of solar cell/module import basket FY25. Exact company HS8 allocation UNKNOWN.
 - Report: docs/GCR_CONTINUATION454_RESEARCH_VERIFICATION82_PART1_VIETNAM_VALUE_SCREEN_AND_ISSUER_COMPETITION_BRIDGE_20261205.md; commit 5572c08972c6b24ef1711236dae7a517567bc5e9.
 - Reopen only on new source/version, receipt/vintage or company shipment/counterparty evidence. Next fixed-63 country selected after fresh priority/duplicate preflight. ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuation 455 — Research Verification 82 Part 1: Bangladesh exact pair QA and issuer bridge (2026-12-05)
+- Prior inventory was CODESET_MATCH_PRELIM, not accepted PASS. Current exact raw pair QA: Import 1,077/1,077 and Export 5,804/5,804; zero unmatched, duplicates, shared-code description mismatch or country-label mismatch. Strict HS8 Import 1,063/1,077; Export 5,651/5,804. Raw hashes in C455.
+- FY25-26 Library values imports USD1.780bn, exports USD10.587bn, total USD12.368bn. Product leaders include electricity, HSD, parboiled rice, cotton yarn, raw cotton and motorcycle parts.
+- Issuer channels: NTPC/NVVN cross-border electricity; BPCL subsidiary NRL HSD through IBFPL; Marico Bangladesh FY26 revenue ₹1,470cr; Dabur Bangladesh subsidiary. Exact company-HS8 allocation UNKNOWN.
+- Report: docs/GCR_CONTINUATION455_RESEARCH_VERIFICATION82_PART1_BANGLADESH_HS8_AND_ISSUER_BRIDGE_20261205.md; commit b298fab4d9e5b3d4d5c207307b32e3757b51d4eb.
+- Reopen only on new raw version, official receipt/vintage or company shipment evidence. ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
