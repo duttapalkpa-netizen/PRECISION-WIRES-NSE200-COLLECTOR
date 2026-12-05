@@ -2079,3 +2079,11 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Issuer channels: KIRLOSBROS Thailand pump assembly/orderbook; SHYAM Thailand spice market; TVSMOTOR Thailand market presence; BAJAJ-AUTO Thailand engineering centre. Exact issuer-HS8 allocation UNKNOWN.
 - Report: docs/GCR_CONTINUATION453_RESEARCH_VERIFICATION82_PART1_THAILAND_VALUE_SCREEN_AND_ISSUER_BRIDGE_20261205.md; commit 9530ee4a0d36eb49f5a3863386ab269c124e4085. Reopen only on new source/version or company shipment evidence.
 - Next: Vietnam value-side product/issuer bridge after preflight; reuse existing pair/issuer work. ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuation 454 — Research Verification 82 Part 1: Vietnam value screen and issuer competition bridge (2026-12-05)
+- Reused C373 exception audit; no pair QA rerun. Import 676/997 matched, 321 quantity-only, 6 blank descriptions, one blank unit; Export 670/996 matched, 326 quantity-only, 8 blank descriptions. Current Value rows 3,055/4,788 conflict with prior matched/value-side counts; cause UNKNOWN. No pair PASS.
+- Current Library Value totals imports USD11.614bn, exports USD6.666bn, combined USD18.280bn. DGCIS Annual Report Apr-Dec 2025 provisional values imports USD8.59610bn, exports USD4.76038bn; nine-month check only.
+- Competitive/sector links: Apex shrimp management discussion cites Vietnam's EU tariff/testing advantage; Scoda Tubes annual report reports Vietnam ~41% of Indian welded-pipe import volume FY24; CRISIL-based industry data shows Vietnam ~11% of solar cell/module import basket FY25. Exact company HS8 allocation UNKNOWN.
+- Report: docs/GCR_CONTINUATION454_RESEARCH_VERIFICATION82_PART1_VIETNAM_VALUE_SCREEN_AND_ISSUER_COMPETITION_BRIDGE_20261205.md; commit 5572c08972c6b24ef1711236dae7a517567bc5e9.
+- Reopen only on new source/version, receipt/vintage or company shipment/counterparty evidence. Next fixed-63 country selected after fresh priority/duplicate preflight. ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
