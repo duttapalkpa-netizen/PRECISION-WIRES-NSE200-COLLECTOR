@@ -113,6 +113,8 @@ This is a first common-product cluster, not a complete 63-country matrix. Values
 - FY25-26 annual value/quantity data can support a descriptive Peru profile, but the source-provenance and mapping gates prevent FULL_PASS or aggregate scoring.
 
 ## 7. Fixed-63 matrix acceptance status
+Inventory correction: before C459 the Peru row was stale as PATH_CHECKED despite the four FY25-26 and four FY26-27 files being present and accepted pair QA already recorded. It is now FILES_FOUND_PAIRING_PASS_MATERIALITY_PARTIAL_PROVENANCE_OPEN. Post-update inventory: 22 PATH_CHECKED, 36 FILES_FOUND* rows, 5 exception-audited rows (63 total). This is an inventory classification correction only, not country acceptance.
+
 This Part 3 contributes:
 - Peru FY25-26 country-product profile: descriptive / PARTIAL_PASS.
 - Peru copper issuer bridge: HINDALCO country-of-origin sourcing VERIFIED; materiality UNKNOWN. ADANIENT planned sourcing/early-stage exploration only; actual Peru shipment UNKNOWN.
