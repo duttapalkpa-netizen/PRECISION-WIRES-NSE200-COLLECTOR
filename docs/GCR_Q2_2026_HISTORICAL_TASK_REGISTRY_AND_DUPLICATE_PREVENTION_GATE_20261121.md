@@ -2135,4 +2135,4 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - CY2025 WITS/UN Comtrade common HS6 copper cluster added; Peru ranks third among listed origins for India at USD668.599m, 12.70% of India total value, behind Chile and Australia. Keep CY2025 HS6 distinct from FY25-26 HS8.
 - PER parent remains BLOCKED / NOT_ACCEPTED; receipt/vintage, classification exceptions, source-specific issuer materiality and market panel unresolved. No score/rank/signal.
 - Fixed-63 inventory PER status corrected to FILES_FOUND_PAIRING_PASS_MATERIALITY_PARTIAL_PROVENANCE_OPEN.
-- C459 report docs/GCR_CONTINUATION459_RESEARCH_VERIFICATION83_PART3_PERU_STANDARDIZED_COUNTRY_PRODUCT_ISSUER_BRIDGE_AND_COPPER_CLUSTER_20261206.md; commit ca69eabfb833f6db6b3df06f0bbbedd4b0b316e6. PER remains highest-priority queue task.
+- C459 report docs/GCR_CONTINUATION459_RESEARCH_VERIFICATION83_PART3_PERU_STANDARDIZED_COUNTRY_PRODUCT_ISSUER_BRIDGE_AND_COPPER_CLUSTER_20261206.md; commit b2c316e82e4045b78fde3e7ada9663ced1c3c07f. PER remains highest-priority queue task.
