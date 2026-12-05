@@ -2095,3 +2095,11 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Issuer channels: NTPC/NVVN cross-border electricity; BPCL subsidiary NRL HSD through IBFPL; Marico Bangladesh FY26 revenue ₹1,470cr; Dabur Bangladesh subsidiary. Exact company-HS8 allocation UNKNOWN.
 - Report: docs/GCR_CONTINUATION455_RESEARCH_VERIFICATION82_PART1_BANGLADESH_HS8_AND_ISSUER_BRIDGE_20261205.md; commit b298fab4d9e5b3d4d5c207307b32e3757b51d4eb.
 - Reopen only on new raw version, official receipt/vintage or company shipment evidence. ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Continuation 456 — Research Verification 82 Part 1: Malaysia product-value and issuer materiality (2026-12-05)
+- Reused C375 Malaysia pair PASS; no rerun: Import 3,224/3,224, Export 5,475/5,475; strict HS8 partial 24/283 non8. Current Value file hashes and row QA in C456. Semantic Library search finds all four exact files while /MALAYSIA folder alias remains unresolved.
+- FY25-26 Library values import USD14.174bn, export USD6.826bn, total USD21.000bn. Product leaders and current Value hashes are in C456 and fixed-63 inventory.
+- AWL official FY24-25 annual report confirms Malaysia/Indonesia crude palm-oil sourcing; >70% palm oil procured through Wilmar International. Malaysia HS15111000 is USD2.948bn nationally; AWL Malaysia-only share and company-HS8 value UNKNOWN. Other issuer-specific allocation UNKNOWN.
+- Report docs/GCR_CONTINUATION456_RESEARCH_VERIFICATION82_PART1_MALAYSIA_VALUE_SCREEN_AND_ISSUER_MATERIALITY_20261205.md; commit 9032ade4011dbd3ad262233caae8ff3eee86a3f0. Reopen only on new source receipt/vintage, raw version or issuer shipment/origin share evidence.
+- C326/C375 and C299 BOP/FX routes remain closed for unchanged work. MYS asset/liability PASS; vintage PENDING; FULL_PASS NO. ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
