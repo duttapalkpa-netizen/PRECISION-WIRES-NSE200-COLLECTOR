@@ -3724,3 +3724,11 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Chile→Codelco→KCL→ADANIENT remains a verified direct supply-chain channel. KCL/Codelco exploration MoUs remain non-binding; Chile-origin feedstock tonnes/value/share, national HS8 customs allocation, Chile-specific segment revenue/EBITDA and DGCIS/TIA receipt/vintage remain UNKNOWN.
 - C457 report: docs/GCR_CONTINUATION457_RESEARCH_VERIFICATION83_PART1_CHILE_COPPER_ISSUER_FINANCIAL_MATERIALITY_20261205.md (commit 1d3324eb0c2a2afddef58d04f1fc2daadff359bc; blob b4a24443516a271c467d03be345ed924def5ff9f).
 - Do not repeat C335/C425 trade or pair-QA work, CHL BOP/BCCh/IMF routes, or Codelco exploration MoU discovery. Reopen only on official KCL/AEL/Codelco source-specific procurement volume/value/term/origin-share evidence or TIA receipt/mapping-vintage evidence. No GCR score/rank or stock signal.
+
+
+## Continuation 458 — CHL bounded procurement-coverage update (2026-12-05)
+- C458 extends the already-open C457 Chile issuer-materiality task only; it does not change the upstream fixed-63 country order. PER remains active highest-priority upstream blocker.
+- Codelco official 21-Nov-2025 release confirms earlier 2025 agreement to supply copper concentrates for KCL/Mundra; no public tonnes/value/term/price/delivery schedule or Chile-origin share disclosed.
+- ET 06-Nov-2026 report quoting AEL head of finance after the 28-Oct results call: KCL concentrate procurement approximately 50–60% long-term plus another 20% short-term contracted (~70–80% overall reported cover). This is management-call reporting, not independently reviewed transcript, and is not Codelco/Chile-specific. NSE filed investor-call audio submission exists; no audio transcription completed.
+- Kaburkaala 11-Nov-2026 MoU is exploration only; not producing asset or guaranteed offtake. H1 FY27 Copper business EBITDA ₹2,033cr and sales 145.3KT retained from official AEL results; no Chile-specific attribution.
+- C458 report docs/GCR_CONTINUATION458_RESEARCH_VERIFICATION83_PART2_CHILE_COPPER_PROCUREMENT_COVER_AND_KCL_EXPOSURE_20261205.md (commit 87730267c96b6e14dc8b7afb674346fea470505c). Reuse C425/C457; do not rerun Chile pair QA, BOP routes or old trade overlay. Reopen attribution only on official source-wise procurement/tonnes/value/term/origin-share disclosure. No score/rank/stock signal.
