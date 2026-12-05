@@ -2103,3 +2103,9 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - AWL official FY24-25 annual report confirms Malaysia/Indonesia crude palm-oil sourcing; >70% palm oil procured through Wilmar International. Malaysia HS15111000 is USD2.948bn nationally; AWL Malaysia-only share and company-HS8 value UNKNOWN. Other issuer-specific allocation UNKNOWN.
 - Report docs/GCR_CONTINUATION456_RESEARCH_VERIFICATION82_PART1_MALAYSIA_VALUE_SCREEN_AND_ISSUER_MATERIALITY_20261205.md; commit 9032ade4011dbd3ad262233caae8ff3eee86a3f0. Reopen only on new source receipt/vintage, raw version or issuer shipment/origin share evidence.
 - C326/C375 and C299 BOP/FX routes remain closed for unchanged work. MYS asset/liability PASS; vintage PENDING; FULL_PASS NO. ₹0; fixed 63; V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Registry correction — BRA fixed-63 inventory state reconciled (2026-12-05)
+- Inventory BRA row was stale (CODESET_MATCH_PRELIM) despite accepted C333 Part-2 exact pair QA. Reused accepted report only; no pair rerun.
+- Import 1,630/1,630 and Export 3,750/3,750 exact sequence PASS; zero unmatched/duplicates/description/country mismatch; one blank Export Quantity Unit Name. Strict HS8 all rows. C333 Part-2 raw hashes and totals remain controlling.
+- Inventory now records pair PASS with provenance/materiality partial; Brazil national BOP/BCB remains separately BLOCKED. Reopen only on new raw version/source receipt/vintage or issuer shipment/materiality evidence.
