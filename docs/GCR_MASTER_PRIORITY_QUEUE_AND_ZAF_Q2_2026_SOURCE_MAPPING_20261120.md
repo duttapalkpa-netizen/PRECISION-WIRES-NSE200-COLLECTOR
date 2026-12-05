@@ -3663,3 +3663,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Report: docs/GCR_CONTINUATION450_RESEARCH_VERIFICATION82_PART1_SAUDI_ARABIA_PRODUCT_ISSUER_MATERIALITY_20261205.md; commit 0aa2db0e53317ee13ca34c8882c79c63e428394e.
 - Next fixed-63 country candidate: Indonesia (IDN), Tier-1. Reuse C373 exception audit; do not rerun pair QA. Proceed with value-side product materiality and bounded listed-issuer bridge only; preserve quantity-only and source-label exceptions.
 - ₹0; official/free sources; fixed cohort and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 82 — Part 1 / C451 — Indonesia provisional value and issuer screen (2026-12-05)
+- C373 pair exceptions reused, not rerun. Current Library Value rows Import 2,381 / Export 4,434 conflict with C373's prior Value rows 876 / 831; discrepancy cause UNKNOWN. Keep pair exception gate open; no pair PASS.
+- Provisional Value totals imports USD20.292bn, exports USD4.491bn. Product leaders include steam coal, crude palm oil, stainless semi-finished products; exports include frozen bovine meat, groundnuts and diesel. Current Value-only strict HS8 2,310/2,381 Import and 4,339/4,434 Export.
+- Issuer channels: Tata Power and Adani Enterprises Indonesian coal; AWL crude palm oil source Indonesia; TVS Motor Indonesian manufacturing. Exact bilateral issuer-HS8 allocation UNKNOWN.
+- Report: docs/GCR_CONTINUATION451_RESEARCH_VERIFICATION82_PART1_INDONESIA_VALUE_SCREEN_AND_ISSUER_MATERIALITY_20261205.md; commit 3c2c879ac87304cd4e71bb22daf25a8055ba89ab.
+- Next candidate: South Africa (ZAF) for value-side product materiality and listed-issuer bridge; reuse C374 paired-workbook evidence and skip accepted BOP/FX routes.
+- ₹0; official/free sources; fixed 63 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
