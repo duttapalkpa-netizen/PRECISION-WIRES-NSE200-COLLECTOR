@@ -2517,3 +2517,14 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Provenance/filter receipt, authenticated extraction timestamp and effective FY25-26 mapping vintage UNKNOWN; no normalized score/rank, GCR composite, market panel or stock signal.
 - Fixed-63 ZAF inventory row updated. Next candidate Thailand (THA), reuse C373 exception audit; do not rerun unchanged pair QA. Preserve quantity-only/description exceptions.
 - ₹0; official/free sources; fixed 63 cohort and all V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 82 — Part 1 / GCR Continuation 453 — Thailand value screen and issuer bridge (2026-12-05)
+- Report: `docs/GCR_CONTINUATION453_RESEARCH_VERIFICATION82_PART1_THAILAND_VALUE_SCREEN_AND_ISSUER_BRIDGE_20261205.md`; report commit 9530ee4a0d36eb49f5a3863386ab269c124e4085.
+- Preflight: current Ledger, GCR Priority Queue, Historical Registry, fixed-63 inventory, C327 Thailand trade-to-equity audit and C373 exception audit reopened. C327 macro/policy work reused; no C209/C300/BOT/IMF work repeated.
+- C373 pair exceptions reused, not rerun: Import 636/997 matched, 361 quantity-only, 5 blank quantity descriptions; Export 674/996 matched, 322 quantity-only, 4 blank quantity descriptions. Current Value files have 3,833 Import and 5,509 Export rows; conflict with prior C373 matched/value-side counts remains unresolved; no pair PASS inferred.
+- Current Library Value totals: imports USD16.427bn; exports USD5.059bn; combined USD21.485bn, between C327 PIB USD21.49bn and IBEF USD21.47bn rounded totals. Current strict Value HS8: Import 3,746/3,833; Export 5,284/5,509.
+- Import leaders: crude palm oil HS15111000 USD1.440bn; platinum-group manufactures HS71141920 USD1.245bn; platinum jewellery HS71131921 USD722.416m. Export leaders: cut diamonds HS71023910 USD385.239m; engines HS84082020 USD350.799m; frozen squid raw 7-digit 3074320 USD137.453m; capsicum raw 7-digit 9042110 USD115.483m.
+- Issuer channels: Kirloskar Brothers Thailand assembly/orderbook THB400m and FY25 revenue THB529m; Shyam Dhani Thailand spice market; TVS Thailand website/distribution; Bajaj Auto Thailand engineering design subsidiary. Exact issuer-to-HS8 customs values UNKNOWN.
+- THA inventory row updated; pair exceptions and Value row-count conflict remain open. No normalized rank/composite/market panel/stock signal.
+- Next candidate: Vietnam (VNM), subject to fresh preflight and reuse of existing exception/issuer reports. ₹0; fixed cohort and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
