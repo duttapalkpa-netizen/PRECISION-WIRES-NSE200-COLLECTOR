@@ -2580,3 +2580,14 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Report: docs/GCR_CONTINUATION457_RESEARCH_VERIFICATION83_PART1_CHILE_COPPER_ISSUER_FINANCIAL_MATERIALITY_20261205.md; report commit 1d3324eb0c2a2afddef58d04f1fc2daadff359bc; blob SHA b4a24443516a271c467d03be345ed924def5ff9f.
 - Next: only new official KCL/AEL/Codelco source-specific procurement/contract tonnes/value/term or Chile-origin share; recover TIA receipt/filter/mapping vintage; do not repeat pair QA, C335, C425 or BOP routes.
 - ₹0; official/free sources; fixed 63 and all V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 83 — Part 2 / GCR Continuation 458 — Chile procurement cover and KCL exposure (2026-12-05)
+- Mandatory preflight re-read current Master Ledger, GCR Master Priority Queue, Historical Task Registry, fixed-63 inventory, C425 and C457. Reused accepted CHL pair QA, C335 trade overlay and C457 financial-materiality evidence; no pair QA or BOP/BCCh/IMF rerun.
+- Codelco official 21-Nov-2025 release confirms the earlier 2025 agreement to supply copper concentrates for KCL's Mundra smelter. Public release does not disclose tonnes, value, contract term, pricing, delivery schedule or KCL Chile-origin share.
+- New management procurement coverage evidence: ET 06-Nov-2026 report quoting AEL head of finance after 28-Oct-2026 results call says KCL had long-term contracts for ~50–60% of concentrate requirement and another ~20% short-term contracted. Overall reported cover ~70–80%; not Codelco-specific or Chile-specific. NSE filing confirms call audio submission; audio not independently transcribed in this audit.
+- Same reported call context: copper-tube JVs assure offtake for ~12–15% of capacity. Keep offtake separate from concentrate sourcing.
+- Codelco/KCL Kaburkaala 11-Nov-2026 MoU remains exploration only; no resource tonnage, production timeline, capex, offtake or guaranteed future supply published.
+- Final CHL status: Codelco→KCL supply relationship VERIFIED; KCL total procurement cover REPORTED 70–80%; Chile/Codelco procurement quantity/value/share UNKNOWN; Chile-specific financial attribution UNKNOWN. No national HS8 line allocated to KCL; no GCR score/rank, stock signal or matured market panel.
+- C458 report: docs/GCR_CONTINUATION458_RESEARCH_VERIFICATION83_PART2_CHILE_COPPER_PROCUREMENT_COVER_AND_KCL_EXPOSURE_20261205.md; commit 87730267c96b6e14dc8b7afb674346fea470505c.
+- Upstream PER remains active highest-priority fixed-63 blocker. C458 is a bounded continuation of existing CHL C457 work, not a queue country switch. ₹0; fixed 63 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
