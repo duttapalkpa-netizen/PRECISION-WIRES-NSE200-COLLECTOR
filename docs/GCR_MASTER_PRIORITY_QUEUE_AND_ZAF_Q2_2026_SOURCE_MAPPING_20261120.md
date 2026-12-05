@@ -3655,3 +3655,11 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Report: docs/GCR_CONTINUATION449_RESEARCH_VERIFICATION82_PART1_CHINA_VALUE_RECONCILIATION_AND_ISSUER_MATERIALITY_20261205.md; commit d2899831c2f6557ffbdebfaf85a019ea3bdd5963.
 - Next candidate within fixed cohort: Saudi Arabia (SAU), Tier-0. First inspect existing combined workbooks, current Library folder, and old reports; skip accepted BOP/FX routes and all PASS tasks. Do not include non-cohort USA/UAE/Russia/Iraq in fixed-63 denominator.
 - ₹0; official/free sources; all V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 82 — Part 1 / C450 — Saudi Arabia product/issuer bridge (2026-12-05)
+- Reused C374 Saudi pair-QA PASS: Import 1,067/1,067; Export 5,808/5,808. No pair rerun. Strict HS8 remains partial; provenance/vintage UNKNOWN.
+- FY25-26 values: imports USD30.790bn, exports USD10.281bn, combined USD41.071bn. Product and issuer channels: IOC–Saudi Aramco crude/LPG term contracts; Coromandel–Ma'aden DAP; SUNLITE copper scrap sourcing; LT Foods Saudi Basmati sales; Maruti Saudi passenger-vehicle exports. Exact issuer-HS8 allocation UNKNOWN.
+- Report: docs/GCR_CONTINUATION450_RESEARCH_VERIFICATION82_PART1_SAUDI_ARABIA_PRODUCT_ISSUER_MATERIALITY_20261205.md; commit 0aa2db0e53317ee13ca34c8882c79c63e428394e.
+- Next fixed-63 country candidate: Indonesia (IDN), Tier-1. Reuse C373 exception audit; do not rerun pair QA. Proceed with value-side product materiality and bounded listed-issuer bridge only; preserve quantity-only and source-label exceptions.
+- ₹0; official/free sources; fixed cohort and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
