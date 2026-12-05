@@ -2109,3 +2109,11 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - Inventory BRA row was stale (CODESET_MATCH_PRELIM) despite accepted C333 Part-2 exact pair QA. Reused accepted report only; no pair rerun.
 - Import 1,630/1,630 and Export 3,750/3,750 exact sequence PASS; zero unmatched/duplicates/description/country mismatch; one blank Export Quantity Unit Name. Strict HS8 all rows. C333 Part-2 raw hashes and totals remain controlling.
 - Inventory now records pair PASS with provenance/materiality partial; Brazil national BOP/BCB remains separately BLOCKED. Reopen only on new raw version/source receipt/vintage or issuer shipment/materiality evidence.
+
+
+## Continuation 457 — CHL Chile issuer financial-materiality update (2026-12-05)
+- Reused C335 and C425; no duplicate Chile trade overlay, four-file Pair-QA or BOP/BCCh/IMF task.
+- New official AEL Q2/H1 FY27 disclosures quantify Copper segment: Q2 revenue ₹14,843cr; EBITDA ₹1,283cr; sales 80.6KT; utilisation 64%; H1 Copper EBITDA ₹2,033cr versus consolidated H1 EBITDA ₹11,958cr (~17.0%).
+- Evidence grade: AEL Copper segment financial materiality VERIFIED; Chile/Codelco-specific financial materiality UNKNOWN. Direct Codelco→KCL supply relationship VERIFIED (C425); 2025/2026 exploration MoUs are non-binding; KCL Chile-origin procurement tonnes/value/share and national HS8 importer allocation NOT_ESTABLISHED.
+- CHL filter receipt, extraction timestamp/timezone and FY25-26 HS mapping vintage UNKNOWN. No country score/rank, stock signal or market response.
+- C457 report docs/GCR_CONTINUATION457_RESEARCH_VERIFICATION83_PART1_CHILE_COPPER_ISSUER_FINANCIAL_MATERIALITY_20261205.md; commit 1d3324eb0c2a2afddef58d04f1fc2daadff359bc; blob b4a24443516a271c467d03be345ed924def5ff9f. Reopen only on new official source-specific contract/procurement or TIA receipt/vintage evidence.
