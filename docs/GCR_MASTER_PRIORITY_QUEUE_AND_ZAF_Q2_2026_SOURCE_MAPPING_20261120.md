@@ -3778,3 +3778,13 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Bounded task status: immutable register CREATION PASS. Peru mapping remains PARTIAL; parent PER BLOCKED/NOT_ACCEPTED. No pair QA, source mapping, country score, ranking or stock signal was promoted.
 - Next exact work: resolve 28 Export + 1 Import unit mismatches only with official evidence; recover March-2026 Export and monthly Import Value–Quantity pairs with original TIA/DGCIS extraction receipts; verify extraction timestamp and mapping vintage; then validate issuer↔HS8 links. No synthetic data, guessed unit conversion, source edits, or country switch.
 - ₹0; free official sources only; fixed 63 and all V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL; no PR merge or production integration.
+
+
+## Research Verification 84 — Part 1 / GCR Continuation 464 — Peru unit mismatch triage (2026-12-06)
+- Reused V3 workbook exception tabs and source SHA-256 `c1ea952c0e064d28b4e0994e20aac7cab4ba40b4ac3a099a2ef775850ad5d86d`; no pair QA rerun.
+- Offline triage confirms 28 Export UNIT_MISMATCH rows / USD7,816,669 and 1 Import UNIT_MISMATCH row / USD72; combined USD7,816,741. HS73082011 is the largest exposure: source KGS vs mapping NOS, USD5,400,719. No unit adjudication, conversion or substitution has been made.
+- Separate from the 29 unit mismatches: Export original code 3049900 USD303,465 remains unresolved 7-digit; HS90278930 USD563 remains mapping-unit-missing. Neither is included in the 29-row count.
+- Triage CSV SHA-256: `bf74873354615a85f054a674f682d8a9a09e58f0b9a307ce8a61b5024ae1df31`. C464 report `docs/GCR_CONTINUATION464_RESEARCH_VERIFICATION84_PART1_PERU_UNIT_MISMATCH_TRIAGE_20261206.md`, commit `e9cbac4753f88ee461a398907c3968e235e6b46b`.
+- Bounded status: mismatch inventory/triage PASS; official unit adjudication UNKNOWN / NOT_DONE. Parent PER remains BLOCKED / NOT_ACCEPTED.
+- Next: retrieve official FY25-26 DGCIS source unit metadata and matching QE/PC mapping vintage with raw URL/hash; resolve highest-value mismatches first. Keep KG/KGS label semantics separate from KGS/NOS differences. No conversion, no source mutation.
+- ₹0; official/free sources only; fixed 63 and all V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL; no PR merge or production integration.
