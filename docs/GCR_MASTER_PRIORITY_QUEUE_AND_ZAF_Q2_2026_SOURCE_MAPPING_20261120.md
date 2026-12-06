@@ -3788,3 +3788,13 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Bounded status: mismatch inventory/triage PASS; official unit adjudication UNKNOWN / NOT_DONE. Parent PER remains BLOCKED / NOT_ACCEPTED.
 - Next: retrieve official FY25-26 DGCIS source unit metadata and matching QE/PC mapping vintage with raw URL/hash; resolve highest-value mismatches first. Keep KG/KGS label semantics separate from KGS/NOS differences. No conversion, no source mutation.
 - ₹0; official/free sources only; fixed 63 and all V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL; no PR merge or production integration.
+
+
+## Research Verification 84 — Part 1 / GCR Continuation 465 — Peru March 2026 and monthly trade source route (2026-12-06)
+- Official TRADESTAT MEIDB confirms monthly data Jan-2018..Sep-2026; Revised Final through Mar-2026 and Final through Sep-2026; page last updated 18-Nov-2026. Country-wise export/import and all-commodities routes identified.
+- TRADESTAT commodity pages warn ITC-HS codes may be dropped/reallocated and units may change from Apr-2026; keep FY2025-26 and FY2026-27 mapping/unit vintages separate.
+- TIA FAQ/manual confirms Data Extraction supports financial year, month, country, Export/Import/Both, HS8, Value/Volume and requires CAPTCHA before final CSV/XLSX download. No CAPTCHA bypass, reverse engineering or scraping. TIA metadata states monthly data are obtained from DGCIS; no raw Peru export has yet been captured.
+- Status: March-2026 route DISCOVERED; monthly Import Value–Quantity raw data NOT YET CAPTURED; receipt/timestamp/mapping vintage NOT VERIFIED. No March values or row counts invented. Peru remains BLOCKED/NOT_ACCEPTED.
+- C465 report: `docs/GCR_CONTINUATION465_RESEARCH_VERIFICATION84_PART1_PERU_MARCH_AND_MONTHLY_TRADE_SOURCE_ROUTE_20261206.md`; commit `ed2c69f1c914d1d152f7cc31f84968b51f6e4d91`.
+- Next: use ordinary official TradeStat/TIA UI for FY2025-26 Peru, separate Export/Import and Value/Volume extracts; retain filter summary, receipt, timezone, file bytes, row counts, schema, unit, mapping vintage and SHA-256. No external contact or CAPTCHA bypass.
+- ₹0; official/free sources only; fixed 63 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL; no PR merge or production integration.
