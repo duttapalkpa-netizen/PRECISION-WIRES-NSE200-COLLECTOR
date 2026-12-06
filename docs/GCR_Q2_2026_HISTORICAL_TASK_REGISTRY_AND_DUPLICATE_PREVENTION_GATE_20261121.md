@@ -2136,3 +2136,11 @@ Detail report: docs/GCR_CONTINUATION426_RESEARCH_VERIFICATION77_PART5_GCR_COMPLE
 - PER parent remains BLOCKED / NOT_ACCEPTED; receipt/vintage, classification exceptions, source-specific issuer materiality and market panel unresolved. No score/rank/signal.
 - Fixed-63 inventory PER status corrected to FILES_FOUND_PAIRING_PASS_MATERIALITY_PARTIAL_PROVENANCE_OPEN.
 - C459 report docs/GCR_CONTINUATION459_RESEARCH_VERIFICATION83_PART3_PERU_STANDARDIZED_COUNTRY_PRODUCT_ISSUER_BRIDGE_AND_COPPER_CLUSTER_20261206.md; commit b2c316e82e4045b78fde3e7ada9663ced1c3c07f. PER remains highest-priority queue task.
+
+## Continuation 460 — PER provenance gate / DGCIS mapping version reference (2026-12-06)
+- Reused C363 annual pair QA and C459 issuer/product work; no duplicate pairing audit.
+- TIA official page links FY25-26 DGCIS mapping to QE_PC_HS_Mapping_2025-26_Final_Sent.xlsx, matching Library filename and existing SHA-256. Link/filename vintage verified; official binary equivalence UNKNOWN. Current TIA live classification uses 2026-27 mapping, so never retrospectively apply it to FY25-26.
+- TIA public Data Extraction supports FY25-26, PERU, Import/Export, HS8, Value/Volume and downloadable CSV/XLSX. No historic receipt, query filters, extraction timestamp/timezone or file metadata in Library. TIA disclaimer warns that public portal is analytics, raw data remain DGCI&S and may not be redistributed; figures are provisional, exports FOB/imports CIF.
+- Embassy of India Lima independently confirms rounded FY25-26 trade USD10.02bn total / USD1.15bn exports / USD8.87bn imports, matching Library annual values at rounded precision.
+- Monthly file has Apr-Feb 11 months; March missing; annual pairs remain PASS, monthly coverage PARTIAL. Parent PER remains BLOCKED/NOT_ACCEPTED pending receipt, complete monthly coverage, mapping exceptions and issuer materiality.
+- C460 report `docs/GCR_CONTINUATION460_RESEARCH_VERIFICATION83_PART4_PERU_OFFICIAL_MAPPING_VINTAGE_AND_PROVENANCE_GATE_20261206.md`, commit `f8991c1ba1e3a80a8ca6c73c6f704986caab6f3a`. Next action: user-side public TIA receipt + original exports/metadata; no paid data, contact, CAPTCHA bypass or inference.
