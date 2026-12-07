@@ -3798,3 +3798,13 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - C465 report: `docs/GCR_CONTINUATION465_RESEARCH_VERIFICATION84_PART1_PERU_MARCH_AND_MONTHLY_TRADE_SOURCE_ROUTE_20261206.md`; commit `ed2c69f1c914d1d152f7cc31f84968b51f6e4d91`.
 - Next: use ordinary official TradeStat/TIA UI for FY2025-26 Peru, separate Export/Import and Value/Volume extracts; retain filter summary, receipt, timezone, file bytes, row counts, schema, unit, mapping vintage and SHA-256. No external contact or CAPTCHA bypass.
 - ₹0; official/free sources only; fixed 63 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL; no PR merge or production integration.
+
+
+## Research Verification 84 — Part 2 / C466 — Peru HS73082011 unit evidence update (2026-12-07)
+- Highest-value mismatch audited: HS73082011, Peru Export, USD5,400,719. Raw DGCIS-derived Library quantity row reports 2,434 KGS; raw workbook SHA-256 `22eb0bbbc5e36a6f7bdfc8eb16caef55774ee8d5ca36c185dcb5f48f07be7661`.
+- FY25-26 DGCIS QE-PC mapping workbook records NOS for HS73082011 in both IMPORT and EXPORT sheets; mapping workbook SHA-256 `0157c5eb4f1660cca18fe30d3f4f550ae2baa24c1c3f5d5ec02f55f20f92d7a8`. Official TIA page links the matching file, but server binary equivalence remains UNKNOWN.
+- DGFT 2025 Appendix 4RE/4R lists unit `u`; no undocumented equivalence between `u` and NOS assumed. Old 2007 kg schedule is historical only.
+- Decision: official mapping-side unit evidence found; raw KGS source row conflicts with FY25-26 mapping. Cause and correction unresolved; no conversion, overwrite or source edit. Keep row in immutable exception register.
+- C466 report: `docs/GCR_CONTINUATION466_RESEARCH_VERIFICATION84_PART2_PERU_HS73082011_OFFICIAL_UNIT_ADJUDICATION_20261207.md`; commit `eabc479729cc44873bff9a6d4f1ca4d40f006ae2`.
+- Updated bounded next actions: (1) find official FY25-26 raw-source schema/metadata explanation for HS73082011 KGS vs NOS; (2) proceed to next-highest-value mismatch one code at a time; (3) recover March-2026 Peru Export and missing monthly Import Value–Quantity pairs via ordinary TIA/TradeStat UI with receipt, timestamp/timezone, filters, schema, unit, vintage and raw hashes; (4) later validate issuer-HS8 linkage. No country switch, no duplicate PASS work.
+- Status: mapping evidence PASS (Library copy); official download byte equivalence UNKNOWN; source-record conflict CONFIRMED / UNRESOLVED; Peru parent BLOCKED / NOT_ACCEPTED. ₹0; official/free sources; no synthetic data; fixed 63 and V11.3 invariants unchanged.
