@@ -3838,3 +3838,11 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - C468 report docs/GCR_CONTINUATION468_RESEARCH_VERIFICATION84_PART3_INDONESIA_CURRENT_SNAPSHOT_EXACT_PAIR_QA_20261207.md; report commit 8e4bff9a86b1349227e153638fcf13e6fec2cbfc. C467 report commit 199115181b130498d226238f28f00a780d1365cd.
 - Fixed-63 IDN row updated to distinguish C468 current pair PASS from C373 historical FAIL/PARTIAL; inventory commit 249938bb6c5a7c73e7eb95e6ba23f4511cd74c22.
 - Next: preserve both snapshots separately; no pair QA rerun unless raw bytes/source version changes. Select next highest-priority non-Peru unfinished task after fresh preflight. ₹0; free official sources; fixed 63 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+## C469 handoff — Peru paused; China Q2-2026 sign crosswalk closed (2026-12-07)
+- User explicitly paused Peru. Do not access or resume Peru until instructed.
+- CHN is Tier 0 in the India Trade Exposure overlay and an eligible member of the immutable 63-country cohort. C469 used the already archived IMF rows and SAFE Q2 release; no IMF re-query, cohort rebuild or repeated SAFE XLSX endpoint attempt.
+- SAFE SDDS methodology §2.4.3 confirms the BPM5 financial-account sign convention used by China despite its BPM6 framework. CHN asset sign crosswalk now PASS; both asset/liability comparisons pass at SAFE rounded USD100m publication precision (residuals USD5.540896m / USD13.399286m, bound ±USD50m).
+- Same-vintage remains PENDING; detailed SAFE XLSX bytes/hash/unrounded rows NOT_CAPTURED; CHN FULL_PASS=NO; aggregate NOT_AUTHORIZED. Keep CHN open only for new official raw workbook/version or observation-specific revision evidence. Do not retry the same failed XLSX endpoint.
+- C469 report: `docs/GCR_CONTINUATION469_RESEARCH_VERIFICATION84_PART4_CHINA_SAFE_BPM5_BPM6_ASSET_SIGN_CROSSWALK_20261207.md`; commit `5029339ca88c221e8caa1c0e9c2c0f37eb2b9897`; blob `e400a6a6ac68501d570de69c83b894486247d6c1`.
+- ₹0; fixed 63 and all production invariants unchanged; UNKNOWN neither PASS nor FAIL; no workflow dispatch, PR merge or production integration.
