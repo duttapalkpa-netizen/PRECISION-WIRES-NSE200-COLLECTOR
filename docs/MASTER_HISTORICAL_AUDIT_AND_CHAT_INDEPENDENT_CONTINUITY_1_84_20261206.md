@@ -155,3 +155,13 @@ Active parent country remains Peru (PER); do not switch without current queue ev
 - Historical Registry: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR/blob/main/docs/GCR_Q2_2026_HISTORICAL_TASK_REGISTRY_AND_DUPLICATE_PREVENTION_GATE_20261121.md
 - Pre-82 Recovery Audit: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR/blob/main/docs/CONTINUITY_RECOVERY_AUDIT_PRE_82_20261205.md
 - C448–C465 individual reports are stored under docs/ and referenced in the Master Ledger.
+
+
+## Research Verification 84 — Part 4 / GCR Continuation 469 (2026-12-07)
+- User-directed pause: Peru work remains paused; no Peru source/file/task was accessed in this Part-4.
+- Selected CHN China Q2-2026 national BOP asset-sign crosswalk as the highest eligible Tier-0 in-cohort unfinished gate under the India Trade Exposure overlay.
+- SAFE SDDS Metadata §2.4.3 explicitly states China’s financial account follows BPM5 sign convention although the broader BOP framework is BPM6: net increase in assets/net decrease in liabilities negative; net decrease in assets/net increase in liabilities positive.
+- Reused archived IMF exact rows (A_NFA_T +48,794.459104 USDm; L_NIL_T +43,286.600714 USDm) and SAFE Q2 rounded rows (assets -48,800 USDm; liabilities +43,300 USDm). Apply SAFE asset = -IMF asset and SAFE liability = +IMF liability. Residuals 5.540896 and 13.399286 USDm are within the ±50 USDm publication rounding bound. Both rounded leg comparisons PASS.
+- Same-vintage/revision PENDING; detailed SAFE XLSX bytes/hash/unrounded observations NOT_CAPTURED; CHN FULL_PASS=NO; 63-country aggregate NOT_AUTHORIZED. No IIP stock substitution, no Q3 back-solving, no IMF re-query, no cohort rebuild.
+- C469 report `docs/GCR_CONTINUATION469_RESEARCH_VERIFICATION84_PART4_CHINA_SAFE_BPM5_BPM6_ASSET_SIGN_CROSSWALK_20261207.md`; commit `5029339ca88c221e8caa1c0e9c2c0f37eb2b9897`; blob `e400a6a6ac68501d570de69c83b894486247d6c1`.
+- ₹0; official/free sources only; fixed 63 and V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL; no workflow dispatch, PR merge or production integration.
