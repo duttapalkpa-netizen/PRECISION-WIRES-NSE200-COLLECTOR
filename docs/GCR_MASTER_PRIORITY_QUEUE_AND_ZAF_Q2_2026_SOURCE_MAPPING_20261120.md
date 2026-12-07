@@ -3808,3 +3808,9 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - C466 report: `docs/GCR_CONTINUATION466_RESEARCH_VERIFICATION84_PART2_PERU_HS73082011_OFFICIAL_UNIT_ADJUDICATION_20261207.md`; commit `eabc479729cc44873bff9a6d4f1ca4d40f006ae2`.
 - Updated bounded next actions: (1) find official FY25-26 raw-source schema/metadata explanation for HS73082011 KGS vs NOS; (2) proceed to next-highest-value mismatch one code at a time; (3) recover March-2026 Peru Export and missing monthly Import Value–Quantity pairs via ordinary TIA/TradeStat UI with receipt, timestamp/timezone, filters, schema, unit, vintage and raw hashes; (4) later validate issuer-HS8 linkage. No country switch, no duplicate PASS work.
 - Status: mapping evidence PASS (Library copy); official download byte equivalence UNKNOWN; source-record conflict CONFIRMED / UNRESOLVED; Peru parent BLOCKED / NOT_ACCEPTED. ₹0; official/free sources; no synthetic data; fixed 63 and V11.3 invariants unchanged.
+
+
+## C466 artifact integrity addendum (2026-12-07)
+- Report content SHA-256: `0d736775b0e4bbc5bbfcd2ad6417ab037f3318dcd56ac237076076c63dfc8712` (local UTF-8 Markdown snapshot); GitHub report blob SHA-1: `dd0100e52e3ed54ea6f5dac0319b8406715ff8af`.
+- C466 report commit: `eabc479729cc44873bff9a6d4f1ca4d40f006ae2`; Master Ledger update commit: `cc872c1b83ab6b899a75d6079cfd5b590b751dcd`; GCR Priority Queue update commit: `f743f128f0918e7f48d40b4c1fc7971a11c8dee7`.
+- No prior PASS artifact, run ID, commit SHA or SHA-256 was changed.
