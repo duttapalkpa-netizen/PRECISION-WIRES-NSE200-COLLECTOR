@@ -14,8 +14,8 @@ This matrix is derived from the immutable 63-country Q2-2026 cohort CSV. It is a
 - Cohort members: 63
 - SOURCE_FOUND or later: 58
 - DATA_CAPTURED or later: 12
-- Countries with an individual asset-leg PASS recorded in this matrix: 6
-- Countries with an individual liability-leg PASS recorded in this matrix: 6
+- Countries with an individual asset-leg PASS recorded in this matrix: 7
+- Countries with an individual liability-leg PASS recorded in this matrix: 7
 - VINTAGE_PASS: 0
 - FULL_PASS: 0
 - BLOCKED: 24
@@ -29,7 +29,7 @@ See `docs/evidence/gcr_2026q2_country_master_status_matrix.csv` for all 63 rows 
 
 ## Key known exceptions
 - **ZAF:** SARB dual legs compared; liability PASS, asset REVIEW (FX residual exceeds strict rounding bound); not full.
-- **CHN:** SAFE Q2 values captured; liability magnitude aligns, asset sign crosswalk unresolved; detailed XLSX blocked.
+- **CHN:** SAFE Q2 values captured; official SDDS methodology confirms BPM5 financial-account sign convention; both rounded dual-leg comparisons PASS; same-vintage PENDING; detailed XLSX blocked; not FULL_PASS.
 - **IDN:** BI Q2 dual legs captured; Nov-2026 revision identified; same-vintage bridge unresolved.
 - **LKA:** Treasury Q2 dual legs captured and rounded values align; primary CBSL raw bytes/vintage bridge pending.
 - **ARM:** CBA official source route found; export timed out; no national dual-leg values or bytes captured.
@@ -63,3 +63,6 @@ See `docs/evidence/gcr_2026q2_country_master_status_matrix.csv` for all 63 rows 
 
 ## Invariants
 ₹0; official/free sources only; no IMF re-query or cohort rebuild; no synthetic data or fabricated timestamps; UNKNOWN is never PASS; no production changes.
+
+## C469 addendum — CHN sign crosswalk update (2026-12-07)
+SAFE SDDS Metadata §2.4.3 confirms China's BPM5 financial-account sign convention despite BPM6 framework. CHN asset sign crosswalk and both rounded dual-leg comparisons now PASS; same-vintage PENDING, detailed XLSX raw bytes/hash/unrounded values NOT_CAPTURED, FULL_PASS=NO, aggregate NOT_AUTHORIZED. See C469 report and companion machine-readable matrix.
