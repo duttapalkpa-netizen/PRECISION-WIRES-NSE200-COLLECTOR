@@ -2674,3 +2674,9 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - C466 report: `docs/GCR_CONTINUATION466_RESEARCH_VERIFICATION84_PART2_PERU_HS73082011_OFFICIAL_UNIT_ADJUDICATION_20261207.md`; report commit `eabc479729cc44873bff9a6d4f1ca4d40f006ae2`.
 - Next: keep this row immutable; retrieve an official FY25-26 raw-source schema/metadata explanation for KGS vs NOS; then adjudicate the next-highest-value mismatch separately. Continue March-2026 Export and missing monthly Import Value–Quantity recovery through ordinary TIA/TradeStat UI with receipts, timestamps, schema, units, vintage and hashes.
 - ₹0; official/free sources only; no synthetic data; fixed 63 and all V11.3 invariants unchanged; UNKNOWN neither PASS nor FAIL; no PR merge or production integration.
+
+
+## C466 artifact integrity addendum (2026-12-07)
+- Report content SHA-256: `0d736775b0e4bbc5bbfcd2ad6417ab037f3318dcd56ac237076076c63dfc8712` (local UTF-8 Markdown snapshot); GitHub report blob SHA-1: `dd0100e52e3ed54ea6f5dac0319b8406715ff8af`.
+- C466 report commit: `eabc479729cc44873bff9a6d4f1ca4d40f006ae2`; Master Ledger update commit: `cc872c1b83ab6b899a75d6079cfd5b590b751dcd`; GCR Priority Queue update commit: `f743f128f0918e7f48d40b4c1fc7971a11c8dee7`.
+- No prior PASS artifact, run ID, commit SHA or SHA-256 was changed.
