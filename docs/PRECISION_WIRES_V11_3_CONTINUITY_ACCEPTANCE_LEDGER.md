@@ -2714,3 +2714,9 @@ Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLEC
 - Existing lessons carried forward without duplicate IDs: PW-LSN-20261121-001 / 20261123-001 session spine; PW-LSN-20261125-001 maturity/OUTCOME_LAST_DATE (Run #417 step-18 failure linked); PW-LSN-20261121-003 raw-source provenance; PW-LSN-20261126-001 stale-source admission; PW-LSN-20261202-001 security-master parity. No new predictive lesson or research feature admitted.
 - Next bounded actions: (1) calendar_aware_tracker_regression.json; (2) permitted official EOD manifest + security_master_universe_reconciliation.json; (3) point_in_time_decision_ledger_audit.json + universe_missed_winner_reconciliation.json + missed_winner_root_cause_audit.json. Acceptance criteria and blockers are detailed in the dated report.
 - No run/artifact/denominator independent verification exists for new performance metrics; no PASS claimed. ₹0, official/free sources only, observation-only; no synthetic data, forward-fill, guessed mappings, fabricated timestamps or look-ahead. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged.
+
+
+## 2026-12-07 nightly report integrity correction
+- Published report read-back via GitHub Contents API: `docs/NIGHTLY_ROTATION_BACKTEST_RESEARCH_REVIEW_20261207.md`; GitHub blob SHA-1 `97ebefe5396d040ad8bb0928b545db11c655d513`; report commit `04f6fdae8ab34113558a396c666955eabdb411da`.
+- The earlier local-draft SHA-256 `e090426c0bf354ae6f7dd9a98d3840f96832e676e824d81e2fc69632d9dd2b23` does not match the published GitHub blob content and is explicitly NOT an accepted hash for the published report. Published-report SHA-256: NOT_COMPUTED / UNKNOWN. Do not cite the local-draft hash as the GitHub file hash.
+- The published report and this ledger append were read back successfully. Ledger correction commit: pending in this entry; no validation metric or PASS status is affected.
