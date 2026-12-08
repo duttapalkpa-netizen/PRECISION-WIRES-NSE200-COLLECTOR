@@ -2783,3 +2783,15 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Next: obtain UAE TIA Value+Volume export and filter receipt/screenshot; validate 12-month coverage, unit, 2025-26 mapping and SHA-256; then proceed to aligned NSE event-window join.
 - Communication rule requested by user: keep each part concise; state each finding only once; do not repeat prior-part summaries or completed PASS evidence unless needed for audit; continue directly from ledger's next action.
 - ₹0, no paid APIs/subscriptions, no external contact, no production/cohort changes, no PR merge; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 87 — Part 1 / GCR Continuation 474 (2026-12-08)
+- Reused controlling C474 Part 3 route report; newly uploaded UAE import Value and Quantity workbooks now found in Library. No PASS work repeated.
+- Exact HS8 27090010 PETROLEUM CRUDE, U ARAB EMTS, Sr. No. 3678 exists once in each workbook. Both contain 4,133 rows; 4,133/4,133 HS keys match; zero duplicate keys, unmatched keys or description mismatches. Target row has all 12 FY2025-26 months; quantity unit KGS.
+- UAE FY2025-26 HS8 27090010 totals: USD15,117,320,080; INR1,332,314,210,054 (INR133,231.421 crore); quantity 27,316,298,328 kg (27.316298328 MT). Derived customs unit value USD553.42/tonne; not a benchmark or realized procurement price.
+- Library source SHA-256: Value 12a16d9bb3bf17d41bccddb1e57d12c8eb443407e1fd119a1218d86f5fe84d4e; Quantity 09268b10928422b7642dd523d3071ca776a3f35ee80e34dd6374e97497e50487.
+- Row-level exact HS8, 12-month coverage, KGS and file-internal reconciliation PASS. TIA receipt/CAPTCHA download proof, extraction timestamp/timezone and 2025-26 DGCIS mapping vintage not present in supplied files; source provenance PARTIAL/UNKNOWN, not full official acquisition PASS.
+- Corrected secondary-source issuer detail: HPCL's 13-Aug-2026 reported 4m-barrel Middle East purchase comprised 3m barrels UAE Murban and 1m Oman crude, not 4m UAE Murban. IOC's 2m-barrel Upper Zakum purchase for end-August loading was also secondary trade-source reporting. Company-specific national HS8 allocation UNKNOWN.
+- NSE official archives routes were identified, but no synchronized official HPCL/IOC/BPCL + Nifty Energy/Nifty50 + crude + USD/INR event-window panel was captured. H+0/H+1/H+3/H+5 NOT_TESTED; causal impact UNKNOWN; no signal.
+- C474 Part 1 report: docs/GCR_CONTINUATION474_RESEARCH_VERIFICATION87_PART1_UAE_HS8_VALUE_QUANTITY_AND_NEXT_EVENT_GATE_20261208.md; report commit 83636490705ae55f2299362c8ce93ef4bd21c5b3.
+- Next: attach TIA filter receipt, extraction timestamp/timezone and 2025-26 mapping evidence; then perform one synchronized official NSE event-window across Russia/Iraq/UAE. ₹0; free official only; no synthetic data, external contact, production/cohort changes or PR merge; UNKNOWN neither PASS nor FAIL.
