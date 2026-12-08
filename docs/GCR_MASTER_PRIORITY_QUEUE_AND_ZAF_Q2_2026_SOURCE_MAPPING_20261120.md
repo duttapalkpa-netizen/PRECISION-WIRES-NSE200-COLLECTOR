@@ -3856,3 +3856,13 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Bounded result: no new distinct official route found for checked IDN/MYS candidates; this is not a claim that all 63 routes are exhausted. Next-country selection remains OPEN pending a full remaining-cohort matrix/registry/queue route-history scan. No forced country selection.
 - Report: docs/GCR_CONTINUATION470_RESEARCH_VERIFICATION85_PART1_CHINA_SAFE_REVISION_ROUTE_AND_NEXT_COUNTRY_PREFLIGHT_20261208.md; report commit 45dc23ffd36d3528f7db9cd38ae508a46e20d8dc; report blob dff8863f91913cd675a255852040b3cc86d1f5f8.
 - ₹0; fixed 63 cohort and all production invariants unchanged; UNKNOWN neither PASS nor FAIL; no PR merge or production integration.
+
+
+## Separate GCR Trade → Commodity → Listed Issuer → Market Impact lane — C497 (2026-12-08)
+- This is a separate Tier-0 trade-exposure watchlist lane; UAE is outside the immutable fixed-63 Q2 cohort. It does not reorder or modify the upstream BOP/FX queue.
+- C497 completed a bounded UAE HS27090010 trade-to-issuer bridge. Reused C492 pair QA, C485/C490 event-study work and C495 event-return dataset; no duplicate PASS work.
+- India imports from UAE HS27090010 FY2025-26: USD15.11732008bn / 27.316298328bn KGS. HPCL Murban, IOC Murban/Upper Zakum/ADNOC, and BPCL Upper Zakum procurement-channel evidence exists, but no company-specific allocation of the national HS8 total.
+- Existing 3-stock event-study means are heterogeneous across 11-Jun, 29-Jul and 13-Aug; descriptive only, not causal. TIA receipt remains NOT_CAPTURED; issuer-level UAE share/tonnage UNKNOWN.
+- C497 report commit 82b2acaec6f3566d0d3583dcda718bff2ed74a45; structured bridge CSV commit 4e9361121dbfb0514475fa18b406521dfd224d72.
+- Next: public issuer disclosure audit for UAE/Middle East sourcing share/volume, throughput, crude cost/inventory and product cracks; no country-total pro-rata allocation. Preserve fixed-63 and BOP/FX queue statuses.
+- ₹0; no paid sources, synthetic data, external contact, production changes or frozen-invariant changes.
