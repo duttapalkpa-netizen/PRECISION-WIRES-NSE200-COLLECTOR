@@ -2734,3 +2734,13 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Bounded result: no new distinct official route found for checked IDN/MYS candidates; this is not a claim that all 63 routes are exhausted. Next-country selection remains OPEN pending a full remaining-cohort matrix/registry/queue route-history scan. No forced country selection.
 - Report: docs/GCR_CONTINUATION470_RESEARCH_VERIFICATION85_PART1_CHINA_SAFE_REVISION_ROUTE_AND_NEXT_COUNTRY_PREFLIGHT_20261208.md; report commit 45dc23ffd36d3528f7db9cd38ae508a46e20d8dc; report blob dff8863f91913cd675a255852040b3cc86d1f5f8.
 - ₹0; fixed 63 cohort and all production invariants unchanged; UNKNOWN neither PASS nor FAIL; no PR merge or production integration.
+
+
+## Research Verification 85 — Part 2 / GCR Continuation 471 (2026-12-08)
+- User's current GCR scope is Trade → Commodity → Indian Listed Company → Stock Market Impact; this supersedes BOP-vintage route work as the active completion objective. Fixed 63-country membership remains unchanged; Peru remains paused.
+- Reused C450 Saudi Arabia report and C374 accepted pair QA. No repeat pairing QA, BOP/IMF work or cohort rebuild.
+- Saudi HS27090010 crude petroleum India import value USD19,524,376,281 (63.41% of Saudi-origin import value in the FY2025-26 Library workbook). IndianOil (NSE: IOC) official IEW disclosure confirms existing Saudi Aramco crude-oil/LPG term-contract discussions; exact IOC share of national HS8 import value/cargo allocation UNKNOWN.
+- Dated event: Business Standard 07-Dec-2026 report records Saudi Aramco Arab Light discount widened to USD8/bbl for Jan-2027 loadings. Preliminary secondary-market cross-check: IOC 07-Dec close ₹145.00 vs ₹144.31 (+0.48%), volume 14,049,281; Nifty 50 25,921.20 vs 25,698.90 (+0.865%); simple relative return approximately -0.39 pp. No causal attribution; official NSE event-window panel and controls not captured. Market abnormal return UNKNOWN; H+1/H+3/H+5 NOT_TESTED.
+- C471 report: docs/GCR_CONTINUATION471_RESEARCH_VERIFICATION85_PART2_SAUDI_CRUDE_OIL_IOC_MARKET_EVENT_20261208.md; commit 7a538498956de420dc816fc99e7e055f84537558.
+- Next: reuse this cluster; compare only already-evidenced fixed-63 crude-source countries (Russia/Iraq/UAE) and listed issuers; require HS8 product + direct issuer link + dated event + aligned official market evidence. No unsupported issuer allocation or stock signal.
+- ₹0; official/free sources; no synthetic data, external contact, BOP/IMF route, production changes or PR merge. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged. UNKNOWN neither PASS nor FAIL.
