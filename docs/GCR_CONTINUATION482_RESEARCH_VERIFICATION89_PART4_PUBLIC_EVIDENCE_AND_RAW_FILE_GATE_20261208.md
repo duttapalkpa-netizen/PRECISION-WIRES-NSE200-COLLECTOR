@@ -21,7 +21,7 @@ Scope: Close only newly verifiable public-evidence gaps; preserve all prior PASS
 - Status: mapping snapshot QA PASS; TIA receipt NOT_CAPTURED / BLOCKED_BY_ACCESS_AND_FEE; no issuer allocation from national HS8 totals.
 
 ## 4. Public UAE-origin company-specific procurement evidence — new public reporting, not issuer filings
-- Reuters reporting published 13-Aug-2026 says HPCL bought 4 million barrels through a spot tender: 2 million barrels of Murban from BP, 1 million barrels of Murban from PetroChina, and 1 million barrels of Oman crude from Trafigura, with delivery around early October. Murban is an Abu Dhabi/UAE crude grade; this is a public secondary report attributed to trade sources, not an HPCL issuer filing. It supports a qualified public-reporting link for HPCL to UAE-grade Murban (3 million barrels) plus separate Oman crude (1 million barrels); do not describe all 4 million barrels as UAE-origin.
+- Reuters reporting published 11-Jun-2026 says HPCL purchased 4 million barrels of UAE Murban for August delivery from Totsa and Mercuria. This is a public secondary report attributed to market/trade sources, not an HPCL issuer filing. A separate Reuters report published 13-Aug-2026 says HPCL bought 2 million barrels of Murban from BP, 1 million barrels of Murban from PetroChina, and 1 million barrels of Oman crude from Trafigura, with delivery around early October. For that second tender, classify 3 million barrels as Murban and 1 million barrels as Oman; do not describe all 4 million barrels as UAE-origin.
 - Reuters reporting published 29-May-2026 says IOC acquired Abu Dhabi's Murban crude from Mercuria for Vadinar and from Totsa for Chennai, but the retrieved report does not quantify the Murban volume. This is also secondary reporting, not an issuer filing.
 - No equivalent specific BPCL UAE-origin procurement record was located in this pass.
 - IndianOil's official 31-Oct-2026 Q2 FY27 transcript states Middle East was 24% of H1 crude sourcing, with Saudi and Dubai crudes as major components; this remains regional context and does not independently establish UAE customs-origin quantity/value.
@@ -55,7 +55,8 @@ GCR remains PARTIAL / NOT ACCEPTED / NOT 100% COMPLETE. This is an evidence-acce
 - RBI Reference Rate Archive: https://www.rbi.org.in/scripts/ReferenceRateArchive.aspx
 - NSE Indices Historical Data: https://www.niftyindices.com/reports/historical-data
 - DGCI&S FAQ: https://www.dgciskol.gov.in/faq.aspx
-- Reuters HPCL procurement report (13-Aug-2026): https://economictimes.indiatimes.com/industry/energy/oil-gas/hpcl-buys-4-million-barrels-of-middle-eastern-crude-traders-say/articleshow/133197659.cms
+- Reuters HPCL UAE Murban report (11-Jun-2026): https://www.reuters.com/business/energy/indian-refiners-bolster-crude-lpg-supplies-despite-iran-conflict-2026-06-11/
+- Reuters HPCL spot-tender report (13-Aug-2026): https://economictimes.indiatimes.com/industry/energy/oil-gas/hpcl-buys-4-million-barrels-of-middle-eastern-crude-traders-say/articleshow/133197659.cms
 - Reuters IOC procurement report (29-May-2026): https://www.reuters.com/business/energy/indian-oil-corp-buys-5-million-barrels-crude-west-africa-middle-east-sources-say-2026-05-29/
 - IndianOil Q2 FY27 transcript: https://iocl.com/admin/uploads/IOCL_Transcript_Q2_26-27_061126.pdf
 
