@@ -3873,3 +3873,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Do not convert BPCL 17% into tonnage; do not relabel IOC 24% Middle East as UAE; HPCL annual UAE share remains UNKNOWN. No issuer × C497 event-date exposure panel; no causal inference or return recalculation.
 - C498 report commit b40efde576abdd03d2213ed5fe99700bb107b1a4; dataset commit 0def57d5cfd244503ab1372c632a8820f78c6f0c.
 - Next dependencies: user-held UAE TIA extraction receipt/payload/timestamp/response manifest; new official issuer cargo/grade UAE volume disclosures; matched event-time evidence before any event linkage. No repeat of C497/C498 audits. Fixed-63 BOP queue unchanged.
+
+
+## Separate GCR Trade → Commodity → Listed Issuer → Market Impact lane — C499 (2026-12-08)
+- Bounded official-source reconciliation added new BPCL and IOC upstream UAE exposure evidence. BPCL subsidiary BPRL FY2025-26 Lower Zakum equity-oil entitlement 4.30m barrels (not proof of actual event-date lifting/import). BPRL FY2024-25 report separately records 2.77m barrels Das Blend equity oil accessed by BPCL Group refineries. IOC-linked Urja Bharat Pte Ltd (BPRL/IOCL subsidiaries 50:50) has Ruwais PCA equity-oil rights; production/lifted volume not disclosed.
+- HPCL UAE issuer annual quantity remains UNKNOWN. No company-level allocation from national HS8 total.
+- TIA UAE receipt not located in bounded Library search; direct candidate folders not found; recursive listing incomplete. Preserve NOT_LOCATED/NOT_CAPTURED rather than claiming absent globally.
+- No event-date cargo match; C497 return panel unchanged and descriptive only. No causal estimate.
+- C499 report commit 4418893dbb140ceb5ddcd01a2c5a2ee17bd4cdc5; dataset commit d32d0d8e48c0ad3db74507d9321f7427f51ee913.
+- Next: TIA receipt/manifest and actual cargo lift/destination/date reconciliation; HPCL issuer-level quantity if public. Do not rerun C497/C498/C492/C485/C490/C495. UAE stays outside fixed-63 and does not reorder BOP/FX queue.
