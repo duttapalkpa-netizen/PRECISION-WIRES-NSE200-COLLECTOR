@@ -2815,3 +2815,13 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Report: docs/GCR_CONTINUATION474_RESEARCH_VERIFICATION87_PART3_BRENT_H5_AND_OFFICIAL_MARKET_DATA_GATE_20261208.md; report commit da23b11bfba146bf0fb9d6abbddb5eae1080eba1.
 - Next: acquire official UDiFF CM ZIPs for 27,28,29,30 Oct and 02 Nov; NIFTY ENERGY/NIFTY50 OHLC 26-Oct–02-Nov; RBI USD reference rates 26-Oct–02-Nov. Hash and validate raw payloads, then compute H+1/H+3/H+5 stock and market-adjusted returns. Do not repeat 05–26 Oct.
 - ₹0, free official only; no paid APIs, external contact, synthetic data, issuer HS8 imputation, production/cohort/ranking changes or PR merge; UNKNOWN neither PASS nor FAIL.
+
+## Research Verification 87 — Part 4 / GCR Continuation 474 (2026-12-08)
+- Continued Part 3's single next action; no repeated UAE HS8 or 05–26 Oct retrieval.
+- Provisional secondary-source daily closes cross-checked for BPCL, IOC, HPCL and NIFTY ENERGY on H+0 26-Oct, H+1 27-Oct, H+3 29-Oct, H+5 02-Nov 2026. Returns from H+0 close: BPCL +1.7906% / -0.4132% / +0.9125%; IOC +0.6878% / -0.3363% / +2.8582%; HPCL +3.0718% / +1.0773% / -0.8444%; NIFTY ENERGY +0.6838% / +0.7899% / +3.7333%.
+- Provisional excess vs NIFTY ENERGY: BPCL +1.1068 / -1.2031 / -2.8208 pp; IOC +0.0040 / -1.1262 / -0.8751 pp; HPCL +2.3879 / +0.2874 / -4.5777 pp. Secondary data only; diagnostic, not official exchange returns or causal evidence.
+- FEDAI weekly average USD/INR: 95.1525 (26–30 Oct), 94.5450 (02–06 Nov); weekly average only, not daily RBI reference rates.
+- Official NSE UDiFF historical ZIP bytes and official NIFTY ENERGY/NIFTY50 payloads not captured; RBI daily USD rate export not captured. No raw bytes/hash/official joined panel claimed. Official market-adjusted returns NOT_TESTED; event-caused impact UNKNOWN; no signal.
+- Part 4 report: docs/GCR_CONTINUATION474_RESEARCH_VERIFICATION87_PART4_PROVISIONAL_REFINER_H5_MARKET_IMPACT_CROSSCHECK_20261208.md; report commit d0470a6f0e36013f87c94c31517e36f7b7f77cea.
+- Next single action: acquire official NSE UDiFF CM payloads for 27,28,29,30-Oct and 02-Nov; official NIFTY ENERGY/NIFTY50 daily history 26-Oct–02-Nov; RBI daily USD reference rates 26-Oct–02-Nov; retain raw files, URLs, extraction time and SHA-256.
+- ₹0; free public sources only; no external contact, synthetic data, issuer HS8 imputation, cohort/production/ranking/CORE-672 changes or PR merge; UNKNOWN neither PASS nor FAIL.
