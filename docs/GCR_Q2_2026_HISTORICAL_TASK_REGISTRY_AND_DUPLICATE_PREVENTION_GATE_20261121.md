@@ -2197,3 +2197,13 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - Bounded result: no new distinct official route found for checked IDN/MYS candidates; this is not a claim that all 63 routes are exhausted. Next-country selection remains OPEN pending a full remaining-cohort matrix/registry/queue route-history scan. No forced country selection.
 - Report: docs/GCR_CONTINUATION470_RESEARCH_VERIFICATION85_PART1_CHINA_SAFE_REVISION_ROUTE_AND_NEXT_COUNTRY_PREFLIGHT_20261208.md; report commit 45dc23ffd36d3528f7db9cd38ae508a46e20d8dc; report blob dff8863f91913cd675a255852040b3cc86d1f5f8.
 - ₹0; fixed 63 cohort and all production invariants unchanged; UNKNOWN neither PASS nor FAIL; no PR merge or production integration.
+
+
+## C497 duplicate-prevention / task registry entry (2026-12-08)
+- Completed bounded UAE crude trade-to-issuer-market bridge using exact four Library FY25-26 workbooks, C492 accepted pair QA, C485/C490 existing event study and C495 9-row market-adjusted returns.
+- Do NOT rerun: UAE Import Value/Quantity 12/12 pair QA; C492 strict-HS8 audit; C485/C490 event-study/H0 reconciliation; C495 RBI turnover/confounder audit; C497 arithmetic totals and existing 9-row return aggregation.
+- New C497 evidence: HS27090010 India imports from UAE USD15.11732008bn / 27.316298328bn KGS. HPCL Murban, IOC Abu Dhabi Murban/Upper Zakum/ADNOC and BPCL Upper Zakum procurement-channel evidence. Issuer-level share/tonnage of national trade remains UNKNOWN. Event response heterogeneous and descriptive only.
+- TIA UAE receipt remains NOT_CAPTURED; do not claim workbook bytes/hash are a TIA extraction receipt.
+- Next unique task: audit public issuer disclosures for UAE/Middle East sourcing share/volume, refinery throughput, crude costs/inventory and product cracks; match disclosure period to event windows. No pro-rata attribution from national HS8 totals. If disclosures do not identify UAE exposure, retain UNKNOWN and close that avenue without inference.
+- Report commit 82b2acaec6f3566d0d3583dcda718bff2ed74a45; data commit 4e9361121dbfb0514475fa18b406521dfd224d72.
+- UAE remains outside fixed-63 denominator. ₹0; official/free only; no synthetic values, paid source, external contact, CAPTCHA bypass or production change.
