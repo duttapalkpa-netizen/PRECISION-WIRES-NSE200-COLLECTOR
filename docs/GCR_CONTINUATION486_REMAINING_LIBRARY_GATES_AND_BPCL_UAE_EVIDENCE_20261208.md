@@ -53,3 +53,11 @@ Next bounded task: search any remaining GitHub Actions artifacts for the missing
 - BPCL official Q4 FY2025-26 transcript: https://www.bharatpetroleum.in/pdf/conferencecallrecording/bpcl-transcript-q4-investor-concall-d4352b.pdf
 
 ₹0 spend; no paid sources, no external contact, no synthetic rows/timestamps, no HS8 issuer imputation, no unsupported source promotion, no production/ranking/cohort/CORE-672/engine changes, no workflow dispatch or PR merge; UNKNOWN neither PASS nor FAIL.
+
+
+## 6. GitHub Actions artifact inventory scan
+- Enumerated all 2,578 listed repository Actions artifacts across 26 API pages and filtered artifact names for `TIA`, `DGCIS`, `UAE`, `FBIL`, `NIFTY`, `index`, `RBI`, `macro-geo` and FX terms.
+- No artifact named for a UAE TIA receipt/export, DGCIS UAE query, or UAE GCR event study was found.
+- Relevant existing artifact families are: `macro-geo-p0-event-study/recovery` (through 22-Nov); `fbil-reference-probes-*` (11-Nov; already documented as October-window reference-rate probes); `niftyindices-p0-historical-probe` and `nse-historical-index-vix-probe` (02-Nov; probe artifacts, not a preserved selected historical OHLC export); `rbi-dbie-*-gsec*` and `fbil-daily-10y-provenance-audit` (G-sec/yield provenance, not USD/INR reference-rate raw files); `nse-market-microstructure-200-session-partial-evidence` (03-Nov; separate market-microstructure evidence).
+- Other GCR-named artifacts in the scanned inventory are for Philippines, Malaysia, Thailand and other country cohorts, not UAE. No artifact family supplies the missing UAE TIA receipt or original NIFTY index OHLC payload.
+- This closes the bounded GitHub Actions artifact-name inventory check; it does not prove no unlabelled binary could exist outside the listed artifacts, but no matching artifact/manifest was found.
