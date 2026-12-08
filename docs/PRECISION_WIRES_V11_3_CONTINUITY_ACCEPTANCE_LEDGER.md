@@ -2744,3 +2744,16 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - C471 report: docs/GCR_CONTINUATION471_RESEARCH_VERIFICATION85_PART2_SAUDI_CRUDE_OIL_IOC_MARKET_EVENT_20261208.md; commit 7a538498956de420dc816fc99e7e055f84537558.
 - Next: reuse this cluster; compare only already-evidenced fixed-63 crude-source countries (Russia/Iraq/UAE) and listed issuers; require HS8 product + direct issuer link + dated event + aligned official market evidence. No unsupported issuer allocation or stock signal.
 - ₹0; official/free sources; no synthetic data, external contact, BOP/IMF route, production changes or PR merge. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged. UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 85 — Part 3 / GCR Continuation 472 (2026-12-08)
+- User-directed scope: Russia, Iraq and UAE crude supply chains; only Trade → Commodity → Indian Listed Company → Stock Market Impact. These countries remain outside the fixed-63 BOP denominator in the recovered priority-layer record; no cohort change.
+- FY2025-26 Ministry of Commerce trade-data-based country volume snapshot: Russia 81.0 MT / 31.2%; Iraq 47.1 MT / 18.1%; UAE 27.3 MT / 10.5%. Combined 155.4 MT / 59.8% of India's crude imports. HS8 Indian tariff product identity 27090010 confirmed; exact per-country HS8 Value/Quantity rows not captured. Calendar-2025 WITS/UN Comtrade partner values are HS4 2709 and kept separate from FY data.
+- Russia: BPCL Q2 FY27 Russian grades approx. 37% of company crude procurement mix; BPCL expected lower Nov purchases due freight/premium economics. IOC Jan-2026 Russian cargo purchases reported from non-sanctioned suppliers; current exact company HS8 allocation UNKNOWN.
+- Iraq: BPCL–Trafigura Basrah term supply starts Apr-2026; IOC annual Iraq agreement for 2025 was 21 MT (12 firm + 9 optional); Indian Consulate Erbil records SOMO engagement with IOCL/HPCL/BPCL. FY26-27 company liftings UNKNOWN.
+- UAE: HPCL purchased 4m barrels of UAE Murban for Aug-2026 delivery; IOC purchased 2m barrels of Upper Zakum in ADNOC tender. Current company HS8 allocation UNKNOWN.
+- Nov-2026 Kpler-derived estimates: Russia India supply down 15% MoM to 1.7m bpd; Iraq up to approx. 0.776–0.82m bpd; UAE approx. 0.5m bpd. These are third-party shipment estimates, not final customs data.
+- 07-Dec-2026 secondary market snapshot vs Nifty +0.87%: IOC +0.48% (relative -0.39pp), BPCL +0.41% (-0.46pp), HPCL +0.49% (-0.38pp), MRPL +1.67% (+0.80pp). MRPL is peer comparator only; no direct country sourcing attribution. Event causal impact and H+1/H+3/H+5 UNKNOWN / NOT_ESTABLISHED.
+- C472 report: docs/GCR_CONTINUATION472_RESEARCH_VERIFICATION85_PART3_RUSSIA_IRAQ_UAE_CRUDE_SUPPLY_CHAIN_20261208.md; commit cc6a35056c038769a6daad93705413b29effc76d.
+- Next: capture official TIA/DGCIS FY25-26 country×HS8 27090010 Value/Quantity exports with receipt/timezone/mapping vintage/hashes; then align event timestamps with NSE UDiFF bhavcopy, Nifty Energy/Nifty50, crude benchmarks and INR for H+0/H+1/H+3/H+5. Reuse existing company procurement evidence; no duplicate retrieval.
+- ₹0; no HS8 imputation, synthetic data, guessed company allocation, production change or PR merge. Fixed 63 and all V11.3 invariants unchanged; Peru remains paused; UNKNOWN neither PASS nor FAIL.
