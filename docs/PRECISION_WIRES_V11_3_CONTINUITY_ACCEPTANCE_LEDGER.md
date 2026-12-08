@@ -2770,3 +2770,16 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Report: docs/GCR_CONTINUATION473_RESEARCH_VERIFICATION86_PART2_RUSSIA_IRAQ_HS8_CRUDE_TRADE_LINKAGE_20261208.md; report commit 17a4a189036e5b5fefac1752664e5ff618a3d43f; report blob d78fb0401001fe827c273369b4da8226dc7066dc.
 - Next single action: recover UAE FY2025-26 HS8 27090010 Import Value and Volume with TIA receipt, captcha-completed export evidence, extraction timestamp/timezone, mapping vintage and SHA-256; then perform one aligned official NSE event-window join across all three origins.
 - ₹0; free official sources only; fixed 63-country cohort and V11.3 production invariants unchanged; UNKNOWN neither PASS nor FAIL; no PR merge or production integration.
+
+
+## Research Verification 86 — Part 3 / GCR Continuation 474 (2026-12-08)
+- New work: rechecked Library for UAE/U ARAB EMTS FY2025-26 HS8 27090010 Value+Volume pair; no matching pair found.
+- Verified official public TIA extraction route and exact filters: FY2025-26; country U ARAB EMTS; Import; HS8; HS27090010 Petroleum Crude; Value+Volume; USD million / INR crore. Submit/filter receipt and Excel/CSV download require CAPTCHA. TIA FAQ confirms DGCIS source, HS8 India-specific classification, and the CAPTCHA requirement. Use the 2025-26 DGCIS mapping file, not current 2026-27 mapping.
+- Verified official TradeStat EIDB alternative: Commodity × Country-wise Import dashboard, data availability 2017-18 to 2025-26; public page requires interactive form submission for result.
+- Context-only external cross-check: WITS/UN Comtrade CY2025 HS4 2709 reports UAE USD14.973bn / 26.655 MT; total India CY2025 HS4 2709 USD138.860bn / 262.977 MT; UAE shares approx 10.78% value / 10.14% quantity. This is calendar-year HS4 only; not a substitute for FY25-26 HS8 and must not be combined with Russia/Iraq HS8 totals.
+- No new official issuer-specific allocation or NSE event-window proof. UAE issuer leads HPCL/IOC reused from prior evidence; company-specific allocation UNKNOWN; H+0/H+1/H+3/H+5 NOT_TESTED; no causal market-impact conclusion.
+- Part 3 acceptance: official extraction route/filter set VERIFIED; UAE exact FY25-26 HS8 capture BLOCKED pending CAPTCHA-completed extraction; company allocation UNKNOWN; event study NOT_TESTED; Part 3 PARTIAL.
+- Report: docs/GCR_CONTINUATION474_RESEARCH_VERIFICATION86_PART3_UAE_HS8_EXTRACTION_ROUTE_20261208.md; commit 813c87ad6fda55fa21e6d42ed0b1bc93947e7a38.
+- Next: obtain UAE TIA Value+Volume export and filter receipt/screenshot; validate 12-month coverage, unit, 2025-26 mapping and SHA-256; then proceed to aligned NSE event-window join.
+- Communication rule requested by user: keep each part concise; state each finding only once; do not repeat prior-part summaries or completed PASS evidence unless needed for audit; continue directly from ledger's next action.
+- ₹0, no paid APIs/subscriptions, no external contact, no production/cohort changes, no PR merge; UNKNOWN neither PASS nor FAIL.
