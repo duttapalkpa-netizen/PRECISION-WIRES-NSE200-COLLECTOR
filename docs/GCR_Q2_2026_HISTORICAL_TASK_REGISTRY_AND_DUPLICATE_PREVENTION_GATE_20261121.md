@@ -2207,3 +2207,13 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - Next unique task: audit public issuer disclosures for UAE/Middle East sourcing share/volume, refinery throughput, crude costs/inventory and product cracks; match disclosure period to event windows. No pro-rata attribution from national HS8 totals. If disclosures do not identify UAE exposure, retain UNKNOWN and close that avenue without inference.
 - Report commit 82b2acaec6f3566d0d3583dcda718bff2ed74a45; data commit 4e9361121dbfb0514475fa18b406521dfd224d72.
 - UAE remains outside fixed-63 denominator. ₹0; official/free only; no synthetic values, paid source, external contact, CAPTCHA bypass or production change.
+
+
+## C498 duplicate-prevention / task registry entry (2026-12-08)
+- Completed bounded HPCL/IOC/BPCL issuer financial materiality audit for UAE crude lane.
+- Do NOT repeat: HPCL FY26 throughput/GRM/grade diversification extraction; IOC Q2 FY27 24% Middle East / 87% spot sourcing and 18.1 MMT throughput / $18.52 net SAED GRM extraction; BPCL Q2 FY27 Abu Dhabi 17% procurement mix / inventory / throughput / GRM extraction; C498 cross-issuer comparison and event-exposure matching gate.
+- Preserve distinctions: HPCL UAE annual share UNKNOWN; IOC 24% is Middle East, not UAE; BPCL 17% is Abu Dhabi-origin Q2 crude procurement mix, not annual share and not tonnage. No pro-rata HS8 allocation.
+- No matched issuer × event-date UAE exposure panel; causal stock attribution NOT_AUTHORIZED. Do not repeat C497 event-study or C495 RBI turnover audit.
+- Remaining dependencies: TIA UAE extraction receipt + exact query payload + timestamp/timezone + download receipt/official response manifest; new issuer-published UAE grade/cargo volumes and matched dates; only then reopen event linkage.
+- C498 report commit b40efde576abdd03d2213ed5fe99700bb107b1a4; dataset commit 0def57d5cfd244503ab1372c632a8820f78c6f0c.
+- ₹0; official/free only; no production integration, no fixed-63 denominator changes, no invariant changes.
