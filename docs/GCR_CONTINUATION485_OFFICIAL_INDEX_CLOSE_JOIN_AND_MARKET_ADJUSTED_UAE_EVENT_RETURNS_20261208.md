@@ -64,7 +64,7 @@ Reuters/ET update 09:50:58 IST, before NSE cash close; tender contains 3m barrel
 ## 6. Reproducible output
 - CSV: `data/gcr/GCR_UAE_EVENT_MARKET_ADJUSTED_RETURNS_20261208.csv`
 - 9 event-symbol rows; 3 event anchors × 3 listed refiners.
-- CSV SHA-256: `d0eee7855c4272bd750f5cf7e742f437f5d3f93201854999b8419c81f316ba02`.
+- CSV SHA-256: `83f5e9826e66cd173a0834cbe2a9fb1df3410c805aa871d6ed3280eae7f1455a` (verified against the compact 9-row GitHub CSV bytes).
 - Commit: `9b57bdc509bfe977400d30c54d85d0ecdbfea95d`.
 - Source hashes: raw stock archive `3c15ceb5cd6cb3270515090eb8393d22f8ca609a6032d0d7e128c5b78fb57494`; index panel `8af9e085fb68844a89cf185c933a0433f1423eb99408a4e0f3c21046aa98ed34`; containing P0 ZIP `556c34423aaaa9b50033098136a662e6546f9922f10aa1a7fcb8a43b8c9b660d`.
 
@@ -92,3 +92,12 @@ Next task: locate the already-existing TIA receipt/filter snapshot and original 
 
 ## 9. Invariants
 ₹0; no paid APIs/subscriptions; no external contact; no synthetic rows/timestamps; no HS8 issuer imputation; no Dubai/Middle East-to-UAE substitution; UNKNOWN neither PASS nor FAIL; no production selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 or fixed cohort changes; no workflow dispatch or PR merge.
+
+
+## 10. C486 addendum — BPCL public UAE-origin sourcing evidence (web review)
+- Reuters report dated 03-Nov-2025 states BPCL purchased 2 million barrels of Abu Dhabi Upper Zakum crude for December loading, with ADNOC Trading identified by one source as supplier. This is a company-specific historical UAE-origin cargo report (secondary trade-source reporting), but it is outside the 2026 event windows analysed above.
+- Reuters report dated 21-Jan-2026 says BPCL was in the market under a separate tender for UAE Murban and was expected to finalize it later that week. This is tender intent, not confirmation of a completed cargo.
+- Reuters report dated 16-Jun-2026 says IOC and BPCL together bought a combined 6 million barrels of Abu Dhabi oil so far that month. The report does not disaggregate volume by company; do not allocate any part to BPCL or IOC individually.
+- BPCL's official Q4 FY2025-26 investor-call transcript (20-May-2026) mentions Middle Eastern spot grades such as Murban being available in the market, but does not confirm a completed BPCL UAE purchase or volume.
+- Revised classification: BPCL has historical UAE cargo-specific public-reporting evidence (2m barrels Upper Zakum for Dec-2025 loading) and 2026 UAE tender/combined-purchase context; 2026 BPCL-specific completed cargo quantity and event date remain UNKNOWN. This does not create a BPCL-specific 2026 event-study anchor.
+- Sources: https://economictimes.indiatimes.com/industry/energy/oil-gas/bharat-petroleum-corporation-limited-bpcl-buys-upper-zakum-crude-for-december-to-replace-russian-oil-sources-say/articleshow/125045452.cms ; https://economictimes.indiatimes.com/industry/energy/oil-gas/bpcl-buys-iraqi-oman-crude-via-one-year-import-tenders-sources-say/articleshow/126919155.cms ; https://www.marketscreener.com/news/adnoc-sells-at-least-30-million-barrels-crude-in-supply-boost-sources-say-ce7f5cdfdb81f02c ; https://www.bharatpetroleum.in/pdf/conferencecallrecording/bpcl-transcript-q4-investor-concall-d4352b.pdf
