@@ -45,7 +45,7 @@ Part: Research Verification 90, Part 4
 - 3 event records; source timezone, IST normalization, close relation and H0 decision captured.
 - SHA-256: 7ec64de3130af029b388720f8072fee3fc6e2c95d7d15cf2b231ec1a68c3a97a
 - Report: `docs/GCR_CONTINUATION490_H0_PUBLICATION_TIME_NSE_SESSION_RECONCILIATION_20261208.md`
-- Report SHA-256: 53106321e9950516f5a8bde9c6b35dda093b86710975b6a6599aa5e8c6e5baeb
+- Companion CSV SHA-256: `7ec64de3130af029b388720f8072fee3fc6e2c95d7d15cf2b231ec1a68c3a97a`.
 
 ## 6. Sources
 - Reuters / MarketScreener HK and US editions, HPCL 11-Jun-2026: https://hk.marketscreener.com/news/indian-refiners-bolster-crude-lpg-supplies-despite-iran-conflict-ce7f5cdbd18ff423 ; https://www.marketscreener.com/news/indian-refiners-bolster-crude-lpg-supplies-despite-iran-conflict-ce7f5cdbd18ff423
