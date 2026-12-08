@@ -2795,3 +2795,14 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - NSE official archives routes were identified, but no synchronized official HPCL/IOC/BPCL + Nifty Energy/Nifty50 + crude + USD/INR event-window panel was captured. H+0/H+1/H+3/H+5 NOT_TESTED; causal impact UNKNOWN; no signal.
 - C474 Part 1 report: docs/GCR_CONTINUATION474_RESEARCH_VERIFICATION87_PART1_UAE_HS8_VALUE_QUANTITY_AND_NEXT_EVENT_GATE_20261208.md; report commit 83636490705ae55f2299362c8ce93ef4bd21c5b3.
 - Next: attach TIA filter receipt, extraction timestamp/timezone and 2025-26 mapping evidence; then perform one synchronized official NSE event-window across Russia/Iraq/UAE. ₹0; free official only; no synthetic data, external contact, production/cohort changes or PR merge; UNKNOWN neither PASS nor FAIL.
+
+## Research Verification 87 — Part 2 / GCR Continuation 474 (2026-12-08)
+- Selected BPCL's 26-Oct-2026 Russian-crude sourcing update; Reuters-syndicated Business Standard last updated 2:33 PM IST. CFO statement was made after quarterly earnings; exact statement time and NSE filing timestamp not independently captured.
+- Inspected Library workbook NSE MASTER FILE 4, NSE DATA CENTRE: 52,858 rows, 15 dates 05-Oct to 26-Oct (20-Oct missing; workbook says duplicate of 19-Oct). SHA-256 851c01e3b0ee961475ff690bdb4539e2b07ace41295c9c412ce9d701ca8092b9. Workbook ends on event date; H+1 onward absent.
+- 26-Oct raw returns from PREV_CLOSE to CLOSE: BPCL +2.9970% (7,563,944 shares; delivery 47.69%); HINDPETRO +1.5223%; IOC +1.3634%; MRPL +12.5485% (volume 113,992,434; delivery 8.79%). BPCL exceeded median of three comparison refiners by ~1.475 pp; descriptive peer comparison only, not market-adjusted abnormal return.
+- EIA official daily Brent spot: 26-Oct USD128.12/bbl; 27-Oct 123.10; 28-Oct 119.20; 29-Oct 115.28; 30-Oct 120.15. H+0 commodity control verified.
+- NSE official UDiFF archive route and historical index-data route verified; post-event bhavcopies and Nifty Energy/Nifty50 payload not retrieved. RBI Reference Rate Archive route verified; USD/INR payload for event window not retrieved.
+- Daily H+0 return spans pre- and post-publication trading; event timestamp 2:33 PM IST cannot be isolated from daily bars. H+1/H+3/H+5 NOT_TESTED; causal impact UNKNOWN. Part 2 PARTIAL; no signal.
+- Report: docs/GCR_CONTINUATION474_RESEARCH_VERIFICATION87_PART2_BPCL_EVENT_H0_MARKET_IMPACT_PREFLIGHT_20261208.md; report commit 8abb7e5ca548d7d8ab4bf0f766cd6639b7218213.
+- Next: acquire official NSE UDiFF bhavcopies and Nifty Energy/Nifty50 history for 27-Oct–03-Nov-2026 plus RBI USD/INR references 26-Oct–03-Nov; validate continuity/hash and compute H+1/H+3/H+5 market-adjusted returns. No repeat download of existing 05–26 Oct data.
+- ₹0, official/free only; no paid API, external contact, synthetic data, production/cohort change or PR merge; UNKNOWN neither PASS nor FAIL.
