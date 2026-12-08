@@ -3060,3 +3060,10 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Acceptance: UAE import Value/Quantity row alignment PASS; strict HS8 4,025/4,133 PASS; HS27090010 monthly pair 12/12 PASS; TIA receipt NOT_CAPTURED; FBIL monthly context OFFICIAL MONTHLY CONTEXT PASS only; daily event-window FX raw payload NOT_CAPTURED; RBI interbank OHLC UNKNOWN; issuer-specific UAE procurement UNKNOWN; causal stock impact UNKNOWN. Overall GCR PARTIAL / NOT_ACCEPTED / NOT_100_PERCENT_COMPLETE.
 - Next: do not repeat UAE workbook audit. Obtain existing/user-session TIA receipt/filter summary and original export provenance; obtain official daily FBIL raw reference-rate bytes for 11-Jun, 29-Jul and 13-Aug 2026 with retrieval metadata. No CAPTCHA bypass, protected-session automation, paid source, external contact or monthly-average/mirror substitution.
 - ₹0; official/free sources only; no fabricated rows/timestamps; no HS8 issuer imputation; UNKNOWN neither PASS nor FAIL. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged.
+
+
+### C492 — Exact-byte GitHub read-back addendum (2026-12-08)
+- The C492 CSV and report were updated from the exact retained Library-generated text artifacts, superseding the initial compact-file commits.
+- Final CSV commit: 2e3a0c101cf1508700c85d2acee8c97958fc35c6; exact source-file SHA-256 1da19cc74bc5ab4b2cf6e1b7dbb382a6729933b7f3b2880ba7c9db36e1bd896d; GitHub read-back blob SHA-1 36a2f1b52e110d3a5847038b5ee70259f0a71cd3.
+- Final report commit: 8ac59d6387983feb4d806ed9ec077cd7d749eac3; exact source-file SHA-256 f3ef3e219c12ad315e57b213d7f329915e804fbf66ec5d6b7dab5934b7a9212d; GitHub read-back blob SHA-1 087e59ff7d6b3144600e12abb57cf369b5cd078b.
+- C492 findings and acceptance boundaries unchanged; no prior PASS work, dataset, selector, production code or workflow rerun.
