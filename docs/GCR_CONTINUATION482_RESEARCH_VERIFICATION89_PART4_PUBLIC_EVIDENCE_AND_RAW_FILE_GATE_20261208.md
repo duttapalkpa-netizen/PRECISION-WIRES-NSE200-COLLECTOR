@@ -55,7 +55,7 @@ GCR remains PARTIAL / NOT ACCEPTED / NOT 100% COMPLETE. This is an evidence-acce
 - RBI Reference Rate Archive: https://www.rbi.org.in/scripts/ReferenceRateArchive.aspx
 - NSE Indices Historical Data: https://www.niftyindices.com/reports/historical-data
 - DGCI&S FAQ: https://www.dgciskol.gov.in/faq.aspx
-- Reuters HPCL procurement report (13-Aug-2026): https://www.reuters.com/business/energy/indian-refiners-bolster-crude-lpg-supplies-despite-iran-conflict-2026-06-11/
+- Reuters HPCL procurement report (13-Aug-2026): https://economictimes.indiatimes.com/industry/energy/oil-gas/hpcl-buys-4-million-barrels-of-middle-eastern-crude-traders-say/articleshow/133197659.cms
 - Reuters IOC procurement report (29-May-2026): https://www.reuters.com/business/energy/indian-oil-corp-buys-5-million-barrels-crude-west-africa-middle-east-sources-say-2026-05-29/
 - IndianOil Q2 FY27 transcript: https://iocl.com/admin/uploads/IOCL_Transcript_Q2_26-27_061126.pdf
 
