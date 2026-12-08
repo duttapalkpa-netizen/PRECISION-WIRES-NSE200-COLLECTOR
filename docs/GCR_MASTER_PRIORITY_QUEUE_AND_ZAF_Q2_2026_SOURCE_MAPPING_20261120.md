@@ -3866,3 +3866,10 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - C497 report commit 82b2acaec6f3566d0d3583dcda718bff2ed74a45; structured bridge CSV commit 4e9361121dbfb0514475fa18b406521dfd224d72.
 - Next: public issuer disclosure audit for UAE/Middle East sourcing share/volume, throughput, crude cost/inventory and product cracks; no country-total pro-rata allocation. Preserve fixed-63 and BOP/FX queue statuses.
 - ₹0; no paid sources, synthetic data, external contact, production changes or frozen-invariant changes.
+
+
+## Separate GCR Trade → Commodity → Listed Issuer → Market Impact lane — C498 (2026-12-08)
+- C498 completed bounded issuer materiality disclosure audit after C497. HPCL FY26: throughput 26.04 MMT, GRM $8.79/bbl, 10 new grades/188 basket; no UAE annual share. IOC H1 FY27: Middle East 24%, Saudi and Dubai major, spot 87%; not UAE-specific. BPCL Q2 FY27: Abu Dhabi 17% of Q2 crude procurement; 10.41 MMT throughput; GRM $32.53/bbl pre-SAED / approx $14 post-SAED; crude inventory ~22 days.
+- Do not convert BPCL 17% into tonnage; do not relabel IOC 24% Middle East as UAE; HPCL annual UAE share remains UNKNOWN. No issuer × C497 event-date exposure panel; no causal inference or return recalculation.
+- C498 report commit b40efde576abdd03d2213ed5fe99700bb107b1a4; dataset commit 0def57d5cfd244503ab1372c632a8820f78c6f0c.
+- Next dependencies: user-held UAE TIA extraction receipt/payload/timestamp/response manifest; new official issuer cargo/grade UAE volume disclosures; matched event-time evidence before any event linkage. No repeat of C497/C498 audits. Fixed-63 BOP queue unchanged.
