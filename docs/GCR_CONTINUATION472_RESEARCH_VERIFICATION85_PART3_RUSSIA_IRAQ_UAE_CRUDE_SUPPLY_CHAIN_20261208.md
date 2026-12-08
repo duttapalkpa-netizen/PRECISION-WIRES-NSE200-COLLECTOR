@@ -68,10 +68,10 @@ Secondary market-data cross-check; common same-session Nifty 50 return +0.87%.
 | Indian Oil | IOC | ₹145.00 | +0.48% | 1.40 crore | -0.39 pp |
 | Bharat Petroleum | BPCL | ₹293.60 | +0.41% | 21.93 lakh | -0.46 pp |
 | Hindustan Petroleum | HINDPETRO | ₹381.50 | +0.49% | 16.33 lakh | -0.38 pp |
-| Mangalore Refinery | MRPL | ₹164.10 | +1.67% | 30.27 lakh | +0.80 pp |
+| Mangalore Refinery | MRPL | ₹163.86–₹164.10 (vendor conflict) | +1.52% to +1.67% | approx. 30.27 lakh | +0.65 to +0.80 pp |
 Interpretation:
 - IOC, BPCL and HPCL underperformed Nifty on this single session; MRPL outperformed.
-- MRPL is shown as a listed-refiner sector comparator only; no direct Russia/Iraq/UAE HS8 procurement attribution is asserted for MRPL in this report.
+- MRPL is shown as a listed-refiner sector comparator only; no direct Russia/Iraq/UAE HS8 procurement attribution is asserted for MRPL in this report. Price feeds conflict: Investing.com and Upstox report ₹163.86 (+1.52%), while StockAnalysis reports ₹164.10 (+1.67%); retain a range pending official NSE bhavcopy reconciliation.
 - This 07-Dec snapshot is not a clean event study for the late-November supplier-mix change. No matched pre-event close, multi-session abnormal-return model, crude benchmark control, INR control, refinery peer control or official NSE event-window extraction was completed.
 Decision: one-session price/volume and relative-return snapshot CAPTURED (secondary data); event-caused stock impact UNKNOWN; H+1/H+3/H+5 event-study attribution NOT_ESTABLISHED.
 
