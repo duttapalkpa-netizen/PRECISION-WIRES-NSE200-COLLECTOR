@@ -3907,3 +3907,10 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - No matched nomination/lifting → grade/quantity/loading → vessel/BOL → UAE export → India discharge → named refinery receipt chain. Issuer×event-date exposure unavailable; causal stock attribution not authorized; C495 remains descriptive only.
 - C503 report commit 32c763bc49660ad7eac6b74085143830dfdbea54; dataset commit 5878c1315d9c95df51aa613a751a031574d788bf.
 - Next evidence trigger only: new official commissioning/production/lifting/cargo/terminal/customs/port/refinery record with traceable identifiers and issuer attribution. Do not repeat C499–C502 PASS work absent new evidence. UAE outside fixed-63; BOP/FX queue unchanged; ₹0; invariants unchanged.
+
+
+## Separate GCR Trade → Commodity → Listed Issuer → Market Impact lane — C504 (2026-12-09)
+- C504 completed a bounded new-official-evidence recheck for Ruwais EPS. IndianOil FY2025-26 Annual Report confirms two Onshore Block 1 discoveries through UBPL (Shilaif and Habshan) but does not report Ruwais commissioning, first oil or cargo. Current BPRL Operations page still says development underway/pilot production expected shortly.
+- No new dated EPS commissioning/start-up or achieved first-oil date/volume; no new nomination/lifting, vessel/BOL, UAE export, India discharge or named refinery receipt. Existing C503 forecast/cargo gaps remain; no inference from elapsed Q3-2026 forecast.
+- C504 report commit 3841feea86ec7081b991a4e4a78c4af190e0e87b; dataset commit 57d721c55c608a642347644afb72caf63c09437b.
+- C504 bounded recheck COMPLETE; acceptance PARTIAL. Reopen only on new official commissioning/production/cargo/port/refinery record with traceable identifiers and issuer attribution. C499–C503 PASS work remains closed; UAE remains outside fixed-63; BOP/FX queue unchanged.
