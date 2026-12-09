@@ -2234,3 +2234,12 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - Do NOT repeat C497/C498/C499 issuer audits, C492 UAE HS8 pair QA, C485/C490 event study or C495 9-row event-return panel. Reopen only on new source/version or exact cargo/TIA receipt evidence.
 - TIA NOT_CAPTURED; BPCL actual lift/delivery UNKNOWN; IOC attributable production/cargo UNKNOWN; HPCL annual UAE quantity UNKNOWN; issuer×event-date cargo panel NOT_AVAILABLE; causal attribution NOT_AUTHORIZED.
 - Report commit `3824878d3844bdd1c3724bdd87ed88a827697c4f`; dataset commit `cdb9ee8b9fde1444c5013a2b6760d31a25e9f04b`. GCR remains PARTIAL / NOT_ACCEPTED. ₹0; UAE outside fixed-63; invariants unchanged.
+
+
+## C502 duplicate-prevention / task registry entry (2026-12-09)
+- Completed bounded IOC/Urja Bharat actual-production/lifting/UAE-to-India cargo reconciliation.
+- New checked evidence: BPCL FY26 annual report reports Ruwais FDP approval, FEED completion 27-Mar-2026, ADNOC Early Production approval, Early Production System procurement ongoing and first oil forecast Q3 2026. Current BPRL page still says development underway/pilot production expected shortly. Treat Q3 forecast as elapsed but actual status unconfirmed.
+- IOC discovery well flows at Shilaif/Habshan are not commercial production. IOC NSE RPT records USD11m transfer to UBPL as equity contribution (funding only). EIL report's Ruwais FEED/PMC assignment proves engineering activity only. Q2 FY27 IOC transcript searched with no Ruwais/Urja/Abu Dhabi matches.
+- Do NOT repeat C499/C500 JV/PCA/discovery audit, C501 BPCL cargo audit, UAE HS8 pair QA, C485/C490 event study or C495 return panel absent new evidence.
+- Actual UBPL production and IOC attributable volume UNKNOWN; actual lift UNKNOWN; UAE-to-India cargo/BOL NOT_AVAILABLE; India port/refinery receipt UNKNOWN; event-date exposure NOT_AVAILABLE; causal attribution NOT_AUTHORIZED.
+- Report commit `4c674e6ab6300d9f33f8cf3ec874a3193ab6aedc`; dataset commit `d064d85b4e60b6ae0266aaa679112300ed551ff9`. GCR remains PARTIAL / NOT_ACCEPTED. ₹0; UAE outside fixed-63; invariants unchanged.
