@@ -1,0 +1,26 @@
+task_id,date,series,value,unit,source_class,source_url,status,note
+C507,2026-11-10,LME_Copper_Cash_Settlement,13992.00,USD_per_tonne,SECONDARY_PUBLISHER,https://www.westmetall.com/en/markdaten.php/leistungen/en/home.html?action=table&field=LME_Cu_cash,OBSERVED,Westmetall display; not primary LME payload
+C507,2026-11-11,LME_Copper_Cash_Settlement,13875.50,USD_per_tonne,SECONDARY_PUBLISHER,https://www.westmetall.com/en/markdaten.php/leistungen/en/home.html?action=table&field=LME_Cu_cash,OBSERVED,Westmetall display; not primary LME payload
+C507,2026-11-12,LME_Copper_Cash_Settlement,13712.00,USD_per_tonne,SECONDARY_PUBLISHER,https://www.westmetall.com/en/markdaten.php/leistungen/en/home.html?action=table&field=LME_Cu_cash,OBSERVED,Westmetall display; not primary LME payload
+C507,2026-11-13,LME_Copper_Cash_Settlement,13610.00,USD_per_tonne,SECONDARY_PUBLISHER,https://www.westmetall.com/en/markdaten.php/leistungen/en/home.html?action=table&field=LME_Cu_cash,OBSERVED,Westmetall display; not primary LME payload
+C507,2026-11-16,LME_Copper_Cash_Settlement,13375.00,USD_per_tonne,SECONDARY_PUBLISHER,https://www.westmetall.com/en/markdaten.php/leistungen/en/home.html?action=table&field=LME_Cu_cash,OBSERVED,Westmetall display; not primary LME payload
+C507,2026-11-17,LME_Copper_Cash_Settlement,13225.50,USD_per_tonne,SECONDARY_PUBLISHER,https://www.westmetall.com/en/markdaten.php/leistungen/en/home.html?action=table&field=LME_Cu_cash,OBSERVED,Westmetall display; not primary LME payload
+C507,2026-11-18,LME_Copper_Cash_Settlement,12750.00,USD_per_tonne,SECONDARY_PUBLISHER,https://www.westmetall.com/en/markdaten.php/leistungen/en/home.html?action=table&field=LME_Cu_cash,OBSERVED,Westmetall display; not primary LME payload
+C507,2026-11-19,LME_Copper_Cash_Settlement,12570.00,USD_per_tonne,SECONDARY_PUBLISHER,https://www.westmetall.com/en/markdaten.php/leistungen/en/home.html?action=table&field=LME_Cu_cash,OBSERVED,Westmetall display; not primary LME payload
+C507,2026-11-11,USD_INR_FBIL,93.8075,INR_per_USD,OFFICIAL_EXCHANGE_DISPLAY,https://www.nseindia.in/report-detail/rbi-reference-rate-statistics,DISPLAYED_OBSERVATION,Reference fixing not interbank OHLC; CSV not downloaded
+C507,2026-11-12,USD_INR_FBIL,93.7650,INR_per_USD,OFFICIAL_EXCHANGE_DISPLAY,https://www.nseindia.in/report-detail/rbi-reference-rate-statistics,DISPLAYED_OBSERVATION,Reference fixing not interbank OHLC; CSV not downloaded
+C507,2026-11-13,USD_INR_FBIL,94.1997,INR_per_USD,OFFICIAL_EXCHANGE_DISPLAY,https://www.nseindia.in/report-detail/rbi-reference-rate-statistics,DISPLAYED_OBSERVATION,Reference fixing not interbank OHLC; CSV not downloaded
+C507,2026-11-13,NIFTY50,25144.30,index_points,OFFICIAL_GOVT_SUMMARY,https://dipam.gov.in/resources/pdf/publication/Market_Monitor-13.11.2026.pdf,OBSERVED,Close; DIPAM lists NSE among sources
+C507,2026-11-13,NIFTY_METAL,12647.90,index_points,OFFICIAL_GOVT_SUMMARY,https://dipam.gov.in/resources/pdf/publication/Market_Monitor-13.11.2026.pdf,OBSERVED,Close; DIPAM lists NSE among sources
+C507,2026-11-19,NIFTY50,25514.30,index_points,OFFICIAL_GOVT_SUMMARY,https://www.dipam.gov.in/resources/pdf/publication/Market_Monitor-19.11.2026.pdf,OBSERVED,Close; DIPAM lists NSE among sources
+C507,2026-11-19,NIFTY_METAL,12299.75,index_points,OFFICIAL_GOVT_SUMMARY,https://www.dipam.gov.in/resources/pdf/publication/Market_Monitor-19.11.2026.pdf,OBSERVED,Close; DIPAM lists NSE among sources
+C507,2026-11-12,ADANIENT,2741.50,INR_per_share,SECONDARY_PRICE_SOURCE,https://marketscreen.in/data/ohlcv/ADANIENT/,OBSERVED,Close; raw NSE CM-UDiFF not captured
+C507,2026-11-13,ADANIENT,2688.00,INR_per_share,SECONDARY_PRICE_SOURCE,https://marketscreen.in/data/ohlcv/ADANIENT/,OBSERVED,Close; raw NSE CM-UDiFF not captured
+C507,2026-11-17,ADANIENT,2745.10,INR_per_share,SECONDARY_PRICE_SOURCE,https://marketscreen.in/data/ohlcv/ADANIENT/,OBSERVED,Close; raw NSE CM-UDiFF not captured
+C507,2026-11-19,ADANIENT,2703.10,INR_per_share,SECONDARY_PRICE_SOURCE,https://marketscreen.in/data/ohlcv/ADANIENT/,OBSERVED,Close; raw NSE CM-UDiFF not captured
+C507,2026-11-12,FII_NET,7831,INR_crore,OFFICIAL_GOVT_SUMMARY,https://www.dipam.gov.in/resources/pdf/publication/Market_Monitor-19.11.2026.pdf,OBSERVED,DIPAM daily flow summary
+C507,2026-11-12,DII_NET,-6331,INR_crore,OFFICIAL_GOVT_SUMMARY,https://www.dipam.gov.in/resources/pdf/publication/Market_Monitor-19.11.2026.pdf,OBSERVED,DIPAM daily flow summary
+C507,2026-11-13,FII_NET,5737,INR_crore,OFFICIAL_GOVT_SUMMARY,https://www.dipam.gov.in/resources/pdf/publication/Market_Monitor-19.11.2026.pdf,OBSERVED,DIPAM daily flow summary
+C507,2026-11-13,DII_NET,-2254,INR_crore,OFFICIAL_GOVT_SUMMARY,https://www.dipam.gov.in/resources/pdf/publication/Market_Monitor-19.11.2026.pdf,OBSERVED,DIPAM daily flow summary
+C507,2026-11-17,FII_NET,4195,INR_crore,OFFICIAL_GOVT_SUMMARY,https://www.dipam.gov.in/resources/pdf/publication/Market_Monitor-19.11.2026.pdf,OBSERVED,DIPAM daily flow summary
+C507,2026-11-17,DII_NET,197,INR_crore,OFFICIAL_GOVT_SUMMARY,https://www.dipam.gov.in/resources/pdf/publication/Market_Monitor-19.11.2026.pdf,OBSERVED,DIPAM daily flow summary
