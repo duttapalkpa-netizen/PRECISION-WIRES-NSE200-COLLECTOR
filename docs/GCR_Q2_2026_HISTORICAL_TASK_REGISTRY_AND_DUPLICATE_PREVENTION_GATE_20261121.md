@@ -2281,3 +2281,13 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - Exact Codelco publication time/timezone unknown; alternative pre-event baselines 10-Nov and 11-Nov required. Official NSE raw OHLCV, Nifty Metal/Nifty50, copper benchmark, RBI/FBIL and FPI/DII raw event panel NOT_CAPTURED; market-adjusted/abnormal return NOT_TESTED; causal impact NOT_AUTHORIZED.
 - C506 bounded audit COMPLETE / acceptance PARTIAL. Report commit 493745081936acdd5b05ac288f9c346b86a26d44; dataset commit d6b2adf8a117b29c45c07d7caa715058f0d0a3b4.
 - Reopen only on new official raw market/commodity/FX data or new binding development/offtake/production milestone. ₹0; fixed-63 and frozen invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## C507 duplicate-prevention / task registry entry (2026-12-09)
+- Completed bounded cross-market confounder and relative-return reconciliation for Chile copper / Codelco–KCL Kaburkaala exploration MoU / ADANIENT.
+- New: Westmetall LME cash diagnostic 12→19 Nov -8.328% (secondary); NSE FBIL USD/INR display 93.7650 (12-Nov) → 94.1997 (13-Nov), +0.464% (reference fixing, not interbank OHLC); DIPAM official Market Monitor 13-Nov and 19-Nov NIFTY50/NIFTY METAL closes; DIPAM 19-Nov FII/DII summary for 12–18 Nov.
+- From 12-Nov ADANIENT close anchor ₹2,741.50: H+1 -1.951%, H+3 +0.131%, H+5 -1.401%. Simple excess vs NIFTY50/NIFTY METAL: H+1 -1.339pp/-0.975pp; H+3 -0.217pp/+2.028pp (secondary benchmark values); H+5 -2.250pp/+2.301pp (DIPAM index summaries; ADANIENT secondary). No beta-adjustment, abnormal-volume test or causal estimate.
+- Do NOT repeat C425 HS8 pair/supply chain, C457 issuer financial materiality, C506 catalyst identity/price window, or C507 commodity/FX/benchmark/flow reconciliation absent a new source version or raw-file payload.
+- Official NSE CM-UDiFF and Nifty Indices CSV bytes/hashes, FBIL CSV payload/hash and official LME raw data NOT_CAPTURED. Causal impact NOT_AUTHORIZED; C507 acceptance PARTIAL.
+- Report commit a3540a83ad9bd8f1fc6eadc4d017ec9a17976c43; dataset commit 5d67715026ad17e35a106f55896bc957bb6ae35b. Next valid action C508: raw official data retrieval/read-back, SHA-256, schema/row QA, then adjusted event study.
+- ₹0; Chile fixed-63; all frozen invariants unchanged; UNKNOWN neither PASS nor FAIL.
