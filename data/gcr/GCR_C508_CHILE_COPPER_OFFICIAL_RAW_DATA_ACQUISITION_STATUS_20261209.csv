@@ -1,0 +1,7 @@
+source,required_window,status,raw_bytes_captured,sha256,schema_qa,row_qa,notes
+NSE CM-UDiFF,2026-11-10;11;12;13;16;17;18;19,NOT_CAPTURED,NO,,BLOCKED,BLOCKED,Official date selector confirmed; direct archive payload not obtained
+Nifty Indices NIFTY50,2026-11-10 to 2026-11-19,NOT_CAPTURED,NO,,BLOCKED,BLOCKED,Official CSV workflow confirmed; selected CSV not obtained
+Nifty Indices NIFTY METAL,2026-11-10 to 2026-11-19,NOT_CAPTURED,NO,,BLOCKED,BLOCKED,Official CSV workflow confirmed; selected CSV not obtained
+FBIL USDINR,2026-11-10 to 2026-11-19,PARTIAL_DISPLAY_ONLY,NO,,NOT_APPLICABLE,NOT_APPLICABLE,Visible official NSE page values 11-Nov 93.8075; 12-Nov 93.7650; 13-Nov 94.1997; CSV/hash absent
+LME Copper Official Prices,2026-11-10 to 2026-11-19,NOT_CAPTURED,NO,,BLOCKED,BLOCKED,Official free/current-year and historical access route identified; no dated payload captured; no paid data
+Westmetall Copper Cash,2026-11-10 to 2026-11-19,SECONDARY_ONLY,NO,,NOT_APPLICABLE,NOT_APPLICABLE,Reuse C507 diagnostic only; not promoted to official source
