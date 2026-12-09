@@ -3209,3 +3209,15 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - C503 dataset: data/gcr/GCR_C503_RUWAIS_EPS_FIRST_OIL_CARGO_LINKAGE_20261209.csv; commit 5878c1315d9c95df51aa613a751a031574d788bf.
 - C503 bounded verification COMPLETE; acceptance PARTIAL. GCR remains PARTIAL / NOT_ACCEPTED / NOT_100_PERCENT_COMPLETE. Reopen only on new official commissioning/production/cargo/terminal/customs/port/refinery record with traceable dates, quantity, grade, vessel/BOL and issuer attribution.
 - ₹0; free/public only; UAE outside fixed-63; BOP/FX queue unchanged; Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged. UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 94 — C504 / GCR Ruwais EPS New Official Evidence Recheck (2026-12-09)
+- Preflight re-read current Master Ledger, GCR Master Priority Queue, Historical Task Registry, C503 report and C503 dataset. C499–C503 PASS work was reused unchanged; no duplicate ownership/PCA/discovery/FDP/FEED, UAE HS8 QA, C485/C490 event study or C495 return-panel work.
+- New official issuer cross-check: IndianOil FY2025-26 Annual Report states two Abu Dhabi Onshore Block 1 discoveries through UBPL (unconventional Shilaif and conventional Habshan). It does not report Ruwais EPS commissioning, Ruwais first oil, or a Ruwais cargo. Discovery evidence is not commercial production.
+- Current official BPRL Operations page still says Ruwais development is underway and pilot production is expected shortly; no dated commissioning/start-up milestone, first-oil date/volume, lifting or cargo ID. BPCL FY26 Q3-2026 first-oil forecast carried forward from C502/C503; elapsed forecast is not proof of delay, cancellation or achieved first oil.
+- No new traceable nomination/lifting → grade/quantity/loading → vessel/BOL → UAE export → India discharge → named refinery receipt chain. Lower Zakum production/entitlement and Shilaif/Habshan discovery tests are not Ruwais proxies.
+- C504 bounded recheck COMPLETE; acceptance PARTIAL. EPS commissioning NOT_VERIFIED; Ruwais first oil UNKNOWN/NOT_CONFIRMED; cargo chain NOT_LINKED; issuer×event-date exposure NOT_AVAILABLE; causal attribution NOT_AUTHORIZED. C495 remains DESCRIPTIVE_ONLY. GCR remains PARTIAL / NOT_ACCEPTED / NOT_100_PERCENT_COMPLETE.
+- C504 report: docs/GCR_CONTINUATION504_RUWAIS_EPS_NEW_OFFICIAL_EVIDENCE_RECHECK_20261209.md; commit 3841feea86ec7081b991a4e4a78c4af190e0e87b.
+- C504 dataset: data/gcr/GCR_C504_RUWAIS_EPS_OFFICIAL_EVIDENCE_RECHECK_20261209.csv; commit 57d721c55c608a642347644afb72caf63c09437b.
+- Reopen only on new dated official commissioning/production or traceable cargo/terminal/customs/port/refinery evidence with issuer attribution. Do not repeat C499–C503 completed work absent a new source/version.
+- ₹0; official/free only; UAE outside fixed-63; BOP/FX queue unchanged; Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged. UNKNOWN neither PASS nor FAIL.
