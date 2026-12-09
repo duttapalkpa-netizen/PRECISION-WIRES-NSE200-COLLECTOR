@@ -2262,3 +2262,12 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - C504 status: bounded recheck COMPLETE; acceptance PARTIAL; EPS commissioning NOT_VERIFIED; Ruwais first oil UNKNOWN/NOT_CONFIRMED; cargo chain NOT_LINKED; issuer×event-date exposure NOT_AVAILABLE; causal attribution NOT_AUTHORIZED. C495 remains DESCRIPTIVE_ONLY.
 - Report commit 3841feea86ec7081b991a4e4a78c4af190e0e87b; dataset commit 57d721c55c608a642347644afb72caf63c09437b. Next trigger: new dated official commissioning/production or traceable cargo/terminal/customs/port/refinery record with issuer attribution.
 - ₹0; official/free only; UAE outside fixed-63; no BOP/FX queue reorder; all production invariants unchanged. UNKNOWN neither PASS nor FAIL.
+
+
+## C505 duplicate-prevention / task registry entry (2026-12-09)
+- Completed project-identity disambiguation for the two similarly named UAE Ruwais developments.
+- UBPL/BPRL/IndianOil Onshore Block 1 Ruwais is the crude-oil/equity-oil project. ADNOC Ruwais Diyab is a separate unconventional natural-gas development announced with FID on 2-Nov-2026 and gas output forecast from 2029. Ruwais Diyab is NOT eligible evidence for UBPL crude EPS commissioning, first oil or cargo.
+- BPRL current official page still says Ruwais development underway/pilot production expected shortly; actual first-oil date/volume remains UNKNOWN. Cargo chain remains NOT_LINKED.
+- Do NOT repeat C499–C504 ownership/PCA/FDP/FEED, discovery, cargo or event-return work absent a new source/version. New task scope was identity collision prevention only.
+- C505 identity QA COMPLETE / PASS for this narrow control; GCR remains PARTIAL / NOT_ACCEPTED. Report commit 01c65c13d4f9325972f0eb44b9d81e43c8e0f400; dataset commit 946ef27e5c33a8ccde448cf1f9c4a9fa828d2186.
+- Next valid trigger: a dated official record explicitly identifying UBPL / Onshore Block 1 / Ruwais Field and achieved crude-oil production or cargo chain. ₹0; fixed-63 and all invariants unchanged.
