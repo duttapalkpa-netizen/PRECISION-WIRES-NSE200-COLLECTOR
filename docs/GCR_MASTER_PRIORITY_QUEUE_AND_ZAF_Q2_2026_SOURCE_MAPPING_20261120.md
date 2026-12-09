@@ -3914,3 +3914,10 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - No new dated EPS commissioning/start-up or achieved first-oil date/volume; no new nomination/lifting, vessel/BOL, UAE export, India discharge or named refinery receipt. Existing C503 forecast/cargo gaps remain; no inference from elapsed Q3-2026 forecast.
 - C504 report commit 3841feea86ec7081b991a4e4a78c4af190e0e87b; dataset commit 57d721c55c608a642347644afb72caf63c09437b.
 - C504 bounded recheck COMPLETE; acceptance PARTIAL. Reopen only on new official commissioning/production/cargo/port/refinery record with traceable identifiers and issuer attribution. C499–C503 PASS work remains closed; UAE remains outside fixed-63; BOP/FX queue unchanged.
+
+
+## Separate GCR Trade → Commodity → Listed Issuer → Market Impact lane — C505 (2026-12-09)
+- C505 added a project-name collision control: UBPL/BPRL/IndianOil Onshore Block 1 Ruwais crude-oil field is distinct from ADNOC's Ruwais Diyab unconventional natural-gas development (ADNOC FID announcement 2-Nov-2026; gas output forecast from 2029). Do not admit Ruwais Diyab gas FID/output as UBPL crude first-oil/cargo evidence.
+- BPRL FY26 report supports UBPL 50:50 BPRL/IOCL subsidiary JV, Ruwais equity-oil rights and FDP/PCA; current BPRL status remains development underway/pilot expected shortly. No achieved first-oil date/volume or cargo chain established.
+- C505 report commit 01c65c13d4f9325972f0eb44b9d81e43c8e0f400; dataset commit 946ef27e5c33a8ccde448cf1f9c4a9fa828d2186.
+- Identity-disambiguation PASS applies only to project identity QA; GCR acceptance remains PARTIAL. UAE remains outside fixed-63; BOP/FX queue unchanged.
