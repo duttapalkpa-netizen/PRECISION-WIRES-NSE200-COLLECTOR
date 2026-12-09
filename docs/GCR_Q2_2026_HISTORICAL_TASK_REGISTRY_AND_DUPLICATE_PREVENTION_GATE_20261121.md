@@ -2271,3 +2271,13 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - Do NOT repeat C499–C504 ownership/PCA/FDP/FEED, discovery, cargo or event-return work absent a new source/version. New task scope was identity collision prevention only.
 - C505 identity QA COMPLETE / PASS for this narrow control; GCR remains PARTIAL / NOT_ACCEPTED. Report commit 01c65c13d4f9325972f0eb44b9d81e43c8e0f400; dataset commit 946ef27e5c33a8ccde448cf1f9c4a9fa828d2186.
 - Next valid trigger: a dated official record explicitly identifying UBPL / Onshore Block 1 / Ruwais Field and achieved crude-oil production or cargo chain. ₹0; fixed-63 and all invariants unchanged.
+
+
+## C506 duplicate-prevention / task registry entry (2026-12-09)
+- Completed bounded official catalyst and preliminary market-response audit for Chile copper → Codelco → Kutch Copper → Adani Enterprises (NSE ADANIENT).
+- Official event: Codelco release dated 11-Nov-2026; Adani NSE filing 12-Nov-2026 08:22:23 IST; Kaburkaala MoU is strategic exploration only, not a producing mine or contracted supply volume.
+- Reused C425 Chile HS8/supply-chain bridge and C457 AEL Copper segment materiality. Do NOT repeat four-file pair QA, copper basket sums, Codelco/KCL relationship audit or AEL Q2/H1 FY27 segment extraction absent a new source/version.
+- Preliminary secondary ADANIENT OHLCV observations show event/H+1/H+3/H+5 cumulative returns from 11-Nov close of +0.995%/-0.976%/+1.127%/-0.420%; event-day volume lower by 30.46% vs prior session. Secondary data are diagnostic only and not accepted as raw NSE.
+- Exact Codelco publication time/timezone unknown; alternative pre-event baselines 10-Nov and 11-Nov required. Official NSE raw OHLCV, Nifty Metal/Nifty50, copper benchmark, RBI/FBIL and FPI/DII raw event panel NOT_CAPTURED; market-adjusted/abnormal return NOT_TESTED; causal impact NOT_AUTHORIZED.
+- C506 bounded audit COMPLETE / acceptance PARTIAL. Report commit 493745081936acdd5b05ac288f9c346b86a26d44; dataset commit d6b2adf8a117b29c45c07d7caa715058f0d0a3b4.
+- Reopen only on new official raw market/commodity/FX data or new binding development/offtake/production milestone. ₹0; fixed-63 and frozen invariants unchanged; UNKNOWN neither PASS nor FAIL.
