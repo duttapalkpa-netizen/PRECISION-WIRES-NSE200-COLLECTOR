@@ -3942,3 +3942,9 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Official raw NSE CM-UDiFF, Nifty Indices CSV, FBIL CSV bytes/hash and official LME payload NOT_CAPTURED; abnormal volume and regression NOT_TESTED. C507 acceptance PARTIAL; GCR remains PARTIAL.
 - Report commit a3540a83ad9bd8f1fc6eadc4d017ec9a17976c43; dataset commit 5d67715026ad17e35a106f55896bc957bb6ae35b.
 - Next: C508 official raw-file acquisition and QA for 10–19 Nov event window; then adjusted event study. Do not repeat C425/C457/C506/C507. Fixed-63 and frozen invariants unchanged.
+
+
+## C508 — Next queue state (2026-12-09)
+- C508 official raw market-data acquisition/gap audit completed with PARTIAL status. Required NSE CM-UDiFF, Nifty50/Nifty Metal CSV and FBIL CSV payload/hash remain NOT_CAPTURED; LME official daily payload NOT_CAPTURED. No beta adjustment or 20-session abnormal-volume test run.
+- Next action remains raw official payload retrieval/read-back and SHA-256/schema/row QA; then adjusted event study. Do not repeat C425/C457/C506/C507.
+- C508 report docs/GCR_CONTINUATION508_CHILE_COPPER_OFFICIAL_RAW_MARKET_DATA_ACQUISITION_GAP_AUDIT_20261209.md (commit a879a4089d688b35f26b741c30839d382e88ec55); dataset data/gcr/GCR_C508_CHILE_COPPER_OFFICIAL_RAW_DATA_ACQUISITION_STATUS_20261209.csv (commit 949bc6f3e3b56906976e7519590b42a0fb21bec9). ₹0; fixed-63 and frozen invariants unchanged.
