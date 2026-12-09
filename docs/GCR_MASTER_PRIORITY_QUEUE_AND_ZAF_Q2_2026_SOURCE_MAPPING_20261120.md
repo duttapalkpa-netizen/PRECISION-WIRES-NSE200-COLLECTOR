@@ -3890,3 +3890,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Existing C495 9-row event-return panel reused; no issuer×event-date cargo panel; causal attribution NOT_AUTHORIZED. No return recalculation or production signal.
 - C500 report commit `3824878d3844bdd1c3724bdd87ed88a827697c4f`; dataset commit `cdb9ee8b9fde1444c5013a2b6760d31a25e9f04b`.
 - Next: wait for original TIA receipt/manifest or issuer/cargo-level actual lifting/destination/date evidence; then match exposure to event timestamps. Do not repeat C497–C500 bounded checks without new evidence. UAE remains outside fixed-63 and does not reorder BOP/FX queue; ₹0; all production invariants unchanged.
+
+
+## Separate GCR Trade → Commodity → Listed Issuer → Market Impact lane — C502 (2026-12-09)
+- C502 completed a bounded IOC/Urja Bharat actual-production/lifting/UAE-to-India cargo reconciliation. Reused C499/C500 JV/PCA/discovery evidence; no repeat of ownership/discovery, UAE HS8 QA, C485/C490 event study or C495 event-return panel.
+- New evidence: BPCL FY26 annual report says Ruwais FDP approved, FEED completed 27-Mar-2026, ADNOC approved Early Production request, EPS procurement ongoing, first oil forecast Q3 2026. Current BPRL page still says development underway/pilot production expected shortly. Q3 forecast window elapsed by 9-Dec-2026 but actual status unconfirmed; no assertion of delay or cancellation.
+- IOC filing confirms discovery-well test flows at Shilaif and Habshan, not commercial production. IOC half-year RPT filing records USD11m UBPL equity contribution (development funding only). EIL FY26 report lists Ruwais FEED/PMC assignment (engineering only). IOC Q2 FY27 call checked; no Ruwais/Urja/Abu Dhabi match.
+- Actual UBPL production volume UNKNOWN; IOC attributable production UNKNOWN; actual lift/nomination UNKNOWN; cargo/BOL and UAE-to-India shipment NOT_AVAILABLE; India discharge/refinery receipt UNKNOWN; issuer×event-date exposure NOT_AVAILABLE; causal attribution NOT_AUTHORIZED. C495 remains descriptive only.
+- C502 report commit `4c674e6ab6300d9f33f8cf3ec874a3193ab6aedc`; dataset commit `d064d85b4e60b6ae0266aaa679112300ed551ff9`.
+- Next evidence trigger: source-backed production/lift/cargo/port/refinery records with date, volume, grade, cargo identifier, destination and issuer attribution. Do not repeat C499/C500/C501 completed work. UAE outside fixed-63; BOP/FX queue unchanged; ₹0; invariants unchanged.
