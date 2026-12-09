@@ -3882,3 +3882,11 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - No event-date cargo match; C497 return panel unchanged and descriptive only. No causal estimate.
 - C499 report commit 4418893dbb140ceb5ddcd01a2c5a2ee17bd4cdc5; dataset commit d32d0d8e48c0ad3db74507d9321f7427f51ee913.
 - Next: TIA receipt/manifest and actual cargo lift/destination/date reconciliation; HPCL issuer-level quantity if public. Do not rerun C497/C498/C492/C485/C490/C495. UAE stays outside fixed-63 and does not reorder BOP/FX queue.
+
+
+## Separate GCR Trade → Commodity → Listed Issuer → Market Impact lane — C500 (2026-12-09)
+- C500 completed a bounded Library/source recheck of UAE TIA provenance and issuer cargo delivery. The UAE trade-data folder contains four FY2025-26 Import/Export Value/Quantity workbooks; a distinct TIA extraction receipt, original response manifest, exact filter payload, extraction timestamp/timezone and download receipt were not present in that inspected folder. TIA remains NOT_CAPTURED.
+- BPRL official FY26 Lower Zakum equity-oil entitlement 4.30m barrels remains entitlement only, not actual BPCL cargo lifting/delivery. IOC's UAE Onshore Block 1 has two FY26 discoveries via UBPL and Ruwais development/pilot-production pathway; IOC-attributable production/cargo remains UNKNOWN. HPCL FY26 throughput 26.04 MMT is operational context only; UAE annual volume remains UNKNOWN.
+- Existing C495 9-row event-return panel reused; no issuer×event-date cargo panel; causal attribution NOT_AUTHORIZED. No return recalculation or production signal.
+- C500 report commit `3824878d3844bdd1c3724bdd87ed88a827697c4f`; dataset commit `cdb9ee8b9fde1444c5013a2b6760d31a25e9f04b`.
+- Next: wait for original TIA receipt/manifest or issuer/cargo-level actual lifting/destination/date evidence; then match exposure to event timestamps. Do not repeat C497–C500 bounded checks without new evidence. UAE remains outside fixed-63 and does not reorder BOP/FX queue; ₹0; all production invariants unchanged.
