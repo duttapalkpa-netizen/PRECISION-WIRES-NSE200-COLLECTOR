@@ -2226,3 +2226,11 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - TIA receipt/filter payload/timestamp-timezone/download receipt/official response manifest NOT_LOCATED in bounded search; do not equate source workbook hashes with TIA receipt. HPCL annual UAE quantity UNKNOWN; BPCL 4.30m barrels is entitlement not actual event-date cargo; IOC JV rights not quantified production.
 - No matched issuer × event-date cargo panel; causal attribution NOT_AUTHORIZED. Next gates: original TIA receipt, cargo lifting/destination/date evidence, HPCL issuer volume; reopen event linkage only after matched exposure.
 - Report commit 4418893dbb140ceb5ddcd01a2c5a2ee17bd4cdc5; dataset commit d32d0d8e48c0ad3db74507d9321f7427f51ee913. UAE outside fixed-63; ₹0; all production invariants unchanged.
+
+
+## C500 duplicate-prevention / task registry entry (2026-12-09)
+- C500 bounded Library/source audit completed; acceptance PARTIAL.
+- New checked evidence: UAE Library folder `/GCR Trade Data/United Arab Emirates` has four FY25-26 import/export Value/Quantity workbooks but no separate TIA receipt/manifest/payload/timestamp/download receipt in that inspected folder. BPRL FY26 Lower Zakum entitlement 4.30m barrels is not actual lifting or refinery delivery. IOC UBPL FY26 discoveries and Ruwais development do not prove IOC-attributable production/cargo. HPCL FY26 throughput 26.04 MMT does not identify UAE sourcing share.
+- Do NOT repeat C497/C498/C499 issuer audits, C492 UAE HS8 pair QA, C485/C490 event study or C495 9-row event-return panel. Reopen only on new source/version or exact cargo/TIA receipt evidence.
+- TIA NOT_CAPTURED; BPCL actual lift/delivery UNKNOWN; IOC attributable production/cargo UNKNOWN; HPCL annual UAE quantity UNKNOWN; issuer×event-date cargo panel NOT_AVAILABLE; causal attribution NOT_AUTHORIZED.
+- Report commit `3824878d3844bdd1c3724bdd87ed88a827697c4f`; dataset commit `cdb9ee8b9fde1444c5013a2b6760d31a25e9f04b`. GCR remains PARTIAL / NOT_ACCEPTED. ₹0; UAE outside fixed-63; invariants unchanged.
