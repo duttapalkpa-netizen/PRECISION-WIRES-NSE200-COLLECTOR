@@ -3930,3 +3930,15 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Codelco release exact time/timezone unknown; 11-Nov close may be contaminated. Official NSE raw OHLCV, official Nifty Metal/Nifty50, copper benchmark, RBI/FBIL FX and event-window FPI/DII panel not captured; market-adjusted/abnormal returns NOT_TESTED; causal attribution NOT_AUTHORIZED.
 - C506 report commit 493745081936acdd5b05ac288f9c346b86a26d44; dataset commit d6b2adf8a117b29c45c07d7caa715058f0d0a3b4.
 - C506 bounded audit COMPLETE; acceptance PARTIAL. Next unique action: acquire official raw market/commodity/FX files and then test event-window impact, including 10-Nov and 11-Nov alternative baselines. Do not repeat C425/C457. Fixed-63 and all production invariants unchanged.
+
+
+## Separate GCR Trade → Commodity → Listed Issuer → Market Impact lane — C507 (2026-12-09)
+- C507 completed a bounded cross-market confounder and relative-return reconciliation for Chile copper → Codelco/KCL Kaburkaala exploration MoU → ADANIENT. Reused C425/C457/C506; no repeated HS8/issuer/event identity work.
+- Westmetall LME Copper cash diagnostic: 12-Nov USD13,712/t to 19-Nov USD12,570/t (-8.328%); secondary publisher only, not official LME raw data.
+- NSE FBIL display: USD/INR 93.7650 (12-Nov) to 94.1997 (13-Nov), +0.464%; reference fixing only, CSV bytes/hash not captured.
+- DIPAM official market monitors: 13-Nov NIFTY50 25,144.30 (-0.61%), NIFTY METAL 12,647.90 (-0.98%); 19-Nov NIFTY50 25,514.30 (+1.14%), NIFTY METAL 12,299.75 (+0.63%). DIPAM 19-Nov includes FII/DII flows 12–18 Nov.
+- From 12-Nov ADANIENT close anchor ₹2,741.50: H+1 -1.951%; H+3 +0.131%; H+5 -1.401%. Simple cumulative excess returns: H+1 -1.339pp vs NIFTY50 / -0.975pp vs NIFTY METAL; H+3 -0.217pp / +2.028pp (secondary 17-Nov benchmarks); H+5 -2.250pp / +2.301pp (DIPAM official benchmarks, ADANIENT secondary). No beta adjustment or causal claim.
+- Conclusion: no sustained positive broad-market-adjusted response. Metal-relative outperformance coincides with falling copper/sector index. Causal attribution NOT_AUTHORIZED.
+- Official raw NSE CM-UDiFF, Nifty Indices CSV, FBIL CSV bytes/hash and official LME payload NOT_CAPTURED; abnormal volume and regression NOT_TESTED. C507 acceptance PARTIAL; GCR remains PARTIAL.
+- Report commit a3540a83ad9bd8f1fc6eadc4d017ec9a17976c43; dataset commit 5d67715026ad17e35a106f55896bc957bb6ae35b.
+- Next: C508 official raw-file acquisition and QA for 10–19 Nov event window; then adjusted event study. Do not repeat C425/C457/C506/C507. Fixed-63 and frozen invariants unchanged.
