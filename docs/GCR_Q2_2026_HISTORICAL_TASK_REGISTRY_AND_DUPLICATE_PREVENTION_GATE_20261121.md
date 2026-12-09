@@ -2291,3 +2291,10 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - Official NSE CM-UDiFF and Nifty Indices CSV bytes/hashes, FBIL CSV payload/hash and official LME raw data NOT_CAPTURED. Causal impact NOT_AUTHORIZED; C507 acceptance PARTIAL.
 - Report commit a3540a83ad9bd8f1fc6eadc4d017ec9a17976c43; dataset commit 5d67715026ad17e35a106f55896bc957bb6ae35b. Next valid action C508: raw official data retrieval/read-back, SHA-256, schema/row QA, then adjusted event study.
 - ₹0; Chile fixed-63; all frozen invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+## C508 duplicate-prevention / registry entry (2026-12-09)
+- Completed official source route discovery and acquisition-gap audit for the Chile copper/ADANIENT event window. No official NSE CM-UDiFF or Nifty CSV bytes, no FBIL CSV payload/hash, and no official LME dated payload were captured.
+- FBIL page-visible values 11–13 Nov retained as display-only reference-rate evidence; no raw CSV admission. Westmetall remains secondary only.
+- Do NOT repeat C425/C457/C506/C507. Next valid task is payload retrieval plus byte-preserving SHA-256/schema/row QA, followed by beta-adjusted event study and 20-session abnormal-volume test.
+- C508 execution PARTIAL; raw-data acceptance NOT_ACCEPTED; causal attribution NOT_AUTHORIZED. Report docs/GCR_CONTINUATION508_CHILE_COPPER_OFFICIAL_RAW_MARKET_DATA_ACQUISITION_GAP_AUDIT_20261209.md commit a879a4089d688b35f26b741c30839d382e88ec55; dataset data/gcr/GCR_C508_CHILE_COPPER_OFFICIAL_RAW_DATA_ACQUISITION_STATUS_20261209.csv commit 949bc6f3e3b56906976e7519590b42a0fb21bec9. ₹0; fixed-63 and frozen invariants unchanged.
