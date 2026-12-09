@@ -2243,3 +2243,12 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - Do NOT repeat C499/C500 JV/PCA/discovery audit, C501 BPCL cargo audit, UAE HS8 pair QA, C485/C490 event study or C495 return panel absent new evidence.
 - Actual UBPL production and IOC attributable volume UNKNOWN; actual lift UNKNOWN; UAE-to-India cargo/BOL NOT_AVAILABLE; India port/refinery receipt UNKNOWN; event-date exposure NOT_AVAILABLE; causal attribution NOT_AUTHORIZED.
 - Report commit `4c674e6ab6300d9f33f8cf3ec874a3193ab6aedc`; dataset commit `d064d85b4e60b6ae0266aaa679112300ed551ff9`. GCR remains PARTIAL / NOT_ACCEPTED. ₹0; UAE outside fixed-63; invariants unchanged.
+
+
+## C503 duplicate-prevention / task registry entry (2026-12-09)
+- Completed bounded public-source check for Ruwais EPS commissioning, first oil and UAE-to-India cargo traceability.
+- New/current check: BPRL official Operations page still says Ruwais development underway and pilot production expected shortly. BPCL FY26 report says ADNOC approved Early Production request, EPS procurement ongoing, first oil anticipated Q3 2026. The forecast window has elapsed; no achieved commissioning or first-oil record confirmed. Lower Zakum production must not be used as Ruwais proxy; IOC discovery-well test flows are not commercial production.
+- Do NOT repeat C499–C502 ownership/PCA/discovery/FDP/FEED/issuer/cargo work, UAE HS8 pair QA, C485/C490 event study or C495 return panel absent a new source/version.
+- Nomination/lifting UNKNOWN; cargo grade/quantity/loading terminal/date NOT_AVAILABLE; vessel/BOL NOT_AVAILABLE; UAE export NOT_LOCATED in bounded review; India discharge UNKNOWN; refinery receipt UNKNOWN; issuer×event-date exposure NOT_AVAILABLE; causal attribution NOT_AUTHORIZED.
+- Report commit 32c763bc49660ad7eac6b74085143830dfdbea54; dataset commit 5878c1315d9c95df51aa613a751a031574d788bf. C503 acceptance PARTIAL; GCR remains PARTIAL / NOT_ACCEPTED.
+- Reopen only on new official commissioning/production/cargo/port/refinery evidence with traceable dates, grade, quantity, cargo ID, vessel/BOL and issuer attribution. ₹0; official/free only; UAE outside fixed-63; invariants unchanged.
