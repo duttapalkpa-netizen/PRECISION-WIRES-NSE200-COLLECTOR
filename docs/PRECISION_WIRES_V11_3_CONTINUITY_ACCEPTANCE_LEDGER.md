@@ -3221,3 +3221,14 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - C504 dataset: data/gcr/GCR_C504_RUWAIS_EPS_OFFICIAL_EVIDENCE_RECHECK_20261209.csv; commit 57d721c55c608a642347644afb72caf63c09437b.
 - Reopen only on new dated official commissioning/production or traceable cargo/terminal/customs/port/refinery evidence with issuer attribution. Do not repeat C499–C503 completed work absent a new source/version.
 - ₹0; official/free only; UAE outside fixed-63; BOP/FX queue unchanged; Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged. UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 94 — C505 / GCR Ruwais Project Identity Disambiguation (2026-12-09)
+- Preflight re-read Master Ledger, GCR Master Priority Queue, Historical Task Registry and C503/C504 artifacts. Prior UBPL ownership/PCA/FDP/FEED, BPRL status, cargo and event-return work reused; no duplicate event study, NSE recollection or production integration.
+- New false-positive guard: distinguish (A) UBPL/BPRL/IndianOil UAE Onshore Block 1 Ruwais crude-oil field from (B) ADNOC's 2-Nov-2026 Ruwais Diyab unconventional natural-gas development. ADNOC's announcement concerns gas, with 345 mmscfd forecast from 2029; it is not evidence of UBPL crude-oil EPS commissioning, first oil or cargo.
+- BPRL FY26 annual report identifies UBPL as a 50:50 JV of BPRL/IOCL wholly owned subsidiaries, Ruwais Field equity-oil rights and FDP/PCA status. Current BPRL page says development underway/pilot production expected shortly; no achieved first-oil date/volume. C503/C504 cargo chain remains unlinked.
+- C505 project-identity disambiguation COMPLETE; acceptance PASS for identity-collision control only. GCR remains PARTIAL / NOT_ACCEPTED / NOT_100_PERCENT_COMPLETE; commissioning, cargo, issuer exposure and market impact not upgraded.
+- Report: docs/GCR_CONTINUATION505_RUWAIS_PROJECT_IDENTITY_DISAMBIGUATION_20261209.md; commit 01c65c13d4f9325972f0eb44b9d81e43c8e0f400.
+- Dataset: data/gcr/GCR_C505_RUWAIS_PROJECT_IDENTITY_DISAMBIGUATION_20261209.csv; commit 946ef27e5c33a8ccde448cf1f9c4a9fa828d2186.
+- Future evidence must explicitly identify UBPL / Onshore Block 1 / Ruwais Field and crude-oil achieved milestone or traceable cargo. Keep Ruwais Diyab gas records in a separate identity bucket.
+- ₹0; official/free only; UAE outside fixed-63; BOP/FX queue and all frozen production invariants unchanged. UNKNOWN neither PASS nor FAIL.
