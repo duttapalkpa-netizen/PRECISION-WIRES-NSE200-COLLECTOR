@@ -2252,3 +2252,13 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - Nomination/lifting UNKNOWN; cargo grade/quantity/loading terminal/date NOT_AVAILABLE; vessel/BOL NOT_AVAILABLE; UAE export NOT_LOCATED in bounded review; India discharge UNKNOWN; refinery receipt UNKNOWN; issuer×event-date exposure NOT_AVAILABLE; causal attribution NOT_AUTHORIZED.
 - Report commit 32c763bc49660ad7eac6b74085143830dfdbea54; dataset commit 5878c1315d9c95df51aa613a751a031574d788bf. C503 acceptance PARTIAL; GCR remains PARTIAL / NOT_ACCEPTED.
 - Reopen only on new official commissioning/production/cargo/port/refinery evidence with traceable dates, grade, quantity, cargo ID, vessel/BOL and issuer attribution. ₹0; official/free only; UAE outside fixed-63; invariants unchanged.
+
+
+## C504 duplicate-prevention / task registry entry (2026-12-09)
+- Completed bounded recheck of new official issuer evidence for Ruwais EPS and UBPL first oil/cargo status.
+- New IndianOil FY2025-26 Annual Report evidence confirms two discoveries in Abu Dhabi Onshore Block 1 through UBPL (Shilaif unconventional; Habshan conventional) only; it does not confirm Ruwais EPS commissioning, Ruwais first oil or cargo.
+- Current BPRL Operations page still states development underway/pilot production expected shortly. No dated commissioning/start-up, measured first-oil volume, nomination/lifting, cargo grade/quantity/loading, vessel/BOL, UAE export, India discharge or refinery receipt was located in this bounded recheck.
+- Do NOT repeat C499–C503 ownership/PCA/discovery/FDP/FEED/cargo work, UAE HS8 pair QA, C485/C490 event study or C495 event-return panel absent a new source/version.
+- C504 status: bounded recheck COMPLETE; acceptance PARTIAL; EPS commissioning NOT_VERIFIED; Ruwais first oil UNKNOWN/NOT_CONFIRMED; cargo chain NOT_LINKED; issuer×event-date exposure NOT_AVAILABLE; causal attribution NOT_AUTHORIZED. C495 remains DESCRIPTIVE_ONLY.
+- Report commit 3841feea86ec7081b991a4e4a78c4af190e0e87b; dataset commit 57d721c55c608a642347644afb72caf63c09437b. Next trigger: new dated official commissioning/production or traceable cargo/terminal/customs/port/refinery record with issuer attribution.
+- ₹0; official/free only; UAE outside fixed-63; no BOP/FX queue reorder; all production invariants unchanged. UNKNOWN neither PASS nor FAIL.
