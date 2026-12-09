@@ -3260,3 +3260,14 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Report commit a3540a83ad9bd8f1fc6eadc4d017ec9a17976c43; dataset commit 5d67715026ad17e35a106f55896bc957bb6ae35b.
 - C508 unique next action: acquire/read back official NSE CM-UDiFF raw files and Nifty Indices CSV for 10–19 Nov, FBIL CSV payload with hash, and official LME raw data if available; then beta/market/sector-adjusted event study and 20-session abnormal-volume test. Do not repeat C425/C457/C506/C507.
 - ₹0; Chile fixed-63 unchanged; Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged. UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 94 — C508 / Chile Copper Official Raw Market Data Acquisition Gap Audit (2026-12-09)
+- Preflight re-read ledger, priority queue and registry. C508 confirmed as unique next task; C425/C457/C506/C507 reused, not repeated.
+- NSE CM-UDiFF official archive format/date selector confirmed, but eight date-specific raw ZIP payloads (10, 11, 12, 13, 16, 17, 18, 19 Nov) were not downloaded/read back; no bytes/hash/schema/row QA.
+- Nifty Indices official historical CSV workflow and NIFTY50/NIFTY METAL availability confirmed; date-selected CSVs not captured.
+- NSE FBIL page visible values: 11-Nov 93.8075, 12-Nov 93.7650, 13-Nov 94.1997. CSV bytes/hash absent; later dates not obtained in the current display. Reference fixing only.
+- LME official current-year free next-day data route and historical report purchase route identified. No official dated payload captured; no paid data. Westmetall remains secondary only.
+- C508 report: docs/GCR_CONTINUATION508_CHILE_COPPER_OFFICIAL_RAW_MARKET_DATA_ACQUISITION_GAP_AUDIT_20261209.md; commit a879a4089d688b35f26b741c30839d382e88ec55. Dataset: data/gcr/GCR_C508_CHILE_COPPER_OFFICIAL_RAW_DATA_ACQUISITION_STATUS_20261209.csv; commit 949bc6f3e3b56906976e7519590b42a0fb21bec9.
+- C508 execution PARTIAL; raw-data acceptance NOT_ACCEPTED; adjusted event study and 20-session abnormal-volume baseline NOT_RUN; causal attribution NOT_AUTHORIZED. Next action: obtain official payloads and hash/QA before calculating.
+- ₹0; Chile fixed-63; all production invariants unchanged; UNKNOWN neither PASS nor FAIL.
