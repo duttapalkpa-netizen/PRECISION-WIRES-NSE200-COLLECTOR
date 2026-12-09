@@ -3899,3 +3899,11 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Actual UBPL production volume UNKNOWN; IOC attributable production UNKNOWN; actual lift/nomination UNKNOWN; cargo/BOL and UAE-to-India shipment NOT_AVAILABLE; India discharge/refinery receipt UNKNOWN; issuer×event-date exposure NOT_AVAILABLE; causal attribution NOT_AUTHORIZED. C495 remains descriptive only.
 - C502 report commit `4c674e6ab6300d9f33f8cf3ec874a3193ab6aedc`; dataset commit `d064d85b4e60b6ae0266aaa679112300ed551ff9`.
 - Next evidence trigger: source-backed production/lift/cargo/port/refinery records with date, volume, grade, cargo identifier, destination and issuer attribution. Do not repeat C499/C500/C501 completed work. UAE outside fixed-63; BOP/FX queue unchanged; ₹0; invariants unchanged.
+
+
+## Separate GCR Trade → Commodity → Listed Issuer → Market Impact lane — C503 (2026-12-09)
+- C503 bounded verification of Ruwais Early Production System commissioning, first oil and cargo chain. Current BPRL Operations page still states development underway/pilot production expected shortly; BPCL FY26 report forecast first oil Q3 2026 with EPS procurement ongoing. Q3 window elapsed, achieved commissioning/first oil remains unconfirmed.
+- Do not confuse Lower Zakum FY26 production with UBPL Ruwais. IOC Shilaif/Habshan discovery test flows are not commercial production.
+- No matched nomination/lifting → grade/quantity/loading → vessel/BOL → UAE export → India discharge → named refinery receipt chain. Issuer×event-date exposure unavailable; causal stock attribution not authorized; C495 remains descriptive only.
+- C503 report commit 32c763bc49660ad7eac6b74085143830dfdbea54; dataset commit 5878c1315d9c95df51aa613a751a031574d788bf.
+- Next evidence trigger only: new official commissioning/production/lifting/cargo/terminal/customs/port/refinery record with traceable identifiers and issuer attribution. Do not repeat C499–C502 PASS work absent new evidence. UAE outside fixed-63; BOP/FX queue unchanged; ₹0; invariants unchanged.
