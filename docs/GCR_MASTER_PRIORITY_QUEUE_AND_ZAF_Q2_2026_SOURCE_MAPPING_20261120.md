@@ -3921,3 +3921,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - BPRL FY26 report supports UBPL 50:50 BPRL/IOCL subsidiary JV, Ruwais equity-oil rights and FDP/PCA; current BPRL status remains development underway/pilot expected shortly. No achieved first-oil date/volume or cargo chain established.
 - C505 report commit 01c65c13d4f9325972f0eb44b9d81e43c8e0f400; dataset commit 946ef27e5c33a8ccde448cf1f9c4a9fa828d2186.
 - Identity-disambiguation PASS applies only to project identity QA; GCR acceptance remains PARTIAL. UAE remains outside fixed-63; BOP/FX queue unchanged.
+
+
+## Separate GCR Trade → Commodity → Listed Issuer → Market Impact lane — C506 (2026-12-09)
+- C506 performed a bounded event-window audit for Chile copper → Codelco → Kutch Copper → Adani Enterprises (ADANIENT), reusing C425/C457/C422. No repeated HS8 pair QA or copper segment financial-materiality extraction.
+- Official catalyst: Codelco release 11-Nov-2026 and Adani/NSE filing 12-Nov-2026 08:22:23 IST for Kaburkaala exploration MoU. It is exploration-stage, not production or committed offtake.
+- Preliminary secondary ADANIENT closes: 11-Nov ₹2,714.50; 12-Nov ₹2,741.50; 13-Nov ₹2,688; 17-Nov ₹2,745.10; 19-Nov ₹2,703.10. Cumulative vs 11-Nov: +0.995%, -0.976%, +1.127%, -0.420% respectively for event/H+1/H+3/H+5. Secondary only; no accepted raw NSE hash.
+- Codelco release exact time/timezone unknown; 11-Nov close may be contaminated. Official NSE raw OHLCV, official Nifty Metal/Nifty50, copper benchmark, RBI/FBIL FX and event-window FPI/DII panel not captured; market-adjusted/abnormal returns NOT_TESTED; causal attribution NOT_AUTHORIZED.
+- C506 report commit 493745081936acdd5b05ac288f9c346b86a26d44; dataset commit d6b2adf8a117b29c45c07d7caa715058f0d0a3b4.
+- C506 bounded audit COMPLETE; acceptance PARTIAL. Next unique action: acquire official raw market/commodity/FX files and then test event-window impact, including 10-Nov and 11-Nov alternative baselines. Do not repeat C425/C457. Fixed-63 and all production invariants unchanged.
