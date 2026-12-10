@@ -1,0 +1,78 @@
+import unittest
+from qa.point_in_time_decision_ledger import validate_decision_ledger
+
+SHA = "a" * 64
+CUTOFF = "2026-12-10"
+
+def decision(**overrides):
+    row = {
+        "cutoff_session": CUTOFF, "symbol": "ABC", "isin": "INE000A01000",
+        "security_master_snapshot_sha256": SHA, "raw_dataset_sha256": SHA,
+        "source_manifest_sha256": SHA, "source_vintage": "2026-12-10T10:00:00+05:30",
+        "decision_asof_utc": "2026-12-10T10:30:00+05:30",
+        "feature_max_source_timestamp_utc": "2026-12-10T10:00:00+05:30",
+        "code_sha": SHA, "config_sha": SHA, "selector_id": "RESEARCH_SHADOW",
+        "selector_version": "1", "identity_status": "PASS",
+        "data_provenance_status": "PASS", "universe_status": "PASS",
+        "eligibility_status": "PASS", "eligibility_reason_code": "ELIGIBLE",
+        "selection_status": "SELECTED", "rank": 1, "score": 92.5,
+        "selection_reason_code": "TOP_RANK",
+    }
+    row.update(overrides)
+    return row
+
+def filt(**overrides):
+    row = {
+        "cutoff_session": CUTOFF, "symbol": "ABC", "filter_id": "HISTORY_DEPTH",
+        "filter_status": "PASS", "observed_value": 25, "threshold": 20,
+        "operator": ">=", "reason_code": "THRESHOLD_MET",
+        "evidence_source_id": "panel-row-1",
+        "source_timestamp_utc": "2026-12-10T10:00:00+05:30",
+        "source_vintage": "2026-12-10", "source_sha256": SHA,
+    }
+    row.update(overrides)
+    return row
+
+class DecisionLedgerTests(unittest.TestCase):
+    def test_complete_selected_row_passes(self):
+        r = validate_decision_ledger([decision()], [filt()],
+            {CUTOFF: ["ABC"]}, ["HISTORY_DEPTH"])
+        self.assertEqual(r["status"], "PASS")
+
+    def test_missing_universe_symbol_fails(self):
+        r = validate_decision_ledger([decision()], [filt()],
+            {CUTOFF: ["ABC", "XYZ"]}, ["HISTORY_DEPTH"])
+        self.assertTrue(any("missing_universe_symbol" in x for x in r["issues"]))
+
+    def test_missing_filter_evidence_fails(self):
+        r = validate_decision_ledger([decision()], [],
+            {CUTOFF: ["ABC"]}, ["HISTORY_DEPTH"])
+        self.assertTrue(any("missing_filter_evidence" in x for x in r["issues"]))
+
+    def test_duplicate_decision_key_fails(self):
+        r = validate_decision_ledger([decision(), decision()], [filt()],
+            {CUTOFF: ["ABC"]}, ["HISTORY_DEPTH"])
+        self.assertTrue(any("duplicate_key" in x for x in r["issues"]))
+
+    def test_unknown_hard_gate_blocks_selection(self):
+        r = validate_decision_ledger([decision()], [filt(filter_status="UNKNOWN",
+            reason_code="SOURCE_TIMESTAMP_MISSING", evidence_source_id="")],
+            {CUTOFF: ["ABC"]}, ["HISTORY_DEPTH"])
+        self.assertTrue(any("selected_despite_unresolved_hard_filter" in x for x in r["issues"]))
+
+    def test_unknown_is_not_silently_converted_to_fail(self):
+        r = validate_decision_ledger([decision(identity_status="UNKNOWN",
+            data_provenance_status="UNKNOWN", selection_status="BLOCKED_UNKNOWN",
+            rank=None, score=None)], [filt(filter_status="UNKNOWN",
+            reason_code="RAW_EVIDENCE_MISSING", evidence_source_id="")],
+            {CUTOFF: ["ABC"]}, ["HISTORY_DEPTH"])
+        self.assertTrue(any("unknown_hard_filter_not_blocked" in x for x in r["issues"]) is False)
+
+    def test_feature_timestamp_after_decision_fails(self):
+        r = validate_decision_ledger([decision(
+            feature_max_source_timestamp_utc="2026-12-10T11:00:00+05:30")],
+            [filt()], {CUTOFF: ["ABC"]}, ["HISTORY_DEPTH"])
+        self.assertTrue(any("feature_timestamp_after_decision_asof" in x for x in r["issues"]))
+
+if __name__ == "__main__":
+    unittest.main()
