@@ -3271,3 +3271,17 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - C508 report: docs/GCR_CONTINUATION508_CHILE_COPPER_OFFICIAL_RAW_MARKET_DATA_ACQUISITION_GAP_AUDIT_20261209.md; commit a879a4089d688b35f26b741c30839d382e88ec55. Dataset: data/gcr/GCR_C508_CHILE_COPPER_OFFICIAL_RAW_DATA_ACQUISITION_STATUS_20261209.csv; commit 949bc6f3e3b56906976e7519590b42a0fb21bec9.
 - C508 execution PARTIAL; raw-data acceptance NOT_ACCEPTED; adjusted event study and 20-session abnormal-volume baseline NOT_RUN; causal attribution NOT_AUTHORIZED. Next action: obtain official payloads and hash/QA before calculating.
 - ₹0; Chile fixed-63; all production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+
+## Research Verification 96 — GCR Five-Run Validation Sprint Decision (2026-12-10)
+- User approved exactly five bounded GCR validation phases, C511–C515. Objective: test reproducible Trade → Commodity → Indian Listed Company → Stock Market Impact, not expand research branches or inflate completion.
+- Progress definitions kept separate: historical Overlay V1 5/8 = 62.5% (historical checkpoint only); fixed-63 national-source capture 29/63 = 46.03% (capture ratio only); overall GCR completion NOT_COMPUTABLE / NOT_CERTIFIED.
+- Latest 63-country matrix read-back: 63 rows; DATA_CAPTURED 29, SOURCE_FOUND 14, BLOCKED 20; asset PASS 18, liability PASS 20, vintage PASS 0, FULL_PASS 0, aggregate admission NOT_AUTHORIZED 63.
+- Reused existing evidence; C506–C508 Chile/ADANIENT chain remains PARTIAL, raw-data acceptance NOT_ACCEPTED, no adjusted event study/causal impact. C489 UAE evidence remains mixed source classes; issuer-primary UAE procurement and causal stock impact unresolved. C502–C505 Ruwais first-oil/cargo chain unconfirmed.
+- Conversation-level Library QA reported RBI reference-rate file 213 observations (21-Jan to 9-Dec 2026), duplicate copies byte-identical, reported SHA-256 038d8da40168b24e3bb93e4011c9169ad6b3ac9e23fca5e53313b71c8b030667; actual file is HTML table despite .xls extension. RBI provenance does not prove FBIL identity; GitHub evidence acceptance pending.
+- Conversation-level Library QA reported NIFTY50 CSV 219 observations, duplicate copies byte-identical, reported SHA-256 0fa0a211939a624522984e7720c279351255cd861081d38669c749182bcb5371. Prior chat reported 219/219 calendar match incl. two Sunday special sessions, but reproducible audit artifact/source circulars and independent OHLC comparison are not yet accepted in GitHub; keep provenance/comparison PENDING.
+- Five phases: C511 existing-evidence triage/select one chain; C512 issuer-specific trade/commodity exposure validation; C513 actual transaction/cargo/production linkage; C514 official raw market/benchmark event-window validation; C515 end-to-end capability verdict and continue/pause/redesign decision.
+- Each phase target <=10 minutes; stop and log blocker. ₹0, free official sources, no synthetic rows/timestamps, no guessed mapping, no forward-fill/look-ahead, UNKNOWN neither PASS nor FAIL. Preserve fixed-63 cohort and all frozen production invariants. No workflow dispatch, merge or production integration without explicit approval.
+- Detailed decision/report: docs/GCR_FIVE_RUN_VALIDATION_SPRINT_DECISION_AND_CONTINUITY_20261210.md; commit 61d9c65830f56cd42439fddf2abc4b85da6c5fde.
+- Next unique action C511: re-read existing reports and compare evidence readiness; select one qualified chain only if gates support it. Do not start C512 without C511 qualification.
