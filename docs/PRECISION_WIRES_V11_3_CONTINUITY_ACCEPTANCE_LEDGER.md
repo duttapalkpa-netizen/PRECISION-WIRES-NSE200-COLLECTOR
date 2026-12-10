@@ -3285,3 +3285,11 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Each phase target <=10 minutes; stop and log blocker. ₹0, free official sources, no synthetic rows/timestamps, no guessed mapping, no forward-fill/look-ahead, UNKNOWN neither PASS nor FAIL. Preserve fixed-63 cohort and all frozen production invariants. No workflow dispatch, merge or production integration without explicit approval.
 - Detailed decision/report: docs/GCR_FIVE_RUN_VALIDATION_SPRINT_DECISION_AND_CONTINUITY_20261210.md; commit 61d9c65830f56cd42439fddf2abc4b85da6c5fde.
 - Next unique action C511: re-read existing reports and compare evidence readiness; select one qualified chain only if gates support it. Do not start C512 without C511 qualification.
+
+
+## Research Verification 97 — C511 Evidence Triage & Chain Selection (2026-12-10)
+- C511 reviewed/reused C425/C457/C458/C489/C506–C508. Chile copper → KCL → ADANIENT is the stronger official issuer-linkage research lead; UAE crude → HPCL/IOC/BPCL has more secondary-reported cargo quantity detail. Neither meets minimum end-to-end qualification.
+- Chile: C425 pair QA and C457 official AEL Copper segment materiality reused; Chile-specific procurement share/earnings attribution UNKNOWN. Codelco–KCL supply relationship is disclosed but tonnes, cargo identifiers, delivery and refinery receipt are not proven. C508 official raw market payload bytes captured=0; adjusted event study NOT_RUN.
+- UAE: C489 UAE HS8 27090010 is national aggregate only; reported HPCL/IOC/BPCL cargo purchases are secondary; issuer-primary UAE procurement quantity, cargo-to-refinery identifiers and importer allocation UNKNOWN. HOEC's issuer-primary B-80 transaction is domestic/offshore, not UAE-origin.
+- Gate outcome: NO_QUALIFIED_CHAIN. Neither candidate has complete independently traceable issuer-specific transaction/shipment evidence joined to accepted official event-window market data with defensible timestamps. C512–C514 HOLD; no forced selection.
+- Report: docs/GCR_CONTINUATION511_EVIDENCE_TRIAGE_AND_CHAIN_SELECTION_20261210.md; report commit 4c42e1f4d811fb997a4034437fb405e3902f18a6. No cohort, production, selector or workflow changes. ₹0; UNKNOWN neither PASS nor FAIL.
