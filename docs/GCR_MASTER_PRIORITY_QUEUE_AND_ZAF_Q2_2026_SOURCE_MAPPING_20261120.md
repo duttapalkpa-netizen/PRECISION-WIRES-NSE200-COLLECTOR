@@ -3968,3 +3968,9 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Compared Chile copper/KCL/ADANIENT (C425/C457/C458/C506–C508) against UAE crude/refiners (C489). Chile is the stronger official issuer-linkage lead; UAE has more secondary cargo quantity reporting. Neither passes binding transaction/shipment + accepted official market-panel gates.
 - Decision: NO_QUALIFIED_CHAIN. C512–C514 HOLD; do not select either chain by force. Reopen only on new issuer-specific transaction/shipment identifiers and accepted official market-data payloads/timestamps.
 - Report: docs/GCR_CONTINUATION511_EVIDENCE_TRIAGE_AND_CHAIN_SELECTION_20261210.md; commit 4c42e1f4d811fb997a4034437fb405e3902f18a6. ₹0; fixed-63 and frozen production invariants unchanged.
+
+
+## C512 precondition recheck — 2026-12-10
+- C511 NO_QUALIFIED_CHAIN remains controlling. Library UAE event-return CSV is descriptive only and does not close issuer transaction/cargo gap. Official Adani/Codelco, CARE, HPCL and IndianOil source checks found no new qualifying issuer-primary, origin-specific contract/cargo evidence.
+- C512 phase remains NOT_STARTED / HOLD; C513/C514 remain gated. Do not force candidate selection or bypass C511.
+- Recheck report docs/GCR_CONTINUATION512_ISSUER_EXPOSURE_GATE_RECHECK_HOLD_20261210.md; commit 6b5735553711e22a8a6fb285ced5482e456eba75. ₹0; fixed-63 and production invariants unchanged.
