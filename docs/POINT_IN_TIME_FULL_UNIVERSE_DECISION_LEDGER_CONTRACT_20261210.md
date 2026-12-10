@@ -21,10 +21,11 @@ The current walk-forward pipeline builds the cutoff frame, then drops rows with 
 - `PASS`: the exact gate was evaluated and supporting evidence is retained.
 - `FAIL`: the exact gate was evaluated and failed; preserve the observed value and threshold.
 - `UNKNOWN`: evidence, source vintage, identity, or timestamp is missing/unverified. Never convert UNKNOWN to FAIL or PASS.
-- `NOT_APPLICABLE`: only with an explicit reason code; never use it to hide missing evidence.
+- `NOT_APPLICABLE`: only with an explicit reason code; never use it to hide missing evidence. For a required hard gate it remains unresolved and blocks selection unless a separately versioned configuration explicitly removes that gate from the required set.
 - `SELECTED`: permitted only when identity, provenance, universe and eligibility gates all PASS, every required hard filter passes, and rank/score are present.
 - `BLOCKED_UNKNOWN`: at least one required hard gate/filter remains UNKNOWN and no known hard-gate FAIL dominates.
 - `NOT_SELECTED`: a known exclusion/failure or a valid ranking position below the configured selection limit. Reason code must distinguish these.
+- All fields ending in `_utc` require an explicit UTC timestamp (Z / +00:00); a local offset is rejected until explicitly normalized.
 - A feature timestamp later than decision_asof_utc is look-ahead and fails QA.
 - One decision row per symbol/cutoff; one filter-evidence row per symbol/cutoff/filter ID. No duplicate keys, silent omissions or Top-N-only coverage.
 
@@ -45,3 +46,7 @@ The current walk-forward pipeline builds the cutoff frame, then drops rows with 
 
 ## Acceptance
 The schema and validator can be regression-tested with synthetic metadata fixtures, but those tests are not market data. Full-universe coverage is NOT VALIDATED until the point-in-time security-master universe, all source rows and the complete per-symbol filter evidence are present and hash-reconciled.
+
+## Regression checkpoint
+- Nine deterministic local mirror cases passed: complete selected row, missing universe symbol, missing filter evidence, duplicate decision key, UNKNOWN hard-gate blocking, UNKNOWN remains distinct from FAIL, feature timestamp after decision cutoff, non-UTC timestamp rejection, and NOT_APPLICABLE hard-gate blocking.
+- These local mirror tests are metadata fixtures, not market data. The committed repository test module was not executed in GitHub Actions and no workflow was dispatched.
