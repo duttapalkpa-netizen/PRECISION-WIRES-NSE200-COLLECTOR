@@ -14,14 +14,13 @@ def row(requested, embedded, digest_char):
 class SessionSpineDateSemanticsTests(unittest.TestCase):
     def test_clean_200_unique_sessions_pass(self):
         from datetime import date, timedelta
-        start = date(2026, 1, 1)
-        records = []
-        for i in range(200):
-            d = (start + timedelta(days=i)).isoformat()
-            records.append(row(d, d, format(i, "064x")[-1]))
-        # Distinct 64-character hashes are required, not merely unique final nibbles.
-        for i, item in enumerate(records):
-            item["sha256"] = f"{i:064x}"
+        current = date(2026, 1, 1)
+        sessions = []
+        while len(sessions) < 200:
+            if current.weekday() < 5:
+                sessions.append(current.isoformat())
+            current += timedelta(days=1)
+        records = [row(d, d, f"{i:064x}") for i, d in enumerate(sessions)]
         result = validate_session_records(records, [], expected_sessions=200)
         self.assertEqual(result["status"], "PASS")
         self.assertEqual(result["unique_embedded_dates"], 200)
@@ -70,12 +69,16 @@ class SessionSpineDateSemanticsTests(unittest.TestCase):
 
     def test_188_unique_dates_cannot_pass_as_200(self):
         from datetime import date, timedelta
-        start = date(2026, 1, 1)
-        records = []
-        for i in range(200):
-            req = (start + timedelta(days=i)).isoformat()
-            src = (start + timedelta(days=min(i, 187))).isoformat()
-            records.append(row(req, src, f"{i:064x}"))
+        current = date(2026, 1, 1)
+        sessions = []
+        while len(sessions) < 200:
+            if current.weekday() < 5:
+                sessions.append(current.isoformat())
+            current += timedelta(days=1)
+        records = [
+            row(req, sessions[min(i, 187)], f"{i:064x}")
+            for i, req in enumerate(sessions)
+        ]
         result = validate_session_records(records, [], expected_sessions=200)
         self.assertEqual(result["status"], "FAIL")
         self.assertEqual(result["unique_embedded_dates"], 188)
