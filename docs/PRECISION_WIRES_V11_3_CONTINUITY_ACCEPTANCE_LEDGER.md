@@ -3322,3 +3322,11 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Important anti-misattribution: Kpler's public 19-Dec-2024 report says 32,000t Collahuasi concentrate discharged at Mundra on 10-Dec-2024 by Thomas Selmer. It names Collahuasi, is third-party rather than official customs/B/L evidence, and predates Codelco's Apr-2025 supply announcement. Do NOT attribute this cargo to Codelco. KCL 0.5 MTPA plant capacity is not Codelco contract volume.
 - C512-B qualitative named supplier–buyer–commodity relationship remains PASS; C512-C quantitative/first-shipment subtest BLOCKED (tonnes/grade/period UNKNOWN; Codelco cargo IDs NOT_FOUND); C512 phase NOT_ACCEPTED. C511 NO_QUALIFIED_CHAIN remains controlling; C513/C514 HOLD; C515 not started.
 - Report: docs/GCR_CONTINUATION512C_CODELCO_KCL_QUANTITATIVE_TERMS_SHIPMENT_ID_AUDIT_20261210.md; commit 4e54af218091dc57fa6b7dfa571b382d60a87e87. ₹0; fixed-63 cohort and frozen production invariants unchanged.
+
+
+## Research Verification 102 — C512-D KCL Issuer-Primary Aggregate Procurement Coverage Recheck (2026-12-10)
+- New source: AEL official Q2 FY27 earnings-call transcript dated 28-Oct-2026. Management states KCL has approximately 50%–60% of copper concentrate/raw-material requirement tied up long-term and an additional approximately 20% contracted short-term. The separate 12%–15% figure relates to copper-tube JV offtake assurance, not procurement.
+- This is issuer-primary aggregate KCL procurement coverage, not supplier-specific evidence. No Codelco allocation, tonnes, grade, contract value/period, or Codelco cargo/B/L/India receipt was disclosed. Do not allocate any share of the aggregate coverage to Codelco or derive tonnes from plant capacity.
+- C512-D aggregate procurement coverage subtest PASS. C512-C Codelco-specific quantitative/first-shipment subtest remains BLOCKED; overall C512 NOT_ACCEPTED. C511 NO_QUALIFIED_CHAIN unchanged; C513/C514 HOLD; C515 not started.
+- Report: docs/GCR_CONTINUATION512D_KCL_ISSUER_PRIMARY_AGGREGATE_PROCUREMENT_COVERAGE_RECHECK_20261210.md; commit 1ca7db894d3f01933a6b4cae5228280a1ec8dbd0. Source transcript: https://www.adanienterprises.com/-/media/project/enterprisesv1/investors/investor-downloads/earnings-call-transcripts/ael_q2fy27earningscall_transcript.pdf
+- ₹0; fixed-63 cohort and frozen production invariants unchanged.
