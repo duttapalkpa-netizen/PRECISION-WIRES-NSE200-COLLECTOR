@@ -74,5 +74,19 @@ class DecisionLedgerTests(unittest.TestCase):
             [filt()], {CUTOFF: ["ABC"]}, ["HISTORY_DEPTH"])
         self.assertTrue(any("feature_timestamp_after_decision_asof" in x for x in r["issues"]))
 
+
+    def test_timestamp_must_be_utc(self):
+        r = validate_decision_ledger([decision(
+            decision_asof_utc="2026-12-10T10:30:00+05:30")],
+            [filt()], {CUTOFF: ["ABC"]}, ["HISTORY_DEPTH"])
+        self.assertTrue(any("invalid_or_timezone_missing_decision_timestamp" in x for x in r["issues"]))
+
+    def test_not_applicable_hard_filter_blocks_selection(self):
+        r = validate_decision_ledger([decision()],
+            [filt(filter_status="NOT_APPLICABLE", reason_code="NOT_IN_SCOPE",
+                  evidence_source_id="")],
+            {CUTOFF: ["ABC"]}, ["HISTORY_DEPTH"])
+        self.assertTrue(any("selected_despite_unresolved_hard_filter" in x for x in r["issues"]))
+
 if __name__ == "__main__":
     unittest.main()
