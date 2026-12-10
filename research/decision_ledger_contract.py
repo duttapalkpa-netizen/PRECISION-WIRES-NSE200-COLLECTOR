@@ -86,6 +86,15 @@ def validate_filter_rows(rows, expected_slots=672):
     for key, count in counts.items():
         if count > 1:
             issues.append(f"duplicate_filter_slot:{key}:{count}")
-    if rows and len(rows) % expected_slots != 0:
-        issues.append(f"filter_slot_count_not_multiple_of_{expected_slots}:{len(rows)}")
+    groups = {}
+    for row in rows:
+        group = (row.get("RUN_ID"), row.get("CUTOFF_DATE"), row.get("SYMBOL"))
+        groups.setdefault(group, []).append(row)
+    for group, group_rows in groups.items():
+        if len(group_rows) != expected_slots:
+            issues.append(f"filter_slot_count_mismatch:{group}:{len(group_rows)}!={expected_slots}")
+        step_ids = {r.get("STEP_ID") for r in group_rows}
+        filter_ids = {r.get("FILTER_ID") for r in group_rows}
+        if expected_slots == 672 and (step_ids != set(range(1, 57)) or filter_ids != set(range(1, 13))):
+            issues.append(f"core672_step_or_filter_coverage_mismatch:{group}")
     return {"status": "PASS" if not issues else "FAIL", "rows": len(rows), "issues": issues}
