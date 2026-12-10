@@ -2310,3 +2310,10 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - Each phase <=10-minute target, ₹0/free official only, no synthetic data, UNKNOWN neither PASS nor FAIL, fixed cohort and production invariants unchanged. No dispatch/merge/production integration without explicit approval.
 - Plan report: docs/GCR_FIVE_RUN_VALIDATION_SPRINT_DECISION_AND_CONTINUITY_20261210.md; commit 61d9c65830f56cd42439fddf2abc4b85da6c5fde.
 - Next admissible task: C511 evidence triage and chain selection.
+
+
+## C511 duplicate-prevention registry entry (2026-12-10)
+- Reused C425/C457/C458/C489/C506–C508; no HS8 pair QA, issuer segment extraction, UAE trade extraction, or preliminary event calculation repeated.
+- Comparative outcome: NO_QUALIFIED_CHAIN. Chile remains strongest official issuer-linkage lead but lacks verified shipment/cargo and accepted raw event-window panel. UAE reported cargo purchases remain secondary; issuer-primary procurement and cargo-to-refinery linkage absent.
+- Do not start C512 until a new admissible evidence item closes the issuer-specific transaction/shipment gap; C514 additionally requires accepted official raw market/index data and timestamps.
+- Report: docs/GCR_CONTINUATION511_EVIDENCE_TRIAGE_AND_CHAIN_SELECTION_20261210.md; commit 4c42e1f4d811fb997a4034437fb405e3902f18a6. ₹0; UNKNOWN neither PASS nor FAIL; fixed-63 and production invariants unchanged.
