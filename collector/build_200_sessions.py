@@ -2,6 +2,11 @@
 from pathlib import Path
 import pandas as pd
 
+try:
+    from collector.raw_session_dates import resolve_embedded_session_date
+except ModuleNotFoundError:
+    from raw_session_dates import resolve_embedded_session_date
+
 RAW=Path("data/raw"); OUT=Path("data/processed"); MASTER=Path("data/reference/security_master.csv")
 COLS=["SYMBOL","SERIES","ISIN","OPEN_PRICE","HIGH_PRICE","LOW_PRICE","CLOSE_PRICE","LAST_PRICE","PREV_CLOSE","TTL_TRD_QNTY","TURNOVER_LACS","NO_OF_TRADES","DELIV_QTY","DELIV_PER"]
 
@@ -38,15 +43,19 @@ def load_master():
 
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
-    frames=[]
+    frames=[]; filename_date_mismatches=0
     for f in sorted(RAW.glob("sec_bhavdata_full_*.csv")):
         try:
             df=pd.read_csv(f,dtype=str)
             df.columns=[str(c).strip().upper() for c in df.columns]
             if not {"SERIES","SYMBOL"}.issubset(df.columns):
                 print(f"WARN {f}: missing SYMBOL/SERIES");continue
+            embedded_date, filename_date, mismatch = resolve_embedded_session_date(df, f.name)
+            if mismatch:
+                filename_date_mismatches += 1
+                print(f"DATE1_FILENAME_MISMATCH file={f.name} embedded={embedded_date.date()} filename={filename_date.date()} — using embedded DATE1")
             df=df[df["SERIES"].astype(str).str.strip().eq("EQ")].copy()
-            df["DATE"]=pd.to_datetime(f.stem[-8:],format="%d%m%Y",errors="coerce")
+            df["DATE"]=embedded_date
             keep=[c for c in COLS if c in df.columns]+["DATE"]
             df=df[keep]
             for c in keep:
@@ -54,9 +63,12 @@ def main():
                     df[c]=pd.to_numeric(df[c].astype(str).str.replace(",","",regex=False).str.strip(),errors="coerce")
             df["SYMBOL"]=df["SYMBOL"].astype(str).str.strip().str.upper()
             frames.append(df)
-        except Exception as e: print(f"WARN {f}: {e}")
+        except Exception as e:
+            raise SystemExit(f"FATAL raw-session integrity error in {f}: {e}")
     if not frames: raise SystemExit("No valid raw NSE files")
-    all_df=pd.concat(frames,ignore_index=True).drop_duplicates(["SYMBOL","DATE"]).sort_values(["SYMBOL","DATE"]).reset_index(drop=True)
+    all_df=pd.concat(frames,ignore_index=True)
+    # Repeated stale files collapse only on their verified embedded DATE1; no filename-derived sessions are invented.
+    all_df=all_df.drop_duplicates(["SYMBOL","DATE"]).sort_values(["SYMBOL","DATE"]).reset_index(drop=True)
 
     cov=(all_df.groupby("SYMBOL")["DATE"].agg(AVAILABLE_SESSIONS="count",FIRST_OBSERVED_SESSION="min",LAST_OBSERVED_SESSION="max").reset_index())
     cov=cov.merge(load_master(),on="SYMBOL",how="left")
@@ -73,7 +85,6 @@ def main():
     all_df=all_df.merge(cov[["SYMBOL","LISTING_DATE","LISTING_DATE_SOURCE","AGE_SESSIONS","HISTORY_DEPTH","ANALYSIS_MODE","DATA_CONFIDENCE","OBSERVATION_COVERAGE_PCT"]],on="SYMBOL",how="left")
     all_df.to_csv(OUT/"nse_eq_200_sessions.csv",index=False)
     cov.to_csv(OUT/"symbol_session_coverage.csv",index=False)
-    print(f"ROWS={len(all_df)} SYMBOLS={all_df.SYMBOL.nunique()} DATES={all_df.DATE.nunique()}")
-    print(cov["ANALYSIS_MODE"].value_counts().to_string())
+    print(f"ROWS={len(all_df)} SYMBOLS={all_df.SYMBOL.nunique()} EMBEDDED_DATES={all_df.DATE.nunique()} FILENAME_DATE_MISMATCH_FILES={filename_date_mismatches}")
 
 if __name__=="__main__": main()
