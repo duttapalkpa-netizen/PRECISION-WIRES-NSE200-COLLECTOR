@@ -2317,3 +2317,10 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - Comparative outcome: NO_QUALIFIED_CHAIN. Chile remains strongest official issuer-linkage lead but lacks verified shipment/cargo and accepted raw event-window panel. UAE reported cargo purchases remain secondary; issuer-primary procurement and cargo-to-refinery linkage absent.
 - Do not start C512 until a new admissible evidence item closes the issuer-specific transaction/shipment gap; C514 additionally requires accepted official raw market/index data and timestamps.
 - Report: docs/GCR_CONTINUATION511_EVIDENCE_TRIAGE_AND_CHAIN_SELECTION_20261210.md; commit 4c42e1f4d811fb997a4034437fb405e3902f18a6. ₹0; UNKNOWN neither PASS nor FAIL; fixed-63 and production invariants unchanged.
+
+
+## C512 precondition recheck registry entry (2026-12-10)
+- Reused C511/C489 and Library GCR_UAE_EVENT_MARKET_ADJUSTED_RETURNS_20261208.csv; no duplicate market calculations. The 9-row CSV is descriptive stock/index-relative return data, not procurement evidence.
+- Official-source recheck: Adani/Codelco Kaburkaala MoU remains exploration-only; KCL global supplier agreements have no Chile-specific allocation; HPCL/IOC public pages do not identify the specific UAE cargoes or receipt chain. No new qualifying issuer-primary transaction evidence located.
+- C512 NOT_STARTED / HOLD; C511 NO_QUALIFIED_CHAIN unchanged. Do not proceed to C513/C514 until new primary transaction/shipment evidence closes the gate.
+- Report docs/GCR_CONTINUATION512_ISSUER_EXPOSURE_GATE_RECHECK_HOLD_20261210.md; commit 6b5735553711e22a8a6fb285ced5482e456eba75. No PASS work repeated; ₹0; fixed-63/production invariants unchanged.
