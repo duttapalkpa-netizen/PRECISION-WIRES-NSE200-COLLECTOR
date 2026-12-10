@@ -3300,3 +3300,11 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Bounded official-source check: Adani/Codelco Kaburkaala release is exploration MoU, not achieved shipment/offtake; Adani CARE rating says KCL global supplier contracts but no named Chile/Codelco origin, volume/value or cargo identifiers. HPCL/IOC official procurement/trade pages provide general processes, not the reported specific UAE cargo contracts; IOC annual report's 275 grades/48 countries is broad context, not UAE allocation.
 - No new qualifying issuer-primary transaction/shipment record found. C512 remains NOT_STARTED / HOLD under C511 NO_QUALIFIED_CHAIN; do not start C513/C514. Reopen only on dated primary evidence with issuer, grade, seller/buyer, binding transaction and quantity/value or traceable identifier.
 - Report: docs/GCR_CONTINUATION512_ISSUER_EXPOSURE_GATE_RECHECK_HOLD_20261210.md; commit 6b5735553711e22a8a6fb285ced5482e456eba75. ₹0; no production/cohort changes; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 99 — C512-A KCL Concentrate Coverage Source-Class Recheck (2026-12-10)
+- Reused C511/C512/C489/C457 and Library event panel; no PASS calculations repeated.
+- New material: 5-Nov-2026 Economic Times article reproduced inside an NSE archive PDF (the filing issuer is GSPL, not AEL) quotes AEL head of finance: KCL concentrate cover ~50–60% long-term plus ~20% short-term; Q2 FY27 output 80,200t, sales 80,600t, revenue ₹14,843cr, EBITDA ₹1,283cr; H1 EBITDA ₹2,033cr. Classify as secondary media / management quote, NOT issuer-primary procurement evidence; no Chile/Codelco allocation, grade, tonnes, contract value or cargo IDs.
+- Codelco official 11-Nov-2026 release is Kaburkaala exploration MoU, not concentrate offtake. Reuters 2-Apr-2025 reported Codelco supply start during 2025 but disclosed no agreement details. HPCL official trade page generic; ERP tender-award portal inaccessible in this check.
+- Decision: useful aggregate KCL exposure evidence only; C512 HOLD / NOT_ACCEPTED, no C511 reopening trigger; C513/C514 remain gated. No country allocation inferred.
+- Report docs/GCR_CONTINUATION512A_KCL_CONCENTRATE_COVERAGE_SOURCE_CLASS_RECHECK_20261210.md; commit 38365fee8541bb64c627673895a9428252ac99ab. ₹0; fixed-63 and frozen production invariants unchanged.
