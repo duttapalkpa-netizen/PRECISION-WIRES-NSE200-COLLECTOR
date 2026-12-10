@@ -3451,7 +3451,7 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 
 ## Nightly Rotation Backtest — 10-Dec-2026 (PARTIAL / BLOCKED)
 - Report: `docs/NIGHTLY_ROTATION_BACKTEST_RESEARCH_REVIEW_20261210.md`
-- Report commit: `10a37d0233fd872ed20ad9fa4b0146e55d4ec764`; report blob SHA-1: pending read-back.
+- Report commit: `10a37d0233fd872ed20ad9fa4b0146e55d4ec764`; report blob SHA-1 read-back: `31a7196a9862d3aa6bb8f1b1f67e001f1bab3844`.
 - Preflight ledger blob SHA-1: `e8e1f09cca78b30b11bf596c14dcdfdad02bdd51`; latest prior nightly found: 07-Dec report blob `97ebefe5396d040ad8bb0928b545db11c655d513`.
 - Reused existing 10-Dec archive replay: Run `45027842316`, artifact `14757294944`, ZIP SHA-256 `212a84103f2a9f47681865c7e165fe0247001b02d9563a5cef578636fb0b1898`; 200/200 byte/hash matches but only 188 distinct embedded DATE1 dates, 12 holiday duplicates. No repeat replay.
 - Reused early-winner label audit blob `eeca7f79cabf31f8ea417c1419c53b23d0bb12fb` and point-in-time ledger contract commit `4f4582c967ccb8f4cf91e1aec46a1f07a94d13d7` (9/9 deterministic local mirror tests; no GitHub Actions execution; no full-universe data).
@@ -3461,4 +3461,4 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Existing lessons updated/carried, no duplicate IDs: PW-LSN-20261121-001, PW-LSN-20261123-001, PW-LSN-20261125-001, PW-LSN-20261202-001, PW-LSN-20261121-003. Success-learning NOT_RUN; individual stock root causes UNKNOWN.
 - Next bounded actions: exact-forward label regression; one-cutoff full-universe decision-ledger extractor; approved official EOD provenance/security-master reconciliation. Expected artifacts: `forward_label_regression.json`, `point_in_time_decision_ledger_audit.json`, `nse_eod_source_manifest.json`, `security_master_universe_reconciliation.json`, `universe_missed_winner_reconciliation.json`.
 - Constraints preserved: ₹0, official free sources, observation-only; no synthetic data, forward-fill, guessed mapping, fabricated timestamps, look-ahead, production changes. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged. GCR pause and immutable 63-country cohort/matrix preserved.
-- Acceptance: report write succeeded; ledger append pending. No claim of GitHub memory completion until ledger read-back.
+- Ledger append commit: `0796c3b0db7688fc7f22e917311c61b25d8dcc87`; ledger blob SHA-1 read-back: `4a7d68b3d5b07eec6ee720792d3196371f8c69ab`. Acceptance: report and ledger writes both succeeded and were read back. Report content SHA-256 was not independently computed in this run; no SHA-256 claim is made for the report.
