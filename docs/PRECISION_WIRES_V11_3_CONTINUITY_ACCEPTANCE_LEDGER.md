@@ -3293,3 +3293,10 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - UAE: C489 UAE HS8 27090010 is national aggregate only; reported HPCL/IOC/BPCL cargo purchases are secondary; issuer-primary UAE procurement quantity, cargo-to-refinery identifiers and importer allocation UNKNOWN. HOEC's issuer-primary B-80 transaction is domestic/offshore, not UAE-origin.
 - Gate outcome: NO_QUALIFIED_CHAIN. Neither candidate has complete independently traceable issuer-specific transaction/shipment evidence joined to accepted official event-window market data with defensible timestamps. C512–C514 HOLD; no forced selection.
 - Report: docs/GCR_CONTINUATION511_EVIDENCE_TRIAGE_AND_CHAIN_SELECTION_20261210.md; report commit 4c42e1f4d811fb997a4034437fb405e3902f18a6. No cohort, production, selector or workflow changes. ₹0; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 98 — C512 Issuer Exposure Gate Recheck (2026-12-10)
+- Re-read current ledger, GCR queue, C511/C489 reports and Library UAE event-return CSV. CSV has 9 rows (3 events × BPCL/IOC/HINDPETRO), H+1/H+3/H+5 benchmark-relative descriptive calculations; it is not issuer-primary procurement/cargo evidence. IOC 29-Jul timezone remains unresolved.
+- Bounded official-source check: Adani/Codelco Kaburkaala release is exploration MoU, not achieved shipment/offtake; Adani CARE rating says KCL global supplier contracts but no named Chile/Codelco origin, volume/value or cargo identifiers. HPCL/IOC official procurement/trade pages provide general processes, not the reported specific UAE cargo contracts; IOC annual report's 275 grades/48 countries is broad context, not UAE allocation.
+- No new qualifying issuer-primary transaction/shipment record found. C512 remains NOT_STARTED / HOLD under C511 NO_QUALIFIED_CHAIN; do not start C513/C514. Reopen only on dated primary evidence with issuer, grade, seller/buyer, binding transaction and quantity/value or traceable identifier.
+- Report: docs/GCR_CONTINUATION512_ISSUER_EXPOSURE_GATE_RECHECK_HOLD_20261210.md; commit 6b5735553711e22a8a6fb285ced5482e456eba75. ₹0; no production/cohort changes; UNKNOWN neither PASS nor FAIL.
