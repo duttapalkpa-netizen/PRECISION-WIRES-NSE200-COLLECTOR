@@ -8,9 +8,9 @@ def decision(**overrides):
     row = {
         "cutoff_session": CUTOFF, "symbol": "ABC", "isin": "INE000A01000",
         "security_master_snapshot_sha256": SHA, "raw_dataset_sha256": SHA,
-        "source_manifest_sha256": SHA, "source_vintage": "2026-12-10T10:00:00+05:30",
-        "decision_asof_utc": "2026-12-10T10:30:00+05:30",
-        "feature_max_source_timestamp_utc": "2026-12-10T10:00:00+05:30",
+        "source_manifest_sha256": SHA, "source_vintage": "2026-12-10T04:45:00Z",
+        "decision_asof_utc": "2026-12-10T05:00:00Z",
+        "feature_max_source_timestamp_utc": "2026-12-10T04:45:00Z",
         "code_sha": SHA, "config_sha": SHA, "selector_id": "RESEARCH_SHADOW",
         "selector_version": "1", "identity_status": "PASS",
         "data_provenance_status": "PASS", "universe_status": "PASS",
@@ -27,7 +27,7 @@ def filt(**overrides):
         "filter_status": "PASS", "observed_value": 25, "threshold": 20,
         "operator": ">=", "reason_code": "THRESHOLD_MET",
         "evidence_source_id": "panel-row-1",
-        "source_timestamp_utc": "2026-12-10T10:00:00+05:30",
+        "source_timestamp_utc": "2026-12-10T04:45:00Z",
         "source_vintage": "2026-12-10", "source_sha256": SHA,
     }
     row.update(overrides)
@@ -70,7 +70,7 @@ class DecisionLedgerTests(unittest.TestCase):
 
     def test_feature_timestamp_after_decision_fails(self):
         r = validate_decision_ledger([decision(
-            feature_max_source_timestamp_utc="2026-12-10T11:00:00+05:30")],
+            feature_max_source_timestamp_utc="2026-12-10T05:30:00Z")],
             [filt()], {CUTOFF: ["ABC"]}, ["HISTORY_DEPTH"])
         self.assertTrue(any("feature_timestamp_after_decision_asof" in x for x in r["issues"]))
 
