@@ -4,10 +4,11 @@ from qa.session_spine_date_semantics import validate_session_records
 
 
 def row(requested, embedded, digest_char):
+    digest = digest_char * 64 if len(digest_char) == 1 else digest_char
     return {
         "requested_date": requested,
         "embedded_date": embedded,
-        "sha256": digest_char * 64,
+        "sha256": digest,
     }
 
 
