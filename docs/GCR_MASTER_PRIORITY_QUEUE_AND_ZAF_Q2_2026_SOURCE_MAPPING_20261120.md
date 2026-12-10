@@ -3948,3 +3948,17 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - C508 official raw market-data acquisition/gap audit completed with PARTIAL status. Required NSE CM-UDiFF, Nifty50/Nifty Metal CSV and FBIL CSV payload/hash remain NOT_CAPTURED; LME official daily payload NOT_CAPTURED. No beta adjustment or 20-session abnormal-volume test run.
 - Next action remains raw official payload retrieval/read-back and SHA-256/schema/row QA; then adjusted event study. Do not repeat C425/C457/C506/C507.
 - C508 report docs/GCR_CONTINUATION508_CHILE_COPPER_OFFICIAL_RAW_MARKET_DATA_ACQUISITION_GAP_AUDIT_20261209.md (commit a879a4089d688b35f26b741c30839d382e88ec55); dataset data/gcr/GCR_C508_CHILE_COPPER_OFFICIAL_RAW_DATA_ACQUISITION_STATUS_20261209.csv (commit 949bc6f3e3b56906976e7519590b42a0fb21bec9). ₹0; fixed-63 and frozen invariants unchanged.
+
+
+
+## GCR Five-Run Validation Sprint — Queue Decision (2026-12-10)
+- User approved exactly five bounded validation phases C511–C515. Do not expand fixed-63 cohort or open new HS8 branches during sprint.
+- C511: existing-evidence triage; select one strongest evidence-ready Trade → Commodity → Indian Listed Company → Stock Market Impact chain, or record NO_QUALIFIED_CHAIN. Reuse C425/C457/C489/C506–C508; do not repeat accepted PASS work.
+- C512: issuer-specific commodity/trade exposure validation (source class, commodity/grade, buyer/seller, volume/value, dated binding evidence).
+- C513: actual transaction/cargo/production chain linkage using traceable identifiers (contract/award, nomination/lifting, B/L, vessel, export, India discharge/refinery receipt or achieved production).
+- C514: only if upstream issuer/event gates pass, perform official raw stock/index/commodity/FX event-window validation with source URL, retrieval timestamp, original bytes, SHA-256, schema/row QA, H+1/H+3/H+5 and suitable market/sector controls.
+- C515: end-to-end verdict VALIDATED / PARTIAL / NOT_VALIDATED / NO_QUALIFIED_CHAIN; assess reproducible incremental value to PRECISION-WIRES and recommend continue/pause/redesign. No predictive-lift claim without matured out-of-sample evidence.
+- Each phase target <=10 minutes; stop at limit and record blockers. ₹0/free official sources; UNKNOWN neither PASS nor FAIL; no synthetic data, guessed mapping, forward-fill, look-ahead, paid APIs, external contact or production changes.
+- Overall GCR completion remains NOT_COMPUTABLE / NOT_CERTIFIED. Historical 62.5% (5/8) is not current overall completion; 29/63 (46.03%) is country source-capture ratio only. Latest matrix: 29 DATA_CAPTURED, 14 SOURCE_FOUND, 20 BLOCKED, 0 vintage PASS, 0 FULL_PASS, 63 NOT_AUTHORIZED.
+- Detailed plan: docs/GCR_FIVE_RUN_VALIDATION_SPRINT_DECISION_AND_CONTINUITY_20261210.md; commit 61d9c65830f56cd42439fddf2abc4b85da6c5fde.
+- Immediate next action C511 only.
