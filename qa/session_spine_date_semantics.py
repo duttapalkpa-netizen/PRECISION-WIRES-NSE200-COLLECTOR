@@ -44,6 +44,8 @@ def validate_session_records(
         else:
             req_s = req.isoformat()
             requested.append(req_s)
+            if req.weekday() >= 5:
+                issues.append(f"row[{index}]: requested_date_is_weekend:{req_s}")
             if req_s in holidays:
                 issues.append(f"row[{index}]: requested_date_is_official_holiday:{req_s}")
 
