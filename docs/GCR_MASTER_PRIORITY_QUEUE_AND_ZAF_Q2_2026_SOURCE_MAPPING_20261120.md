@@ -4029,3 +4029,16 @@ C512-E is complete. Do not initiate C513 unless a new dated issuer/counterparty-
 - ₹0; fixed-63 cohort and frozen production invariants unchanged. No workflow dispatch, merge or production integration.
 
 No next C512/C513 action is authorized until a new dated Codelco-specific primary allocation or official cargo identifier appears. C514 remains blocked by C508 raw official market payload acceptance. Do not fabricate a PASS or bypass the gate.
+
+
+## Research Verification 105 — C508 Official Raw-Market Retrieval Retry (2026-12-10)
+- Re-read C508 gap report and current Ledger/Priority Queue. Reused all accepted upstream work; retried only C508 raw-source acquisition.
+- NSE CM-UDiFF: confirmed ZIP format and attempted direct official 10–13 Nov 2026 archive URLs; retrieval interface returned inaccessible. No raw bytes.
+- Nifty Indices: official NIFTY50/NIFTY METAL CSV workflow confirmed; date-selected 10–19 Nov payloads not retrieved.
+- FBIL: official NSE page visibly displays 11-Nov 93.8075, 12-Nov 93.7650, 13-Nov 94.1997; official FBIL site search-visible result displays 19-Nov 93.3461. These are page-visible values only; no CSV/original bytes/hash. 16–18 Nov remain unadmitted.
+- LME Copper: official price page identified; historical raw series requires login/registration. No paid data used.
+- Raw bytes captured this retry: 0. C508 raw-data acceptance remains NOT_ACCEPTED; schema/row QA blocked; beta/control regression, 20-session abnormal-volume and event study remain NOT_RUN. No secondary substitution, synthetic rows or causal claim.
+- Updated report docs/GCR_CONTINUATION508_CHILE_COPPER_OFFICIAL_RAW_MARKET_DATA_ACQUISITION_GAP_AUDIT_20261209.md; report commit 062c845dfc246c072a4806e73a3b9d7293cac5a2. Updated status CSV data/gcr/GCR_C508_CHILE_COPPER_OFFICIAL_RAW_DATA_ACQUISITION_STATUS_20261209.csv; final CSV commit a327c59e2841c5de3cd24e3b4b3785d9191f5ee2.
+- C508 remains PARTIAL / raw-data NOT_ACCEPTED. C512/C513 gates unchanged; C514 cannot run until raw official market payloads are accepted. ₹0; fixed-63 cohort and frozen production invariants unchanged; no workflow dispatch or production changes.
+
+Next action: obtain original official NSE CM-UDiFF ZIPs and Nifty50/Nifty Metal CSV exports through an accessible public download route or already-authorized collector, plus FBIL CSV and public LME historical daily data if available. Preserve bytes, URL, retrieval timestamp/timezone, SHA-256, schema and row QA. Do not run event study or dispatch workflow until gates pass.
