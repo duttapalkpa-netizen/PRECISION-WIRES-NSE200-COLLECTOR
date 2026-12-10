@@ -3982,3 +3982,10 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Codelco official 11-Nov-2026 release is Kaburkaala exploration MoU, not concentrate offtake. Reuters 2-Apr-2025 reported Codelco supply start during 2025 but disclosed no agreement details. HPCL official trade page generic; ERP tender-award portal inaccessible in this check.
 - Decision: useful aggregate KCL exposure evidence only; C512 HOLD / NOT_ACCEPTED, no C511 reopening trigger; C513/C514 remain gated. No country allocation inferred.
 - Report docs/GCR_CONTINUATION512A_KCL_CONCENTRATE_COVERAGE_SOURCE_CLASS_RECHECK_20261210.md; commit 38365fee8541bb64c627673895a9428252ac99ab. ₹0; fixed-63 and frozen production invariants unchanged.
+
+
+## C512-B — Official Codelco supply confirmation (2026-12-10)
+- Codelco official 1-Apr-2025 release confirms agreed copper-concentrate supply to Kutch Copper from 2025; 21-Nov-2025 Codelco release confirms the later non-binding exploration MoU continued the earlier supply announcement.
+- Evidence status: supplier–buyer–commodity–destination/timing qualitative link PRIMARY_CONFIRMED. Executed contract terms, volume, grade, value, duration and shipment/cargo identifiers remain UNKNOWN. No national HS8 allocation to KCL.
+- C512 qualitative subtest PASS; quantitative exposure / phase acceptance NOT_ACCEPTED. C511 NO_QUALIFIED_CHAIN remains controlling; C513 and C514 HOLD. Do not promote the 2026 Kaburkaala exploration MoU as achieved production or cargo.
+- Report commit 63dd6847bced6e66ce9a91ca48e0742dcdf1b2e4. Next unique action C512-C: seek primary tonnes/grade/period or first shipment identifiers; if absent, record blocker and keep C513 gated.
