@@ -3989,3 +3989,12 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Evidence status: supplier–buyer–commodity–destination/timing qualitative link PRIMARY_CONFIRMED. Executed contract terms, volume, grade, value, duration and shipment/cargo identifiers remain UNKNOWN. No national HS8 allocation to KCL.
 - C512 qualitative subtest PASS; quantitative exposure / phase acceptance NOT_ACCEPTED. C511 NO_QUALIFIED_CHAIN remains controlling; C513 and C514 HOLD. Do not promote the 2026 Kaburkaala exploration MoU as achieved production or cargo.
 - Report commit 63dd6847bced6e66ce9a91ca48e0742dcdf1b2e4. Next unique action C512-C: seek primary tonnes/grade/period or first shipment identifiers; if absent, record blocker and keep C513 gated.
+
+
+## Research Verification 101 — C512-C Codelco–KCL Quantitative Terms / Shipment ID Search (2026-12-10)
+- Bounded primary-source search rechecked Codelco official 1-Apr-2025 supply announcement, Codelco official 21-Nov-2025 exploration MoU, Adani official 2026 Kaburkaala exploration release and AEL FY2024-25 copper-business disclosure. No Codelco–KCL-specific contracted/delivered tonnes, concentrate grade, contract tenor/value or Codelco-linked first shipment identifier disclosed/found.
+- Important anti-misattribution: Kpler's public 19-Dec-2024 report says 32,000t Collahuasi concentrate discharged at Mundra on 10-Dec-2024 by Thomas Selmer. It names Collahuasi, is third-party rather than official customs/B/L evidence, and predates Codelco's Apr-2025 supply announcement. Do NOT attribute this cargo to Codelco. KCL 0.5 MTPA plant capacity is not Codelco contract volume.
+- C512-B qualitative named supplier–buyer–commodity relationship remains PASS; C512-C quantitative/first-shipment subtest BLOCKED (tonnes/grade/period UNKNOWN; Codelco cargo IDs NOT_FOUND); C512 phase NOT_ACCEPTED. C511 NO_QUALIFIED_CHAIN remains controlling; C513/C514 HOLD; C515 not started.
+- Report: docs/GCR_CONTINUATION512C_CODELCO_KCL_QUANTITATIVE_TERMS_SHIPMENT_ID_AUDIT_20261210.md; commit 4e54af218091dc57fa6b7dfa571b382d60a87e87. ₹0; fixed-63 cohort and frozen production invariants unchanged.
+
+Next action remains gated: wait for a Codelco-specific primary contract quantity/grade/period or official cargo identifier. Do not begin C513 until the upstream blocker is closed; do not begin C514 while C508 official raw market payloads remain unaccepted.
