@@ -4019,3 +4019,13 @@ Next gate: obtain a Codelco-specific allocation or official transaction/shipment
 - ₹0; fixed-63 cohort and frozen production invariants unchanged.
 
 C512-E is complete. Do not initiate C513 unless a new dated issuer/counterparty-primary Codelco allocation or official shipment identifier appears and the C511 qualification gate is explicitly reopened. C514 remains gated by C508 official raw market payload acceptance.
+
+
+## Research Verification 104 — C512-F Post-C512-E New Primary Disclosure Trigger Check (2026-12-10)
+- Re-read current Ledger, GCR Priority Queue and C512-E final gate; performed recency-limited public-source check for new official Codelco/Adani disclosures that could reopen C512/C511.
+- No new Codelco-specific tonnes, grade, supplier allocation, contract period/value, first cargo/vessel/B/L or official Chile-export-to-India-receipt identifier found. Codelco 11-Nov-2026 and Adani 12-Nov-2026 Kaburkaala announcements concern exploration only; not offtake/production/shipment. AEL's 50–60% long-term + ~20% short-term procurement cover remains aggregate and was already captured in C512-D/E. Caravel MoU is a separate non-binding Australian route, not Codelco.
+- C512-F trigger check COMPLETE; no reopening trigger. C512 remains NOT_ACCEPTED; C511 NO_QUALIFIED_CHAIN controlling; C513 HOLD for missing Codelco transaction/cargo identifier; C514 HOLD for C508 official raw-market payload gaps; C515 not started.
+- Report: docs/GCR_CONTINUATION512F_POST_C512E_NEW_PRIMARY_DISCLOSURE_TRIGGER_CHECK_20261210.md; commit 305bd6f83152f1a381a297ffae4795f082c69bd2.
+- ₹0; fixed-63 cohort and frozen production invariants unchanged. No workflow dispatch, merge or production integration.
+
+No next C512/C513 action is authorized until a new dated Codelco-specific primary allocation or official cargo identifier appears. C514 remains blocked by C508 raw official market payload acceptance. Do not fabricate a PASS or bypass the gate.
