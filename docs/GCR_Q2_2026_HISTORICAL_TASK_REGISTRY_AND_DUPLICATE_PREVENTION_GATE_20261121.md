@@ -2298,3 +2298,15 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - FBIL page-visible values 11–13 Nov retained as display-only reference-rate evidence; no raw CSV admission. Westmetall remains secondary only.
 - Do NOT repeat C425/C457/C506/C507. Next valid task is payload retrieval plus byte-preserving SHA-256/schema/row QA, followed by beta-adjusted event study and 20-session abnormal-volume test.
 - C508 execution PARTIAL; raw-data acceptance NOT_ACCEPTED; causal attribution NOT_AUTHORIZED. Report docs/GCR_CONTINUATION508_CHILE_COPPER_OFFICIAL_RAW_MARKET_DATA_ACQUISITION_GAP_AUDIT_20261209.md commit a879a4089d688b35f26b741c30839d382e88ec55; dataset data/gcr/GCR_C508_CHILE_COPPER_OFFICIAL_RAW_DATA_ACQUISITION_STATUS_20261209.csv commit 949bc6f3e3b56906976e7519590b42a0fb21bec9. ₹0; fixed-63 and frozen invariants unchanged.
+
+
+
+## C511–C515 GCR five-run validation sprint — duplicate-prevention registry (2026-12-10)
+- User-approved scope: exactly five bounded phases. C511 existing-evidence triage/single-chain selection; C512 issuer-specific trade/commodity exposure; C513 actual transaction/cargo/production linkage; C514 official raw event-window market validation (only after upstream gates); C515 end-to-end verdict and continue/pause/redesign.
+- Reuse C425/C457/C489/C506–C508. Do not repeat HS8, issuer financial extraction, source-route checks or preliminary event calculations absent new source version/raw payload or explicit discrepancy.
+- Candidate chain must be selected by evidence gates; do not preselect Chile or UAE solely by narrative. If no candidate meets minimum gate, record NO_QUALIFIED_CHAIN.
+- Historical 62.5% and country capture 46.03% are distinct non-overall measures; overall GCR completion NOT_COMPUTABLE / NOT_CERTIFIED. Latest fixed-63 matrix 29 DATA_CAPTURED, 14 SOURCE_FOUND, 20 BLOCKED; 0 vintage PASS, 0 FULL_PASS.
+- Conversation-level RBI/NIFTY file QA is not GitHub evidence acceptance; source provenance, exact calendar audit artifact and independent OHLC reconciliation remain pending.
+- Each phase <=10-minute target, ₹0/free official only, no synthetic data, UNKNOWN neither PASS nor FAIL, fixed cohort and production invariants unchanged. No dispatch/merge/production integration without explicit approval.
+- Plan report: docs/GCR_FIVE_RUN_VALIDATION_SPRINT_DECISION_AND_CONTINUITY_20261210.md; commit 61d9c65830f56cd42439fddf2abc4b85da6c5fde.
+- Next admissible task: C511 evidence triage and chain selection.
