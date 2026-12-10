@@ -37,3 +37,30 @@ GCR: PARTIAL / NOT_ACCEPTED / NOT_100_PERCENT_COMPLETE.
 - NSE FBIL Reference Rate Statistics: https://www.nseindia.in/report-detail/rbi-reference-rate-statistics
 - LME Copper: https://www.lme.com/metals/non-ferrous/lme-copper
 - LME Historical Data access and pricing: https://www.lme.com/market-data/accessing-market-data/historical-data
+
+
+## Follow-up Retrieval Attempt — Research Verification 105 (2026-12-10)
+Purpose: retry only the C508 raw-payload blockers after C512-F closed without a reopening trigger. No event study or substitute-source promotion.
+
+### Official-source access results
+1. NSE CM-UDiFF — confirmed current ZIP report and date-specific naming pattern. Attempted direct retrieval of the 10–13 Nov 2026 official archive ZIP URLs through the available retrieval interface; all four returned inaccessible. No ZIP bytes were obtained, so no SHA-256, schema QA or ADANIENT row QA is claimed. Remaining dates 16–19 Nov were not downloaded.
+2. Nifty Indices — official Historical Data page confirms the historical CSV workflow and exposes NIFTY 50 and NIFTY METAL index selections. Date-selected 10–19 Nov CSV exports could not be retrieved as raw payloads. No rows/hash admitted.
+3. FBIL USD/INR — official NSE page displays 11-Nov 93.8075, 12-Nov 93.7650 and 13-Nov 94.1997 INR/USD. The official FBIL site search-visible result separately displays 19-Nov 93.3461. These are page-visible observations only; no CSV/original bytes, retrieval receipt or SHA-256 captured. 16–18 Nov values remain not admitted. Do not fill gaps using secondary aggregators.
+4. LME Copper — official LME Copper page surfaced a daily view for 10-Nov-2026; the official Official Prices page describes the benchmark. The LME Copper page states historical prices require login/registration. No free, public, dated official raw series for all 10–19 Nov was obtained. No paid data used.
+
+### C508 source matrix update
+| Source | Official page-visible evidence | Original bytes | Hash / schema / row QA | Status |
+|---|---|---:|---|---|
+| NSE CM-UDiFF | Format and archive pattern confirmed; direct 10–13 Nov ZIP retrieval inaccessible | 0 | BLOCKED | NOT_CAPTURED |
+| NIFTY 50 CSV | Official historical export workflow confirmed; no date-selected file | 0 | BLOCKED | NOT_CAPTURED |
+| NIFTY METAL CSV | Official historical export workflow confirmed; no date-selected file | 0 | BLOCKED | NOT_CAPTURED |
+| FBIL USD/INR | 11–13 Nov values on NSE page; 19-Nov value on FBIL site | 0 | Not applicable to page display; CSV QA BLOCKED | PARTIAL_DISPLAY_ONLY |
+| LME Copper Official | Official product/price pages; historical raw series requires login/registration | 0 | BLOCKED | NOT_CAPTURED |
+| Westmetall | Secondary diagnostic only | 0 | Not admitted | SECONDARY_ONLY |
+
+### Decision
+- This follow-up improves official source-page evidence but does not meet C508 raw-data acceptance.
+- Raw payload bytes captured in this follow-up: 0.
+- C508 raw-data acceptance remains NOT_ACCEPTED; beta adjustment, NIFTY50/NIFTY METAL control regression, 20-session abnormal-volume baseline and event study remain NOT_RUN.
+- No synthetic rows, guessed values, secondary substitutions, paid data or causal claims.
+- Exact next admissible action: retrieve official raw files via an accessible public export/download path or existing authorized repository collector; preserve original bytes, retrieval timestamp/timezone, URL, SHA-256, schema and row-level QA. Do not dispatch a GitHub workflow or change production without explicit approval.
