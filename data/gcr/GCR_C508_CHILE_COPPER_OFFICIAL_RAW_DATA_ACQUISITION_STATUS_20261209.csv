@@ -5,4 +5,4 @@ Nifty Indices NIFTY METAL,2026-11-10 to 2026-11-19,NOT_CAPTURED,NO,,BLOCKED,BLOC
 FBIL USDINR,2026-11-10 to 2026-11-19,PARTIAL_OFFICIAL_PAGE_DISPLAY_ONLY,NO,,BLOCKED,BLOCKED,"Official NSE page displays 11-Nov 93.8075; 12-Nov 93.7650; 13-Nov 94.1997; official FBIL page search-visible 19-Nov 93.3461; 16-18 Nov not admitted; CSV bytes/hash absent"
 LME Copper Official Prices,2026-11-10 to 2026-11-19,NOT_CAPTURED,NO,,BLOCKED,BLOCKED,Official free/current-year and historical access route identified; no dated payload captured; no paid data
 Westmetall Copper Cash,2026-11-10 to 2026-11-19,SECONDARY_ONLY,NO,,NOT_APPLICABLE,NOT_APPLICABLE,Reuse C507 diagnostic only; not promoted to official source
-# Retrieval retry 2026-12-10: NSE CM-UDiFF direct 10-13 Nov ZIP URLs inaccessible via available retrieval interface; Nifty official CSV workflow no selected payload; LME official historical series login/registration; raw bytes remain 0.
+Retrieval retry metadata,2026-12-10,PARTIAL,0,,BLOCKED,BLOCKED,"NSE direct archive URLs inaccessible; Nifty selected CSV unavailable; LME historical raw series login required; no raw bytes captured"
