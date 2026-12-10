@@ -3998,3 +3998,13 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Report: docs/GCR_CONTINUATION512C_CODELCO_KCL_QUANTITATIVE_TERMS_SHIPMENT_ID_AUDIT_20261210.md; commit 4e54af218091dc57fa6b7dfa571b382d60a87e87. ₹0; fixed-63 cohort and frozen production invariants unchanged.
 
 Next action remains gated: wait for a Codelco-specific primary contract quantity/grade/period or official cargo identifier. Do not begin C513 until the upstream blocker is closed; do not begin C514 while C508 official raw market payloads remain unaccepted.
+
+
+## Research Verification 102 — C512-D KCL Issuer-Primary Aggregate Procurement Coverage Recheck (2026-12-10)
+- New source: AEL official Q2 FY27 earnings-call transcript dated 28-Oct-2026. Management states KCL has approximately 50%–60% of copper concentrate/raw-material requirement tied up long-term and an additional approximately 20% contracted short-term. The separate 12%–15% figure relates to copper-tube JV offtake assurance, not procurement.
+- This is issuer-primary aggregate KCL procurement coverage, not supplier-specific evidence. No Codelco allocation, tonnes, grade, contract value/period, or Codelco cargo/B/L/India receipt was disclosed. Do not allocate any share of the aggregate coverage to Codelco or derive tonnes from plant capacity.
+- C512-D aggregate procurement coverage subtest PASS. C512-C Codelco-specific quantitative/first-shipment subtest remains BLOCKED; overall C512 NOT_ACCEPTED. C511 NO_QUALIFIED_CHAIN unchanged; C513/C514 HOLD; C515 not started.
+- Report: docs/GCR_CONTINUATION512D_KCL_ISSUER_PRIMARY_AGGREGATE_PROCUREMENT_COVERAGE_RECHECK_20261210.md; commit 1ca7db894d3f01933a6b4cae5228280a1ec8dbd0. Source transcript: https://www.adanienterprises.com/-/media/project/enterprisesv1/investors/investor-downloads/earnings-call-transcripts/ael_q2fy27earningscall_transcript.pdf
+- ₹0; fixed-63 cohort and frozen production invariants unchanged.
+
+Next gate: obtain a Codelco-specific allocation or official transaction/shipment identifier before C513. C512 overall acceptance remains NOT_ACCEPTED; do not bypass C511 NO_QUALIFIED_CHAIN or C508 raw-market-data gaps.
