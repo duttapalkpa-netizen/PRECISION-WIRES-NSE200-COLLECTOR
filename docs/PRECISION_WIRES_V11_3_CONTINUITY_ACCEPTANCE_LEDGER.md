@@ -3330,3 +3330,12 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - C512-D aggregate procurement coverage subtest PASS. C512-C Codelco-specific quantitative/first-shipment subtest remains BLOCKED; overall C512 NOT_ACCEPTED. C511 NO_QUALIFIED_CHAIN unchanged; C513/C514 HOLD; C515 not started.
 - Report: docs/GCR_CONTINUATION512D_KCL_ISSUER_PRIMARY_AGGREGATE_PROCUREMENT_COVERAGE_RECHECK_20261210.md; commit 1ca7db894d3f01933a6b4cae5228280a1ec8dbd0. Source transcript: https://www.adanienterprises.com/-/media/project/enterprisesv1/investors/investor-downloads/earnings-call-transcripts/ael_q2fy27earningscall_transcript.pdf
 - ₹0; fixed-63 cohort and frozen production invariants unchanged.
+
+
+## Research Verification 103 — C512-E Codelco-Specific Procurement Allocation / Final Gate (2026-12-10)
+- Re-read latest ledger, queue and C512-D report. Read exact AEL official Q2 FY27 earnings-call transcript (28-Oct-2026, PDF pp.12–13): management gives KCL aggregate procurement cover of ~50–60% long-term plus another ~20% short-term, but names no supplier and gives no Codelco allocation. The 12–15% copper-tube JV figure is offtake, not procurement.
+- Rechecked Codelco official 1-Apr-2025 supply announcement (KCL supply from 2025; no tonnes/grade/tenor/value/shipment ID), Codelco/Adani Nov-2026 Kaburkaala exploration MoUs (exploration only), and separate Adani/Caravel Nov-2025 non-binding Australian offtake MoU plus Caravel 2026 annual report (potential future Australian route, not Codelco and not current delivery).
+- C512-E allocation search COMPLETE: no public supplier-level Codelco allocation found. C512 qualitative relationship PASS; aggregate KCL procurement coverage PASS; Codelco-specific tonnes/grade/contract terms UNKNOWN and shipment identifiers NOT_FOUND. Overall C512 remains NOT_ACCEPTED.
+- C511 NO_QUALIFIED_CHAIN remains controlling; C513 HOLD (no Codelco transaction/cargo chain); C514 HOLD (C508 official raw market-data gaps); C515 not started. No causal or predictive claim.
+- Report: docs/GCR_CONTINUATION512E_CODELCO_SPECIFIC_ALLOCATION_FINAL_GATE_20261210.md; commit 132cb88ec8fd8de5586f0bb859a9d23c00ae460a.
+- ₹0; fixed-63 cohort and frozen production invariants unchanged.
