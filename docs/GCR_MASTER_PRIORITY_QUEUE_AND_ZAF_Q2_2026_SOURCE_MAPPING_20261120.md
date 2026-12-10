@@ -4042,3 +4042,12 @@ No next C512/C513 action is authorized until a new dated Codelco-specific primar
 - C508 remains PARTIAL / raw-data NOT_ACCEPTED. C512/C513 gates unchanged; C514 cannot run until raw official market payloads are accepted. ₹0; fixed-63 cohort and frozen production invariants unchanged; no workflow dispatch or production changes.
 
 Next action: obtain original official NSE CM-UDiFF ZIPs and Nifty50/Nifty Metal CSV exports through an accessible public download route or already-authorized collector, plus FBIL CSV and public LME historical daily data if available. Preserve bytes, URL, retrieval timestamp/timezone, SHA-256, schema and row QA. Do not run event study or dispatch workflow until gates pass.
+
+
+## USER-DIRECTED PROJECT PAUSE — 2026-12-10
+- GCR expansion and Production Integration are PAUSED. Preserve all existing PASS artifacts, reports, CSVs, commits, hashes and the immutable 63-country cohort/matrix unchanged. Do not initiate new GCR country, HS8, commodity, issuer, cargo or event-study work during the pause.
+- C511–C515 final verdict is recorded in `docs/GCR_C511_C515_FIVE_PHASE_VALIDATION_FINAL_VERDICT_20261210.md`: NO_QUALIFIED_CHAIN / end-to-end NOT_VALIDATED / GCR PARTIAL-NOT_CERTIFIED.
+- Resume only after BOTH: (A) new dated Codelco-specific primary allocation/transaction evidence or an official traceable shipment identifier; AND (B) C508 official raw market payload acceptance with original bytes, source URL, retrieval timestamp/timezone, SHA-256, schema and row-level QA. Otherwise retain PAUSED/BLOCKED.
+- The fixed 63-country cohort remains exactly 63 rows (blob `31f5bfe5adb59f4c1a139b6d8c54b5ad9fb672c8`); the 63-country matrix remains exactly 63 rows (blob `5993139faf25e0e15578ce98a0ebcf601641ce5c`). Neither was modified.
+- Primary work priority is PRECISION-WIRES core validation: point-in-time early winner discovery; auditable selection and rejection reasons; matured full-universe actual outcome reconciliation; missed-winner and false-positive learning; leakage-safe out-of-sample validation. No production selector/ranking/CORE-672/engine changes.
+- Detailed pause and handover: `docs/GCR_PAUSE_AND_PRECISION_WIRES_CORE_RESEARCH_HANDOVER_20261210.md`.
