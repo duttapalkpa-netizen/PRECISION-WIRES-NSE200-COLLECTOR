@@ -2324,3 +2324,10 @@ Duplicate prevention: do not repeat IMF exact-key retrieval, SAFE Q2 abridged ta
 - Official-source recheck: Adani/Codelco Kaburkaala MoU remains exploration-only; KCL global supplier agreements have no Chile-specific allocation; HPCL/IOC public pages do not identify the specific UAE cargoes or receipt chain. No new qualifying issuer-primary transaction evidence located.
 - C512 NOT_STARTED / HOLD; C511 NO_QUALIFIED_CHAIN unchanged. Do not proceed to C513/C514 until new primary transaction/shipment evidence closes the gate.
 - Report docs/GCR_CONTINUATION512_ISSUER_EXPOSURE_GATE_RECHECK_HOLD_20261210.md; commit 6b5735553711e22a8a6fb285ced5482e456eba75. No PASS work repeated; ₹0; fixed-63/production invariants unchanged.
+
+
+## C512-B duplicate-prevention registry entry (2026-12-10)
+- Reused C511/C512-A/C489/C457/C506–C508 and existing Library event panel; no HS8, financial extraction or event-return recalculation repeated.
+- New primary counterparty source: Codelco official 1-Apr-2025 release confirms agreed copper-concentrate supply to Kutch Copper from 2025; official 21-Nov-2025 Codelco release identifies its later exploration MoU as continuation of that earlier supply announcement.
+- Qualitative supplier–buyer–commodity–destination/timing subtest PASS. Quantitative issuer exposure, executed terms and shipment/cargo identifiers UNKNOWN; C512 phase NOT_ACCEPTED. C511 NO_QUALIFIED_CHAIN remains unchanged; C513/C514 HOLD.
+- Report docs/GCR_CONTINUATION512B_CODELCO_KCL_OFFICIAL_SUPPLY_CONFIRMATION_20261210.md; commit 63dd6847bced6e66ce9a91ca48e0742dcdf1b2e4. Next task C512-C: search primary sources for tonnes/grade/period or first shipment IDs; stop at 10 minutes. No duplicate calculations; ₹0; fixed-63/frozen production invariants unchanged.
