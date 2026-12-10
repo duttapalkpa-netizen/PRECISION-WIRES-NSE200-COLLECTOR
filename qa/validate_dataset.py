@@ -57,7 +57,7 @@ def main():
             parsed=pd.to_datetime(df["DATE"],errors="coerce")
             if parsed.isna().any(): issues.append("processed DATE contains invalid values")
             panel_dates=set(parsed.dropna().dt.strftime("%Y-%m-%d"))
-            dates=len(panel_dates); symbols=df["SYMBOL"].nunique()
+            dates=len(panel_dates); symbols=int(df["SYMBOL"].nunique())
             unsupported=sorted(panel_dates-embedded_dates)
             missing_panel=sorted(embedded_dates-panel_dates)
             if unsupported: issues.append(f"{len(unsupported)} processed dates are not supported by any raw embedded DATE1")
