@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PRECISION-WIRES Point-in-Time Decision Ledger Contract",
+  "description": "Research-only row contract. One decision row per point-in-time universe symbol and cutoff; filter evidence is stored in a separate long-form table.",
+  "type": "object",
+  "required": ["cutoff_session","symbol","isin","security_master_snapshot_sha256","raw_dataset_sha256","source_manifest_sha256","source_vintage","decision_asof_utc","feature_max_source_timestamp_utc","code_sha","config_sha","selector_id","selector_version","identity_status","data_provenance_status","universe_status","eligibility_status","eligibility_reason_code","selection_status","rank","score","selection_reason_code"],
+  "properties": {
+    "cutoff_session": {"type":"string","format":"date"},
+    "symbol": {"type":"string","minLength":1},
+    "isin": {"type":["string","null"]},
+    "security_master_snapshot_sha256": {"type":["string","null"],"pattern":"^[a-fA-F0-9]{64}$"},
+    "raw_dataset_sha256": {"type":["string","null"],"pattern":"^[a-fA-F0-9]{64}$"},
+    "source_manifest_sha256": {"type":["string","null"],"pattern":"^[a-fA-F0-9]{64}$"},
+    "source_vintage": {"type":["string","null"]},
+    "decision_asof_utc": {"type":"string","format":"date-time"},
+    "feature_max_source_timestamp_utc": {"type":["string","null"],"format":"date-time"},
+    "code_sha": {"type":"string","pattern":"^[a-fA-F0-9]{64}$"},
+    "config_sha": {"type":"string","pattern":"^[a-fA-F0-9]{64}$"},
+    "selector_id": {"type":"string","minLength":1},
+    "selector_version": {"type":"string","minLength":1},
+    "identity_status": {"enum":["PASS","FAIL","UNKNOWN"]},
+    "data_provenance_status": {"enum":["PASS","FAIL","UNKNOWN"]},
+    "universe_status": {"enum":["PASS","FAIL","UNKNOWN"]},
+    "eligibility_status": {"enum":["PASS","FAIL","UNKNOWN"]},
+    "eligibility_reason_code": {"type":"string","minLength":1},
+    "selection_status": {"enum":["SELECTED","NOT_SELECTED","BLOCKED_UNKNOWN"]},
+    "rank": {"type":["integer","null"],"minimum":1},
+    "score": {"type":["number","null"]},
+    "selection_reason_code": {"type":"string","minLength":1}
+  },
+  "additionalProperties": false
+}
