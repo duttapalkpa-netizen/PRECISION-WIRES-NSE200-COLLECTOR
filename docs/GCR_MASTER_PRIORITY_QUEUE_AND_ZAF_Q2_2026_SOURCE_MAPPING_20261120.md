@@ -3962,3 +3962,9 @@ A blocked confidential / difficult item-level evidence gate must not block a sup
 - Overall GCR completion remains NOT_COMPUTABLE / NOT_CERTIFIED. Historical 62.5% (5/8) is not current overall completion; 29/63 (46.03%) is country source-capture ratio only. Latest matrix: 29 DATA_CAPTURED, 14 SOURCE_FOUND, 20 BLOCKED, 0 vintage PASS, 0 FULL_PASS, 63 NOT_AUTHORIZED.
 - Detailed plan: docs/GCR_FIVE_RUN_VALIDATION_SPRINT_DECISION_AND_CONTINUITY_20261210.md; commit 61d9c65830f56cd42439fddf2abc4b85da6c5fde.
 - Immediate next action C511 only.
+
+
+## C511 — Completed evidence triage (2026-12-10)
+- Compared Chile copper/KCL/ADANIENT (C425/C457/C458/C506–C508) against UAE crude/refiners (C489). Chile is the stronger official issuer-linkage lead; UAE has more secondary cargo quantity reporting. Neither passes binding transaction/shipment + accepted official market-panel gates.
+- Decision: NO_QUALIFIED_CHAIN. C512–C514 HOLD; do not select either chain by force. Reopen only on new issuer-specific transaction/shipment identifiers and accepted official market-data payloads/timestamps.
+- Report: docs/GCR_CONTINUATION511_EVIDENCE_TRIAGE_AND_CHAIN_SELECTION_20261210.md; commit 4c42e1f4d811fb997a4034437fb405e3902f18a6. ₹0; fixed-63 and frozen production invariants unchanged.
