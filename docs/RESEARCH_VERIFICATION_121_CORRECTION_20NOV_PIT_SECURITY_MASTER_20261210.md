@@ -21,9 +21,9 @@ The archive contains 25 files, including:
 - `FinInstrmId`: 48,153 nonblank and unique.
 - `TckrSymb`: 48,153 nonblank.
 - `ISIN`: 48,153 nonblank.
-- `SctySrs`: 48,115 nonblank; 38 rows blank and must remain explicitly flagged.
+- `SctySrs`: 48,153 nonblank; 0 rows blank when parsed with `dtype=str, keep_default_na=False` (the literal NSE series value `NA` must not be coerced to a missing value).
 - `TckrSymb + SctySrs`: no duplicate pairs.
-- 23 rows contain NSETEST dummy symbols; exclude from production universe and retain in the raw snapshot for audit.
+- 23 rows contain NSETEST dummy symbols; retain in raw evidence and explicitly exclude from eligible production universe.
 - Repeated ISIN values occur across multiple instruments/series; ISIN alone is not a unique key.
 
 Hashes:
@@ -47,8 +47,18 @@ Embedded bhavcopy declares both `TradDt` and `BizDt` as 2026-11-20 and contains 
 
 ## Next bounded actions
 1. Build an eligibility-filtered PIT universe view from this exact dated snapshot; do not delete or rewrite raw source rows.
-2. Explicitly classify 38 blank-series rows and 23 NSETEST rows; do not silently infer series or treat test instruments as live securities.
+2. Explicitly classify zero blank-series rows and 23 NSETEST rows; do not silently infer series or treat test instruments as live securities.
 3. Continue expected-session reconciliation using official NSE holiday calendar and the 188 embedded DATE1 sessions; preserve 12 duplicate holiday payload adjudications.
 4. After session spine acceptance, build one-cutoff full-universe decision ledger against the existing canonical panel.
 
 Constraints: ₹0, free official sources, no synthetic data, no forward-fill, no guessed mapping, no fabricated timestamps, no look-ahead, and no repeated PASS work.
+
+
+## QA correction (10-Dec-2026)
+A second independent parse identified a parser-default defect in the first summary: pandas' default NA-token coercion treated the literal series value "NA" as missing. Re-parsed with `dtype=str, keep_default_na=False`.
+- SctySrs nonblank: 48,153/48,153; blank: 0.
+- `FinInstrmId` unique: 48,153/48,153; `TckrSymb` nonblank 48,153/48,153; `ISIN` nonblank 48,153/48,153.
+- Ticker+series duplicate pairs: 0.
+- NSETEST-tagged rows: 23.
+- Bhavcopy identity comparison: all 3,742/3,742 match on FinInstrmId, ISIN, TckrSymb, and SctySrs; both date columns are 2026-11-20.
+- Corrected disposition: no blank-series rows; 23 NSETEST rows remain explicitly excluded from the eligible universe pending documented policy. Earlier report text claiming 38 blank-series rows and six jointly blank bhavcopy series values is superseded and must not be used.
