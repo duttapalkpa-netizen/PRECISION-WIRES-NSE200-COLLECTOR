@@ -5,7 +5,7 @@ signals, rank securities, or modify any production selector.
 """
 from __future__ import annotations
 
-from datetime import datetime
+from datetime import datetime, timezone
 from math import isfinite
 from typing import Iterable, Mapping
 
@@ -41,7 +41,7 @@ def _timestamp(value: object):
         return None
     try:
         d = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
-        if d.tzinfo is None:
+        if d.tzinfo is None or d.utcoffset() != timezone.utc.utcoffset(d):
             return None
         return d
     except (TypeError, ValueError):
@@ -164,10 +164,11 @@ def validate_decision_ledger(
         states = [x.get("filter_status") for x in filters_by_symbol.get(key, []) if x.get("filter_id") in required_filters]
         if "FAIL" in states and row.get("selection_status") == "SELECTED":
             issues.append(f"selected_despite_hard_filter_fail:{key[0]}:{key[1]}")
-        if "UNKNOWN" in states and "FAIL" not in states and row.get("selection_status") == "SELECTED":
+        unresolved = any(s in {"UNKNOWN", "NOT_APPLICABLE"} for s in states)
+        if unresolved and "FAIL" not in states and row.get("selection_status") == "SELECTED":
             issues.append(f"selected_despite_unresolved_hard_filter:{key[0]}:{key[1]}")
-        if "UNKNOWN" in states and "FAIL" not in states and row.get("selection_status") != "BLOCKED_UNKNOWN":
-            issues.append(f"unknown_hard_filter_not_blocked:{key[0]}:{key[1]}")
+        if unresolved and "FAIL" not in states and row.get("selection_status") != "BLOCKED_UNKNOWN":
+            issues.append(f"unresolved_hard_filter_not_blocked:{key[0]}:{key[1]}")
 
     return {
         "status": "PASS" if not issues else "FAIL",
