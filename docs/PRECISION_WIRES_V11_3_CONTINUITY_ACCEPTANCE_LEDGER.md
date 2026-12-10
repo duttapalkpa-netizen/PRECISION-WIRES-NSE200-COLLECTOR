@@ -3404,3 +3404,12 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Appended evidence to existing lessons PW-LSN-20261121-001 (forward-label defect), PW-LSN-20261123-001 (session semantics), PW-LSN-20261125-001 (maturity/end-date), and PW-LSN-20261202-001 (identity coverage). No duplicate lesson IDs created.
 - Report: `docs/PRECISION_WIRES_EARLY_WINNER_LABEL_INTEGRITY_AUDIT_20261210.md`; report commit `fb0697d4a565b7bb2fea98f30c09666eb1c9d345`.
 - Decision: current H+3/H+5 capture, false-positive, missed-winner and predictive-lift metrics remain UNKNOWN / NOT VALIDATED. Next bounded task is isolated research-branch forward-label correction and deterministic regression tests, then exact official-session/source-date parity and full-universe decision-ledger feasibility. No production code changed; no workflow dispatched; ₹0; no synthetic market rows or look-ahead.
+
+
+## Research Verification 109 — Isolated Exact Forward-Label Helper (10-Dec-2026)
+- Created branch `research/early-winner-label-fix-20261210` from the current main continuity head; branch head `88c8f1cca6bc29571fbd13104877cc97b6e8276a`.
+- Added research-only `research/forward_labels.py` (blob SHA-1 `bbc6d17c0d8d9952db962a5d569a6685dadc35ce`) implementing exact T+1…T+h session labels, terminal T+h close, strict session-spine membership, and fail-closed handling for incomplete symbol sessions/duplicate rows/invalid prices.
+- Added `qa/test_forward_labels_research.py` (blob SHA-1 `5bf5790abfb3fdaa55be449e43e0bacd82c9c5c7`): exact H+1/H+3/H+5, terminal close, incomplete horizon, missing symbol session, non-session date, duplicate symbol/date and invalid spine tests.
+- Local execution of same helper/test cases: 6 tests run, 6 passed, 0 failures, 0 errors. Unit fixtures only; not NSE market data and not a GitHub Actions run.
+- Branch report: `docs/RESEARCH_BRANCH_FORWARD_LABEL_HELPER_20261210.md`, blob SHA-1 `565a532cbb3f040d76d79d638519f052d8256c61`; branch report commit `88c8f1cca6bc29571fbd13104877cc97b6e8276a`.
+- Strict boundary: helper not wired into existing backtest, not merged to main, not production-integrated. Existing main-branch H+3/H+5/future-close labels remain NOT_ACCEPTED. Official source-date/session provenance, identity parity and full-universe point-in-time decision ledger remain open blockers. No workflow dispatch or production changes; GCR remains PAUSED; ₹0; no synthetic market rows or look-ahead.
