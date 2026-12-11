@@ -3649,3 +3649,28 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Commit `d4902c78ff108ef2f4bd0ce0b8febd730f149f5d` triggered the dedicated workflow. No broad NSE collector run appears for this research-only test commit; collector path-ignore entries were read back and confirmed.
 - RV131 report updated to mark dedicated GitHub Actions CI PASS: `docs/RESEARCH_VERIFICATION_131_UDIFF_CSV_GZ_CONFORMANCE_20261211.md`, update commit `bc3862d60e0747647f6c284b2c016b7730fc5034`.
 - Important limitation remains unchanged: these are synthetic unit fixtures for parser behavior, not validation of a real NSE Bhavcopy ZIP. The exact user-mentioned `Bhavcopy.zip` raw archive is still not located in accessible Library; no target-session raw file was acquired or accepted.
+
+## LFZCP-01 — Library-First & Zero-Reupload Continuity Policy (11-Dec-2026)
+- User-directed mandatory operating rule established in `docs/LIBRARY_FIRST_ZERO_REUPLOAD_CONTINUITY_POLICY_LFZCP_01.md`; policy commit `8313bdea3b785f964ddfe36e924d851810074873`.
+- Before every research task: read Master Ledger + relevant prior reports; search Library and relevant prior conversation uploads; inspect prior PASS artifacts/run IDs/commits/hashes; inventory files and select only unfinished work.
+- No file may be declared MISSING from a narrow search, current-chat attachment view, filename-only lookup, or incomplete Library listing. If scope is incomplete, use NOT_FOUND_IN_SEARCHED_SCOPE or UNKNOWN and disclose warnings/limits.
+- Zero-reupload: never ask the user to upload again when an accessible Library/conversation copy exists. Reuse existing original bytes; materialize only when byte-level processing is needed. Ask for re-upload only after the full missing-file gate and explicit search-scope disclosure.
+- Presence and validation are separate: Library FOUND does not imply SHA-256, ZIP CRC, decompression, schema, row/date/ISIN/symbol QA or canonical-panel acceptance.
+- Required file inventory states: FOUND, NOT_FOUND_IN_SEARCHED_SCOPE, DUPLICATE, ALREADY_VALIDATED, UNKNOWN. Required intake evidence includes exact filename/path/ref, size/timestamp, duplicate relation, byte hash, member inventory, target date, QA state and report/run/artifact provenance.
+- Acceptance gate: every future missing-file statement must demonstrate ledger/report read, Library + relevant conversation search, exact/normalized/date/archive-family checks, duplicate/PASS check and disclosure of search warnings. Otherwise missing-file declaration is NOT ACCEPTED and preflight must resume.
+- RV132 corrective Library discovery (10-Dec-2026 uploads): all 12 RV129 target-date archive files were found in Library:
+  - 29-Jan: `Reports-Archives-Multiple-29012026.zip` (12,217,182 bytes)
+  - 30-Jan: `Reports-Archives-Multiple-30012026.zip` (12,199,917 bytes)
+  - 02-Feb: `Reports-Archives-Multiple-02022026.zip` (12,247,281 bytes)
+  - 03-Feb: `Reports-Archives-Multiple-03022026.zip` (12,252,706 bytes)
+  - 04-Feb: `Reports-Archives-Multiple-04022026.zip` (11,877,929 bytes)
+  - 05-Feb: `Reports-Archives-Multiple-05022026.zip` (12,227,810 bytes)
+  - 06-Feb: `Reports-Archives-Multiple-06022026.zip` (11,872,197 bytes)
+  - 09-Feb: `Reports-Archives-Multiple-09022026.zip` (12,352,288 bytes)
+  - 10-Feb: `Reports-Archives-Multiple-10022026.zip` (12,259,549 bytes)
+  - 11-Feb: `Reports-Archives-Multiple-11022026.zip` (12,232,431 bytes)
+  - 12-Feb: `Reports-Archives-Multiple-12022026.zip` (12,207,340 bytes)
+  - 13-Feb: `Reports-Archives-Multiple-13022026.zip` (12,221,897 bytes)
+- These 12 archives are confirmed PRESENT by Library metadata/listing only; their original-byte hashes, ZIP integrity, internal member dates and UDiFF QA are NOT YET VERIFIED. Duplicate copies also exist for some dates; identity must be established by byte hashes, not filename/size alone.
+- This finding corrects the prior assistant statement that these files needed to be re-uploaded. No user re-upload is required. Do not treat the 12 archives as accepted raw Bhavcopy sessions until byte-level and semantic QA is complete.
+- No previous PASS artifacts were deleted or overwritten. No production selector, ranking, threshold, collector behavior, or production workflow changed by this policy.
