@@ -1,0 +1,32 @@
+{
+  "audit_id": "RV106-P2-ZERO-ROW-ENVELOPE-20261211",
+  "scope": "RESEARCH_ONLY_EVIDENCE_GAP_ENVELOPE",
+  "decision_rows": 0,
+  "cases": [
+    {
+      "case": "membership_missing",
+      "input_expected_symbols_by_cutoff": null,
+      "status": "BLOCKED_UNKNOWN",
+      "reason_code": "UNIVERSE_MEMBERSHIP_UNKNOWN",
+      "universe_symbols": null
+    },
+    {
+      "case": "membership_empty",
+      "input_expected_symbols_by_cutoff": {"2026-11-20": []},
+      "status": "BLOCKED_UNKNOWN",
+      "reason_code": "EMPTY_EXPECTED_UNIVERSE_NOT_PROVEN",
+      "universe_symbols": 0
+    },
+    {
+      "case": "membership_nonempty_but_zero_decisions",
+      "input_expected_symbols_by_cutoff": {"2026-11-20": ["ABC"]},
+      "status": "BLOCKED_UNKNOWN",
+      "reason_code": "ZERO_ROW_AUDIT",
+      "universe_symbols": 1
+    }
+  ],
+  "acceptance": "PASS",
+  "meaning": "All three zero-row/evidence-gap states fail closed; none can be interpreted as a complete empty market universe.",
+  "synthetic_market_rows_created": false,
+  "real_universe_ledger_built": false
+}
