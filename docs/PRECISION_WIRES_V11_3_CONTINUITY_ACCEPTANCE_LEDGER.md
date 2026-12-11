@@ -3691,3 +3691,13 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - If prior QA evidence is found, preserve and reuse its exact PASS/FAIL/UNKNOWN outcomes, hashes, filenames, run IDs and commits; only revalidate a specific item if the recovered report identifies an unresolved defect or an explicit audit reason.
 - The earlier LFZCP-01 rule is strengthened: check prior conversation/session records and existing research reports for completed work before describing any task as pending or asking for repeat work. The zero-reupload and no-repeat-PASS rules apply equally to already-tested archives.
 - No raw file, prior artifact, hash, PASS result, code, workflow, or production setting was modified by this corrective entry.
+
+
+## Research Verification 104 Part-2 — Prior 12-ZIP Evidence Recovery (11-Dec-2026)
+- Re-read the current Master Continuity Ledger through RV132 and followed LFZCP-01 evidence-recovery-only rules. No ZIP tests were repeated, no files were re-uploaded/materialized for retesting, and no workflow was dispatched.
+- Searched Library + conversation records and indexed GitHub files for the exact prior QA report, 12-file SHA-256 manifest, ZIP CRC/member results, row/date/schema QA, duplicate reconciliation, and report/run/artifact IDs. No complete prior 12-ZIP report or manifest was surfaced in accessible results.
+- Recovered limited prior-session record (10-Dec-2026 17:05:39Z) for three dates only: 05-Feb 3,247 Bhavcopy rows / 3,245 unique; 06-Feb 3,245 / 3,243; 09-Feb 3,309 / 3,307. The prior note says matching Bhavcopy/Security File members and SHA-256 were checked, but supplies no exact hashes, CRC outputs, member names or immutable report/artifact IDs.
+- No individual result for the other nine dates was present in the accessible retrieved records. This does not prove those tests were not performed. All 12 remain PRIOR TEST REPORTED BY USER — EVIDENCE RECOVERY REQUIRED; do not mark NOT_TESTED/NOT_ACQUIRED/FAIL and do not rerun by default.
+- Detailed recovery report: docs/RESEARCH_VERIFICATION_104_PART2_PRIOR_12_ZIP_EVIDENCE_RECOVERY_20261211.md; report commit 9ec901db3199e557342be5d4f3e04b8e3b5331ba.
+- Next action: retrieval-only search for the original prior-day report/manifest or artifact with per-file hashes, member inventory, ZIP integrity, row/date/schema results, duplicate identity and provenance IDs. If still unavailable after exhaustive relevant-scope retrieval, preserve the blocker; do not invent values or repeat tests.
+- ₹0; no production, collector, selector, ranking, CORE-672, engine, IPO-PLX or GCR change. Existing PASS evidence preserved.
