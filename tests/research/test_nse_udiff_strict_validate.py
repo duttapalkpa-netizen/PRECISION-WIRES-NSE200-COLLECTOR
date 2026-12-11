@@ -1,0 +1,36 @@
+import csv, io, sys, unittest, zipfile
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]
+sys.path.insert(0,str(ROOT))
+from research.nse_udiff.strict_validate import EXPECTED_HEADERS,validate_udiff_cm_zip
+
+def row(**updates):
+ r={h:"" for h in EXPECTED_HEADERS}
+ r.update({"TradDt":"2023-12-07","BizDt":"2023-12-07","Sgmt":"CM","Src":"NSE",
+ "FinInstrmTp":"STK","FinInstrmId":"123","ISIN":"INE000A01000","TckrSymb":"TEST",
+ "SctySrs":"EQ","OpnPric":"10.00","HghPric":"12.00","LwPric":"9.00","ClsPric":"11.00",
+ "LastPric":"11.00","PrvsClsgPric":"10.00","TtlTradgVol":"100","TtlTrfVal":"1100.00",
+ "TtlNbOfTxsExctd":"10","SsnId":"1","NewBrdLotQty":"1"})
+ r.update(updates); return r
+
+def archive(member="BhavCopy_NSE_CM_0_0_0_20231207_F_0000.csv",data=None,headers=None):
+ b=io.BytesIO()
+ with zipfile.ZipFile(b,"w",zipfile.ZIP_DEFLATED) as z:
+  f=headers or EXPECTED_HEADERS; s=io.StringIO(newline="")
+  w=csv.DictWriter(s,fieldnames=f,extrasaction="ignore"); w.writeheader(); w.writerow(data or row())
+  z.writestr("Bhavcopy/"+member,s.getvalue().encode())
+ return b.getvalue()
+
+class StrictUDiFFTests(unittest.TestCase):
+ def test_valid_cm_pass(self): self.assertEqual(validate_udiff_cm_zip(archive()).status,"PASS")
+ def test_invalid_zip_fail(self): self.assertEqual(validate_udiff_cm_zip(b"not zip").status,"FAIL")
+ def test_empty_fail(self): self.assertEqual(validate_udiff_cm_zip(b"").status,"FAIL")
+ def test_wrong_schema_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(headers=EXPECTED_HEADERS[:-1])).status,"FAIL")
+ def test_date_filename_mismatch_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(data=row(TradDt="2023-12-08"))).status,"FAIL")
+ def test_missing_isin_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(data=row(ISIN=""))).status,"FAIL")
+ def test_wrong_cm_segment_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(data=row(Sgmt="FO"))).status,"FAIL")
+ def test_negative_volume_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(data=row(TtlTradgVol="-1"))).status,"FAIL")
+ def test_unsafe_path_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(member="../BhavCopy_NSE_CM_0_0_0_20231207_F_0000.csv")).status,"FAIL")
+ def test_extra_header_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(headers=EXPECTED_HEADERS+["EXTRA"])).status,"FAIL")
+
+if __name__=="__main__": unittest.main()
