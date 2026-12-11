@@ -30,6 +30,7 @@ on:
       - ".github/workflows/nse_collector.yml"
       - "research/nse_udiff/**"
       - "tests/research/test_nse_udiff_strict_validate.py"
+      - ".github/workflows/nse_udiff_validator_tests.yml"
       - ".github/workflows/imf_sdmx_rss_registration_audit.yml"
       - "scripts/research/imf_audit_trigger.txt"
       - ".github/workflows/imf_registry_transaction_resolver.yml"
