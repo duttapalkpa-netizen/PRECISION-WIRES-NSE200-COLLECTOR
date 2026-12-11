@@ -55,7 +55,7 @@ def validate_udiff_cm_zip(payload: bytes) -> ValidationResult:
   name=info.filename
   if name in seen: errors.append(f"duplicate_member:{name}"); continue
   seen.add(name); path=PurePosixPath(name)
-  if path.is_absolute() or ".." in path.parts or "\\\\" in name:
+  if path.is_absolute() or ".." in path.parts or "\\" in name:
    errors.append(f"unsafe_member_path:{name}"); continue
   if info.is_dir(): continue
   if not name.lower().endswith(".csv"):
