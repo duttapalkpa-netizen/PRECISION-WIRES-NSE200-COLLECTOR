@@ -8,8 +8,8 @@ def row(**updates):
  r={h:"" for h in EXPECTED_HEADERS}
  r.update({"TradDt":"2023-12-07","BizDt":"2023-12-07","Sgmt":"CM","Src":"NSE",
  "FinInstrmTp":"STK","FinInstrmId":"123","ISIN":"INE000A01000","TckrSymb":"TEST",
- "SctySrs":"EQ","OpnPric":"10.00","HghPric":"12.00","LwPric":"9.00","ClsPric":"11.00",
- "LastPric":"11.00","PrvsClsgPric":"10.00","TtlTradgVol":"100","TtlTrfVal":"1100.00",
+ "SctySrs":"EQ","FinInstrmNm":"Test Company","OpnPric":"10.00","HghPric":"12.00","LwPric":"9.00","ClsPric":"11.00",
+ "LastPric":"11.00","PrvsClsgPric":"10.00","SttlmPric":"11.00","TtlTradgVol":"100","TtlTrfVal":"1100.00",
  "TtlNbOfTxsExctd":"10","SsnId":"1","NewBrdLotQty":"1"})
  r.update(updates); return r
 
