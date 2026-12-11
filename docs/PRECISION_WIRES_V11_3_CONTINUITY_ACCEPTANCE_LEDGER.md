@@ -3576,3 +3576,10 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - RV127 report updated to record the correction and Library naming; report update commit `504245651c15aba954122a91d705d042a72b368a`.
 - Library primary sample renamed `NSE_UDiFF_BhavCopy_Sample_2023-12-06_to_2023-12-11.zip`; byte-identical duplicate renamed `NSE_UDiFF_BhavCopy_Sample_DUPLICATE_Identical_SHA256_786a5ae1.zip`. Both raw files retained, no deletion.
 - Validator test suite remains 10/10 local PASS. Archive SHA-256 and workbook SHA-256 unchanged; all UDiFF acquisition/retention permission blockers remain UNKNOWN/NOT_GRANTED. Production invariants unchanged.
+
+
+### RV127 Final verification addendum (11-Dec-2026)
+- Hardened ZIP member path validation against single-backslash traversal; code commit `509630626aa508494babc62063f01b676c774cf0`.
+- Added the matching backslash-path regression; tests commit `d32441b1bd13a2f8e0a405cab6b1d747becedfba`. Local suite now 11/11 PASS in 0.002s.
+- RV127 report updated with final code/test commits; report update commit `21b1c16a55f40151410ad32958876fb48ed4ac39`.
+- Final GitHub read-back is required before treating the repository artifacts as verified. No data, permission, or production status changed.
