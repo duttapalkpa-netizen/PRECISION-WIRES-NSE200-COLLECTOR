@@ -1,0 +1,32 @@
+{
+  "audit_id": "RV106-P6-REGRESSION-EXECUTION-DISPOSITION",
+  "date_ist": "2026-12-11",
+  "branch": "research/pit-dl-adapter-envelope-20261211",
+  "branch_head_before_part6": "dc4555ea2d0034f4ec5009382e30d784dc125f09",
+  "github_source_blobs": {
+    "envelope": "8f62d8d8466dbdb34177a2acd379e147fb66399b",
+    "adapter": "775dd48bba0f65fd94dafd46964e134798ecfae1",
+    "tests": "061df740250f881dcd80cce7e86d3f06c8604a77"
+  },
+  "exact_branch_checkout": "BLOCKED_DNS",
+  "reconstructed_copy_execution": {
+    "command": "python -m unittest tests.test_pit_dl_adapter_envelope -v",
+    "tests_run": 9,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": 0.002,
+    "exit_code": 0,
+    "startup_warning": "Spreadsheet runtime warmup traceback; unittest still completed normally.",
+    "status": "RECONSTRUCTED_COPY_ONLY"
+  },
+  "local_reconstructed_sha256": {
+    "envelope": "f7f420338b721d6dd658fe95e8e2a3fb78e4e1abee8f4b96f412a4590d50b64d",
+    "adapter": "5d8ec4593b0c5f920f7041a97dc63450fd07a255bf482019ce469812f6dc339c",
+    "tests": "960fbeea202a5a4159404eb0108eefdeca62c25804b65eff37d1ce0cdf0eda86"
+  },
+  "exact_github_test_status": "NOT_EXECUTION_VERIFIED",
+  "membership_status": "UNKNOWN_BLOCKED",
+  "full_universe_ledger": "NOT_BUILT",
+  "production_changed": false,
+  "synthetic_data": false
+}
