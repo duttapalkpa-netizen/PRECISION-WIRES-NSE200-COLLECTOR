@@ -44,7 +44,9 @@ class StrictUDiFFTests(unittest.TestCase):
   b=io.BytesIO()
   with zipfile.ZipFile(b,"w") as z:
    z.writestr("BhavCopy_NSE_CM_0_0_0_20231207_F_0000.csv.gz",b"not gzip")
-  self.assertEqual(validate_udiff_cm_zip(b.getvalue()).status,"FAIL")
+  result=validate_udiff_cm_zip(b.getvalue())
+  self.assertEqual(result.status,"FAIL")
+  self.assertTrue(any("invalid_gzip_member" in e for e in result.errors))
  def test_invalid_zip_fail(self): self.assertEqual(validate_udiff_cm_zip(b"not zip").status,"FAIL")
  def test_empty_fail(self): self.assertEqual(validate_udiff_cm_zip(b"").status,"FAIL")
  def test_wrong_schema_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(headers=EXPECTED_HEADERS[:-1])).status,"FAIL")
