@@ -3618,3 +3618,9 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - This incident proves the main collector push trigger must be isolated from future research-only validator commits. Do not make further commits to paths that activate `.github/workflows/nse_collector.yml`; future validator-only changes should use an explicitly ignored path or a dedicated short test workflow. Do not dispatch the broad collector.
 - 12 RV129 missing-session manual intake items remain NOT_ACQUIRED; this incident did not validate or fill them. Canonical 200-distinct-session panel remains BLOCKED. No market rows from the transient runner are accepted as evidence.
 - No production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 or GCR changes. ₹0; no synthetic rows, forward-fill, guessed mapping, fabricated timestamps, or look-ahead. Permission/retention boundary remains unresolved; no further collection until appropriate authorization is established.
+
+
+### RV130 Addendum — Prevent repeat collector trigger (11-Dec-2026)
+- Added `research/nse_udiff/**` and `tests/research/test_nse_udiff_strict_validate.py` to the main NSE collector workflow's `paths-ignore` list, so future research-only validator/test commits do not start the broad 200-session collector.
+- Workflow change commit: `47c1be90f033824e9dd1148002bdf5ffc0949452`; GitHub read-back confirms both ignore entries.
+- This change does not alter the workflow's scheduled/manual behavior, collector logic, production selectors, or data sources. No workflow dispatch was made.
