@@ -18,8 +18,8 @@ CM_REQUIRED = [
  "TradDt","BizDt","Sgmt","Src","FinInstrmTp","FinInstrmId","ISIN","TckrSymb",
  "SctySrs","OpnPric","HghPric","LwPric","ClsPric","LastPric","PrvsClsgPric",
  "TtlTradgVol","TtlTrfVal","TtlNbOfTxsExctd","SsnId","NewBrdLotQty"]
-MEMBER_RE = re.compile(r"^BhavCopy_NSE_(CM|FO|CD|CO|EG)_0_0_0_(\\d{8})_F_0000\\.csv$")
-DATE_RE = re.compile(r"^\\d{4}-\\d{2}-\\d{2}$")
+MEMBER_RE = re.compile(r"^BhavCopy_NSE_(CM|FO|CD|CO|EG)_0_0_0_(\d{8})_F_0000\.csv$")
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 @dataclass
 class ValidationResult:
