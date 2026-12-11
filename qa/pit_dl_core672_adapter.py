@@ -52,6 +52,7 @@ def adapt_legacy_filter_rows(
     status_mapping: Mapping[str, str] | None = None,
 ) -> dict:
     """Convert rows without losing diagnostic identity or silently guessing status."""
+    data = list(rows)
     mapping = dict(status_mapping or {})
     invalid = {k: v for k, v in mapping.items()
                if k not in LEGACY_STATES or v not in CANONICAL_FILTER_STATES}
@@ -59,7 +60,7 @@ def adapt_legacy_filter_rows(
         raise ValueError(f"invalid_status_mapping:{invalid}")
     output = []
     issues = []
-    for i, row in enumerate(rows):
+    for i, row in enumerate(data):
         try:
             step, filt = int(row["STEP_ID"]), int(row["FILTER_ID"])
         except (KeyError, TypeError, ValueError):
@@ -103,7 +104,7 @@ def adapt_legacy_filter_rows(
         "rows": output,
         "issues": issues,
         "mapping_applied": sorted(mapping.items()),
-        "unmapped_legacy_statuses": sorted({r.get("FILTER_STATUS") for r in rows
+        "unmapped_legacy_statuses": sorted({r.get("FILTER_STATUS") for r in data
                                             if r.get("FILTER_STATUS") in LEGACY_STATES
                                             and r.get("FILTER_STATUS") not in mapping}),
         "production_eligible": False,
