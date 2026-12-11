@@ -23,6 +23,12 @@ def archive(member="BhavCopy_NSE_CM_0_0_0_20231207_F_0000.csv",data=None,headers
 
 class StrictUDiFFTests(unittest.TestCase):
  def test_valid_cm_pass(self): self.assertEqual(validate_udiff_cm_zip(archive()).status,"PASS")
+ def test_requested_date_match_pass(self): self.assertEqual(validate_udiff_cm_zip(archive(),expected_date="2023-12-07").status,"PASS")
+ def test_requested_date_mismatch_fail(self):
+  result=validate_udiff_cm_zip(archive(),expected_date="2023-12-08")
+  self.assertEqual(result.status,"FAIL")
+  self.assertTrue(any("requested_session_date_mismatch" in e for e in result.errors))
+ def test_invalid_expected_date_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(),expected_date="2023-02-30").status,"FAIL")
  def test_invalid_zip_fail(self): self.assertEqual(validate_udiff_cm_zip(b"not zip").status,"FAIL")
  def test_empty_fail(self): self.assertEqual(validate_udiff_cm_zip(b"").status,"FAIL")
  def test_wrong_schema_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(headers=EXPECTED_HEADERS[:-1])).status,"FAIL")
