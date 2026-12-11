@@ -26,7 +26,7 @@
 - Conditional-field applicability outside CM is not fully specified in the workbook's CM/COM columns. The CD sample also contains Sgmt=IR rows although the published Standard Value List in this workbook does not list IR. These are retained as explicit schema/applicability exceptions, not silently mapped or failed as CM rows. The workbook uses COM in its applicability columns while sample filenames/value list use CO; no unsupported equivalence is introduced.
 
 ## Research-only implementation and tests
-- Added `research/nse_udiff/strict_validate.py`: fail-closed ZIP/member/path/CRC checks, exact filename/header checks, source/date validation, and CM-only required-field/numeric checks. Non-CM conditional field rules are explicitly warned as uncertified.
+- Added `research/nse_udiff/strict_validate.py`: fail-closed ZIP/member/path/CRC checks, exact filename/header checks, source/date validation, and CM-only required-field/numeric checks. Non-CM conditional field rules are explicitly warned as uncertified. Initial implementation commit `4f56efc3e13241f0bc537e1ffb6a3a50a23b6dc5`; subsequent read-back caught and corrected regex escaping for the exact filename/date patterns in commit `9793c3b17a9bb10d8f43ba3ee292c77ce7734ba84`.
 - Added `tests/research/test_nse_udiff_strict_validate.py`: 10 synthetic regression fixtures, covering valid CM, corrupt/empty ZIP, wrong schema, date mismatch, missing ISIN, segment mismatch, negative volume, unsafe path and extra header.
 - Local regression result: 10/10 PASS (about 0.003 seconds). These fixtures are test inputs only, not market observations.
 - Applied validator to the Library sample ZIP: PASS; 4 CSV members; 6,279 rows; CM 2,598; zero errors; 3 non-CM applicability warnings (CD, CO, FO).
@@ -40,6 +40,9 @@
 - Exact date-specific NSE request contract, project institutional eligibility, automated collection permission and raw retention permission: UNKNOWN / NOT_GRANTED. No 12-date market acquisition authorized.
 - Canonical 200-distinct-session panel: BLOCKED; do not promote sample rows into market history.
 - ₹0; no synthetic market rows, forward-fill, guessed mapping, fabricated timestamps or look-ahead; Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged.
+
+## Library naming and duplicate control
+- Renamed the primary sample to `NSE_UDiFF_BhavCopy_Sample_2023-12-06_to_2023-12-11.zip` and the byte-identical duplicate to `NSE_UDiFF_BhavCopy_Sample_DUPLICATE_Identical_SHA256_786a5ae1.zip`. Both original byte objects are retained.
 
 ## Next bounded action
 - Independently verify the exact permitted single-file download/retention boundary through an already authorized user browser session or documented permission evidence; do not contact NSE without explicit user authorization.
