@@ -1,4 +1,4 @@
-import csv, io, sys, unittest, zipfile
+import csv, gzip, io, sys, unittest, zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT))
@@ -18,7 +18,9 @@ def archive(member="BhavCopy_NSE_CM_0_0_0_20231207_F_0000.csv",data=None,headers
  with zipfile.ZipFile(b,"w",zipfile.ZIP_DEFLATED) as z:
   f=headers or EXPECTED_HEADERS; s=io.StringIO(newline="")
   w=csv.DictWriter(s,fieldnames=f,extrasaction="ignore"); w.writeheader(); w.writerow(data or row())
-  z.writestr("Bhavcopy/"+member,s.getvalue().encode())
+  payload=s.getvalue().encode()
+  if member.endswith(".csv.gz"): payload=gzip.compress(payload)
+  z.writestr("Bhavcopy/"+member,payload)
  return b.getvalue()
 
 class StrictUDiFFTests(unittest.TestCase):
@@ -29,6 +31,20 @@ class StrictUDiFFTests(unittest.TestCase):
   self.assertEqual(result.status,"FAIL")
   self.assertTrue(any("requested_session_date_mismatch" in e for e in result.errors))
  def test_invalid_expected_date_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(),expected_date="2023-02-30").status,"FAIL")
+ def test_documented_gzip_member_pass(self):
+  name="BhavCopy_NSE_CM_0_0_0_20231207_F_0000.csv.gz"
+  result=validate_udiff_cm_zip(archive(member=name),expected_date="2023-12-07")
+  self.assertEqual(result.status,"PASS")
+  self.assertGreater(result.members[0]["member_bytes"],0)
+ def test_missing_instrument_name_fail(self):
+  self.assertEqual(validate_udiff_cm_zip(archive(data=row(FinInstrmNm=""))).status,"FAIL")
+ def test_missing_settlement_price_fail(self):
+  self.assertEqual(validate_udiff_cm_zip(archive(data=row(SttlmPric=""))).status,"FAIL")
+ def test_invalid_gzip_member_fail(self):
+  b=io.BytesIO()
+  with zipfile.ZipFile(b,"w") as z:
+   z.writestr("BhavCopy_NSE_CM_0_0_0_20231207_F_0000.csv.gz",b"not gzip")
+  self.assertEqual(validate_udiff_cm_zip(b.getvalue()).status,"FAIL")
  def test_invalid_zip_fail(self): self.assertEqual(validate_udiff_cm_zip(b"not zip").status,"FAIL")
  def test_empty_fail(self): self.assertEqual(validate_udiff_cm_zip(b"").status,"FAIL")
  def test_wrong_schema_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(headers=EXPECTED_HEADERS[:-1])).status,"FAIL")
