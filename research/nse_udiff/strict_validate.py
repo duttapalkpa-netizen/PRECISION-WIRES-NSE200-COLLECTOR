@@ -40,9 +40,12 @@ def _iso_date(value):
  try: date.fromisoformat(value); return True
  except ValueError: return False
 
-def validate_udiff_cm_zip(payload: bytes) -> ValidationResult:
+def validate_udiff_cm_zip(payload: bytes, expected_date: str | None = None) -> ValidationResult:
  errors=[]; warnings=[]; members=[]; total_rows=0; cm_rows=0; csv_count=0
  digest=hashlib.sha256(payload).hexdigest()
+ if expected_date is not None and not _iso_date(expected_date):
+  return ValidationResult("FAIL",len(payload),digest,0,0,0,0,["invalid_expected_date"],[],[])
+ expected_compact = expected_date.replace("-", "") if expected_date is not None else None
  if not payload:
   return ValidationResult("FAIL",0,digest,0,0,0,0,["empty_archive"],[],[])
  try:
@@ -62,7 +65,10 @@ def validate_udiff_cm_zip(payload: bytes) -> ValidationResult:
    warnings.append(f"non_csv_member_ignored:{name}"); continue
   csv_count+=1; match=MEMBER_RE.fullmatch(path.name)
   if not match: errors.append(f"invalid_udiff_member_name:{name}"); continue
-  file_segment,file_date=match.groups(); raw=archive.read(info)
+  file_segment,file_date=match.groups()
+  if file_segment=="CM" and expected_compact is not None and file_date!=expected_compact:
+   errors.append(f"requested_session_date_mismatch:{name}:expected={expected_compact}")
+  raw=archive.read(info)
   try: text=raw.decode("utf-8-sig")
   except UnicodeDecodeError: errors.append(f"non_utf8_csv:{name}"); continue
   reader=csv.DictReader(io.StringIO(text,newline="")); headers=reader.fieldnames or []
