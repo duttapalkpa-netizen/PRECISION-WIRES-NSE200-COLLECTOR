@@ -3822,3 +3822,13 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - ₹0; no synthetic rows, forward-fill, guessed mapping, fabricated timestamp, look-ahead. Production Selector/RANKING_SCORE/+1 PRESSURE_FADE/CORE-672/Engines A–E unchanged; GCR/63-country cohort preserved and PAUSED.
 
 - Canonical contract status note updated on research branch to reflect RV106 Part-4 implementation and the exact remaining test-execution/membership blockers; commit c4e70fd15e05b22e5119a3ec8c5a898e002d9ea7; read-back blob a06f09ae76f84a381834b94a028e64690f0d9112.
+
+
+## Research Verification 106 Part-5 — Regression Test Execution Disposition (11-Dec-2026)
+- Duplicate/continuity preflight re-read current Master Continuity Ledger, RV106 Part-4 report, canonical contract memo and exact Part-4 branch source files. No earlier PASS suite or membership search repeated.
+- Exact Part-4 source refs re-confirmed: test blob 061df740250f881dcd80cce7e86d3f06c8604a77; adapter blob 775dd48bba0f65fd94dafd46964e134798ecfae1; envelope validator blob 8f62d8d8466dbdb34177a2acd379e147fb66399b.
+- Test execution attempted, but repository source was not mounted locally and raw GitHub retrieval failed with DNS resolution error. Unittest import then returned ModuleNotFoundError because the test file was unavailable locally. This is an environment/source-access failure, not an assertion failure. Nine Part-4 tests remain NOT EXECUTED / NOT VERIFIED; no PASS or FAIL claimed.
+- GitHub workflow lookup on test commit d85bd5fa1cc76c12b0f3ece837ae0488e321bdf3 returned only unrelated workflow run 48846343513 (.github/workflows/persist_imf_emde_panel.yml, conclusion failure); it is not a test run. No workflow-dispatch action was available and no workflow was dispatched.
+- Part-5 report committed on research branch: dc4555ea2d0034f4ec5009382e30d784dc125f09; read-back blob 1aa64543264c03c38d36996757e57af918693986. No code files modified.
+- Next: run exact command `python -m unittest tests.test_pit_dl_adapter_envelope -v` in an environment with the research branch checked out or an approved existing test workflow; capture stdout/exit code and fix only demonstrated failures.
+- 20-Nov membership remains UNKNOWN/BLOCKED; Full-Universe Decision Ledger NOT BUILT; 200-session semantic acceptance remains BLOCKED (188 distinct DATE1 / 12 holiday duplicates). ₹0; no synthetic rows, forward-fill, guessed mapping, fabricated timestamps, look-ahead, NSE acquisition, production change, merge or integration. Production Selector/RANKING_SCORE/+1 PRESSURE_FADE/CORE-672/Engines A–E unchanged; GCR/63-country cohort remains PAUSED and preserved.
