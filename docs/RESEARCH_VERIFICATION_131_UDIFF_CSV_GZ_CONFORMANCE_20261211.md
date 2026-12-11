@@ -26,7 +26,7 @@ For CM, the workbook marks 22 fields as populated/required, including `FinInstrm
 - Added tests for documented gzip member PASS, malformed gzip FAIL, missing CM instrument name FAIL, and missing CM settlement price FAIL.
 - Corrected the positive fixture to populate the two newly enforced CM fields.
 - Retrieved current validator and test source from GitHub and executed the isolated test logic locally: **18 tests, 18 passed, 0 failed, 0 errors, 0.005 seconds**.
-- A dedicated 3-minute GitHub Actions test workflow was added at `.github/workflows/nse_udiff_validator_tests.yml`, with a research-only path trigger. Its execution was not observed in the available workflow-run results; CI status is therefore **NOT VERIFIED**, not PASS.
+- A dedicated 3-minute GitHub Actions test workflow was added at `.github/workflows/nse_udiff_validator_tests.yml`, with a research-only path trigger. GitHub Actions run #6 (run ID `48722150334`) completed SUCCESS; its job log confirms **18 tests ran, 18 passed, 0 failed** in 0.009 seconds.
 - Added the dedicated workflow path to the main collector's `paths-ignore` list, alongside the UDiFF research code and test path. GitHub read-back confirms the isolation entries.
 
 ## Raw sample / packaging limitation
@@ -37,7 +37,7 @@ The exact user-mentioned `Bhavcopy.zip` raw archive was not found in the accessi
 - CM mandatory-field matrix additions: PASS (spec comparison and regression tests).
 - Documented `.csv.gz` parsing path: PASS (synthetic unit fixture only; not a real NSE archive).
 - Regression tests: 18/18 local PASS.
-- Dedicated GitHub Actions CI: NOT VERIFIED.
+- Dedicated GitHub Actions CI: PASS (run #6, 18/18 tests).
 - Actual `Bhavcopy.zip` archive and 12 target-session raw files: NOT FOUND / NOT_ACQUIRED in accessible Library.
 - 12-session QA: NOT_STARTED.
 - Canonical 200-session panel: BLOCKED.
