@@ -3820,3 +3820,5 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - 20-Nov membership remains UNKNOWN/BLOCKED; no expected universe or real ledger built. 200-session semantic acceptance remains BLOCKED (188 unique DATE1 / 12 holiday duplicates). Production unchanged; no workflow dispatch, NSE download, merge or integration.
 - Next: execute only `python -m unittest tests.test_pit_dl_adapter_envelope` (or established repo test runner) on research branch, record exact output and fix only failures. Then wait for authentic dated 20-Nov membership source before one-cutoff ledger.
 - ₹0; no synthetic rows, forward-fill, guessed mapping, fabricated timestamp, look-ahead. Production Selector/RANKING_SCORE/+1 PRESSURE_FADE/CORE-672/Engines A–E unchanged; GCR/63-country cohort preserved and PAUSED.
+
+- Canonical contract status note updated on research branch to reflect RV106 Part-4 implementation and the exact remaining test-execution/membership blockers; commit c4e70fd15e05b22e5119a3ec8c5a898e002d9ea7; read-back blob a06f09ae76f84a381834b94a028e64690f0d9112.
