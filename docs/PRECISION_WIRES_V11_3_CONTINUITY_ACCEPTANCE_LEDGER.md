@@ -3641,3 +3641,11 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Created conformance audit `docs/RESEARCH_VERIFICATION_131_UDIFF_CSV_GZ_CONFORMANCE_20261211.md`; commit `51f2d002c6614e994458967e816d36bc745418ba`.
 - Status: 34-column header order/spec comparison PASS; CM required-field additions PASS; gzip parsing PASS on synthetic unit fixture only; local tests 18/18 PASS; GitHub Actions CI NOT_VERIFIED; actual Bhavcopy.zip NOT_FOUND; 12 missing sessions NOT_ACQUIRED; 12-session QA NOT_STARTED; canonical 200-session panel BLOCKED.
 - ₹0; no automated acquisition, endpoint probing, third-party mirror, external contact, synthetic research rows, forward-fill, guessed mapping, fabricated timestamp, look-ahead, or production changes. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and GCR unchanged.
+
+
+### RV131 Addendum — Dedicated GitHub Actions verification completed (11-Dec-2026)
+- Isolated UDiFF research validator workflow run #6, run ID `48722150334`, completed SUCCESS.
+- Job `validate` completed SUCCESS; log confirms all 18 tests passed, 0 failures, 0 errors, runtime 0.009 seconds.
+- Commit `d4902c78ff108ef2f4bd0ce0b8febd730f149f5d` triggered the dedicated workflow. No broad NSE collector run appears for this research-only test commit; collector path-ignore entries were read back and confirmed.
+- RV131 report updated to mark dedicated GitHub Actions CI PASS: `docs/RESEARCH_VERIFICATION_131_UDIFF_CSV_GZ_CONFORMANCE_20261211.md`, update commit `bc3862d60e0747647f6c284b2c016b7730fc5034`.
+- Important limitation remains unchanged: these are synthetic unit fixtures for parser behavior, not validation of a real NSE Bhavcopy ZIP. The exact user-mentioned `Bhavcopy.zip` raw archive is still not located in accessible Library; no target-session raw file was acquired or accepted.
