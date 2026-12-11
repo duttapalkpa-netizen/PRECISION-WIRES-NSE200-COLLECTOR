@@ -2,7 +2,7 @@
 No downloading, timestamp inference, or production integration.
 """
 from __future__ import annotations
-import csv, hashlib, io, re, zipfile
+import csv, gzip, hashlib, io, re, zipfile
 from dataclasses import asdict, dataclass
 from datetime import date
 from pathlib import PurePosixPath
@@ -16,9 +16,9 @@ EXPECTED_HEADERS = [
  "TtlNbOfTxsExctd","SsnId","NewBrdLotQty","Rmks","Rsvd1","Rsvd2","Rsvd3","Rsvd4"]
 CM_REQUIRED = [
  "TradDt","BizDt","Sgmt","Src","FinInstrmTp","FinInstrmId","ISIN","TckrSymb",
- "SctySrs","OpnPric","HghPric","LwPric","ClsPric","LastPric","PrvsClsgPric",
+ "SctySrs","FinInstrmNm","OpnPric","HghPric","LwPric","ClsPric","LastPric","PrvsClsgPric","SttlmPric",
  "TtlTradgVol","TtlTrfVal","TtlNbOfTxsExctd","SsnId","NewBrdLotQty"]
-MEMBER_RE = re.compile(r"^BhavCopy_NSE_(CM|FO|CD|CO|EG)_0_0_0_(\d{8})_F_0000\.csv$")
+MEMBER_RE = re.compile(r"^BhavCopy_NSE_(CM|FO|CD|CO|EG)_0_0_0_(\d{8})_F_0000\.csv(?:\.gz)?$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 @dataclass
@@ -69,7 +69,13 @@ def validate_udiff_cm_zip(payload: bytes, expected_date: str | None = None) -> V
   if file_segment=="CM" and expected_compact is not None and file_date!=expected_compact:
    errors.append(f"requested_session_date_mismatch:{name}:expected={expected_compact}")
   raw=archive.read(info)
-  try: text=raw.decode("utf-8-sig")
+  if path.name.lower().endswith(".csv.gz"):
+   try: csv_bytes=gzip.decompress(raw)
+   except (OSError,EOFError): errors.append(f"invalid_gzip_member:{name}"); continue
+  else:
+   csv_bytes=raw
+   warnings.append(f"plain_csv_member_compatibility_format:{name}")
+  try: text=csv_bytes.decode("utf-8-sig")
   except UnicodeDecodeError: errors.append(f"non_utf8_csv:{name}"); continue
   reader=csv.DictReader(io.StringIO(text,newline="")); headers=reader.fieldnames or []
   if headers != EXPECTED_HEADERS: errors.append(f"header_schema_mismatch:{name}"); continue
@@ -92,7 +98,7 @@ def validate_udiff_cm_zip(payload: bytes, expected_date: str | None = None) -> V
     try:
      if int((row.get("FinInstrmId") or "").strip())<0: raise ValueError
     except ValueError: row_errors.append(f"invalid_FinInstrmId_row_{row_no}")
-    for field in ("OpnPric","HghPric","LwPric","ClsPric","LastPric","PrvsClsgPric","TtlTrfVal"):
+    for field in ("OpnPric","HghPric","LwPric","ClsPric","LastPric","PrvsClsgPric","SttlmPric","TtlTrfVal"):
      try:
       if float((row.get(field) or "").strip())<0: raise ValueError
      except ValueError: row_errors.append(f"invalid_numeric_{field}_row_{row_no}")
