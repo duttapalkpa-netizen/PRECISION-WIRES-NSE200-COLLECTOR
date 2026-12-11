@@ -29,8 +29,10 @@ Rationale: the newer model explicitly carries cutoff session, security-master sn
 - UTC/vintage/hash and look-ahead checks pass.
 - No real-universe completeness PASS until an authentic dated 20-Nov membership source and source receipt/hash are accepted.
 
-## Status / next action
-**Contract decision documented; implementation and acceptance tests OPEN.** The 20-Nov active-membership source remains the primary blocker. Next: recover that exact dated source from already-retained Library/research records; if still unavailable, request only that exact source file/receipt. After evidence is accepted, implement the adapter and bounded offline one-cutoff audit. No fabricated rows.
+## Status / next action (updated 11-Dec-2026, RV106 Part-4)
+**Canonical contract decision documented; research-only envelope gate and CORE-672 adapter implemented and read-back verified.** The adapter requires an explicit mapping table; unmapped legacy statuses remain UNKNOWN, and PASS mapping without source provenance is downgraded to UNKNOWN. The audit envelope returns BLOCKED_UNKNOWN when dated expected-universe evidence is absent/invalid; zero decision rows after membership acceptance return FAIL, never PASS.
+
+Nine deterministic regression tests are authored in `tests/test_pit_dl_adapter_envelope.py`; execution is **NOT VERIFIED** and must not be reported as PASS. Next bounded action: run only `python -m unittest tests.test_pit_dl_adapter_envelope` (or the repository's established test runner) on this research branch and capture exact output. The 20-Nov active-membership source remains UNKNOWN/BLOCKED; RV106 Part-3 already documented the scope-limited recovery result. Do not repeat the same broad search. Do not build a real-universe ledger until the authentic dated source and receipt/hash are accepted. No fabricated rows.
 
 ## Invariants
 ₹0; official/free sources only; no synthetic rows, forward-fill, guessed mapping, fabricated timestamps, look-ahead, re-running prior PASS work, or re-uploading already-tested archives. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and GCR remain unchanged. GCR and the 63-country cohort/matrix remain PAUSED and preserved.
