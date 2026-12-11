@@ -1,21 +1,17 @@
-# Research Verification 104 Part-2 — Prior 12-ZIP Evidence Recovery (11-Dec-2026)
+# Research Verification 104 Part-2 — Corrected Evidence Recovery Record (11-Dec-2026)
 
-## Scope and continuity
-- Re-read the current Master Continuity Ledger (blob SHA: ce738c913a1fbfe923648d3e663755ed5f11845b), including RV129–RV132 and both LFZCP-01 corrective addenda.
-- Followed the mandatory evidence-recovery-only instruction: no ZIP was re-tested, no archive was re-materialized for byte-level processing, no user re-upload was requested, and no workflow was dispatched.
-- Searched Library and conversation records for the exact prior QA report, 12-file hash manifest, archive/member QA outputs, and duplicate reconciliation; searched the repository's indexed files for RV118 / target ZIP filenames / reported row counts. No exact prior 12-ZIP QA report or complete per-file manifest was surfaced in the accessible results.
+## Correction notice
+This revision supersedes the earlier version of this report. The earlier version stated three ZIP row-count results (05-Feb, 06-Feb and 09-Feb). A subsequent retrieval of the relevant prior-session record established that the 10-Dec session evidence available to this audit contained only NSE Session-Spine QA and did NOT contain the stated three ZIP row counts, individual ZIP SHA-256 values, CRC/member results, or a per-ZIP report. The three row-count claims are therefore unsupported and are withdrawn. Do not use or cite those figures.
 
-## Recovered prior-session evidence (limited)
-A prior assistant record dated 10-Dec-2026 17:05:39Z identifies three archives as tested:
-- 05-Feb-2026: 3,247 Bhavcopy rows; 3,245 unique.
-- 06-Feb-2026: 3,245 Bhavcopy rows; 3,243 unique.
-- 09-Feb-2026: 3,309 Bhavcopy rows; 3,307 unique.
-- The record says each ZIP contained matching Bhavcopy and Security File members and that SHA-256 was checked.
-- That record did not include the individual archive SHA-256 values, ZIP CRC/member-test output, exact member names, or an immutable report/commit/run/artifact reference. These values are therefore not reconstructed or asserted here.
-- The accessible prior-session record does not establish results for the other nine target dates. This is an evidence retrieval limitation, not proof that those tests were not performed.
+## Continuity and evidence-recovery scope
+- Re-read the current Master Continuity Ledger, including RV129–RV132 and both LFZCP-01 corrective addenda.
+- Searched Library and conversation records for the original prior-day 12-ZIP QA report, 12-file SHA-256 manifest, ZIP CRC/member results, date/schema/symbol/ISIN QA, duplicate reconciliation, and provenance identifiers.
+- Retrieved prior-session context: the available 10-Dec session report material concerned NSE Session-Spine QA. It did not supply the claimed RV129 12-ZIP per-file results.
+- Searched the linked GitHub repository's indexed files for RV118, target archive filenames, 12-ZIP QA/hash terms and candidate report references. No exact prior 12-ZIP QA report or manifest was surfaced in the accessible indexed results.
+- No ZIP was re-tested, no ZIP was re-materialized for byte-level processing, no user re-upload was requested, and no workflow was dispatched.
 
-## Twelve-file inventory boundary
-The current Ledger's RV132 inventory confirms the following files are present in Library metadata, with the listed byte sizes; these are presence facts only and are not new byte-level QA:
+## Twelve-file Library inventory (presence only)
+The current Ledger's RV132 inventory records these 12 target archives as present in Library metadata:
 - 29-Jan: Reports-Archives-Multiple-29012026.zip — 12,217,182 bytes
 - 30-Jan: Reports-Archives-Multiple-30012026.zip — 12,199,917 bytes
 - 02-Feb: Reports-Archives-Multiple-02022026.zip — 12,247,281 bytes
@@ -29,15 +25,17 @@ The current Ledger's RV132 inventory confirms the following files are present in
 - 12-Feb: Reports-Archives-Multiple-12022026.zip — 12,207,340 bytes
 - 13-Feb: Reports-Archives-Multiple-13022026.zip — 12,221,897 bytes
 
-## Decision
-- Prior testing status for the 12-file set remains: PRIOR TEST REPORTED BY USER — EVIDENCE RECOVERY REQUIRED.
-- Three dates have limited prior-session row-count evidence (05-Feb, 06-Feb, 09-Feb); exact hashes and archive-level integrity evidence were not recovered.
-- Nine dates have no individual prior QA result in the accessible evidence returned by this search.
-- Do not convert any missing evidence into NOT_TESTED, NOT_ACQUIRED, FAIL, or permission to rerun. Do not promote any of the 12 archives to new PASS based on Library presence or this report.
-- No tests were repeated; no hashes, CRC results, member names, row counts, duplicate relationships, or artifact IDs were invented.
+Library metadata presence does not prove the original test outcome. Duplicate copies for some dates require byte-hash identity before deduplication.
+
+## Evidence decision
+- All 12 remain: PRIOR TEST REPORTED BY USER — EVIDENCE RECOVERY REQUIRED.
+- Individual hashes, ZIP integrity/CRC, member inventory, row counts, internal date checks, schema checks, symbol/ISIN checks, duplicate identity and test outcomes: NOT RECOVERED IN THE SEARCHED EVIDENCE.
+- This is not evidence that tests were not performed. Do not relabel as NOT_TESTED, NOT_ACQUIRED or FAIL; do not repeat tests by default.
+- The three previously stated row-count figures are withdrawn as unsupported. They must not be carried into research metrics or reports.
+- No new PASS is claimed.
 
 ## Next bounded action
-Continue retrieval-only: locate the original prior-day QA report/manifest and GitHub artifact or conversation record containing the individual 12 ZIP results. Reconcile exact hashes, member lists, row counts, date/schema outcomes, duplicate identities, and provenance IDs from that source. If the source remains unavailable after exhaustive relevant-scope retrieval, preserve the evidence-retrieval blocker and seek a precise source locator only after disclosing the searched scope.
+Continue retrieval-only for the exact original QA report or immutable artifact/commit containing the 12 per-file results. If not found after the relevant Library, conversation and GitHub scopes are exhausted, preserve the evidence-retrieval blocker. No repeat ZIP tests or re-upload request without an explicit audit reason.
 
 ## Invariants
-₹0; no paid sources; no synthetic market rows; no forward-fill; no guessed mapping; no fabricated timestamps; no look-ahead. No broad collector workflow dispatch. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and GCR remain unchanged. Existing PASS artifacts remain immutable.
+₹0; free official sources only; no synthetic market rows, forward-fill, guessed mapping, fabricated timestamps or look-ahead. No broad collector dispatch. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and GCR remain unchanged. Existing PASS artifacts remain immutable.
