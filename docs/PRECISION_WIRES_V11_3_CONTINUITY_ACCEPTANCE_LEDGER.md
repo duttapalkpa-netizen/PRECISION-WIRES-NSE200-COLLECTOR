@@ -3761,3 +3761,16 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Conversations 2–8 contain extensive Step 1–4 and collector retries. These are classified as retry churn after failures or changed acceptance criteria, not automatically as duplicate accepted PASS work. No reliable aggregate duplicate-run count is claimed.
 - True blockers unchanged: 20-Nov active-security membership UNKNOWN/BLOCKED; adapter/tests OPEN; full-universe decision ledger NOT BUILT; 200-session semantic acceptance BLOCKED (188/12); 12 ZIP evidence recovery required; 10-Dec final EOD receipt not located; GCR/63-country cohort PAUSED. Production invariants unchanged.
 - Audit commit is report-only; no production code, source data, prior PASS artifacts, workflows or old reports were changed. No tests, ZIP replay, NSE acquisition or workflow dispatch performed.
+
+
+## Nightly Rotation Backtest Review — 11-Dec-2026
+- Status: PARTIAL / BLOCKED; no new validation PASS and no workflow dispatched.
+- Report: docs/NIGHTLY_ROTATION_BACKTEST_REVIEW_20261211.md; report commit bb0ad1392d5b7307910f4a4afb32bab2da6ebf9e.
+- Pre-update ledger blob SHA: edf6fe3a82c65a67aca234f9038dd256ed146bb6.
+- Preflight reused the 11-Dec RV105 Part-1 and duplicate-work audit; no prior PASS was rerun. Lessons PW-LSN-20261125-001, PW-LSN-20261123-001, PW-LSN-20261124-002/003/004/005 carried forward; no duplicate lesson ID created.
+- No 11-Dec morning alert, 10-Dec nightly report, fresh 11-Dec official EOD receipt, dated eligible-membership snapshot, or point-in-time decision ledger was found in the inspected Library/GitHub evidence. /NSE merged bhavcopy listed in Library is dated 06-Oct-2026 and is stale for this review.
+- Therefore Ultimate target capture, full-universe movers/missed winners, Best-3 historical ranks, prospective next-session picks, V11.4 metrics/CIs and same-method comparable-day deltas remain UNKNOWN / BLOCKED. V11.3 replay remains UNKNOWN / NOT_AUTHORIZED. GCR remains PAUSED / BLOCKED under 10-Dec user instruction; no GCR artifacts touched.
+- H+3 State remains UNKNOWN: last documented matured sample 24 < fixed minimum 50.
+- Workflow run/artifact IDs and SHA-256 could not be independently verified because repository-wide scheduled-run enumeration was not exposed by the available connector actions in this run. No run/artifact PASS is claimed.
+- Next bounded actions: (1) recover official 11-Dec EQ EOD payload + dated eligible membership and source receipt; (2) build one-cutoff PIT decision ledger with zero-row BLOCKED_UNKNOWN; (3) only then run calendar-aware matured outcome and missed-winner reconciliation. Expected artifacts: nse_20261211_source_receipt.json, point_in_time_decision_ledger_audit.json, calendar_aware_tracker_regression.json, universe_missed_winner_reconciliation.json, missed_winner_root_cause_audit.json. Each job <=10 minutes; no 120-minute workflow.
+- Public-safe status report only; no private raw market data uploaded. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56x12), Engines A-E and IPO-PLX V2.0 unchanged. GCR 63-country cohort/matrix and all prior PASS artifacts preserved unchanged.
