@@ -3624,3 +3624,20 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Added `research/nse_udiff/**` and `tests/research/test_nse_udiff_strict_validate.py` to the main NSE collector workflow's `paths-ignore` list, so future research-only validator/test commits do not start the broad 200-session collector.
 - Workflow change commit: `47c1be90f033824e9dd1148002bdf5ffc0949452`; GitHub read-back confirms both ignore entries.
 - This change does not alter the workflow's scheduled/manual behavior, collector logic, production selectors, or data sources. No workflow dispatch was made.
+
+
+## Research Verification 131 — UDiFF CSV.GZ Conformance & Isolated Regression Tests (11-Dec-2026)
+- Re-read Master Continuity Ledger, RV129 manifest, RV130 validator/trigger isolation, and Library's `UDiFF Trade and Bhavcopy File Formats - 30 Jun 2026.xlsx` before choosing this bounded task.
+- Source workbook's File Nomenclature sheet documents BhavCopy member names with `.csv.gz`; Bhavcopy File Format sheet defines 34 ordered ISO-tag headers and CM-populated fields.
+- Compared all 34 header names/order against validator `EXPECTED_HEADERS`; retained the exact sequence. Added CM mandatory checks for `FinInstrmNm` and `SttlmPric`, and non-negative numeric validation for `SttlmPric`.
+- Updated validator to recognize both `.csv.gz` and previously observed `.csv` members; gzip-decompress documented members before UTF-8/CSV parsing; malformed gzip fails closed. Plain `.csv` compatibility is explicitly warned.
+- Validator commit `8b42fb3c0e5f8217296b027531e09a7d894b08bd`, follow-up member-gate fix `7e6be401be16a011a1ed0447aae57b7f091ed60d`.
+- Regression test commits `036587ec74cc2ef51e81fdfbbef010086cd937b7`, fixture alignment `05c9e9d9e0759d4cb6ca2688eea11c2207626d87`, malformed-gzip assertion `d4902c78ff108ef2f4bd0ce0b8febd730f149f5d`.
+- Local isolated execution of retrieved validator/test logic: 18 tests, 18 passed, 0 failed, 0 errors, 0.005 seconds. This is local test execution using synthetic unit fixtures only; no synthetic market rows were created or accepted.
+- Added bounded dedicated workflow `.github/workflows/nse_udiff_validator_tests.yml` (3-minute timeout, unittest discover only) at commit `36f76861bd0bdbdbae992bb810c45b39048fce99`. GitHub Actions execution was not observed in available run results: CI NOT VERIFIED.
+- Added this dedicated workflow path to main NSE collector `paths-ignore` before creating it; collector workflow commit `e23fc8824645b9cfe23ee565f710a23bb887797c`. Existing UDiFF research and test paths remain ignored by the broad collector.
+- Added CI trigger marker `research/nse_udiff/ci_trigger.txt`; no 200-session collector dispatch. Available GitHub run search did not show the dedicated UDiFF test workflow, so do not claim CI success.
+- The exact user-mentioned `Bhavcopy.zip` raw archive was not found in the accessible Library listing. Workbook establishes `.csv.gz` inner member naming, but actual wrapper/member composition for that archive remains unverified. Do not claim real NSE ZIP validation.
+- Created conformance audit `docs/RESEARCH_VERIFICATION_131_UDIFF_CSV_GZ_CONFORMANCE_20261211.md`; commit `51f2d002c6614e994458967e816d36bc745418ba`.
+- Status: 34-column header order/spec comparison PASS; CM required-field additions PASS; gzip parsing PASS on synthetic unit fixture only; local tests 18/18 PASS; GitHub Actions CI NOT_VERIFIED; actual Bhavcopy.zip NOT_FOUND; 12 missing sessions NOT_ACQUIRED; 12-session QA NOT_STARTED; canonical 200-session panel BLOCKED.
+- ₹0; no automated acquisition, endpoint probing, third-party mirror, external contact, synthetic research rows, forward-fill, guessed mapping, fabricated timestamp, look-ahead, or production changes. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and GCR unchanged.
