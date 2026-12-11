@@ -57,7 +57,9 @@ def validate_audit_envelope(
 ) -> dict:
     """Validate dated universe evidence before row QA; never pass an empty universe."""
     ds, fs = list(decisions), list(filter_evidence)
-    if not expected_symbols_by_cutoff:
+    normalized_expected = {str(k): {str(s).strip().upper() for s in v if str(s).strip()}
+                           for k, v in (expected_symbols_by_cutoff or {}).items()}
+    if not normalized_expected:
         return {
             "status": "BLOCKED_UNKNOWN",
             "scope": "RESEARCH_ONLY_POINT_IN_TIME_LEDGER_ENVELOPE",
@@ -70,8 +72,7 @@ def validate_audit_envelope(
         }
     evidence_map = membership_evidence_by_cutoff or {}
     envelope_issues = []
-    for cutoff, symbols in expected_symbols_by_cutoff.items():
-        normalized = {str(s).strip().upper() for s in symbols if str(s).strip()}
+    for cutoff, normalized in normalized_expected.items():
         ev = evidence_map.get(str(cutoff))
         if not normalized:
             envelope_issues.append(f"empty_expected_universe:{cutoff}")
@@ -97,8 +98,7 @@ def validate_audit_envelope(
             "decision_rows": len(ds),
             "filter_evidence_rows": len(fs),
             "expected_universe_symbols": sum(
-                len({str(s).strip().upper() for s in v if str(s).strip()})
-                for v in expected_symbols_by_cutoff.values()
+                len(v) for v in normalized_expected.values()
             ),
             "issues": envelope_issues,
             "production_eligible": False,
@@ -110,11 +110,11 @@ def validate_audit_envelope(
             "blocker_code": "DECISION_ROWS_MISSING_AFTER_MEMBERSHIP_ACCEPTANCE",
             "decision_rows": 0,
             "filter_evidence_rows": len(fs),
-            "expected_universe_symbols": sum(len(set(v)) for v in expected_symbols_by_cutoff.values()),
+            "expected_universe_symbols": sum(len(v) for v in normalized_expected.values()),
             "issues": ["zero_decision_rows_with_accepted_membership"],
             "production_eligible": False,
         }
-    result = validate_decision_ledger(ds, fs, expected_symbols_by_cutoff, required_filter_ids)
+    result = validate_decision_ledger(ds, fs, normalized_expected, required_filter_ids)
     result["scope"] = "RESEARCH_ONLY_POINT_IN_TIME_LEDGER_ENVELOPE"
     result["membership_evidence_cutoffs"] = sorted(str(k) for k in expected_symbols_by_cutoff)
     result["production_eligible"] = False
