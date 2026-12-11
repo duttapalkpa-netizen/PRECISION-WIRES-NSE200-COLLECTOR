@@ -3583,3 +3583,14 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Added the matching backslash-path regression; tests commit `d32441b1bd13a2f8e0a405cab6b1d747becedfba`. Local suite now 11/11 PASS in 0.002s.
 - RV127 report updated with final code/test commits; report update commit `21b1c16a55f40151410ad32958876fb48ed4ac39`.
 - Final GitHub read-back is required before treating the repository artifacts as verified. No data, permission, or production status changed.
+
+
+## Research Verification 128 — NSE UDiFF Permission-Evidence Inventory Gate (11-Dec-2026)
+- Re-read the Master Continuity Ledger through RV127 and final validator corrections; retained all prior PASS evidence unchanged.
+- Bounded Library search for NSE institutional eligibility, written approval, automated collection consent, raw-file retention permission, NDA, Data for Research approval, and authorized browser-session receipts.
+- Search surfaced the UDiFF format workbook and unrelated historical/schema artifacts; no permission letter, approval, NDA, retention authorization or authorized-session receipt was surfaced. This is a bounded search result, not proof that no such document exists elsewhere.
+- UDiFF workbook documents technical file naming and NSE All Reports location; it does not prove project eligibility, automated collection consent, or raw retention rights.
+- RV128 report: `docs/RESEARCH_VERIFICATION_128_NSE_UDIFF_PERMISSION_EVIDENCE_INVENTORY_20261211.md`; commit `f88fa1862aace239c6b3db2740faf17fbdc1afa2`.
+- Decision: permission evidence NOT_FOUND/NOT_VERIFIED in searched Library results; institutional eligibility UNKNOWN; automated collection permission NOT_GRANTED/UNKNOWN; raw retention permission UNKNOWN; 12 missing-session files NOT_ACQUIRED; canonical 200-distinct-session panel BLOCKED.
+- Next gate: user supplies existing written approval / authorized-session receipt defining scope and retention, or explicitly authorizes external contact with NSE. No contact made. After evidence review only, define the 12-date request contract and consider a dedicated <=10-minute research-only job. No broad collector dispatch.
+- No external contact, download, endpoint probing, workflow dispatch, production integration, or data acquisition. ₹0; no third-party mirrors, synthetic rows, forward-fill, guessed mapping, fabricated timestamps or look-ahead. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and GCR unchanged.
