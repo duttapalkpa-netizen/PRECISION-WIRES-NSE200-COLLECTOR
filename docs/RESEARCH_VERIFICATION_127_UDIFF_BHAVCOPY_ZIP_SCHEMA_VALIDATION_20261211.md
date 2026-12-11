@@ -26,9 +26,9 @@
 - Conditional-field applicability outside CM is not fully specified in the workbook's CM/COM columns. The CD sample also contains Sgmt=IR rows although the published Standard Value List in this workbook does not list IR. These are retained as explicit schema/applicability exceptions, not silently mapped or failed as CM rows. The workbook uses COM in its applicability columns while sample filenames/value list use CO; no unsupported equivalence is introduced.
 
 ## Research-only implementation and tests
-- Added `research/nse_udiff/strict_validate.py`: fail-closed ZIP/member/path/CRC checks, exact filename/header checks, source/date validation, and CM-only required-field/numeric checks. Non-CM conditional field rules are explicitly warned as uncertified. Initial implementation commit `4f56efc3e13241f0bc537e1ffb6a3a50a23b6dc5`; subsequent read-back caught and corrected regex escaping for the exact filename/date patterns in commit `9793c3b17a9bb10d8f43ba3ee292c77ce7734ba84`.
-- Added `tests/research/test_nse_udiff_strict_validate.py`: 10 synthetic regression fixtures, covering valid CM, corrupt/empty ZIP, wrong schema, date mismatch, missing ISIN, segment mismatch, negative volume, unsafe path and extra header.
-- Local regression result: 10/10 PASS (about 0.003 seconds). These fixtures are test inputs only, not market observations.
+- Added `research/nse_udiff/strict_validate.py`: fail-closed ZIP/member/path/CRC checks, exact filename/header checks, source/date validation, and CM-only required-field/numeric checks. Non-CM conditional field rules are explicitly warned as uncertified. Initial implementation commit `4f56efc3e13241f0bc537e1ffb6a3a50a23b6dc5`; read-back corrections fixed filename/date regex escaping (`9793c3b17a9bb10d8f43ba3ee292c77ce7734ba84`) and rejected Windows-style backslash traversal (`509630626aa508494babc62063f01b676c774cf0`).
+- Added `tests/research/test_nse_udiff_strict_validate.py`: 11 synthetic regression fixtures, covering valid CM, corrupt/empty ZIP, wrong schema, date mismatch, missing ISIN, segment mismatch, negative volume, unsafe path and extra header.
+- Local regression result: 11/11 PASS (about 0.002 seconds). These fixtures are test inputs only, not market observations.
 - Applied validator to the Library sample ZIP: PASS; 4 CSV members; 6,279 rows; CM 2,598; zero errors; 3 non-CM applicability warnings (CD, CO, FO).
 
 ## Acceptance and remaining blockers
