@@ -3569,3 +3569,10 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Acceptance: ZIP integrity PASS; duplicate identity PASS; 34-column schema PASS; CM sample strict validation PASS; non-CM conditional-field matrix UNKNOWN/PARTIAL; official sample authenticity not independently re-downloaded in this task.
 - Exact NSE date-specific request contract, institutional eligibility, automated collection permission and raw retention permission remain UNKNOWN/NOT_GRANTED. No acquisition, external contact, workflow dispatch or production change. Canonical 200-distinct-session panel remains BLOCKED; sample rows are not admitted as 2026 market history.
 - Next: resolve documented permission/retention boundary using an authorized browser session or written permission already available; no external contact without explicit user authorization. Only then define the 12 missing-session request contract and a dedicated <=10-minute research-only job. ₹0; all production invariants unchanged; UNKNOWN neither PASS nor FAIL.
+
+
+### RV127 Addendum — final code correction and Library file naming (11-Dec-2026)
+- GitHub read-back identified double-escaped regex literals in the initial validator write; exact UDiFF member-date and ISO-date regexes were corrected in commit `9793c3b17a9bb10d8f43ba3ee292c77ce7734ba84`. This correction is part of the accepted final validator; no data or production logic changed.
+- RV127 report updated to record the correction and Library naming; report update commit `504245651c15aba954122a91d705d042a72b368a`.
+- Library primary sample renamed `NSE_UDiFF_BhavCopy_Sample_2023-12-06_to_2023-12-11.zip`; byte-identical duplicate renamed `NSE_UDiFF_BhavCopy_Sample_DUPLICATE_Identical_SHA256_786a5ae1.zip`. Both raw files retained, no deletion.
+- Validator test suite remains 10/10 local PASS. Archive SHA-256 and workbook SHA-256 unchanged; all UDiFF acquisition/retention permission blockers remain UNKNOWN/NOT_GRANTED. Production invariants unchanged.
