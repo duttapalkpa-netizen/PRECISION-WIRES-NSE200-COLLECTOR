@@ -48,6 +48,79 @@ def _timestamp(value: object):
         return None
 
 
+def validate_audit_envelope(
+    decisions: Iterable[Mapping[str, object]],
+    filter_evidence: Iterable[Mapping[str, object]],
+    expected_symbols_by_cutoff: Mapping[str, Iterable[str]] | None,
+    membership_evidence_by_cutoff: Mapping[str, Mapping[str, object]] | None,
+    required_filter_ids: Iterable[str],
+) -> dict:
+    """Validate dated universe evidence before row QA; never pass an empty universe."""
+    ds, fs = list(decisions), list(filter_evidence)
+    if not expected_symbols_by_cutoff:
+        return {
+            "status": "BLOCKED_UNKNOWN",
+            "scope": "RESEARCH_ONLY_POINT_IN_TIME_LEDGER_ENVELOPE",
+            "blocker_code": "UNIVERSE_MEMBERSHIP_UNKNOWN",
+            "decision_rows": len(ds),
+            "filter_evidence_rows": len(fs),
+            "expected_universe_symbols": 0,
+            "issues": ["expected_symbols_by_cutoff_missing_or_empty"],
+            "production_eligible": False,
+        }
+    evidence_map = membership_evidence_by_cutoff or {}
+    envelope_issues = []
+    for cutoff, symbols in expected_symbols_by_cutoff.items():
+        normalized = {str(s).strip().upper() for s in symbols if str(s).strip()}
+        ev = evidence_map.get(str(cutoff))
+        if not normalized:
+            envelope_issues.append(f"empty_expected_universe:{cutoff}")
+            continue
+        if not isinstance(ev, Mapping):
+            envelope_issues.append(f"membership_evidence_missing:{cutoff}")
+            continue
+        if ev.get("status") != "PASS":
+            envelope_issues.append(f"membership_evidence_not_pass:{cutoff}")
+        if str(ev.get("cutoff_session", "")) != str(cutoff):
+            envelope_issues.append(f"membership_cutoff_mismatch:{cutoff}")
+        if not _valid_sha(ev.get("source_sha256")):
+            envelope_issues.append(f"membership_source_hash_invalid:{cutoff}")
+        if not str(ev.get("source_url") or "").strip():
+            envelope_issues.append(f"membership_source_url_missing:{cutoff}")
+        if _timestamp(ev.get("retrieved_at_utc")) is None:
+            envelope_issues.append(f"membership_retrieval_timestamp_invalid:{cutoff}")
+    if envelope_issues:
+        return {
+            "status": "BLOCKED_UNKNOWN",
+            "scope": "RESEARCH_ONLY_POINT_IN_TIME_LEDGER_ENVELOPE",
+            "blocker_code": "UNIVERSE_MEMBERSHIP_UNKNOWN",
+            "decision_rows": len(ds),
+            "filter_evidence_rows": len(fs),
+            "expected_universe_symbols": sum(
+                len({str(s).strip().upper() for s in v if str(s).strip()})
+                for v in expected_symbols_by_cutoff.values()
+            ),
+            "issues": envelope_issues,
+            "production_eligible": False,
+        }
+    if not ds:
+        return {
+            "status": "FAIL",
+            "scope": "RESEARCH_ONLY_POINT_IN_TIME_LEDGER_ENVELOPE",
+            "blocker_code": "DECISION_ROWS_MISSING_AFTER_MEMBERSHIP_ACCEPTANCE",
+            "decision_rows": 0,
+            "filter_evidence_rows": len(fs),
+            "expected_universe_symbols": sum(len(set(v)) for v in expected_symbols_by_cutoff.values()),
+            "issues": ["zero_decision_rows_with_accepted_membership"],
+            "production_eligible": False,
+        }
+    result = validate_decision_ledger(ds, fs, expected_symbols_by_cutoff, required_filter_ids)
+    result["scope"] = "RESEARCH_ONLY_POINT_IN_TIME_LEDGER_ENVELOPE"
+    result["membership_evidence_cutoffs"] = sorted(str(k) for k in expected_symbols_by_cutoff)
+    result["production_eligible"] = False
+    return result
+
+
 def validate_decision_ledger(
     decisions: Iterable[Mapping[str, object]],
     filter_evidence: Iterable[Mapping[str, object]],
