@@ -1,0 +1,28 @@
+{
+  "scope": "RESEARCH_ONLY_PIT_DL_ADAPTER_REGRESSION",
+  "command": "python -m unittest qa.test_pit_dl_legacy_core672_adapter -v",
+  "exit_code": 0,
+  "tests_run": 8,
+  "failures": 0,
+  "errors": 0,
+  "result": "PASS",
+  "runtime_seconds": 0.003,
+  "adapter_git_blob": "c924098e1fb6929fb41080de8709cd217218f326",
+  "test_git_blob": "28fd8955c76b66ce3a1e1c44c11b8a951c20335c",
+  "adapter_file_sha256": "1182993c22e1edee873a3cfd4fefba8e92f9685c35c1d449c47488f1f97c783b",
+  "test_file_sha256": "b26478bb4781ee0cfec3268419e88beacaba0b5a7293b35ee7074fed20751591",
+  "coverage": [
+    "missing membership blocks",
+    "empty expected universe blocks",
+    "zero rows against non-empty expected universe blocks",
+    "declared universe enters row-QA stage only",
+    "conservative eligibility mapping",
+    "56x12 = 672 CORE-672 composite slots preserved",
+    "duplicate composite slot rejected",
+    "invalid diagnostic status rejected"
+  ],
+  "limitations": [
+    "Local execution of exact GitHub-read-back source copies; no GitHub Actions run was dispatched.",
+    "This is adapter unit-test acceptance only, not full-universe market-data validation."
+  ]
+}
