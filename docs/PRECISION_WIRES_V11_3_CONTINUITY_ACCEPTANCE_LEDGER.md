@@ -3701,3 +3701,15 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Detailed recovery report: docs/RESEARCH_VERIFICATION_104_PART2_PRIOR_12_ZIP_EVIDENCE_RECOVERY_20261211.md; report commit 9ec901db3199e557342be5d4f3e04b8e3b5331ba.
 - Next action: retrieval-only search for the original prior-day report/manifest or artifact with per-file hashes, member inventory, ZIP integrity, row/date/schema results, duplicate identity and provenance IDs. If still unavailable after exhaustive relevant-scope retrieval, preserve the blocker; do not invent values or repeat tests.
 - ₹0; no production, collector, selector, ranking, CORE-672, engine, IPO-PLX or GCR change. Existing PASS evidence preserved.
+
+
+## Research Verification 104 Part-3 — Continuity Correction & PIT Master Library Gate (11-Dec-2026)
+- Re-read Master Ledger and the relevant RV104 Part-2, RV121 handover, RV120 semantic-date audit, Continuation 63 readiness report and 10-Dec nightly review before selecting work.
+- Reused the accepted Run 45027842316 / artifact 14757294944 byte/hash evidence; no 200-file replay, ZIP retest, collector run or workflow dispatch. Existing session semantic result remains 188 unique DATE1 dates / 12 holiday duplicates; 200-session acceptance BLOCKED.
+- Targeted Library searches for a genuine 20-Nov-2026 PIT NSE Securities Master / CM securities file (SYMBOL+SERIES+ISIN), source receipt, retrieval timestamp and hash manifest did not surface a matching item. Status NOT_FOUND_IN_SEARCHED_SCOPE / NOT_ACCEPTED; not a claim of global absence.
+- `NSE MASTER FILE 4(1).xlsx` was found but is a 05-Oct-2026 daily market-data workbook with mixed series, not a 20-Nov PIT security master; explicitly rejected as a substitute. The older 05-Nov research-only snapshot noted in RV121 is also not a substitute.
+- Important evidence-integrity correction: RV104 Part-2's claimed 05-Feb/06-Feb/09-Feb ZIP row counts were unsupported. Prior-session context retrieval showed only NSE Session-Spine QA, with no such 12-ZIP row-count results. Those figures are withdrawn; corrected Part-2 report commit `c37866533d22b7ddc936be896cc71b31c5fd0f55`. Do not use the withdrawn figures. No ZIP tests were repeated.
+- All 12 target ZIPs remain `PRIOR TEST REPORTED BY USER — EVIDENCE RECOVERY REQUIRED`; no per-file hashes/CRC/member/row/schema/identity outcomes are recovered. No re-upload request.
+- Part-3 report: `docs/RESEARCH_VERIFICATION_104_PART3_PIT_MASTER_LIBRARY_GATE_20261211.md`; report commit `8b1854928beca9b7b5d7dbaee561df8e7f9fb05e`.
+- Next bounded action: continue recovery of the exact 20-Nov PIT master from Library/conversation attachments; if unavailable, preserve NOT_FOUND_IN_SEARCHED_SCOPE and request only that exact dated source file when necessary. After acceptance, build one-cutoff full-universe decision ledger using existing canonical panel. No 200-session extension until lawful source/retention boundary resolved.
+- ₹0; no production/selector/ranking/CORE-672/engine/IPO-PLX/GCR change. GCR remains PAUSED; 63-country cohort/matrix and prior PASS artifacts unchanged.
