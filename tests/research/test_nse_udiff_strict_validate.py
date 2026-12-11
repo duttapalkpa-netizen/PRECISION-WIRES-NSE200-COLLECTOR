@@ -33,4 +33,9 @@ class StrictUDiFFTests(unittest.TestCase):
  def test_unsafe_path_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(member="../BhavCopy_NSE_CM_0_0_0_20231207_F_0000.csv")).status,"FAIL")
  def test_extra_header_fail(self): self.assertEqual(validate_udiff_cm_zip(archive(headers=EXPECTED_HEADERS+["EXTRA"])).status,"FAIL")
 
+ def test_backslash_path_fail(self):
+  result=validate_udiff_cm_zip(archive(member=r"..\\BhavCopy_NSE_CM_0_0_0_20231207_F_0000.csv"))
+  self.assertEqual(result.status,"FAIL")
+  self.assertTrue(any("unsafe_member_path" in e for e in result.errors))
+
 if __name__=="__main__": unittest.main()
