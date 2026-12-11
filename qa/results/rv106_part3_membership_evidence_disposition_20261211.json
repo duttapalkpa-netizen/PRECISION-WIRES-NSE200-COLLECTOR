@@ -1,0 +1,30 @@
+{
+  "audit_id": "RV106-P3-20NOV-MEMBERSHIP-EVIDENCE-DISPOSITION",
+  "cutoff_session": "2026-11-20",
+  "required_evidence": "Authentic dated NSE active/eligible security membership snapshot with original bytes and provenance receipt",
+  "status": "NOT_FOUND_IN_INSPECTED_LIBRARY_SCOPE",
+  "decision": "UNKNOWN_BLOCKED",
+  "expected_symbols_by_cutoff_created": false,
+  "decision_rows_created": 0,
+  "candidate_dispositions": [
+    {"file":"NSE_MII_source_discovery_checkpoint_2026-11-06.md","disposition":"REJECTED_AS_CUTOFF_EVIDENCE","reason":"source procedure and Oct 29/30 examples only; no Nov 20 payload/receipt"},
+    {"file":"NIFTY_50_Historical_Price_Return_2026-01-21_to_2026-12-09.csv","disposition":"REJECTED_AS_MEMBERSHIP","reason":"benchmark index OHLC only"},
+    {"file":"research_only_2991_official_security_master_exception_resolution_v1.csv","disposition":"REJECTED_AS_CUTOFF_EVIDENCE","reason":"security master as of Nov 5; not Nov 20 active membership"},
+    {"file":"NSE_MII_18_symbol_identity_reconciliation_page22.csv","disposition":"REJECTED_AS_CUTOFF_EVIDENCE","reason":"MII identity snapshots Nov 8/9; not Nov 20"}
+  ],
+  "source_requirements": [
+    "official source/report category",
+    "cutoff date and report date",
+    "original source URL and final response URL",
+    "publication/retrieval timestamp or official receipt",
+    "original payload bytes and byte count",
+    "SHA-256",
+    "gzip integrity and CSV parse result",
+    "symbol, series and ISIN fields",
+    "documented active/eligible semantics"
+  ],
+  "synthetic_rows": false,
+  "guessed_url": false,
+  "nse_download_attempted": false,
+  "full_universe_ledger_built": false
+}
