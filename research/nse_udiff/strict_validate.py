@@ -61,7 +61,7 @@ def validate_udiff_cm_zip(payload: bytes, expected_date: str | None = None) -> V
   if path.is_absolute() or ".." in path.parts or "\\" in name:
    errors.append(f"unsafe_member_path:{name}"); continue
   if info.is_dir(): continue
-  if not name.lower().endswith(".csv"):
+  if not name.lower().endswith((".csv",".csv.gz")):
    warnings.append(f"non_csv_member_ignored:{name}"); continue
   csv_count+=1; match=MEMBER_RE.fullmatch(path.name)
   if not match: errors.append(f"invalid_udiff_member_name:{name}"); continue
