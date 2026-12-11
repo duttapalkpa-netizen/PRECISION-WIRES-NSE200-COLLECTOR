@@ -1,1 +1,3 @@
 RV131 bounded UDiFF gzip-format regression test trigger; no data acquisition.
+
+RV131 rerun after CM fixture defaults aligned with required schema fields.
