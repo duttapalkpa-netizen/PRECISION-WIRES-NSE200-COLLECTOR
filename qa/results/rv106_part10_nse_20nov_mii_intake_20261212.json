@@ -1,0 +1,118 @@
+{
+  "audit_id": "RV106-P10-NSE-20NOV-MII-INTAKE",
+  "date_ist": "2026-12-12",
+  "branch": "research/pit-dl-adapter-envelope-20261211",
+  "branch_head_before_part10": "6fc7b86b3f43bf61abdf7b43d23bd7517d9dd9cc",
+  "continuity_preflight": "PASS",
+  "ledger_blob_before_part10": "75d5efe0aa9bf9b0f49beedebff375c77374127d",
+  "files_reviewed": [
+    "Reports-Archives-Multiple-20112026 (1).zip",
+    "NSE_CM_security_20112026.csv.gz (embedded in report archive)",
+    "NSE_CM_security_20112026.csv.gz (standalone upload)",
+    "NSE_CM_security_20112026.csv(1).gz (duplicate standalone upload)",
+    "NSE_CM_Bhavcopy_2026-11-20.zip",
+    "EQUITY_L.csv",
+    "SME_EQUITY_L.csv",
+    "NSE_ETF_Securities_List.csv",
+    "NSE_Listed_INVITs.csv",
+    "NSE_Listed_REITs.csv",
+    "NSE_Mutual_Fund_Close_Ended_Schemes.csv",
+    "NSE_Illiquid_Equity_Securities_List.csv",
+    "NSE_Corporate_Name_Change_History.csv",
+    "NSE_Symbol_Change_History.csv",
+    "NSE_Circular_03-2024_MII_Master_File_Dissemination.pdf",
+    "MSD60315.pdf",
+    "2026-11-20_NSE_CM_Security_Master_Source_Guide_Screenshot.jpg"
+  ],
+  "preserved_passes": [
+    "Part-2 eight-test regression PASS preserved; not rerun",
+    "Part-7 exact-branch nine-test regression PASS preserved (Runs 48935421661 and 48935455222); not rerun",
+    "PIT Security Master 48153x120 prior checkpoint preserved",
+    "Same-date Bhavcopy identity 3742/3742 prior checkpoint preserved"
+  ],
+  "archive": {
+    "name": "Reports-Archives-Multiple-20112026 (1).zip",
+    "size_bytes": 13617588,
+    "sha256": "7346cedf5dab8201f17981c4ddb1ea6638b7cbcb29fe2086fd4f1bace40785f0",
+    "embedded_mii": {
+      "name": "NSE_CM_security_20112026.csv.gz",
+      "size_bytes": 1564844,
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "gzip_integrity": "PASS",
+      "decompressed_bytes": 14287461,
+      "decompressed_sha256": "63ec4c552e1332aebe3792b8c438185dc645c226aaf7bf2191a0acdabd4de0ad",
+      "rows": 48153,
+      "columns": 120,
+      "required_identity_fields": [
+        "TckrSymb",
+        "SctySrs",
+        "ISIN"
+      ],
+      "missing_identity_values": 0,
+      "unique_symbol_series_keys": 48153,
+      "duplicate_symbol_series_keys": 0
+    },
+    "standalone_mii": {
+      "size_bytes": 1284571,
+      "sha256": "1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d",
+      "decompressed_rows": 38495,
+      "columns": 120,
+      "duplicate_copy_count": 2,
+      "matches_embedded_payload": false,
+      "disposition": "REJECTED_MISMATCHED_INCOMPLETE_COPY"
+    }
+  },
+  "same_date_bhavcopy": {
+    "rows": 3742,
+    "unique_symbol_series_isin_keys": 3742,
+    "exact_keys_matching_mii": 3742,
+    "unmatched_keys": 0,
+    "bhavcopy_zip_sha256": "627df3757f5c6d1aa5ba8f3ad8db623fb5334f9620d64f1cf1a1533835de2ac3",
+    "disposition": "IDENTITY_CROSSCHECK_PASS_NOT_UNIVERSE_PROOF"
+  },
+  "normal_market_semantics": {
+    "source": "NSE Equity CM Pre-open FAQ v2.0 updated 2026-10-26",
+    "status_field": "SctyStsNrmlMkt",
+    "status_values": {
+      "1": "Preopen",
+      "2": "Open",
+      "3": "Suspended",
+      "4": "Preopen extended",
+      "5": "Stock Open With Market",
+      "6": "Price Discovery"
+    },
+    "eligibility_field": "ElgbltyNrmlMkt",
+    "eligibility_values": {
+      "0": "Not eligible in Normal Market",
+      "1": "Eligible in Normal Market"
+    },
+    "eligible_rows_all_series": 12752,
+    "eligible_eq_series_rows": 3915,
+    "del_flag_used_as_gate": false,
+    "del_flag_reason": "Official FAQ reviewed does not define DelFlg; do not infer semantics."
+  },
+  "provenance": {
+    "official_report_family_and_filename_verified": true,
+    "official_report_path": "https://www.nseindia.com/all-reports",
+    "circular_url": "https://nsearchives.nseindia.com/content/circulars/MSD60315.pdf",
+    "exact_direct_download_url_verified": false,
+    "final_response_url_verified": false,
+    "official_publication_timestamp_verified": false,
+    "auditable_original_retrieval_receipt_verified": false,
+    "separate_20nov_active_securities_cm_debt_file_present": false
+  },
+  "statuses": {
+    "mii_payload_integrity_schema_identity": "PASS",
+    "normal_market_eligibility_field_semantics": "PASS",
+    "source_provenance_and_retrieval_receipt": "UNKNOWN",
+    "full_active_eligible_membership_evidence": "PARTIAL_NOT_ACCEPTED",
+    "expected_symbols_by_cutoff_created": false,
+    "full_universe_decision_ledger": "NOT_BUILT",
+    "decision_rows_created": 0,
+    "production_changed": false,
+    "workflow_dispatched": false,
+    "paid_sources": false,
+    "synthetic_rows": false
+  },
+  "next_required_input": "Exact original NSE download URL and final response URL or auditable retrieval receipt for the 20-Nov report archive/payload; plus the dated 20-Nov List of Active Securities CM And Debt file only if that separate report is required for the Active-membership leg."
+}
