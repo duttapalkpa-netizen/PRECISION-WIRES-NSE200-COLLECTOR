@@ -1,0 +1,43 @@
+{
+  "audit_id": "RV106-P8-MANDATORY-CONTINUITY-PREFLIGHT",
+  "date_ist": "2026-12-12",
+  "branch": "research/pit-dl-adapter-envelope-20261211",
+  "branch_head_before_part8": "1fa54f9bee3f6a35e04c5952d35244d4a71b0b9c",
+  "ledger_blob_before_part8": "638c392680b7b38f9b328b0ad2fb83af62391ddf",
+  "preflight_status": "PASS",
+  "checked": [
+    "Current GitHub Master Continuity Ledger",
+    "RV106 Part-3 membership disposition report and JSON",
+    "RV106 Part-4 adapter/envelope report",
+    "RV106 Part-5 execution blocker report",
+    "RV106 Part-6 reconstructed-copy disposition report",
+    "RV106 Part-7 exact-branch PASS report and JSON",
+    "Part-4 exact source files and Git blob identities",
+    "Library Mother File Continuation 1-53",
+    "Library Master Research Archive 1-81"
+  ],
+  "preserved_passes": [
+    "RV106 Part-2 eight-test suite PASS",
+    "RV106 Part-7 exact-branch nine-test suite PASS",
+    "PIT Security Master identity PASS 48153x120",
+    "same-date Bhavcopy identity PASS 3742/3742"
+  ],
+  "duplicate_actions_skipped": [
+    "repeat Part-2 eight-test suite",
+    "repeat Part-7 nine-test suite",
+    "repeat broad 20-Nov membership search",
+    "repeat PIT Security Master or Bhavcopy identity tests"
+  ],
+  "membership_evidence_status": "UNKNOWN_BLOCKED",
+  "full_universe_decision_ledger": "NOT_BUILT",
+  "expected_symbols_by_cutoff_created": false,
+  "decision_rows_created": 0,
+  "new_nse_acquisition": false,
+  "production_changed": false,
+  "workflow_dispatched": false,
+  "next_required_input": "Authentic official NSE active/eligible membership snapshot for 2026-11-20 with original URL, publication/retrieval receipt, raw bytes, byte count, SHA-256, gzip/CSV integrity and symbol/series/ISIN semantics.",
+  "reason": "No new exact source path, payload or receipt was supplied or surfaced; prior audit prohibits repeating the same broad search.",
+  "global_nonexistence_claim": false,
+  "synthetic_rows": false,
+  "paid_sources": false
+}
