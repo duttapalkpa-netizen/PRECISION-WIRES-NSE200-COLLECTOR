@@ -35,5 +35,32 @@
   "reason": "No new exact source location, payload or provenance receipt was supplied; prior duplicate audit prohibits another broad search.",
   "global_nonexistence_claim": false,
   "synthetic_rows": false,
-  "paid_sources": false
+  "paid_sources": false,
+  "library_intake_followup": {
+    "date_ist": "2026-12-12",
+    "disposition": "REJECTED_NON_QUALIFYING_DOCUMENTS",
+    "reviewed_files": [
+      {
+        "name": "20-Nov-2026_Authentic_NSE_Active-Eligible_Membership_Snapshot.pdf",
+        "file_id": "file_0000000003648211869c814ea824d527",
+        "size_bytes": 772819,
+        "library_created_at": "2026-12-12T06:25:36Z",
+        "document_identity": "List of Members registered with NSE Clearing Limited as of November 2026"
+      },
+      {
+        "name": "List of Members registered with NSE Clearing Limited as on November 2026.pdf",
+        "file_id": "file_0000000078bc821193e0950dc81b43f0",
+        "size_bytes": 772819,
+        "library_created_at": "2026-12-12T06:24:33Z",
+        "document_identity": "Same opening NSE Clearing Limited member-register heading; second Library copy"
+      }
+    ],
+    "reason": "125-page PDF is a professional/clearing member register by segment, including Electronic Gold Receipt clearing-member entries; it is not a dated listed-equity active/eligible symbol-series-ISIN universe. Library upload timestamp is not official NSE publication/retrieval provenance.",
+    "original_nse_url_verified": false,
+    "final_response_url_verified": false,
+    "official_publication_or_retrieval_receipt_verified": false,
+    "active_eligible_equity_universe_proven": false,
+    "membership_evidence_status": "UNKNOWN_BLOCKED",
+    "decision_rows_created": 0
+  }
 }
