@@ -1,0 +1,35 @@
+{
+  "audit_id": "RV106-P7-EXACT-BRANCH-REGRESSION",
+  "date_ist": "2026-12-12",
+  "branch": "research/pit-dl-adapter-envelope-20261211",
+  "exact_test_command": "python -m unittest tests.test_pit_dl_adapter_envelope -v",
+  "runs": [
+    {
+      "run_id": 48935421661,
+      "head_sha": "5467918d3de385db47534d5ddd298fa0f8b5d987",
+      "conclusion": "success"
+    },
+    {
+      "run_id": 48935455222,
+      "head_sha": "58fb6ffbd130e78346978a3565bd17bf1b4c8ef2",
+      "conclusion": "success",
+      "tests_run": 9,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": 0.004,
+      "exit_code": 0
+    }
+  ],
+  "source_blob_sha1": {
+    "qa/point_in_time_decision_ledger.py": "8f62d8d8466dbdb34177a2acd379e147fb66399b",
+    "qa/pit_dl_core672_adapter.py": "775dd48bba0f65fd94dafd46964e134798ecfae1",
+    "tests/test_pit_dl_adapter_envelope.py": "061df740250f881dcd80cce7e86d3f06c8604a77"
+  },
+  "test_status": "PASS_EXECUTION_VERIFIED",
+  "membership_status": "UNKNOWN_BLOCKED",
+  "full_universe_ledger": "NOT_BUILT",
+  "semantic_200_session_status": "BLOCKED_188_DISTINCT_12_HOLIDAY_DUPLICATES",
+  "production_changed": false,
+  "synthetic_data": false,
+  "part6_hash_comparison_correction": "GitHub blob IDs are SHA-1; they must not be directly compared to local SHA-256 digests."
+}
