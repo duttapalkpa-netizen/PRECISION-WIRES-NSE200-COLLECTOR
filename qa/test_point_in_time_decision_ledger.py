@@ -90,3 +90,37 @@ class DecisionLedgerTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AuditEnvelopeTests(unittest.TestCase):
+    def test_missing_membership_evidence_blocks_zero_row_audit(self):
+        from qa.point_in_time_decision_ledger import validate_audit_envelope
+        r = validate_audit_envelope([], None, "UNKNOWN", None)
+        self.assertEqual(r["status"], "BLOCKED_UNKNOWN")
+        self.assertIn("zero_decision_rows_evidence_gap", r["issues"])
+        self.assertFalse(r["production_eligible"])
+
+    def test_empty_expected_universe_never_passes(self):
+        from qa.point_in_time_decision_ledger import validate_audit_envelope
+        r = validate_audit_envelope([], {CUTOFF: []}, "PASS", SHA)
+        self.assertEqual(r["status"], "BLOCKED_UNKNOWN")
+        self.assertIn("expected_universe_missing_or_empty", r["issues"])
+
+    def test_nonempty_universe_with_zero_rows_is_blocked(self):
+        from qa.point_in_time_decision_ledger import validate_audit_envelope
+        r = validate_audit_envelope([], {CUTOFF: ["ABC"]}, "PASS", SHA)
+        self.assertEqual(r["status"], "BLOCKED_UNKNOWN")
+        self.assertIn("zero_decision_rows_evidence_gap", r["issues"])
+
+    def test_complete_fixture_envelope_matches_expected_universe(self):
+        from qa.point_in_time_decision_ledger import validate_audit_envelope
+        r = validate_audit_envelope([decision()], {CUTOFF: ["ABC"]}, "PASS", SHA)
+        self.assertEqual(r["status"], "PASS")
+        self.assertFalse(r["production_eligible"])
+
+    def test_unexpected_or_missing_symbol_fails_envelope(self):
+        from qa.point_in_time_decision_ledger import validate_audit_envelope
+        r = validate_audit_envelope([decision()], {CUTOFF: ["XYZ"]}, "PASS", SHA)
+        self.assertEqual(r["status"], "FAIL")
+        self.assertTrue(any("decision_universe_mismatch" in x for x in r["issues"]))
+
