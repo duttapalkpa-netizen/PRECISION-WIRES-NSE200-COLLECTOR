@@ -105,5 +105,18 @@ class Core672AdapterTests(unittest.TestCase):
         self.assertTrue(any("source_sha256_missing_or_invalid" in x for x in result["issues"]))
 
 
+    def test_zero_rows_fail_closed(self):
+        result = adapt_core672_filter_rows([], {})
+        self.assertEqual(result["status"], "FAIL")
+        self.assertIn("zero_diagnostic_rows", result["issues"])
+
+    def test_invalid_or_non_utc_timestamp_fails(self):
+        rows = full_fixture()
+        rows[0]["ASOF_UTC"] = "2026-12-10T10:15:00+05:30"
+        result = adapt_core672_filter_rows(rows, {CUTOFF: VINTAGE})
+        self.assertEqual(result["status"], "FAIL")
+        self.assertTrue(any("source_timestamp_invalid_or_not_utc" in x for x in result["issues"]))
+
+
 if __name__ == "__main__":
     unittest.main()
