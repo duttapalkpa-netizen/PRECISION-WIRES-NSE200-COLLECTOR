@@ -53,11 +53,19 @@ def validate_decision_ledger(
     filter_evidence: Iterable[Mapping[str, object]],
     expected_symbols_by_cutoff: Mapping[str, Iterable[str]],
     required_filter_ids: Iterable[str],
+    hard_gate_filter_ids: Iterable[str] | None = None,
 ) -> dict:
-    """Fail closed on missing symbol rows, duplicate keys, or incomplete evidence."""
+    """Fail closed on missing rows/evidence; optionally separate diagnostics from gates.
+
+    required_filter_ids defines completeness. Explicit hard_gate_filter_ids controls
+    selection; None preserves legacy behavior (all required filters are gates).
+    """
     ds, fs = list(decisions), list(filter_evidence)
     issues = []
     required_filters = set(required_filter_ids)
+    hard_gates = required_filters if hard_gate_filter_ids is None else set(hard_gate_filter_ids)
+    for fid in sorted(hard_gates - required_filters):
+        issues.append(f"hard_gate_filter_not_required:{fid}")
     expected = {
         str(c): {str(s).strip().upper() for s in symbols}
         for c, symbols in expected_symbols_by_cutoff.items()
@@ -161,7 +169,7 @@ def validate_decision_ledger(
         (str(r.get("cutoff_session")), str(r.get("symbol", "")).upper()): r for r in ds
     }
     for key, row in decisions_by_key.items():
-        states = [x.get("filter_status") for x in filters_by_symbol.get(key, []) if x.get("filter_id") in required_filters]
+        states = [x.get("filter_status") for x in filters_by_symbol.get(key, []) if x.get("filter_id") in hard_gates]
         if "FAIL" in states and row.get("selection_status") == "SELECTED":
             issues.append(f"selected_despite_hard_filter_fail:{key[0]}:{key[1]}")
         unresolved = any(s in {"UNKNOWN", "NOT_APPLICABLE"} for s in states)
@@ -256,6 +264,7 @@ def validate_point_in_time_audit(
     required_filter_ids: Iterable[str],
     membership_evidence_status: str,
     membership_source_receipt_sha256: str | None,
+    hard_gate_filter_ids: Iterable[str] | None = None,
 ) -> dict:
     """Run the mandatory envelope gate before row-level PIT-DL validation."""
     ds, fs = list(decisions), list(filter_evidence)
@@ -269,6 +278,7 @@ def validate_point_in_time_audit(
         return envelope
     row_result = validate_decision_ledger(
         ds, fs, expected_symbols_by_cutoff or {}, required_filter_ids,
+        hard_gate_filter_ids=hard_gate_filter_ids,
     )
     return {
         **row_result,
