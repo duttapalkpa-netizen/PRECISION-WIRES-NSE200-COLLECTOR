@@ -6,6 +6,7 @@ allow-list is introduced in a future change.
 """
 from __future__ import annotations
 
+from datetime import datetime, timezone
 from itertools import product
 from typing import Iterable, Mapping
 
@@ -23,6 +24,14 @@ REQUIRED_LEGACY_FIELDS = {
 def _valid_sha(value: object) -> bool:
     value = str(value or "").strip().lower()
     return len(value) == 64 and all(c in "0123456789abcdef" for c in value)
+
+
+def _valid_utc(value: object) -> bool:
+    try:
+        parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+        return parsed.tzinfo is not None and parsed.utcoffset() == timezone.utc.utcoffset(parsed)
+    except (TypeError, ValueError):
+        return False
 
 
 def _slot_id(step_id: int, filter_id: int) -> str:
@@ -56,6 +65,8 @@ def adapt_core672_filter_rows(
     source_rows = list(rows)
     issues: list[str] = []
     output: list[dict] = []
+    if not source_rows:
+        issues.append("zero_diagnostic_rows")
     seen: set[tuple[str, str, int, int]] = set()
     slots_by_symbol: dict[tuple[str, str], set[tuple[int, int]]] = {}
 
@@ -105,6 +116,8 @@ def adapt_core672_filter_rows(
         asof = str(row["ASOF_UTC"] or "").strip()
         if not asof:
             issues.append(f"row[{index}]:source_timestamp_missing")
+        elif not _valid_utc(asof):
+            issues.append(f"row[{index}]:source_timestamp_invalid_or_not_utc")
         if legacy_status == "UNKNOWN" and row["EVIDENCE_VALUE"] not in (None, ""):
             issues.append(f"row[{index}]:unknown_with_unexplained_evidence_value")
 
