@@ -1,0 +1,39 @@
+{
+  "contract_id": "PIT-DL-CANONICAL/1.0",
+  "adapter_id": "CORE672-PITDL-ADAPTER/1.0",
+  "scope": "RESEARCH_ONLY_DIAGNOSTIC_ADAPTER",
+  "legacy_dimensions": {
+    "step_id": {
+      "min": 1,
+      "max": 56
+    },
+    "filter_id": {
+      "min": 1,
+      "max": 12
+    },
+    "composite_slots_per_symbol_cutoff": 672
+  },
+  "composite_filter_id_format": "CORE672:S{step_id:02d}:F{filter_id:02d}",
+  "status_mapping": {
+    "POSITIVE": "PASS",
+    "NEGATIVE": "FAIL",
+    "UNKNOWN": "UNKNOWN"
+  },
+  "preserved_legacy_status_field": "legacy_filter_status",
+  "hard_gate_default": false,
+  "hard_gate_rule": "No CORE-672 diagnostic slot is a hard gate by default. Any future hard-gate promotion requires a separately versioned explicit allow-list and approval; diagnostic status mapping alone never grants gate authority.",
+  "provenance_mapping": {
+    "SOURCE_FILE": "evidence_source_id",
+    "SOURCE_SHA256": "source_sha256",
+    "ASOF_UTC": "source_timestamp_utc",
+    "source_vintage": "caller-supplied source_vintage_by_cutoff; never inferred"
+  },
+  "unmapped_fields": {
+    "EVIDENCE_UNIT": "legacy_evidence_unit",
+    "RUN_ID": "legacy_run_id",
+    "STEP_ID": "step_id",
+    "FILTER_ID": "legacy_filter_id"
+  },
+  "missing_provenance_policy": "Return FAIL from adapter validation; do not fabricate timestamps, hashes, source vintage, threshold, operator, or source identifiers.",
+  "slot_policy": "Exactly one row for each composite STEP_ID×FILTER_ID slot 1..56×1..12 per cutoff_session and symbol; duplicates, missing slots, and out-of-range IDs fail closed."
+}
