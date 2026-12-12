@@ -197,14 +197,17 @@ def validate_audit_envelope(
     """
     ds = list(decisions)
     issues = []
-    expected = expected_symbols_by_cutoff or {}
-    expected_count = sum(len(list(symbols)) for symbols in expected.values())
+    expected = {
+        str(cutoff): {str(symbol).strip().upper() for symbol in symbols}
+        for cutoff, symbols in (expected_symbols_by_cutoff or {}).items()
+    }
+    expected_count = sum(len(symbols) for symbols in expected.values())
 
     if membership_evidence_status != "PASS":
         issues.append("membership_evidence_not_pass")
     if not _valid_sha(membership_source_receipt_sha256):
         issues.append("membership_source_receipt_sha256_missing_or_invalid")
-    if not expected or expected_count == 0:
+    if not expected or expected_count == 0 or any(not symbol for symbols in expected.values() for symbol in symbols):
         issues.append("expected_universe_missing_or_empty")
     if not ds:
         issues.append("zero_decision_rows_evidence_gap")
