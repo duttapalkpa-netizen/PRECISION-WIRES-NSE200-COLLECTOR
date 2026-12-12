@@ -23,7 +23,7 @@
 ## 4. Bounded logic-mirror verification
 - Deterministic local mirror of the adapter contract: 12/12 cases passed (mapping cardinality/uniqueness, full 672 fixture, tri-state mapping, missing vintage, duplicate slot, missing slot, out-of-range slot, invalid state, UNKNOWN evidence mismatch, invalid hash, zero rows, invalid UTC timestamp were covered individually).
 - Separate integration mirror: 3/3 cases passed (diagnostic-only NEGATIVE remains non-gating; explicit hard-gate allow-list blocks; unknown hard-gate ID is rejected).
-- These are isolated logic-mirror checks, not execution of the committed repository unittest modules. Repository unittest suite: NOT_RUN. GitHub Actions dispatch: NOT_RUN / no suitable dedicated safe workflow was available; the existing prospective watchlist workflow includes NSE acquisition and was not used.
+- These are isolated logic-mirror checks, not execution of the committed repository unittest modules. Repository unittest suite: NOT_RUN. No explicit workflow dispatch was issued. GitHub surfaced unrelated run #3182 / ID 48982687653 for persist_imf_emde_panel.yml on the ledger push; it concluded FAILURE with zero jobs and zero artifacts. That workflow is workflow_dispatch-only and the run did not execute any adapter or research test. The prospective watchlist workflow includes NSE acquisition and was not used.
 - No real CORE-672 market rows or NSE universe were adapted. All fixtures are synthetic test metadata only, not market data and not admitted to research datasets.
 
 ## 5. Acceptance / blockers
