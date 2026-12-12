@@ -1,0 +1,39 @@
+{
+  "audit_id": "RV106-P9-MANDATORY-CONTINUITY-PREFLIGHT",
+  "date_ist": "2026-12-12",
+  "branch": "research/pit-dl-adapter-envelope-20261211",
+  "branch_head_before_part9": "63b5f7cda160f226f59097df78105bffc253ef55",
+  "ledger_blob_before_part9": "cf2a79019c3f56246837da15fb072cd31e80b009",
+  "preflight_status": "PASS",
+  "checked": [
+    "Current GitHub Master Continuity Ledger and Part-8 entry",
+    "RV106 Part-8 report and JSON",
+    "Library Mother File Continuation 1-53",
+    "Library Master Research Archive 1-81",
+    "Part-8 recorded task-specific evidence chain and duplicate dispositions"
+  ],
+  "preserved_passes": [
+    "RV106 Part-2 eight-test regression PASS",
+    "RV106 Part-7 exact research-branch nine-test regression PASS: runs 48935421661 and 48935455222; 9 tests; 0 failures; 0 errors; exit 0",
+    "PIT Security Master identity 48153x120",
+    "same-date Bhavcopy identity 3742/3742"
+  ],
+  "duplicate_actions_skipped": [
+    "repeat Part-2 eight-test suite",
+    "repeat Part-7 nine-test suite",
+    "repeat broad 20-Nov-2026 membership search absent new exact source reference",
+    "repeat PIT Security Master and Bhavcopy identity tests"
+  ],
+  "membership_evidence_status": "UNKNOWN_BLOCKED",
+  "full_universe_decision_ledger": "NOT_BUILT",
+  "expected_symbols_by_cutoff_created": false,
+  "decision_rows_created": 0,
+  "new_nse_acquisition": false,
+  "production_changed": false,
+  "workflow_dispatched": false,
+  "next_required_input": "Authentic official NSE active/eligible membership snapshot for 2026-11-20 with exact source category/report label, original and final URL, publication/retrieval receipt, original raw bytes, byte count, SHA-256, gzip/CSV integrity, symbol/series/ISIN fields and documented eligibility semantics.",
+  "reason": "No new exact source location, payload or provenance receipt was supplied; prior duplicate audit prohibits another broad search.",
+  "global_nonexistence_claim": false,
+  "synthetic_rows": false,
+  "paid_sources": false
+}
