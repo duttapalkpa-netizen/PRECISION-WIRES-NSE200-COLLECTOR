@@ -46,3 +46,11 @@ No live list, Bhavcopy symbol set, index constituents, stale Security Master, pr
 ## 5. Frozen invariants
 
 ₹0; free official sources only; no paid APIs, synthetic rows, forward-fill, guessed mappings, fabricated timestamps, look-ahead or unverified proxies. Production Selector, `RANKING_SCORE`, `+1 PRESSURE_FADE`, CORE-672, Engines A–E and IPO-PLX remain unchanged. No PR merge or production integration. GCR 63-country cohort remains PAUSED and preserved.
+
+
+## Part-9 Library Intake Follow-up — User-supplied file reviewed (12-Dec-2026)
+- Library search located `20-Nov-2026_Authentic_NSE_Active-Eligible_Membership_Snapshot.pdf` (file ID `file_0000000003648211869c814ea824d527`; 772,819 bytes; Library created 2026-12-12T06:25:36Z) and `List of Members registered with NSE Clearing Limited as on November 2026.pdf` (file ID `file_0000000078bc821193e0950dc81b43f0`; 772,819 bytes; Library created 2026-12-12T06:24:33Z).
+- Inspected the PDF text. Page 1 identifies the document as “List of Members registered with NSE Clearing Limited as of November 2026” and sections include Professional Clearing Members and Clearing Members. The 125-page document's final page contains Electronic Gold Receipt segment clearing-member entries. This is a clearing-member/participant register, not a dated universe of listed equity securities with active/eligible symbol-series-ISIN membership.
+- The second Library item has the same size and same opening document heading; it is a second title/Library copy of the same non-qualifying document, not independent membership evidence.
+- Disposition: both Library files REJECTED for the 20-Nov-2026 Active/Eligible NSE listed-security membership gate. Their filenames do not override their actual content. Library created_at is an upload/library timestamp, not an official NSE publication or retrieval receipt. No original NSE source URL, final response URL, publication timestamp or auditable source receipt was established from these documents.
+- No universe or decision rows were built. Membership evidence remains UNKNOWN/BLOCKED. Request the actual NSE dated security/series/ISIN active-eligible snapshot (not the NSE Clearing member register) plus original source URL and publication/retrieval receipt.
