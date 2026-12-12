@@ -246,3 +246,34 @@ def validate_audit_envelope(
         "issues": issues,
         "production_eligible": False,
     }
+
+
+
+def validate_point_in_time_audit(
+    decisions: Iterable[Mapping[str, object]],
+    filter_evidence: Iterable[Mapping[str, object]],
+    expected_symbols_by_cutoff: Mapping[str, Iterable[str]] | None,
+    required_filter_ids: Iterable[str],
+    membership_evidence_status: str,
+    membership_source_receipt_sha256: str | None,
+) -> dict:
+    """Run the mandatory envelope gate before row-level PIT-DL validation."""
+    ds, fs = list(decisions), list(filter_evidence)
+    envelope = validate_audit_envelope(
+        ds, expected_symbols_by_cutoff, membership_evidence_status,
+        membership_source_receipt_sha256,
+    )
+    if envelope["status"] != "PASS":
+        envelope["filter_evidence_rows"] = len(fs)
+        envelope["required_filter_ids"] = sorted(set(required_filter_ids))
+        return envelope
+    row_result = validate_decision_ledger(
+        ds, fs, expected_symbols_by_cutoff or {}, required_filter_ids,
+    )
+    return {
+        **row_result,
+        "scope": "RESEARCH_ONLY_PIT_DL_AUDIT_ENVELOPE_AND_ROWS",
+        "membership_evidence_status": membership_evidence_status,
+        "membership_source_receipt_sha256": membership_source_receipt_sha256,
+        "production_eligible": False,
+    }
