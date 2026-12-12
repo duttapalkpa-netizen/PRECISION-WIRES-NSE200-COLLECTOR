@@ -180,3 +180,66 @@ def validate_decision_ledger(
         "issues": issues,
         "production_eligible": False,
     }
+
+
+
+def validate_audit_envelope(
+    decisions: Iterable[Mapping[str, object]],
+    expected_symbols_by_cutoff: Mapping[str, Iterable[str]] | None,
+    membership_evidence_status: str,
+    membership_source_receipt_sha256: str | None,
+) -> dict:
+    """Validate universe evidence and audit-envelope completeness before row QA.
+
+    A missing/unknown membership source, empty expected universe, or zero-row
+    evidence-gap audit is BLOCKED_UNKNOWN, never PASS. This function is
+    research-only and never authorizes production selection.
+    """
+    ds = list(decisions)
+    issues = []
+    expected = expected_symbols_by_cutoff or {}
+    expected_count = sum(len(list(symbols)) for symbols in expected.values())
+
+    if membership_evidence_status != "PASS":
+        issues.append("membership_evidence_not_pass")
+    if not _valid_sha(membership_source_receipt_sha256):
+        issues.append("membership_source_receipt_sha256_missing_or_invalid")
+    if not expected or expected_count == 0:
+        issues.append("expected_universe_missing_or_empty")
+    if not ds:
+        issues.append("zero_decision_rows_evidence_gap")
+
+    if issues:
+        return {
+            "status": "BLOCKED_UNKNOWN",
+            "scope": "RESEARCH_ONLY_PIT_DL_AUDIT_ENVELOPE",
+            "decision_rows": len(ds),
+            "expected_universe_symbols": expected_count,
+            "issues": issues,
+            "production_eligible": False,
+        }
+
+    observed = {
+        (str(row.get("cutoff_session")), str(row.get("symbol", "")).strip().upper())
+        for row in ds
+    }
+    expected_keys = {
+        (str(cutoff), str(symbol).strip().upper())
+        for cutoff, symbols in expected.items()
+        for symbol in symbols
+    }
+    if observed != expected_keys:
+        missing = sorted(expected_keys - observed)
+        unexpected = sorted(observed - expected_keys)
+        issues.append(f"decision_universe_mismatch:missing={missing}:unexpected={unexpected}")
+        status = "FAIL"
+    else:
+        status = "PASS"
+    return {
+        "status": status,
+        "scope": "RESEARCH_ONLY_PIT_DL_AUDIT_ENVELOPE",
+        "decision_rows": len(ds),
+        "expected_universe_symbols": expected_count,
+        "issues": issues,
+        "production_eligible": False,
+    }
