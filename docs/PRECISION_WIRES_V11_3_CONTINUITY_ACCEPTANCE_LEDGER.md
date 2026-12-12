@@ -3934,3 +3934,11 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - ₹0; official/free only; no synthetic market data, fabricated timestamps, forward-fill, guessed mapping, look-ahead, workflow dispatch, merge or production integration. Production Selector/RANKING_SCORE/+1 PRESSURE_FADE/CORE-672/Engines A–E/IPO-PLX V2.0 and GCR cohort unchanged/paused.
 
 - GitHub run visibility addendum: after the Master Ledger push, unrelated workflow `persist_imf_emde_panel.yml` run #3182 / ID 48982687653 appeared with conclusion FAILURE, zero jobs and zero artifacts. Its workflow definition is `workflow_dispatch`-only; no adapter test or research job executed. No rerun requested. Part-19 report updated to record this boundary; report blob `a3fab02f6629d36cb06f5d8689e3cf4caaa2089c`.
+
+
+## Research Verification 106 — Part-20 (12-Dec-2026)
+- Preflight re-read Part-19 report and Master Ledger, Duplicate Work Audit D-01–D-06, canonical PIT-DL decision/schema, legacy CORE-672 contract, and Part-19 adapter/test/validator. Prior 12/12 adapter and 3/3 integration logic mirrors were reused; no duplicate PASS rerun.
+- Exact repository unittest attempt on pinned Part-19 branch was BLOCKED before tests started: shallow clone failed because runner could not resolve github.com (DNS/network unavailable). Repository unittest remains NOT_RUN; no PASS claim and no workflow dispatch.
+- Engine-1 scope audit: canonical historical audit explicitly defines Engines A–E, but no distinct ENGINE-1/ENGINE_1/engine1 identifier or specification was found in inspected canonical repo search. Engine-1 is NOT_ESTABLISHED / UNKNOWN; do not equate it with Engine A or the CORE-672 PIT-DL adapter. Part-19 adapter is QA/diagnostic only, not Engine-1 completion.
+- Report: docs/RESEARCH_VERIFICATION_106_PART20_REPOSITORY_TEST_AND_ENGINE1_SCOPE_AUDIT_20261212.md; report commit f720e731234e500230de43b4f0092f40f31ee564.
+- Acceptance: continuity preflight PASS; exact repo tests BLOCKED/NOT_RUN; Engine-1 scope UNKNOWN; 20-Nov active membership and real Full-Universe Decision Ledger remain BLOCKED as before. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 and Engines A–E unchanged.
