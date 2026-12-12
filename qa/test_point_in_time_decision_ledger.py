@@ -124,3 +124,28 @@ class AuditEnvelopeTests(unittest.TestCase):
         self.assertEqual(r["status"], "FAIL")
         self.assertTrue(any("decision_universe_mismatch" in x for x in r["issues"]))
 
+
+
+class IntegratedAuditEnvelopeTests(unittest.TestCase):
+    def test_zero_rows_are_blocked_before_row_validator(self):
+        from qa.point_in_time_decision_ledger import validate_point_in_time_audit
+        r = validate_point_in_time_audit([], [], {CUTOFF: ["ABC"]},
+            ["HISTORY_DEPTH"], "PASS", SHA)
+        self.assertEqual(r["status"], "BLOCKED_UNKNOWN")
+        self.assertIn("zero_decision_rows_evidence_gap", r["issues"])
+        self.assertFalse(r["production_eligible"])
+
+    def test_missing_membership_evidence_is_blocked(self):
+        from qa.point_in_time_decision_ledger import validate_point_in_time_audit
+        r = validate_point_in_time_audit([], [], None, ["HISTORY_DEPTH"],
+            "UNKNOWN", None)
+        self.assertEqual(r["status"], "BLOCKED_UNKNOWN")
+        self.assertFalse(r["production_eligible"])
+
+    def test_complete_fixture_calls_row_validator_and_passes(self):
+        from qa.point_in_time_decision_ledger import validate_point_in_time_audit
+        r = validate_point_in_time_audit([decision()], [filt()],
+            {CUTOFF: ["ABC"]}, ["HISTORY_DEPTH"], "PASS", SHA)
+        self.assertEqual(r["status"], "PASS")
+        self.assertFalse(r["production_eligible"])
+
