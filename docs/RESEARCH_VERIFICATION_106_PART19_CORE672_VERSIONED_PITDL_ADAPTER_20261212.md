@@ -21,7 +21,7 @@
 - Added `qa/test_core672_pitdl_integration.py`: verifies a diagnostic NEGATIVE does not gate a selected row when the hard-gate list is empty; explicit allow-list promotion does gate; unknown hard-gate IDs fail.
 
 ## 4. Bounded logic-mirror verification
-- Deterministic local mirror of the adapter contract: 10/10 cases passed (mapping cardinality/uniqueness, full 672 fixture, tri-state mapping, missing vintage, duplicate slot, missing slot, out-of-range slot, invalid state, UNKNOWN evidence mismatch, invalid hash, zero rows, invalid UTC timestamp were covered across combined cases).
+- Deterministic local mirror of the adapter contract: 12/12 cases passed (mapping cardinality/uniqueness, full 672 fixture, tri-state mapping, missing vintage, duplicate slot, missing slot, out-of-range slot, invalid state, UNKNOWN evidence mismatch, invalid hash, zero rows, invalid UTC timestamp were covered individually).
 - Separate integration mirror: 3/3 cases passed (diagnostic-only NEGATIVE remains non-gating; explicit hard-gate allow-list blocks; unknown hard-gate ID is rejected).
 - These are isolated logic-mirror checks, not execution of the committed repository unittest modules. Repository unittest suite: NOT_RUN. GitHub Actions dispatch: NOT_RUN / no suitable dedicated safe workflow was available; the existing prospective watchlist workflow includes NSE acquisition and was not used.
 - No real CORE-672 market rows or NSE universe were adapted. All fixtures are synthetic test metadata only, not market data and not admitted to research datasets.
