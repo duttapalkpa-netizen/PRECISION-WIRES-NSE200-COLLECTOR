@@ -9,6 +9,7 @@ on:
       - "qa/point_in_time_decision_ledger.py"
       - "qa/pit_dl_core672_adapter.py"
       - "tests/test_pit_dl_adapter_envelope.py"
+      - "docs/RESEARCH_VERIFICATION_106_PART7_EXECUTION_TRIGGER_20261212.md"
 
 permissions:
   contents: read
