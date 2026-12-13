@@ -3952,3 +3952,13 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Part-21 report: docs/RESEARCH_VERIFICATION_106_PART21_SAFE_RUNNER_SOURCE_IDENTITY_AUDIT_20261213.md; no production/source/workflow changes, no GitHub Actions dispatch, no market data acquisition.
 - Next bounded action: byte-identical transfer of pinned source files with Git blob verification, then run the exact two unittest modules; recover canonical ENGINE-1 specification before any such implementation.
 - ₹0/free official sources only; UNKNOWN never PASS; Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 56×12, Engines A–E and IPO-PLX V2.0 unchanged.
+
+ 
+## Research Verification 106 — Part-22 (13-Dec-2026)
+- Mandatory preflight re-read current Ledger (pre-update blob 435aa9aab40197a1871afc0d1597298a47dfb521), Part-21 report blob 0e1a6882482ca636729e5cb491cce66888ef9048, Duplicate Work Audit D-01–D-06 blob 8f6cbd43da854df992a67030b7a25079c0130f37, Master Historical Audit 1–84 blob 0779c77c96448049c7116fd972d27e79cc251319 and Library Master Paper/Mother File search records. No prior PASS, test, archive, workflow or source acquisition rerun.
+- Engine A overlap confirmed at architecture level: documented chain already includes Price/Volume/Delivery, RVOL, EMA20/50/200, VCP/Base, Accumulation, Lead-Time, 20% DNA, A/B/C/D/E, Risk Modifier and 30→10→3 finalists. Do not recreate these as new tasks. Architecture is not proof of current implementation/performance acceptance.
+- PIT-DL adapter is cross-engine QA infrastructure, not Engine A. Part-21 15/15 reconstructed mirror is not exact repo acceptance because local blob IDs mismatch. Exact repository unittest remains NOT_RUN.
+- D-01/D-02 no-repeat controls retained; D-03–D-06 evidence reused. No duplicate broad membership search, contract reinspection, PASS retest, archive replay or workflow dispatch.
+- Part-22 report: docs/RESEARCH_VERIFICATION_106_PART22_ENGINE_A_OVERLAP_AND_DUPLICATE_WORK_CONTROL_20261213.md; Engine A ownership/overlap verified at architecture level; implementation/performance acceptance NOT newly tested; distinct ENGINE-1 identity UNKNOWN.
+- Next: no Engine A rebuild. Only a single component-specific gap audit against existing code/artifacts if exact acceptance criterion and missing evidence are identified; exact PIT-DL tests only after byte-identical source transfer and blob verification.
+- ₹0/free official only; UNKNOWN never PASS; Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 56×12, Engines A–E, IPO-PLX V2.0 and GCR cohort unchanged.
