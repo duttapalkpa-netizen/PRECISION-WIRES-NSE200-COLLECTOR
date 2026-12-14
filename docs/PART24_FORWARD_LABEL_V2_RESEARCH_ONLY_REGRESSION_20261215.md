@@ -42,3 +42,9 @@ The inspected walk-forward diagnostic source reads `DNA_SCORE` but no verified p
 
 ## Next acceptance-critical step
 Supply/reuse the exact accepted official exchange-session spine, point-in-time security identity snapshot, and raw market/corporate-action source manifest. Then run the helper on those retained real rows, produce mutually exclusive maturity/exclusion counts and a canonical row ledger, and independently reconcile the target definitions and all serialized counts before any historical performance claim.
+
+## Persistence read-back
+- Helper commit: `1034e2e07fcf1b1fa3c64eb2a9001286d1afd53c`; GitHub blob SHA-1: `9d70ba2da93e37f94905b732c73cbaee85ee0ffc`; local pre-commit SHA-256: `b03d8c371a9f931ee2ee850bcb41fa74bbb191f7c022722c5e7b3d0793aeacc5`.
+- Test commit: `98c147b5e2dfdf8f9b26230ae6b39fc297c1df78`; GitHub blob SHA-1: `1716eedb33ef10d81b254f1edf9a7e4b65ffaadb`; local pre-commit SHA-256: `3a32a69845ab11068ebd859158a9e074a99a5e5ce68645f2a9011f1cd89d8749`.
+- Report and implementation files were fetched from GitHub after their commits; content lengths and final contents were read back. The above SHA-256 values are local pre-commit file hashes, not independently recomputed hashes of downloaded GitHub response bytes.
+- Final report commit before this read-back addendum: `e8bc2b5ffb13191a12a8a28e0691795cfdc5cf15`.
