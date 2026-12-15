@@ -20,8 +20,16 @@
   "non_match_reconciliation_rows": [],
   "expected_session_count": 219,
   "session_mappings": {
-    "2026-11-20": {"H1": "2026-11-23", "H3": "2026-11-26", "H5": "2026-11-30"},
-    "2026-11-23": {"H1": "2026-11-25", "H3": "2026-11-27", "H5": "2026-12-01"}
+    "2026-11-20": {
+      "H1": "2026-11-23",
+      "H3": "2026-11-26",
+      "H5": "2026-11-30"
+    },
+    "2026-11-23": {
+      "H1": "2026-11-25",
+      "H3": "2026-11-27",
+      "H5": "2026-12-01"
+    }
   },
   "official_sources": {
     "holiday_circular": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
