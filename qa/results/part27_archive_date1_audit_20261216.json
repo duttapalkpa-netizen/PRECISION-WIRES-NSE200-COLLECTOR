@@ -1,0 +1,131 @@
+{
+  "part": 27,
+  "audit_date": "2026-12-16",
+  "source_artifact": {
+    "workflow_run_id": 45027842316,
+    "artifact_id": 14757294944,
+    "artifact_name": "prospective-watchlist-audit",
+    "zip_bytes": 31126264,
+    "zip_sha256": "212a84103f2a9f47681865c7e165fe0247001b02d9563a5cef578636fb0b1898"
+  },
+  "manifest": {
+    "entries": 200,
+    "raw_csv_files": 200,
+    "sessions_txt_entries": 200,
+    "unique_manifest_trade_dates": 200,
+    "retained_bytes_and_sha256_match": 200,
+    "source_bytes_and_sha256_match_retained": 200,
+    "provenance_verified_entries": 200,
+    "errors_from_prior_manifest_validation": 0
+  },
+  "date_reconciliation": {
+    "manifest_window_start": "2026-02-16",
+    "manifest_window_end": "2026-11-20",
+    "all_requested_dates_weekdays": true,
+    "actual_unique_DATE1_dates": 188,
+    "actual_DATE1_start": "2026-02-16",
+    "actual_DATE1_end": "2026-11-20",
+    "manifest_date_vs_csv_DATE1_mismatches": 12,
+    "mismatch_records": [
+      {
+        "manifest_trade_date": "2026-03-03",
+        "csv_DATE1": "2026-03-02",
+        "calendar_class": "OFFICIAL_WEEKDAY_HOLIDAY",
+        "calendar_note": "Holi"
+      },
+      {
+        "manifest_trade_date": "2026-03-26",
+        "csv_DATE1": "2026-03-25",
+        "calendar_class": "OFFICIAL_WEEKDAY_HOLIDAY",
+        "calendar_note": "Shri Ram Navami"
+      },
+      {
+        "manifest_trade_date": "2026-03-31",
+        "csv_DATE1": "2026-03-30",
+        "calendar_class": "OFFICIAL_WEEKDAY_HOLIDAY",
+        "calendar_note": "Shri Mahavir Jayanti"
+      },
+      {
+        "manifest_trade_date": "2026-04-03",
+        "csv_DATE1": "2026-04-02",
+        "calendar_class": "OFFICIAL_WEEKDAY_HOLIDAY",
+        "calendar_note": "Good Friday"
+      },
+      {
+        "manifest_trade_date": "2026-04-14",
+        "csv_DATE1": "2026-04-13",
+        "calendar_class": "OFFICIAL_WEEKDAY_HOLIDAY",
+        "calendar_note": "Dr. Baba Saheb Ambedkar Jayanti"
+      },
+      {
+        "manifest_trade_date": "2026-05-01",
+        "csv_DATE1": "2026-04-30",
+        "calendar_class": "OFFICIAL_WEEKDAY_HOLIDAY",
+        "calendar_note": "Maharashtra Day"
+      },
+      {
+        "manifest_trade_date": "2026-05-28",
+        "csv_DATE1": "2026-05-27",
+        "calendar_class": "OFFICIAL_WEEKDAY_HOLIDAY",
+        "calendar_note": "Bakri Id"
+      },
+      {
+        "manifest_trade_date": "2026-06-26",
+        "csv_DATE1": "2026-06-25",
+        "calendar_class": "OFFICIAL_WEEKDAY_HOLIDAY",
+        "calendar_note": "Muharram"
+      },
+      {
+        "manifest_trade_date": "2026-09-14",
+        "csv_DATE1": "2026-09-11",
+        "calendar_class": "OFFICIAL_WEEKDAY_HOLIDAY",
+        "calendar_note": "Ganesh Chaturthi"
+      },
+      {
+        "manifest_trade_date": "2026-10-02",
+        "csv_DATE1": "2026-10-01",
+        "calendar_class": "OFFICIAL_WEEKDAY_HOLIDAY",
+        "calendar_note": "Mahatma Gandhi Jayanti"
+      },
+      {
+        "manifest_trade_date": "2026-10-20",
+        "csv_DATE1": "2026-10-19",
+        "calendar_class": "OFFICIAL_WEEKDAY_HOLIDAY",
+        "calendar_note": "Dussehra"
+      },
+      {
+        "manifest_trade_date": "2026-11-10",
+        "csv_DATE1": "2026-11-09",
+        "calendar_class": "OFFICIAL_WEEKDAY_HOLIDAY",
+        "calendar_note": "Diwali-Balipratipada"
+      }
+    ],
+    "special_2026_02_01_file_present": false,
+    "special_2026_11_08_file_present": false,
+    "expected_sessions_in_manifest_date_window": 189,
+    "observed_expected_sessions_in_manifest_window": 188,
+    "missing_expected_sessions_in_manifest_window": [
+      "2026-11-08"
+    ]
+  },
+  "post_2026_10_05": {
+    "retained_unique_DATE1_sessions_through_2026_11_20": 32,
+    "expected_sessions_2026_10_06_to_2026_11_20": 33,
+    "missing_in_archive_window": [
+      "2026-11-08"
+    ],
+    "expected_sessions_after_archive_end_to_2026_12_09": 12
+  },
+  "root_cause": {
+    "weekend_exclusion": "collector/nse_download.py skips Saturday/Sunday; special sessions 2026-02-01 and 2026-11-08 are excluded.",
+    "holiday_duplicate_acceptance": "download_full_delivery and validate_legacy do not require actual DATE1 to equal requested stamp; 12 official weekday holidays return prior-session DATE1.",
+    "builder_date_overwrite": "collector/build_200_sessions.py derives DATE from filename stamp, not raw DATE1.",
+    "qa_false_pass": "qa/validate_dataset.py counts files and sessions.txt entries without manifest-to-DATE1 reconciliation or distinct actual DATE1 validation."
+  },
+  "decision": "RAW_ARCHIVE_BYTES_AND_PROVENANCE_PASS__EXCHANGE_SESSION_SEMANTICS_FAIL",
+  "limitations": [
+    "The 2026-02-01 raw security EOD bytes are not present in this artifact; artifact begins 2026-02-16. Weekend-only exclusion is confirmed from current collector code, but the original 2026-02-01 file was not independently recovered.",
+    "The Part-26 merged security file ends 2026-10-05 while this separate raw archive contains 32 later unique DATE1 sessions through 2026-11-20. Exact build lineage linking that merged file to this ZIP is not established.",
+    "The artifact ends 2026-11-20; 12 expected sessions from 2026-11-23 through 2026-12-09 lie beyond its acquisition window."
+  ]
+}
