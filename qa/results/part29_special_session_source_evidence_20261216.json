@@ -1,0 +1,53 @@
+{
+  "calendar_scope": "CAPITAL_MARKET_EQUITY",
+  "source_type": "OFFICIAL_NSE_CIRCULAR_REGISTER",
+  "special_sessions": [
+    {
+      "date": "2026-02-01",
+      "circular_ref": "NSE/CMTR/72349",
+      "circular_date": "2026-01-16",
+      "source_url": "https://nsearchives.nseindia.com/content/circulars/CMTR72349.pdf",
+      "segment": "CAPITAL MARKET SEGMENT",
+      "session_type": "SPECIAL_LIVE_TRADING_SESSION",
+      "evidence_status": "CIRCULAR_VERIFIED",
+      "evidence_summary": "NSE circular states live trading session on Sunday 01-Feb-2026, pre-open and normal market hours."
+    },
+    {
+      "date": "2026-11-08",
+      "circular_ref": "NSE/CMTR/76941",
+      "circular_date": "2026-10-19",
+      "source_url": "https://archives.nseindia.com/content/circulars/CMTR76941.pdf",
+      "segment": "CAPITAL MARKET SEGMENT",
+      "session_type": "SPECIAL_LIVE_TRADING_SESSION",
+      "evidence_status": "CIRCULAR_VERIFIED",
+      "evidence_summary": "NSE circular states special live Muhurat trading session on Sunday 08-Nov-2026 and specifies session timings."
+    }
+  ],
+  "security_eod_raw_files": {
+    "2026-02-01": {
+      "status": "NOT_PRESENT_IN_RETAINED_200_FILE_ARCHIVE",
+      "filename_expected": "sec_bhavdata_full_01022026.csv",
+      "manifest_entry_present": false,
+      "archive_member_present": false
+    },
+    "2026-11-08": {
+      "status": "NOT_PRESENT_IN_RETAINED_200_FILE_ARCHIVE",
+      "filename_expected": "sec_bhavdata_full_08112026.csv",
+      "manifest_entry_present": false,
+      "archive_member_present": false
+    }
+  },
+  "reused_archive": {
+    "workflow_run_id": 45027842316,
+    "artifact_id": 14757294944,
+    "zip_bytes": 31126264,
+    "zip_sha256": "212a84103f2a9f47681865c7e165fe0247001b02d9563a5cef578636fb0b1898",
+    "manifest_entries": 200,
+    "manifest_start": "2026-02-16",
+    "manifest_end": "2026-11-20"
+  },
+  "external_source_retrieval": {
+    "raw_security_eod_urls": "NOT_VERIFIED_BY_WEB_RETRIEVAL; exact raw bytes not downloaded",
+    "policy": "No new NSE downloads performed"
+  }
+}
