@@ -3867,3 +3867,14 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Provenance limitation: Library originals and bundle/member contents verified, but per-file NSE receipt, exact download URL, publication timestamp and independent NSE checksum are UNKNOWN. No source authenticity overclaim. No endpoint probing, automated collection, merge, production change or engine rerun.
 - Part-31 report: `docs/RESEARCH_VERIFICATION_106_PART31_NSE_SPECIAL_SESSION_RAW_INTAKE_20261216.md`; QA registry: `qa/results/part31_nse_special_session_raw_intake_20261216.json`.
 - Decision: `PART31_TWO_SPECIAL_SESSION_RAW_FILES_FOUND_AND_STRUCTURALLY_QA_PASS__200_SESSION_PANEL_STILL_BLOCKED`. ₹0; all production invariants unchanged.
+
+
+## Part-32 — remaining ten NSE session files found and QA (2026-12-16)
+- Preflight: Master Continuity Ledger and Part-31 append/report re-read. Reused prior 188-date audit and Part-31 QA for 01-Feb and 08-Nov; no replay of old 200-file artifact.
+- Library metadata index identified `nse-200-session-raw-archive-5.zip` (26,279,303 bytes; SHA-256 `3c15ceb5cd6cb3270515090eb8393d22f8ca609a6032d0d7e128c5b78fb57494`). ZIP CRC PASS; 202 members. Embedded manifest SHA-256 `479e93321433d305aab683ad1e8e6300d71f699634f971035822b031a48daf1b`, status PASS, 200 raw files / 200 session labels.
+- Located all ten remaining raw CSVs for 02–06 and 09–13 Feb 2026. Each file's byte count and SHA-256 matches its embedded manifest entry (10/10). All ten have 15 columns, exact row DATE1, zero blank cells, zero duplicate SYMBOL+SERIES+DATE1 keys, and zero numeric parse failures in market numeric fields.
+- Combined with Part-31's 01-Feb and 08-Nov verified files, all 12 dates missing from the prior 188-date session spine now have raw security Bhavcopy bytes and individual structural QA PASS. Coverage inventory is 188 prior distinct dates + 12 additional distinct dates = 200 candidate distinct dates.
+- Important boundary: old archive is not modified and its 200-requested/188-DATE1 defect is not retroactively relabelled. A separate corrected research-only panel has NOT yet been built or accepted; next task is a controlled 200-date/manifest/security reconciliation. PIT universe and backtest metrics remain NOT ACCEPTED.
+- Provenance: original NSE receipt/URLs/publication timestamps are absent for these ten; manifest is retained archive metadata, not independent NSE signature. Source authenticity/terms provenance remains UNKNOWN. No NSE endpoint probing, automated collection, paid API or external contact.
+- Part-32 report: `docs/RESEARCH_VERIFICATION_106_PART32_REMAINING_TEN_NSE_SESSIONS_QA_20261216.md`; registry: `qa/results/part32_remaining_ten_nse_sessions_qa_20261216.json`.
+- Decision: `PART32_ALL_12_MISSING_SESSION_FILES_FOUND_AND_INDIVIDUALLY_QA_PASS__CORRECTED_PANEL_BUILD_NEXT`. ₹0; all production invariants unchanged.
