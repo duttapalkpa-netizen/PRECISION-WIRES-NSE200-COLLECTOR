@@ -1,0 +1,139 @@
+{
+  "part": 31,
+  "audit_date": "2026-12-16",
+  "preflight": {
+    "ledger_read": true,
+    "part30_report_and_append_read": true,
+    "part30_registry_read": true,
+    "lfzcp01_read": true,
+    "rv122_expected_session_reconciliation_read": true,
+    "reused_run_id": 45027842316,
+    "reused_artifact_id": 14757294944,
+    "reused_artifact_sha256": "212a84103f2a9f47681865c7e165fe0247001b02d9563a5cef578636fb0b1898",
+    "prior_200_file_replay": false,
+    "production_or_engine_rerun": false
+  },
+  "sources": [
+    {
+      "target_date": "2026-02-01",
+      "session": "Union Budget special live session",
+      "library_path": "/Full Bhavcopy and Security Deliverable data/Reports-Archives-Multiple-01022026.zip",
+      "zip_bytes": 11843268,
+      "zip_sha256": "f2c56354374feb02ee1c0d4244f4eae46f05da377e485d0511aa140e36b515ac",
+      "zip_crc_test": "PASS",
+      "zip_member_count": 24,
+      "csv_member": "sec_bhavdata_full_01022026.csv",
+      "csv_bytes": 349303,
+      "csv_sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "rows": 3079,
+      "columns": 15,
+      "embedded_date_values": [
+        "01-Feb-2026"
+      ],
+      "unique_symbols": 3078,
+      "unique_symbol_series_date": 3079,
+      "duplicate_composite_keys": 0,
+      "blank_cells": 0,
+      "cell_count": 46185,
+      "series_counts": {
+        "EQ": 2411,
+        "SM": 358,
+        "BE": 96,
+        "GS": 56,
+        "ST": 56,
+        "GB": 46,
+        "BZ": 34,
+        "IV": 8,
+        "E1": 7,
+        "RR": 5,
+        "P1": 1,
+        "MF": 1
+      },
+      "duplicate_symbol_note": "AARTISURF occurs twice in distinct EQ and P1 series; composite keys are unique.",
+      "delivery_marker_hyphen_rows": 130,
+      "schema_date_row_qa": "PASS"
+    },
+    {
+      "target_date": "2026-11-08",
+      "session": "Diwali Muhurat special live session",
+      "library_path": "/Full Bhavcopy and Security Deliverable data/Reports-Archives-Multiple-08112026.zip",
+      "zip_bytes": 8567501,
+      "zip_sha256": "d42e556338b128885046a2fec04558e4520e936fb59a9f8e46ecee1207584d2e",
+      "zip_crc_test": "PASS",
+      "zip_member_count": 20,
+      "csv_member": "sec_bhavdata_full_08112026.csv",
+      "csv_bytes": 387893,
+      "csv_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "rows": 3474,
+      "columns": 15,
+      "embedded_date_values": [
+        "08-Nov-2026"
+      ],
+      "unique_symbols": 3474,
+      "unique_symbol_series_date": 3474,
+      "duplicate_composite_keys": 0,
+      "blank_cells": 0,
+      "cell_count": 52110,
+      "series_counts": {
+        "EQ": 2738,
+        "SM": 343,
+        "BE": 193,
+        "ST": 64,
+        "GB": 42,
+        "GS": 40,
+        "BZ": 34,
+        "IV": 10,
+        "RR": 6,
+        "E1": 4
+      },
+      "delivery_marker_hyphen_rows": 227,
+      "schema_date_row_qa": "PASS"
+    }
+  ],
+  "numeric_field_note": "DELIV_QTY and DELIV_PER use literal '-' source markers; do not coerce to zero. No numeric parse failures in other numeric fields.",
+  "session_spine": {
+    "previous_unique_dates": 188,
+    "required_missing_dates": 12,
+    "verified_dates_this_part": [
+      "2026-02-01",
+      "2026-11-08"
+    ],
+    "verified_count": 2,
+    "remaining_not_captured": [
+      "2026-02-02",
+      "2026-02-03",
+      "2026-02-04",
+      "2026-02-05",
+      "2026-02-06",
+      "2026-02-09",
+      "2026-02-10",
+      "2026-02-11",
+      "2026-02-12",
+      "2026-02-13"
+    ],
+    "remaining_count": 10,
+    "canonical_200_session_panel": "BLOCKED"
+  },
+  "provenance": {
+    "user_supplied_library_archives": true,
+    "per_file_nse_download_receipt": "UNKNOWN",
+    "exact_original_download_url": "UNKNOWN",
+    "publication_timestamp": "UNKNOWN",
+    "independent_nse_checksum": "NOT_AVAILABLE",
+    "no_endpoint_probing": true,
+    "no_automated_collection": true
+  },
+  "decision": "PART31_TWO_SPECIAL_SESSION_RAW_FILES_FOUND_AND_STRUCTURALLY_QA_PASS__200_SESSION_PANEL_STILL_BLOCKED",
+  "invariants": {
+    "cost_inr": 0,
+    "synthetic_rows": false,
+    "forward_fill": false,
+    "production_changed": false,
+    "engines_A_E_changed": false,
+    "selector_changed": false,
+    "ranking_score_changed": false,
+    "core_672_changed": false,
+    "paid_api": false,
+    "external_contact": false
+  }
+}
