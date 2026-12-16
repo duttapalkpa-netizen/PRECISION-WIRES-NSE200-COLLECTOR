@@ -1,0 +1,42 @@
+{
+  "part": "106-Part-34",
+  "source_inputs": [
+    {
+      "name": "Reports-Archives-Multiple-20112026.zip",
+      "sha256": "941f5c46fc6d6c9c505a152a747bb025134f789265893cfa86e52ef332f32d59",
+      "status": "REUSED_PRIOR_PASS"
+    },
+    {
+      "name": "NSE_CM_security_20112026.csv.gz",
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "status": "REUSED_PRIOR_PASS"
+    },
+    {
+      "name": "NSE_CM_security_20112026.csv (decompressed)",
+      "sha256": "63ec4c552e1332aebe3792b8c438185dc645c226aaf7bf2191a0acdabd4de0ad",
+      "status": "REUSED_PRIOR_PASS"
+    },
+    {
+      "name": "PRECISION_WIRES_RESEARCH_ONLY_CANONICAL_200_SESSION_EQ_20261216.csv",
+      "sha256": "3346bda8a9cd8c937a6ebc94c16419a018fa4615fc1dfdbde411c0d04bfa641d",
+      "status": "REUSED_PART33_PASS"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "PRECISION_WIRES_PART34_EQ_SYMBOL_SERIES_ISIN_CROSSWALK_20261216.csv",
+      "sha256": "e7eaa97af57314bf11420599ac7b97c8b5f388d4cc6ee1ff0e48013f21bcbb4b",
+      "rows": 3001
+    },
+    {
+      "name": "PRECISION_WIRES_PART34_UNMATCHED_43_SYMBOLS_EVIDENCE_GAP_20261216.csv",
+      "sha256": "9ddc6e25ef6ccae77b69b12c5a0e5b2aa76b106b7cc834dbb34fd69163a1fe1d",
+      "rows": 43
+    },
+    {
+      "name": "PRECISION_WIRES_PART34_IDENTITY_CROSSWALK_QA_20261216.json",
+      "sha256": "0273ff53385eb9b22cbaf97922d3fa6b2d6fab62ec4bedf0c30b96ebdc1556c9"
+    }
+  ],
+  "note": "Hashes above are source/output integrity identifiers. They do not establish active membership or historical symbol-to-ISIN continuity."
+}
