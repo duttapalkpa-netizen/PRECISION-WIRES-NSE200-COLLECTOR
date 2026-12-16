@@ -1,0 +1,122 @@
+{
+  "part": "106-Part-34",
+  "date": "2026-12-16",
+  "scope": "Offline research-only EQ symbol+series identity crosswalk against the already accepted 20-Nov-2026 PIT CM Security Master",
+  "reused_prior_pass": {
+    "pit_archive_sha256": "941f5c46fc6d6c9c505a152a747bb025134f789265893cfa86e52ef332f32d59",
+    "pit_embedded_gzip_sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+    "pit_decompressed_csv_sha256": "63ec4c552e1332aebe3792b8c438185dc645c226aaf7bf2191a0acdabd4de0ad",
+    "pit_master_rows": 48153,
+    "pit_master_columns": 120,
+    "panel_eq_sha256": "3346bda8a9cd8c937a6ebc94c16419a018fa4615fc1dfdbde411c0d04bfa641d",
+    "panel_eq_rows": 502866,
+    "panel_eq_distinct_dates": 200
+  },
+  "reconciliation": {
+    "panel_distinct_EQ_symbol_series_pairs": 3001,
+    "master_distinct_symbol_series_pairs": 48153,
+    "master_duplicate_symbol_series_pairs": 0,
+    "exact_pair_matches": 2958,
+    "unmatched_pairs": 43,
+    "match_rate_pct": 98.5671,
+    "matched_ISIN_nonblank": 2958,
+    "matched_unique_ISIN_count": 2958,
+    "matched_ISIN_values_repeated_across_pairs": 0,
+    "unmatched_symbols": [
+      "ABCOTS",
+      "AKZOINDIA",
+      "AMIRCHAND",
+      "ARISINFRA",
+      "ASHIKA",
+      "AXISBNKETF",
+      "AXISCETF",
+      "AXISGOLD",
+      "AXISHCETF",
+      "AXISILVER",
+      "AXISNIFTY",
+      "AXISTECETF",
+      "AXISVALUE",
+      "AXSENSEX",
+      "EXCEL",
+      "GFSTEELS",
+      "GUJGASLTD",
+      "HEG",
+      "ICICIPRULI",
+      "INFIBEAM",
+      "LTIM",
+      "LYPSAGEMS",
+      "MANBRO",
+      "MIRCELECTR",
+      "NOVARTIND",
+      "SANGINITA",
+      "SASTASUNDR",
+      "SBIBPB",
+      "SBIETFCON",
+      "SBIETFIT",
+      "SBIETFPB",
+      "SBIETFQLTY",
+      "SBINEQWETF",
+      "SBINMID150",
+      "SETF10GILT",
+      "SETFGOLD",
+      "SETFNIF50",
+      "SETFNIFBK",
+      "SETFNN50",
+      "SHUKRAPHAR",
+      "SILLYMONKS",
+      "VIRAT",
+      "VISASTEEL"
+    ]
+  },
+  "matched_raw_status_value_counts": {
+    "PrtdToTrad": {
+      "0": 2711,
+      "1": 247
+    },
+    "SctyStsNrmlMkt": {
+      "6": 2463,
+      "1": 486,
+      "3": 9
+    },
+    "ElgbltyNrmlMkt": {
+      "1": 2778,
+      "0": 180
+    },
+    "DelFlg": {
+      "N": 2951,
+      "Y": 7
+    },
+    "SctyTpFlg": {
+      "0": 2595,
+      "4": 363
+    }
+  },
+  "interpretation": {
+    "active_membership": "UNKNOWN_NOT_PROVEN_BY_SECURITY_MASTER",
+    "historical_ISIN_continuity": "UNKNOWN_PANEL_HAS_NO_ISIN_FIELD",
+    "unmatched_meaning": "NO_EXACT_SYMBOL_SERIES_PAIR_IN_20NOV_MASTER_ONLY; do not infer delisting/suspension/non-tradability",
+    "raw_MII_fields": [
+      "PrtdToTrad",
+      "SctyStsNrmlMkt",
+      "ElgbltyNrmlMkt",
+      "DelFlg",
+      "SctyTpFlg"
+    ],
+    "DelFlg_semantics": "UNKNOWN; raw values retained",
+    "PrtdToTrad_and_market_status": "raw values retained; not interpreted as historical eligibility or current tradability",
+    "NSETEST_policy": "23 rows in 20-Nov master remain under prior exclusion boundary; not silently converted to eligible"
+  },
+  "outputs": {
+    "crosswalk_csv": {
+      "file": "PRECISION_WIRES_PART34_EQ_SYMBOL_SERIES_ISIN_CROSSWALK_20261216.csv",
+      "rows": 3001,
+      "sha256": "e7eaa97af57314bf11420599ac7b97c8b5f388d4cc6ee1ff0e48013f21bcbb4b"
+    },
+    "unmatched_gap_csv": {
+      "file": "PRECISION_WIRES_PART34_UNMATCHED_43_SYMBOLS_EVIDENCE_GAP_20261216.csv",
+      "rows": 43,
+      "sha256": "9ddc6e25ef6ccae77b69b12c5a0e5b2aa76b106b7cc834dbb34fd69163a1fe1d"
+    }
+  },
+  "decision": "PART34_SYMBOL_SERIES_IDENTITY_CROSSWALK_COMPLETE_2958_OF_3001__43_UNMATCHED_RETAINED_UNKNOWN__ACTIVE_MEMBERSHIP_AND_HISTORICAL_ISIN_CONTINUITY_NOT_ACCEPTED"
+}
