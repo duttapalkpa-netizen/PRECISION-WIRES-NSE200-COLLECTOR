@@ -4098,3 +4098,9 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - SHA-256 manifest `qa/results/part48_sha256_manifest_20261217.json`; final correction commit `ea037f89be15d448616ec072a13634669a081db0`; entries match exact GitHub read-back byte counts and hashes.
 - Decision: `PART48_HIGH_IMPACT_RISK_GATE_AUDIT_COMPLETE__SAMHI_AND_TARC_OBSERVATION_ONLY__BOTH_FAIL_MINIMUM_1_TO_2_STRESS_RISK_GATE__NO_TARGET_QUALIFIED_CANDIDATES__ACTIONABLE_FINALISTS_ZERO__RUN498_AND_17DEC_EOD_REUSED__NO_PRODUCTION_CHANGE`.
 - ₹0; no automated NSE collection, paid API, external contact, synthetic rows, fabricated timestamps or workflow dispatch. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged.
+
+
+### Part-48 — GitHub read-back / manifest reconciliation addendum
+- Final SHA-256 manifest commit: `15048052164a46cb79176280ec4bb20c4a4049d4`; final manifest blob `65d0499c278cad515a07638c5530b9e8dd2fe612`.
+- Manifest values were recomputed against and verified with exact GitHub read-back content: report 6,036 bytes / SHA-256 `d81f62ff65c76b2fdaa710234b41c56de6f482478e6a832698808989b6b2269c`; CSV 7,964 bytes / SHA-256 `cc4e204bb0d66c94132ef912130798d3df2d79c5169376eddba203a37521467f`; QA 3,183 bytes / SHA-256 `1d8df797894b7f19a50ae20dfe74922fe8c6562e6cceae6b05c3eb186e49c70c`. All three manifest comparisons PASS.
+- Final master ledger is re-read after append; prior Part-48 evidence retained. No research data or decision changed in this addendum.
