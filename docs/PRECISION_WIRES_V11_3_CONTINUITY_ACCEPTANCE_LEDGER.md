@@ -3971,3 +3971,5 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Part-39 Library artifacts: report, QA, 7-row reconciliation CSV, SHA-256 manifest under /PRECISION-WIRES/Part-39/.
 - Part-39 GitHub commits: report d7d9b5d37d3197669c5cb0eb08d2fdadb24701b7; QA f0753c471d87a83831facec5e2432bc978d362fc; reconciliation CSV b9750bc837309e0cf07277acdfd877d29cda81a5; manifest 052ff51c6d8e9120e2a95ec3b27c251fb069170e.
 - Decision: PART39_SEVEN_UNRESOLVED_SCOPE_RECONCILED__3_SYMBOL_HISTORY_HITS_REVIEW_ONLY__4_REMAIN_UNRESOLVED__OFFICIAL_CSV_AND_HISTORICAL_ISIN_CONTINUITY_BLOCKED__NO_PRODUCTION_PROMOTION. ₹0; production selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX, workflows and acquisition unchanged.
+
+- Part-38 QA path normalized to pretty-printed canonical JSON to match its corrected manifest; QA repair commit e35994c1d773570b220acb1c346149d55ee3f4f6.
