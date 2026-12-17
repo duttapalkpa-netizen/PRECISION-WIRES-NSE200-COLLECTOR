@@ -38,11 +38,61 @@
     "NIRAJISPAT": "excluded by prior review due inadequate liquidity"
   },
   "provisional_shortlist": [
-    {"symbol":"PATELRMART","isin":"INE0R8B01010","close_2026_12_16":253.49,"risk_adjusted_score":78.05966022968278,"rvol20":2.685402756386227,"ret20_pct":6.993921998987007,"delivery20_avg":37.29299999999999,"rs5":9.617536645122543,"expansion_score":85.70984582108295},
-    {"symbol":"KOLTEPATIL","isin":"INE094I01018","close_2026_12_16":500.25,"risk_adjusted_score":75.96027390064353,"rvol20":4.141951895133665,"ret20_pct":8.73818063253995,"delivery20_avg":43.1405,"rs5":7.832991501324122,"expansion_score":77.67366289258683},
-    {"symbol":"BLS","isin":"INE153T01027","close_2026_12_16":248.37,"risk_adjusted_score":75.11884629726897,"rvol20":41.54955293737575,"ret20_pct":9.053787047200878,"delivery20_avg":44.444,"rs5":7.167382381886517,"expansion_score":76.40629272333899},
-    {"symbol":"MARATHON","isin":"INE182D01020","close_2026_12_16":429.8,"risk_adjusted_score":71.95044828488528,"rvol20":5.790881923408678,"ret20_pct":-1.4107122376419312,"delivery20_avg":59.99400000000001,"rs5":2.2336970583104634,"expansion_score":74.43731411768103},
-    {"symbol":"CENTUM","isin":"INE320B01020","close_2026_12_16":4738.9,"risk_adjusted_score":70.75999669454492,"rvol20":2.0013652780823223,"ret20_pct":5.477653133903115,"delivery20_avg":35.910000000000004,"rs5":8.952165106487747,"expansion_score":75.63932695302513}
+    {
+      "symbol": "PATELRMART",
+      "isin": "INE0R8B01010",
+      "close_2026_12_16": 253.49,
+      "risk_adjusted_score": 78.05966022968278,
+      "rvol20": 2.685402756386227,
+      "ret20_pct": 6.993921998987007,
+      "delivery20_avg": 37.29299999999999,
+      "rs5": 9.617536645122543,
+      "expansion_score": 85.70984582108295
+    },
+    {
+      "symbol": "KOLTEPATIL",
+      "isin": "INE094I01018",
+      "close_2026_12_16": 500.25,
+      "risk_adjusted_score": 75.96027390064353,
+      "rvol20": 4.141951895133665,
+      "ret20_pct": 8.73818063253995,
+      "delivery20_avg": 43.1405,
+      "rs5": 7.832991501324122,
+      "expansion_score": 77.67366289258683
+    },
+    {
+      "symbol": "BLS",
+      "isin": "INE153T01027",
+      "close_2026_12_16": 248.37,
+      "risk_adjusted_score": 75.11884629726897,
+      "rvol20": 41.54955293737575,
+      "ret20_pct": 9.053787047200878,
+      "delivery20_avg": 44.444,
+      "rs5": 7.167382381886517,
+      "expansion_score": 76.40629272333899
+    },
+    {
+      "symbol": "MARATHON",
+      "isin": "INE182D01020",
+      "close_2026_12_16": 429.8,
+      "risk_adjusted_score": 71.95044828488528,
+      "rvol20": 5.790881923408678,
+      "ret20_pct": -1.4107122376419312,
+      "delivery20_avg": 59.99400000000001,
+      "rs5": 2.2336970583104634,
+      "expansion_score": 74.43731411768103
+    },
+    {
+      "symbol": "CENTUM",
+      "isin": "INE320B01020",
+      "close_2026_12_16": 4738.9,
+      "risk_adjusted_score": 70.75999669454492,
+      "rvol20": 2.0013652780823223,
+      "ret20_pct": 5.477653133903115,
+      "delivery20_avg": 35.910000000000004,
+      "rs5": 8.952165106487747,
+      "expansion_score": 75.63932695302513
+    }
   ],
   "probability_claims": false,
   "actionable_finalists": 0,
