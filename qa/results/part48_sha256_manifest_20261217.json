@@ -1,14 +1,14 @@
 {
-  "RESEARCH_VERIFICATION_106_PART48_HIGH_IMPACT_RISK_GATE_AUDIT_20261217.md":{
-    "bytes":6036,
-    "sha256":"d0a8bbf840a5ceff84bfe25aaf1e25ba1bd8700f362c8d499da4ca2c6f34fa31"
+  "RESEARCH_VERIFICATION_106_PART48_HIGH_IMPACT_RISK_GATE_AUDIT_20261217.md": {
+    "bytes": 6036,
+    "sha256": "a33ec14fddba8b83a0818b3f9aaad6d492a3a5c065e732db3c4022b06d71846e"
   },
-  "part48_high_impact_risk_gate_qa_20261217.json":{
-    "bytes":3183,
-    "sha256":"5451c256c605df1d81dd8f2b81293a4da4a21710a59a6c5606f09a744188591b"
+  "part48_high_impact_risk_gate_22.csv": {
+    "bytes": 7964,
+    "sha256": "d1001aa8553b2b65fcb287bfa9c9607cc9e08a06612c7f450aaf284fdd3fb8bb"
   },
-  "part48_high_impact_risk_gate_22.csv":{
-    "bytes":7964,
-    "sha256":"33c026d325d5b861ef41c1993bc5083d2767db1f779b5962fee247da7ef10198"
+  "part48_high_impact_risk_gate_qa_20261217.json": {
+    "bytes": 3183,
+    "sha256": "f65b544f96c0843132976071acc7e9c072deb21b9425bb6b719334b2297b0f7a"
   }
 }
