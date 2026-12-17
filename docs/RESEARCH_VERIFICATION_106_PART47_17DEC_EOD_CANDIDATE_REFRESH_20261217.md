@@ -53,5 +53,5 @@ Scope: refresh prior 3,027-row NSE swing candidate universe with user-uploaded 1
 
 ## 5. Outputs and hashes
 
-- Candidate CSV SHA-256: `2fe421858640e5eb0b4c106f2a2784eda3e09f71470d83b605c5d12be4502464`
-- QA JSON SHA-256: `5debcf37542c5deaf893dab6e8e83535b7fc5c0fbfecdc682899f8ea06e43c7c`
+- Candidate CSV SHA-256: `96663eddeaa3a956b08ef83bceb32167d24937c1c6725bdb93121e9f846ce035`
+- QA JSON SHA-256: `6f731878ff94f890d481b1d4d27530880f1ac433e86e1a7109e80cadc597a137`
