@@ -1,0 +1,14 @@
+{
+  "RESEARCH_VERIFICATION_106_PART48_HIGH_IMPACT_RISK_GATE_AUDIT_20261217.md":{
+    "bytes":5891,
+    "sha256":"8d29025a5c70755eb45d82c8ff0af8c70329745d2c9c0db040e6e6b0f19959c0"
+  },
+  "part48_high_impact_risk_gate_qa_20261217.json":{
+    "bytes":3414,
+    "sha256":"7e5ac5bebaf489591bcb96be3ffc428c3849f3dd929bf30fbe3973e5d89f63ea"
+  },
+  "part48_high_impact_risk_gate_22.csv":{
+    "bytes":8251,
+    "sha256":"79a3b8abcbe84cf6474c26187ecc57c1a2f66e4c16fad8f98befed9ffdd6499e"
+  }
+}
