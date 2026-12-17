@@ -2,4 +2,4 @@ symbol,historical_predecessor_old_symbol,historical_reference_new_symbol,histori
 SETFGOLD,SBIGETS,SETFGOLD,24-NOV-2015,Library history predecessor only,UNRESOLVED,No 2026 effective-date or ISIN evidence
 SETFNIF50,SETFNIFTY,SETFNIF50,24-NOV-2015,NCL/CMPT/72952 and 73923 identify SBI-ETF NIFTY 50 (25-Feb and 29-Apr 2026),UNRESOLVED_RENAME_ISIN,Official scheme identity is bounded to circular periods; no 29/30-Oct MII or replacement ticker
 SETFNIFBK,SETFBANK,SETFNIFBK,24-NOV-2015,NCL/CMPT/72952 and 73923 identify SBI-ETF NIFTY BANK (25-Feb and 29-Apr 2026),UNRESOLVED_RENAME_ISIN,Official scheme identity is bounded to circular periods; no 29/30-Oct MII or replacement ticker
-SPELS,,,09-SEP-2026,Part-55 historical EQ observation only; no official symbol/MII identity evidence,UNRESOLVED,No official identity replacement symbol or ISIN evidence
+SPELS,,,09-SEP-2026,Part-55 historical EQ observation only; no official symbol/MII identity evidence,UNRESOLVED,"No official identity, replacement symbol or ISIN evidence"
