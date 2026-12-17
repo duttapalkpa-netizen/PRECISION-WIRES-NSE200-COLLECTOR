@@ -1,0 +1,60 @@
+{
+  "part": "Research Verification 106 Part-55",
+  "date": "2026-12-17",
+  "timezone": "Asia/Kolkata",
+  "continuity": {
+    "pre_part55_ledger_blob": "1c07211c77b04909c9b757381e3c78d84b4fc4b3",
+    "part54_reused": true,
+    "run_number": 553,
+    "run_id": 50098090645,
+    "artifact_id": 17138800063,
+    "artifact_redownloaded": false,
+    "history_rebuild": false,
+    "core672_rerun": false,
+    "engines_A_E_rerun": false,
+    "workflow_dispatch": false,
+    "production_change": false
+  },
+  "source": {
+    "path": "pipeline/walk_forward_backtest.py",
+    "blob_sha1": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "line_count": 773,
+    "export_lines": [
+      687,
+      689
+    ],
+    "json_metric_lines": [
+      697,
+      705
+    ],
+    "run553_head_sha": "UNKNOWN"
+  },
+  "finding": {
+    "json_population": "all_by_date = df filtered only by DATE in cutoffs",
+    "json_universe_positive_count": "all_by_date FUT high pct >= target",
+    "json_denominator": "len(all_by_date)",
+    "csv_population": "universe_pred exported separately",
+    "shared_immutable_metric_table": false,
+    "explicit_h1_censor_policy": false,
+    "structural_denominator_mismatch_mechanism": "IDENTIFIED",
+    "exact_run553_source_identity": "UNKNOWN"
+  },
+  "inherited_part54": {
+    "universe_rows": 259326,
+    "selected_rows": 3000,
+    "selected_join": "3000/3000",
+    "h1_censored_rows": 152,
+    "h1_censored_status": "UNKNOWN_CENSORED_NO_NEXT_SESSION_ROW",
+    "json_csv_parity": "FAIL_OPEN"
+  },
+  "acceptance": {
+    "source_structure_trace": "PASS",
+    "run553_source_identity": "OPEN",
+    "json_csv_parity": "FAIL_OPEN",
+    "code_change": "NOT_DONE",
+    "metric_regeneration": "NOT_DONE",
+    "production_change": false,
+    "spend_inr": 0
+  },
+  "decision": "PART55_SOURCE_TRACE_PASS__RAW_ALL_BY_DATE_VS_EXPORTED_UNIVERSE_DENOMINATOR_MECHANISM_IDENTIFIED__RUN553_SOURCE_COMMIT_UNVERIFIED__JSON_CSV_PARITY_FAIL_OPEN__NO_CODE_OR_PRODUCTION_CHANGE"
+}
