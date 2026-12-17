@@ -1,0 +1,64 @@
+{
+  "part": "106-Part-46",
+  "date": "2026-12-17",
+  "preflight": {
+    "master_ledger_read": true,
+    "pre_part46_ledger_blob_sha": "77c50ca3a266bd06e14d3f5d81b743af49639928",
+    "part45_report_qa_read": true,
+    "part30_route_permission_report_read": true,
+    "part42_candidate_context_read": true,
+    "run498_artifact_reused": true,
+    "candidate_rows": 3027,
+    "history_rebuild": false
+  },
+  "priority_rule": {
+    "score_60_100": "ACTIVE",
+    "score_41_59": "DEFERRED",
+    "score_1_40": "PARKED",
+    "hard_gates_override_score": true
+  },
+  "route_audit": {
+    "part45_tested_url": "https://nsearchives.nseindia.com/content/cm/sec_bhavdata_full_17122026.csv",
+    "part45_url_correct": false,
+    "correct_url_pattern": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_DDMMYYYY.csv",
+    "correct_17dec_url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_17122026.csv",
+    "collector_primary_url_matches": true,
+    "correct_url_web_retrieval": "INTERNAL_ERROR",
+    "raw_bytes": false,
+    "http_status": null,
+    "byte_count": null,
+    "sha256": null,
+    "all_reports_cash_17dec_row_visible": false,
+    "fo_reports_not_substituted": true,
+    "security_delivery_expected": "MTO_17122026.DAT",
+    "security_delivery_verified": false
+  },
+  "terms": {
+    "source": "NSE Terms of Use",
+    "updated": "2026-12-15",
+    "systematic_automated_collection_prohibited": true,
+    "manual_downloadable_content_subject_to_terms": true,
+    "automated_download_performed": false,
+    "workflow_dispatch": false,
+    "external_contact": false
+  },
+  "candidate_decision": {
+    "run_id": 49834373981,
+    "artifact_id": 17017842403,
+    "candidate_rows": 3027,
+    "observation_date": "2026-12-16",
+    "historical_names": [
+      "PATELRMART",
+      "KOLTEPATIL",
+      "BLS",
+      "MARATHON",
+      "CENTUM"
+    ],
+    "new_17dec_prices": false,
+    "new_target_rankings": false,
+    "actionable_finalists": 0
+  },
+  "spend_inr": 0,
+  "production_invariants_unchanged": true,
+  "decision": "PART46_CORRECT_NSE_PRODUCTS_CONTENT_ROUTE_IDENTIFIED__PART45_PATH_CORRECTED__17DEC_CASH_RAW_BYTES_NOT_RETRIEVED__NSE_AUTOMATED_COLLECTION_PROHIBITED__MANUAL_DOWNLOAD_AND_UPLOAD_GATE__3027_UNIVERSE_RETAINED__ACTIONABLE_FINALISTS_ZERO"
+}
