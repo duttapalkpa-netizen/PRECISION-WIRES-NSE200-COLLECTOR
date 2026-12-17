@@ -4137,3 +4137,16 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Report: 3,130 bytes; SHA-256 `e9866efc7bc9921a7d1f7022bbe33523eeeac756d327175b84afde6200f2af36`.
 - QA: 1,006 bytes; SHA-256 `a9b2c69db642c03799b2248c563859e7a27a6d6824ce10ab132fedfa8f8ad78a`.
 - Corrected manifest: `qa/results/part51_sha256_manifest_20261217.json`; commit `b451a27af9142bea8ca1227038cff9bf88bbf20b`; blob `e36718928ae39c0ab82474c01e9b39f0444b3385`. These corrected values are authoritative.
+
+
+## Research Verification 106 — Part-52 (17-Dec-2026)
+- Mandatory preflight: re-read ledger through Part-51, Part-51 report/QA/corrected manifest. Reused Run #498 / artifact #17017842403, 3,027-row ranked universe, canonical 200-session panel ending 16-Dec, Part-47 22-candidate refresh and Part-48 risk gate. No history rebuild, CORE-672/Engines A-E rerun or repeated candidate selection.
+- Newly completed bounded task: 17-Dec Full Bhavcopy vs MTO_17122026.DAT cross-report reconciliation. All 2,808 EQ rows joined by SYMBOL+SERIES; traded quantity 2,808/2,808 exact; deliverable quantity 2,808/2,808 exact; delivery percentage 2,808/2,808 within 0.01 pp. All 22 Part-47 candidates match all three fields. Internal consistency PASS; official NSE URL/retrieval receipt still absent, provenance UNKNOWN.
+- Bulk report overlap: XPROINDIA only; existing REJECT_DELIVERY_FADE retained. Block overlap zero. 16-Dec short-selling file overlaps BLS(10), XPROINDIA(10), BELRISE(1), SAMHI(1), MOTHERSON(2) shares; low-weight prior-day context only. 15/22 cohort names in 20% band; 7/22 No Band.
+- 52-week data is corporate-action adjusted and was not compared with raw close. AIRPRO series mismatch SM vs ST remains UNKNOWN. Circuit file aggregate only; no symbol-level conclusion.
+- No candidate promoted. SAMHI/TARC observation-only; target-qualified 0; actionable finalists 0. 18-Dec Full Bhavcopy still absent.
+- Report: `docs/RESEARCH_VERIFICATION_106_PART52_17DEC_CROSS_REPORT_HIGH_IMPACT_AUDIT_20261217.md`; commit `0d615f3efb9ef4bb7bd3f86b9baf4c6a746f73af`; blob `b9713d92e9958ae6e9c84c7514f42c69dc329bb2`; 2,737 bytes; SHA-256 `d20ebee7765afba439cff6568a01b6f7a733e91a744d479c2464ef93b757d003`.
+- QA: `qa/results/part52_17dec_cross_report_qa_20261217.json`; commit `0a0f13a3b6162f23b1d157a9dd2432a376d5d334`; blob `d1e1696f3713ac6b1c62cfe9b4c6fde168b0a3f4`; 968 bytes; SHA-256 `c757eb65cfdaacb3c387785228d735e6124e730feab4b8365a71f10a8d864304`.
+- Manifest: `qa/results/part52_sha256_manifest_20261217.json`; commit `94a28a4c5673fcd62c74754494781476bdf019ad`.
+- ₹0; no paid API, external contact, synthetic data, fabricated timestamps, automated NSE collection, workflow dispatch or production changes. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A-E and IPO-PLX V2.0 unchanged.
+- Decision: `PART52_MTO_FULL_EQ_CROSSCHECK_PASS_2808_OF_2808__22_CANDIDATE_CROSSCHECK_PASS__XPROINDIA_EXISTING_REJECT_RETAINED__BLOCK_ZERO__SHORTSELLING_PRIOR_DAY_LOW_WEIGHT__NO_PROMOTION__18DEC_EOD_BHAVCOPY_MISSING`.
