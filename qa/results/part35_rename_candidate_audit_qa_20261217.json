@@ -1,0 +1,49 @@
+{
+  "part": "106-Part-35",
+  "audit_date": "2026-12-17",
+  "scope": "Research-only recovery audit of Part-34's 43 unmatched EQ symbol-series pairs",
+  "reused_sources": {
+    "part34_unmatched_gap_sha256": "9ddc6e25ef6ccae77b69b12c5a0e5b2aa76b106b7cc834dbb34fd69163a1fe1d",
+    "prior_reconciliation_file": "nse_identity_reconciliation.csv",
+    "prior_reconciliation_created_at": "2026-11-05T18:07:42.388615+00:00",
+    "prior_reconciliation_sha256": "77942f3d80428a9b0f19bb3603e6dee1c3dfbe34bb295058d418316aff00ff8a",
+    "20nov_pit_archive_sha256": "941f5c46fc6d6c9c505a152a747bb025134f789265893cfa86e52ef332f32d59",
+    "20nov_pit_decompressed_master_sha256": "63ec4c552e1332aebe3792b8c438185dc645c226aaf7bf2191a0acdabd4de0ad",
+    "22nov_equity_l_source_url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+    "22nov_equity_l_retrieved_at_utc": "2026-11-22T14:03:04.487072+00:00",
+    "22nov_equity_l_source_sha256": "9a583c3c9e5be66d21a29af998714504d9b684a5a64b6da63daded5372a13016",
+    "22nov_equity_l_normalized_sha256": "1236532d492820667ca7bee89b8d76008b98c9c6909d5899aabd1e2a948fb25e",
+    "part33_eq_panel_sha256": "3346bda8a9cd8c937a6ebc94c16419a018fa4615fc1dfdbde411c0d04bfa641d"
+  },
+  "results": {
+    "part34_unmatched_symbols": 43,
+    "prior_rename_candidates_symbol_only": 37,
+    "candidate_new_symbols_same_isin_in_20nov_mii_and_22nov_equity_l": 20,
+    "candidate_new_symbols_present_in_20nov_mii_but_not_22nov_equity_l": 17,
+    "prior_unknown_without_verified_rename": 4,
+    "no_prior_reconciliation_row": 2,
+    "historical_old_to_new_identity_verified": 0,
+    "active_membership_proven": 0,
+    "corrected_date_spans_recomputed_from_part33_eq_panel": true,
+    "date_span_order_violations_after_correction": 0
+  },
+  "limitations": {
+    "prior_reconciliation_evidence": "All 37 rename rows state SYMBOL_MATCH_ISIN_UNAVAILABLE; no official rename circular, source receipt or methodology record was found in the targeted Library/GitHub search.",
+    "22nov_equity_l_scope": "Official NSE legacy EQUITY_L source is an equity-list snapshot; ETF rows absent from it are not treated as delisted or mismatched.",
+    "historical_identity": "Part-33 EQ panel has no per-session ISIN. Current/new-symbol ISIN consistency cannot establish old-to-new continuity.",
+    "membership": "20-Nov PIT CM Security Master and 22-Nov current EQUITY_L do not prove the complete 20-Nov active/eligible exchange universe.",
+    "unknown_symbols": {
+      "prior_unknown": [
+        "SETFGOLD",
+        "SETFNIF50",
+        "SETFNIFBK",
+        "SETFNN50"
+      ],
+      "no_prior_reconciliation_row": [
+        "SHUKRAPHAR",
+        "VIRAT"
+      ]
+    }
+  },
+  "decision": "PART35_CANDIDATE_RENAME_MAPPINGS_ONLY__0_HISTORICAL_RENAMES_ACCEPTED__6_UNRESOLVED__DATE_SPANS_CORRECTED__ACTIVE_MEMBERSHIP_BLOCKED"
+}
