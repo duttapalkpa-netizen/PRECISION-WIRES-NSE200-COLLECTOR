@@ -3949,3 +3949,13 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - QA: `qa/results/part37_symbol_history_qa_20261217.json`; manifest: `qa/results/part37_sha256_manifest_20261217.json`; crosswalk CSV and ZIP bundle saved in Library `/PRECISION-WIRES/Part-37/`.
 - GitHub report commit `50d6f3a64087ca64b322b37ab2ff379030f2d158`; QA commit `0ba446dfa3ce0e0be6501b181762617f53a4243f`; manifest commit `5ea34624be175b5fa2675e740578142aa38af99b`.
 - Decision: `PART37_LIBRARY_HISTORY_CROSSCHECK_COMPLETE__37_OF_37_CANDIDATES_MATCH_REFERENCE_COPY__SOURCE_PROVENANCE_UNVERIFIED__NO_PRODUCTION_PROMOTION`. ₹0.
+
+
+## Continuation 106 Part-38 — NSE symbol-change source recovery (17-Dec-2026)
+- Mandatory preflight: read this current Master Continuity Ledger (pre-update blob SHA 61a386fac9a4b1b6a0399f94f367a1299d7db893) and Part-37 report/QA; confirmed Library /PRECISION-WIRES/Part-37/ report, crosswalk, QA, manifest and ZIP. Reused the 1,091-row history reference and prior 37/37 candidate result; skipped all completed Part-34/35/36 work.
+- Official NSE securities-available-for-trading page located; it lists “Changes in Symbols (.csv)” at 62 KB and shows Updated on 08/12/2026. Direct archive URL identified: https://nsearchives.nseindia.com/content/equities/symbolchange.csv.
+- Direct source-byte retrieval failed in this run. No official CSV bytes, retrieval receipt, byte count or source SHA-256 obtained; no byte comparison against Library reference performed.
+- Part-37 evidence establishes 6 unresolved rows (3 old-symbol history rows without verified new-symbol mapping + 3 absent). Part-38 instruction screenshot says 7 unresolved / remaining 4. Seventh record identity unavailable; discrepancy preserved as BLOCKED, not guessed.
+- Source page discovery PASS; source byte retrieval BLOCKED; official CSV comparison NOT RUN; source-level effective-date and historical ISIN continuity NOT RUN; accepted historical ISIN continuity 0; active/eligible membership accepted 0; production mapping promotion 0.
+- Part-38 report: docs/RESEARCH_VERIFICATION_106_PART38_SYMBOL_CHANGE_SOURCE_RECOVERY_20261217.md. QA: qa/results/part38_symbol_source_qa_20261217.json. Manifest: qa/results/part38_sha256_manifest_20261217.json.
+- Decision: PART38_OFFICIAL_NSE_SYMBOL_CSV_DISCOVERED_BUT_BYTES_UNAVAILABLE__RETRIEVAL_RECEIPT_AND_SHA256_BLOCKED__UNRESOLVED_COUNT_7_VS_6_CONFLICT__NO_MAPPING_PROMOTION. ₹0; production invariants unchanged.
