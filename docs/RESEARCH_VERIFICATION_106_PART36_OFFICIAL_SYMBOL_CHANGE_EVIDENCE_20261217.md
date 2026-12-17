@@ -9,7 +9,7 @@ Repository: duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR
 - Preserved the six unresolved records and all UNKNOWN states.
 
 ## 2. Bounded official-source evidence recovery
-- NSE's official "Securities available for Trading" page lists a downloadable "Changes in Symbols (.csv)" file (62 KB). The page is an authoritative discovery point, but the CSV bytes, retrieval receipt and SHA-256 were not obtained in this part; therefore no bulk CSV-based acceptance is claimed.
+- NSE's official "Securities available for Trading" page explicitly lists a downloadable "Changes in Symbols (.csv)" file (62 KB). The page is an authoritative discovery point, but the CSV bytes, retrieval receipt and SHA-256 were not obtained in this part; therefore no bulk CSV-based acceptance is claimed.
 - Direct official NSE listing circular / approval evidence found for 4 of the 37 candidate rename paths:
   1. ABCOTS -> ABCIND; NSE approval notice quotes NSE/LIST/420; notice 27-Oct-2026; effective 02-Nov-2026.
   2. AKZOINDIA -> JSWDULUX; NSE/CML/73652, Circular Ref 0592/2026; dated 08-Apr-2026; effective 15-Apr-2026.
@@ -27,10 +27,11 @@ Repository: duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR
 
 ## 4. Evidence output
 - Evidence CSV: PRECISION_WIRES_PART36_OFFICIAL_SYMBOL_CHANGE_EVIDENCE_20261217.csv
+- The CSV records source type, reference, issue/effective dates, official URL, current-symbol ISIN anchor from Part-35, and the remaining acceptance condition.
 - Official NSE source discovery page: https://betanseapi.nseindia.com/static/market-data/securities-available-for-trading
 - Source page states "Changes in Symbols (.csv)" (62 KB), but the downloadable file itself was not captured or hashed in Part-36.
 
 ## Decision
-PART36_OFFICIAL_SYMBOL_EVIDENCE_RECOVERED__4_DIRECT_NSE_SOURCES__1_NCL_CORROBORATION__32_CANDIDATES_UNVERIFIED__HISTORICAL_IDENTITY_AND_ACTIVE_MEMBERSHIP_STILL_BLOCKED
+`PART36_OFFICIAL_SYMBOL_EVIDENCE_RECOVERED__4_DIRECT_NSE_SOURCES__1_NCL_CORROBORATION__32_CANDIDATES_UNVERIFIED__HISTORICAL_IDENTITY_AND_ACTIVE_MEMBERSHIP_STILL_BLOCKED`
 
 ₹0 spend; free official sources only. No synthetic rows, fabricated timestamps, guessed mappings, unsupported source promotion, or production changes.
