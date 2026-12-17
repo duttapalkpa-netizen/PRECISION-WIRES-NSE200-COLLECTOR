@@ -1,0 +1,138 @@
+{
+  "part": "Research Verification 106 Part-53",
+  "date": "2026-12-17",
+  "timezone": "Asia/Kolkata",
+  "preflight": {
+    "ledger_read_through_part52": true,
+    "ledger_pre_part53_blob": "ee358e17d587ba8d75cbc6b66f2f546208937f5c",
+    "part51_report_qa_manifest_reused": true,
+    "part52_report_qa_manifest_reused": true,
+    "run498_id": 49834373981,
+    "artifact_id": 17017842403,
+    "ranked_universe_rows": 3027,
+    "unique_symbols": 3027,
+    "panel_end": "2026-12-16",
+    "history_rebuild": false,
+    "core672_rerun": false,
+    "engines_A_E_rerun": false,
+    "part52_mto_crosscheck_repeated": false,
+    "part47_22_refresh_repeated": false
+  },
+  "inputs": {
+    "archive_sha256": "54b8ba6705ea54954feda8b6f1c8978c31b1ee573b96c37a5a98f78ffd2fc28a",
+    "band_file": "eq_band_changes_18122026.csv",
+    "band_rows": 9,
+    "band_sha256": "544f917cf3554bf4185e430c0fe3eeda9de8c96d80116bc11ddfef6c4f5f86c2",
+    "bhavcopy_date": "2026-12-17",
+    "bhavcopy_rows": 3573,
+    "bhavcopy_eq_rows": 2808,
+    "bhavcopy_sha256": "0c2e574dd74e833b28dff49faea05664358cd9191cb99c5f4ea8847c36992b14",
+    "official_original_url_receipt": "UNKNOWN"
+  },
+  "matches": {
+    "ranked_universe_matches": 6,
+    "scored_60_100": 5,
+    "unknown_score_present_in_universe": [
+      "SKCIL"
+    ],
+    "not_in_ranked_universe": [
+      "OWAIS",
+      "TECHD",
+      "AIRPRO"
+    ],
+    "series_mismatch": {
+      "TECHD": {
+        "band": "ST",
+        "bhavcopy": "SM"
+      },
+      "AIRPRO": {
+        "band": "SM",
+        "bhavcopy": "ST"
+      }
+    }
+  },
+  "active_scores": {
+    "SUPTANERY": {
+      "score": 75.634916,
+      "risk_adjusted": 73.134916,
+      "state": "ALREADY_EXPANDED",
+      "history_sessions": 21
+    },
+    "MANAKSIA": {
+      "score": 74.239578,
+      "risk_adjusted": 71.739578,
+      "state": "ALREADY_EXPANDED",
+      "history_sessions": 200
+    },
+    "HLEGLAS": {
+      "score": 72.231059,
+      "risk_adjusted": 69.731059,
+      "state": "ALREADY_EXPANDED",
+      "history_sessions": 200
+    },
+    "MINALIND": {
+      "score": 71.524595,
+      "risk_adjusted": 69.024595,
+      "state": "ALREADY_EXPANDED",
+      "history_sessions": 20
+    },
+    "GRANDOAK": {
+      "score": 68.436,
+      "risk_adjusted": 65.936,
+      "state": "ALREADY_EXPANDED",
+      "history_sessions": 173
+    }
+  },
+  "raw_dec17_close_returns_pct": {
+    "HLEGLAS": 8.457661,
+    "MINALIND": 9.94152,
+    "OWAIS": -9.928352,
+    "SKCIL": -8.224663,
+    "SUPTANERY": 9.942857,
+    "TECHD": -5.587014,
+    "GRANDOAK": 19.990272,
+    "MANAKSIA": 20,
+    "AIRPRO": -2.967898
+  },
+  "band_changes": {
+    "ten_to_five": [
+      "HLEGLAS",
+      "MINALIND",
+      "OWAIS",
+      "SKCIL",
+      "SUPTANERY",
+      "TECHD"
+    ],
+    "twenty_to_ten": [
+      "GRANDOAK",
+      "MANAKSIA"
+    ],
+    "five_to_twenty": [
+      "AIRPRO"
+    ]
+  },
+  "outcomes": {
+    "candidate_promotions": 0,
+    "target_qualified_candidates": 0,
+    "actionable_finalists": 0,
+    "all_five_scored_candidates_blocked": true,
+    "band_is_bullish_signal": false
+  },
+  "controls": {
+    "spend_inr": 0,
+    "paid_api": false,
+    "external_contact": false,
+    "synthetic_rows": false,
+    "fabricated_timestamps": false,
+    "automated_nse_collection": false,
+    "workflow_dispatch": false,
+    "production_change": false,
+    "production_selector_unchanged": true,
+    "ranking_score_unchanged": true,
+    "plus1_pressure_fade_unchanged": true,
+    "core672_56x12_unchanged": true,
+    "engines_A_E_unchanged": true,
+    "ipo_plx_v2_unchanged": true
+  },
+  "decision": "PART53_NINE_BAND_CHANGE_SYMBOLS_CROSS_REFERENCED_TO_RUN498_3027_UNIVERSE__6_UNIVERSE_MATCHES__5_NUMERIC_60_100_SCORES__ALL_FIVE_ALREADY_EXPANDED_AND_BLOCKED__SKCIL_SCORE_UNKNOWN__3_NOT_SCORE_QUALIFIED_OR_SERIES_MISMATCH__NO_PROMOTION__WAIT_FOR_18DEC_EOD"
+}
