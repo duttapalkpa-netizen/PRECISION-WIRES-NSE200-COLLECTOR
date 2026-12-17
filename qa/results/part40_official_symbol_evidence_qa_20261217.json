@@ -1,0 +1,70 @@
+{
+  "part": "106-Part-40",
+  "date": "2026-12-17",
+  "preflight": {
+    "ledger_blob_sha": "fdd30e927dc5823de1d5684363805d4af9cfbf39",
+    "part39_report_qa_csv_manifest_read": true,
+    "part39_seven_record_reconciliation_reused": true,
+    "part34_2958_pair_crosswalk_reused": true,
+    "part35_43_row_audit_reused": true,
+    "part37_37_of_37_history_crosscheck_reused": true,
+    "no_200_session_rebuild": true
+  },
+  "official_ncl_evidence": {
+    "SETFNIF50": {
+      "scheme": "SBI-ETF NIFTY 50",
+      "sources": [
+        "NCL/CMPT/72952",
+        "NCL/CMPT/73923"
+      ],
+      "effective_dates": [
+        "2026-02-25",
+        "2026-04-29"
+      ],
+      "scheme_identity_evidence": "PASS",
+      "2026_10_29_rename_resolution": "NOT_PROVEN"
+    },
+    "SETFNIFBK": {
+      "scheme": "SBI-ETF NIFTY BANK",
+      "sources": [
+        "NCL/CMPT/72952",
+        "NCL/CMPT/73923"
+      ],
+      "effective_dates": [
+        "2026-02-25",
+        "2026-04-29"
+      ],
+      "scheme_identity_evidence": "PASS",
+      "2026_10_29_rename_resolution": "NOT_PROVEN"
+    },
+    "SETFNN50": {
+      "scheme": "SBI-ETF NIFTY NEXT 50",
+      "source": "NCL/CMPT/73923",
+      "effective_date": "2026-04-29",
+      "classification": "Part-39 review-only history hit"
+    }
+  },
+  "mii_source_spec": {
+    "NSE/MSD/60315": "daily website dissemination; NSE_CM_security_ddmmyyyy.csv.gz",
+    "NSE/MSD/67344": "two distinct CM variants: NSE-listed; NSE-listed+BSE-exclusive"
+  },
+  "payloads": {
+    "date_aligned_oct_2026_dual_variant_found": false,
+    "date_aligned_nov_boundary_dual_variant_found": false,
+    "direct_archive_retrieval": "BLOCKED",
+    "source_receipt": false,
+    "source_sha256": null
+  },
+  "unresolved_four": [
+    "SETFGOLD",
+    "SETFNIF50",
+    "SETFNIFBK",
+    "SPELS"
+  ],
+  "historical_isin_continuity_accepted": 0,
+  "rename_mapping_promoted": 0,
+  "active_membership_accepted": 0,
+  "production_invariants_unchanged": true,
+  "spend_inr": 0,
+  "decision": "PART40_OFFICIAL_NCL_SCHEME_IDENTITY_EVIDENCE_ADDED_FOR_SETFNIF50_AND_SETFNIFBK__SYMBOLCHANGE_CSV_AND_DATE_ALIGNED_MII_PAYLOADS_BLOCKED__FOUR_RENAME_ISIN_CASES_REMAIN_UNRESOLVED__NO_PRODUCTION_PROMOTION"
+}
