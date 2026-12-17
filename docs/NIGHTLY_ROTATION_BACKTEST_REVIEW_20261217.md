@@ -87,4 +87,4 @@ Historical Winners: no target-wise stock ranking accepted because source provena
 - Existing ledger contains Part-53. Latest visible push run #3352 / ID 50098226820 (commit 2afc1aaa9a991c1c3b07a5e6ad349b4df47c984c) failed with jobs=0 and artifacts=0; this was the ledger-persistence workflow, not a nightly backtest execution.
 - No new workflow dispatched; no 120-minute workflow used. This review reuses Run #553 artifact and Parts 47/48/52/53. No new rolling/walk-forward validation was accepted.
 - 18-Dec Full Bhavcopy is not present in searched Library scope (Part-49/51); only 17-Dec Full Bhavcopy and 18-Dec band-change files were found. No 18-Dec prices/targets are inferred.
-- New report/ledger append pending this run's GitHub write/read-back; do not mark PASS until commit, read-back and hash verification complete.
+- Report and ledger were committed and read back in this run. Exact report read-back SHA-256 and commit/blob identifiers are recorded in the Master Continuity Ledger. Research acceptance remains PARTIAL / NOT VALIDATED because source provenance, label parity and point-in-time decision-trace gates remain open.
