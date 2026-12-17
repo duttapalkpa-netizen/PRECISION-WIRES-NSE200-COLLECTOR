@@ -4164,3 +4164,13 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Manifest `qa/results/part53_sha256_manifest_20261217.json`; commit `3caf3dea5e1aec9cae2c754d5eea86b1a4e90710`.
 - Decision: `PART53_NINE_BAND_CHANGE_SYMBOLS_CROSS_REFERENCED_TO_RUN498_3027_UNIVERSE__6_UNIVERSE_MATCHES__5_NUMERIC_60_100_SCORES__ALL_FIVE_ALREADY_EXPANDED_AND_BLOCKED__SKCIL_SCORE_UNKNOWN__3_NOT_SCORE_QUALIFIED_OR_SERIES_MISMATCH__NO_PROMOTION__WAIT_FOR_18DEC_EOD`.
 - ₹0; no paid API, external contact, synthetic data, fabricated timestamps, automated NSE collection, workflow dispatch or production changes. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged.
+
+
+## Nightly Rotation Backtest Review — 17-Dec-2026
+- Report: docs/NIGHTLY_ROTATION_BACKTEST_REVIEW_20261217.md; commit 57a9f6b87fec79ca53b4801643b24bf9e4067d46; expected report SHA-256 4d1d7b9c49a7d4243f39cfbc8892e755285c9e4a98adfd86507d9d5f73d3e074.
+- Reused Adaptive Run #553 / ID 50098090645; artifact 17138800063; ZIP SHA-256 b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd. User-uploaded 17-Dec Bhavcopy SHA-256 0c2e574dd74e833b28dff49faea05664358cd9191cb99c5f4ea8847c36992b14; Part-52 MTO cross-check 2,808/2,808 rows exact internally; original NSE URL/receipt remains UNKNOWN.
+- V11.4 100-cutoff CSV-derived metrics are EXPLORATORY / NOT VALIDATED: JSON/CSV mismatches, 152 missing H+1 labels, no accepted CI and no independently accepted PIT membership. V11.3 replay NOT_AUTHORIZED; GCR PAUSED/BLOCKED.
+- Morning alert run d180de00-8c1c-832e-a592-d6ba8886d9e8 reviewed only partially: PATELRMART, KOLTEPATIL and BLS have Part-47/48 EOD reconciliation; RELTD and JAYKAY remain unreconciled. Full five-name outcome is PARTIAL.
+- 17-Dec daily EQ scan excluded three FIRST_OBSERVED_SESSION_PROXY rows from prior-close cohort; 2,805 rows retained. Close movers >=2/5/10/15/20: 387/101/22/8/1; intraday high touches: 1,013/256/57/24/1. Full causal register and same-cutoff PIT decision trace remain BLOCKED.
+- Existing lessons updated conceptually: PW-LSN-20261121-001 (session/label maturity), PW-LSN-20261121-002 (JSON/CSV parity), PW-LSN-20261125-001 (PIT decision ledger). Proposed observation hypothesis PW-LSN-20261217-UNICHEMLAB-CATALYST-COVERAGE-01; root cause remains UNKNOWN.
+- Acceptance: report content committed; report SHA-256 must be independently checked from read-back bytes before PASS. No production changes; ₹0; no new workflow dispatch; 18-Dec raw Full Bhavcopy absent from searched Library scope.
