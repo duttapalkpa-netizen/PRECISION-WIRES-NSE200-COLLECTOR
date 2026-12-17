@@ -1,0 +1,38 @@
+{
+  "part": "106-Part-44",
+  "date": "2026-12-17",
+  "preflight": {
+    "master_ledger_read": true,
+    "pre_part44_ledger_blob_sha": "3a1986be04826bd8b0c24121d54a05c5e3ea697f",
+    "part43_report_and_qa_read": true,
+    "run498_artifact_17017842403_reused": true,
+    "candidate_universe_rows": 3027,
+    "history_rebuild": false,
+    "high_impact_rule_repeated": false
+  },
+  "source_availability": {
+    "review_checkpoint_before_regular_session_close": true,
+    "official_17dec_eod_bhavcopy_assumed_published": false,
+    "official_17dec_security_deliverable_assumed_published": false,
+    "new_eod_bytes_collected": false,
+    "source_receipts_created": false,
+    "live_feed_status": "BLOCKED_SOURCE_ACCESS_403",
+    "live_rows": 0,
+    "live_symbols": 0
+  },
+  "reused_provisional_symbols": [
+    "PATELRMART",
+    "KOLTEPATIL",
+    "BLS",
+    "MARATHON",
+    "CENTUM"
+  ],
+  "symbol_observation_date": "2026-12-16",
+  "target_rankings_created": false,
+  "entry_resistance_invalidation_recalculated": false,
+  "actionable_finalists": 0,
+  "next_gate": "verified official 17-Dec-2026 EOD Bhavcopy and Security Deliverable bytes plus source URL, retrieval timestamp and SHA-256",
+  "spend_inr": 0,
+  "production_invariants_unchanged": true,
+  "decision": "PART44_PRE_EOD_CHECKPOINT__RUN498_UNIVERSE_AND_PART42_OBSERVATIONS_REUSED__OFFICIAL_17DEC_EOD_NOT_YET_PUBLISHED_AT_CHECKPOINT__NO_NEW_RANKING_OR_ACTIONABLE_FINALIST_CLAIM__WAIT_FOR_VERIFIED_EOD_BYTES"
+}
