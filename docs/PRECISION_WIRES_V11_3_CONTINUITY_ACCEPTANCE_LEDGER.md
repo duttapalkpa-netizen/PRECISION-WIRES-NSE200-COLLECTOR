@@ -4130,3 +4130,10 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Next gate: obtain original `sec_bhavdata_full_18122026.csv` or archive containing it, with source URL/retrieval receipt if available. No automated NSE collection.
 - ₹0; no paid API, external contact, synthetic data, fabricated timestamps, workflow dispatch or production changes. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged.
 - Decision: `PART51_ARCHIVE_INTEGRITY_PASS__18DEC_SPECIFIC_REPORTS_PRESENT_BUT_FULL_BHAVCOPY_ONLY_17DEC_AND_16DEC__17DEC_DUPLICATE_BYTES_CONFIRMED__NO_18DEC_MARKET_SIGNAL_OR_CANDIDATE_RANKING__WAIT_FOR_TRUE_18DEC_EOD_BHAVCOPY`.
+
+
+### Part-51 manifest read-back correction
+- Exact GitHub read-back byte counts and SHA-256 were recomputed from the fetched contents; these supersede the preliminary local estimates above.
+- Report: 3,130 bytes; SHA-256 `e9866efc7bc9921a7d1f7022bbe33523eeeac756d327175b84afde6200f2af36`.
+- QA: 1,006 bytes; SHA-256 `a9b2c69db642c03799b2248c563859e7a27a6d6824ce10ab132fedfa8f8ad78a`.
+- Corrected manifest: `qa/results/part51_sha256_manifest_20261217.json`; commit `b451a27af9142bea8ca1227038cff9bf88bbf20b`; blob `e36718928ae39c0ab82474c01e9b39f0444b3385`. These corrected values are authoritative.
