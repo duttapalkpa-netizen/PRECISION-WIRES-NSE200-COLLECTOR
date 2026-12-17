@@ -4221,3 +4221,16 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Next bounded task: add a research-only shared metric-table builder with explicit per-target valid-label counts and H+1 censor mask; assert TP+FP=selected, TP+FN=eligible positives, and exact JSON/CSV denominator parity; run targeted regression before V11.4 acceptance.
 - ₹0; free official sources only; no synthetic market rows, fabricated timestamps, paid APIs, external contact or workflow dispatch. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged. UNKNOWN never PASS.
 - Decision: `PART56_RUN553_HEAD_AND_SOURCE_IDENTITY_CONFIRMED__6196_RAW_ROWS_OUTSIDE_EXPORTED_ELIGIBLE_UNIVERSE__JSON_DENOMINATOR_MISMATCH_CONFIRMED__SHADOW_METRIC_TABLE_SERIALIZATION_PARITY_PASS__ORIGINAL_JSON_CSV_PARITY_FAIL_OPEN__152_H1_CENSORED_ROWS_UNKNOWN__NO_PRODUCTION_CHANGE`.
+
+
+## Research Verification 106 — Part-57 (18-Dec-2026)
+- Mandatory preflight: re-read Master Ledger through Part-56 (pre-Part-57 blob 8c079fb4a80adf0174f0dbd734b9fc975b661418), Part-56 report/QA/immutable metric CSV. Reused Run #553 / ID 50098090645 / attempt 1 / head bb9ff16e40ad2d2df855bad48f2e0d8d2567c5dd, artifact #17138800063 and exact source blob d085f7a2d35a88b4c4eaba65144a429a06961b09. No artifact rebuild, NSE collection, 200-session rebuild, CORE-672/Engines A–E rerun or workflow dispatch.
+- Added research-only utility `research/part57_metric_contract.py`; commit 098fe9912d7b705e06728eb9713ba4c5b67ed956. It creates target metrics from one audited integer-count record and enforces valid+censored=universe, TP+FP=selected, TP+FN=positives, nonnegative counts and unique targets; JSON/CSV serialize the same canonical rows.
+- Added `qa/test_part57_metric_contract.py`; commit 41dfc7cf650068b2733ef083d2a418ef29fe5370. Four focused isolated regression tests PASS: canonical serialization and rejection of denominator, TP/FP and TP/FN mismatches. Tests use Part-56 audited aggregate counts only; no fabricated market rows.
+- H+1 152 censored rows remain UNKNOWN; valid denominator 259,174. T5_H1 TP/FP/FN 693/2307/22614; T10_H3 1265/1735/8944; T20_H5 568/2432/1619.
+- This is a research-only utility and has not been integrated into the actual backtest path. Original Run #553 JSON/CSV parity remains FAIL/OPEN; V11.4 NOT VALIDATED. No production changes, no workflow dispatch, ₹0.
+- Report: docs/RESEARCH_VERIFICATION_106_PART57_METRIC_CONTRACT_20261218.md; SHA-256 f401e8fefb683648142e176578cd303d849a79161339f717a54d6dd5510d742c.
+- QA: qa/results/part57_metric_contract_qa_20261218.json; SHA-256 842f2b75c2f0d2f941fff44fb50d2c88b877713ce3149214e036933d23830a19.
+- Manifest: qa/results/part57_sha256_manifest_20261218.json.
+- Next: integrate this builder only in a separate non-production validation path using exact Run #553 CSV inputs; require exact integer/denominator parity. Protected Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 remain unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART57_RESEARCH_ONLY_METRIC_CONTRACT_ADDED__4_OF_4_FOCUSED_REGRESSION_PASS__ORIGINAL_RUN553_JSON_CSV_PARITY_FAIL_OPEN__152_H1_CENSORED_UNKNOWN_PRESERVED__V11_4_NOT_VALIDATED__NO_PRODUCTION_CHANGE.
