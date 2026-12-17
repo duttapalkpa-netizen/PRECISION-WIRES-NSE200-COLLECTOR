@@ -1,7 +1,5 @@
-<PARSED TEXT FOR SHEET: 1 / 1 TABS
-TAB NAME: PRECISION_WIRES_PART40_FOUR_UNRESOLVED_SYMBOL_DISPOSITION_20261217.csv>
-index,symbol,historical_predecessor_old_symbol,historical_reference_new_symbol,historical_reference_date,new_official_or_library_evidence,classification,decision_boundary
-0,SETFGOLD,SBIGETS,SETFGOLD,24-NOV-2015,Library history predecessor only,UNRESOLVED,No 2026 effective-date or ISIN evidence
-1,SETFNIF50,SETFNIFTY,SETFNIF50,24-NOV-2015,NCL/CMPT/72952 and 73923 identify SBI-ETF NIFTY 50 (25-Feb and 29-Apr 2026),UNRESOLVED_RENAME_ISIN,Official scheme identity is bounded to circular periods; no 29/30-Oct MII or replacement ticker
-2,SETFNIFBK,SETFBANK,SETFNIFBK,24-NOV-2015,NCL/CMPT/72952 and 73923 identify SBI-ETF NIFTY BANK (25-Feb and 29-Apr 2026),UNRESOLVED_RENAME_ISIN,Official scheme identity is bounded to circular periods; no 29/30-Oct MII or replacement ticker
-3,SPELS,,,09-SEP-2026,Part-55 historical EQ observation only; no official symbol/MII identity evidence,UNRESOLVED,"No official identity, replacement symbol or ISIN evidence"
+symbol,historical_predecessor_old_symbol,historical_reference_new_symbol,historical_reference_date,new_official_or_library_evidence,classification,decision_boundary
+SETFGOLD,SBIGETS,SETFGOLD,24-NOV-2015,Library history predecessor only,UNRESOLVED,No 2026 effective-date or ISIN evidence
+SETFNIF50,SETFNIFTY,SETFNIF50,24-NOV-2015,NCL/CMPT/72952 and 73923 identify SBI-ETF NIFTY 50 (25-Feb and 29-Apr 2026),UNRESOLVED_RENAME_ISIN,Official scheme identity is bounded to circular periods; no 29/30-Oct MII or replacement ticker
+SETFNIFBK,SETFBANK,SETFNIFBK,24-NOV-2015,NCL/CMPT/72952 and 73923 identify SBI-ETF NIFTY BANK (25-Feb and 29-Apr 2026),UNRESOLVED_RENAME_ISIN,Official scheme identity is bounded to circular periods; no 29/30-Oct MII or replacement ticker
+SPELS,,,09-SEP-2026,Part-55 historical EQ observation only; no official symbol/MII identity evidence,UNRESOLVED,No official identity replacement symbol or ISIN evidence
