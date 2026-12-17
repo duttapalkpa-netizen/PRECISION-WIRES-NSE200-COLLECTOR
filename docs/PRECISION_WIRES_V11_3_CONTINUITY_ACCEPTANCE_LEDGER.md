@@ -4174,3 +4174,9 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - 17-Dec daily EQ scan excluded three FIRST_OBSERVED_SESSION_PROXY rows from prior-close cohort; 2,805 rows retained. Close movers >=2/5/10/15/20: 387/101/22/8/1; intraday high touches: 1,013/256/57/24/1. Full causal register and same-cutoff PIT decision trace remain BLOCKED.
 - Existing lessons updated conceptually: PW-LSN-20261121-001 (session/label maturity), PW-LSN-20261121-002 (JSON/CSV parity), PW-LSN-20261125-001 (PIT decision ledger). Proposed observation hypothesis PW-LSN-20261217-UNICHEMLAB-CATALYST-COVERAGE-01; root cause remains UNKNOWN.
 - Acceptance: report content committed; report SHA-256 must be independently checked from read-back bytes before PASS. No production changes; ₹0; no new workflow dispatch; 18-Dec raw Full Bhavcopy absent from searched Library scope.
+
+
+### Nightly Review 17-Dec-2026 — final read-back/hash correction
+- Final report commit: abf96f9dc48047914346d3e987097201807196ad; report blob SHA-1: 508f55c4fab6ec3a2d485f4b84fb1de8f00468f9; read-back byte-length (UTF-8 characters): 12049; independently computed SHA-256: 5450724ac41d5ad759a619e54b301572234f7db45a3ee079a66a0418078fa939.
+- The earlier preliminary hash entry above was computed before GitHub normalized the final newline; this final read-back hash supersedes it.
+- Ledger prior update commit: 185fb69c7ae6278d5cf26e99a553ea5dbc1580c1; final report content is now read-back verified. Research status remains PARTIAL / NOT VALIDATED, not PASS.
