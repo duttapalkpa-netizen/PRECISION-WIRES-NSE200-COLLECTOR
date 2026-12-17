@@ -1,0 +1,16 @@
+{
+ "part":"Research Verification 106 Part-58",
+ "inputs":{
+  "artifact_zip_sha256":"b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "universe_csv_sha256":"4b7938401e0c0fc53276525f1dcc8e8e862f9dabc33f1131b05d21695d2fc0af",
+  "predictions_csv_sha256":"5866d5ab9357e2b3deb845138b5d3d4fdc725846d681b31469cc8637834e6227",
+  "metrics_json_sha256":"51149e9ba05313016394058cf81c6a3675ece739b3c52fcec600f7c570d5bc3a"
+ },
+ "outputs":{
+  "validator_sha256":"f20b6394b7f39ff7946f9bca6043fbbc0e9e6ace2ee5d7eb43170f4d0f54e628",
+  "test_sha256":"8218889628aace1eeb2191961195829ae7d6a989a6e636f6c50abda54c7f6b8c",
+  "reconciliation_csv_sha256":"465c1826794dcadab99e28c832483e6e6c5364352fd0c98f0466e87067461602",
+  "validation_json_sha256":"96a40072683b4b9425a36487005d8e69846647ab30ef90a7aae78fa88062c0fb"
+ },
+ "note":"Input hashes are exact original Run #553 artifact file hashes. Output code and regression tests are separately committed."
+}
