@@ -1,0 +1,22 @@
+{
+  "RESEARCH_VERIFICATION_106_PART47_17DEC_EOD_CANDIDATE_REFRESH_20261217.md": {
+    "bytes": 6728,
+    "sha256": "0e832fac1b3683009a5cc77d0c6cc5cb16e166bc21ee382cd6239d7aa2cb2d85"
+  },
+  "part47_17dec_candidate_refresh_22.csv": {
+    "bytes": 6124,
+    "sha256": "2fe421858640e5eb0b4c106f2a2784eda3e09f71470d83b605c5d12be4502464"
+  },
+  "part47_17dec_candidate_refresh_qa.json": {
+    "bytes": 5552,
+    "sha256": "5debcf37542c5deaf893dab6e8e83535b7fc5c0fbfecdc682899f8ea06e43c7c"
+  },
+  "input_sec_bhavdata_full_17122026.csv": {
+    "bytes": 403428,
+    "sha256": "0c2e574dd74e833b28dff49faea05664358cd9191cb99c5f4ea8847c36992b14"
+  },
+  "input_run498_artifact_zip": {
+    "bytes": 63663858,
+    "sha256": "6da4f120ff24a0a8742830d32625a7ec73f98b4aca3f38a9db9790b5c8b2af99"
+  }
+}
