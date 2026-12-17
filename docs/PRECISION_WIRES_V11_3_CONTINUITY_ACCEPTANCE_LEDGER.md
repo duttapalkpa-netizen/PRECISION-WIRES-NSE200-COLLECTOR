@@ -4105,3 +4105,14 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Manifest values were recomputed against and verified with exact GitHub read-back content: report 6,036 bytes / SHA-256 `d81f62ff65c76b2fdaa710234b41c56de6f482478e6a832698808989b6b2269c`; CSV 7,964 bytes / SHA-256 `cc4e204bb0d66c94132ef912130798d3df2d79c5169376eddba203a37521467f`; QA 3,183 bytes / SHA-256 `1d8df797894b7f19a50ae20dfe74922fe8c6562e6cceae6b05c3eb186e49c70c`. All three manifest comparisons PASS.
 - These final hashes and manifest commit supersede the earlier Part-48 hash/manifest values recorded above; no research data or decision changed.
 - Final master ledger is re-read after append; prior Part-48 evidence retained.
+
+
+## Research Verification 106 — Part-49 (17-Dec-2026)
+- Mandatory continuity preflight: re-read final Master Continuity Ledger (pre-Part-49 blob `e4189dd610334b18227138c8489b1e48cf2a5c4a`), Part-48 report, QA, risk CSV and final manifest. Final Part-48 manifest values remain authoritative. Reused Run #498 / artifact #17017842403, 3,027-row ranked universe and 200-session panel ending 16-Dec-2026.
+- Library search for `sec_bhavdata_full_18122026.csv` and 18-Dec Full Bhavcopy returned no distinct 18-Dec raw file. This is absence in searched Library scope only; it does not prove NSE non-publication.
+- No 18-Dec prices, delivery, RVOL, triggers, target ranks or executable trade levels computed. Part-48 SAMHI/TARC observation-only status and zero target-qualified/actionable counts carried forward unchanged; no stale-data promotion.
+- Part-49 bounded report: `docs/RESEARCH_VERIFICATION_106_PART49_18DEC_DATA_READINESS_CHECKPOINT_20261217.md`; commit `16cbeffb1c5395ef8182e9e512dd61168bbf8ab1`; read-back blob `16cbeffb1c5395ef8182e9e512dd61168bbf8ab1`.
+- QA: `qa/results/part49_18dec_data_readiness_qa_20261217.json`; commit `88c138103bab6e0e44ef9034c74da04c5309397b`; read-back blob `88c138103bab6e0e44ef9034c74da04c5309397b`.
+- Next gate: user uploads original `sec_bhavdata_full_18122026.csv` unchanged, with original URL/retrieval time/receipt if available. `MTO_18122026.DAT` is optional corroboration. No automated NSE collection.
+- ₹0; no paid API, external contact, synthetic data, fabricated timestamps, workflow dispatch, 200-session rebuild, CORE-672 rerun or production change. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged.
+- Decision: `PART49_18DEC_EOD_FILE_NOT_PRESENT_IN_SEARCHED_LIBRARY_SCOPE__NO_NEW_MARKET_DATA_OR_RANKING_COMPUTED__PART48_PASS_EVIDENCE_REUSED__WAIT_FOR_USER_UPLOADED_ORIGINAL_BHAVCOPY__NO_PRODUCTION_CHANGE`.
