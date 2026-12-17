@@ -3925,3 +3925,15 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Candidate audit CSV: research/part35_43_symbol_rename_candidate_audit_20261217.csv; SHA-256 1c2eedf00397b24d8ed7700b9df63ad6546910ea326bb58df436b4dbb843434a.
 - Manifest: qa/results/part35_sha256_manifest_20261217.json; SHA-256 3c5e0790d50d8ab56a29ca8989b5b38044c3858e8e03e3e9ba5a3920c6f023f7.
 - Decision: PART35_CANDIDATE_RENAME_MAPPINGS_ONLY__0_HISTORICAL_RENAMES_ACCEPTED__6_UNRESOLVED__DATE_SPANS_CORRECTED__ACTIVE_MEMBERSHIP_BLOCKED. ₹0; no synthetic rows, guessed mappings, production changes, workflow dispatch or NSE acquisition.
+
+
+## Continuation 106 Part-36 — official symbol-change evidence recovery (17-Dec-2026)
+- Mandatory preflight: fetched current GitHub Master Continuity Ledger and Part-35 report; listed /PRECISION-WIRES/Part-35 Library artifacts (report, CSV, QA, manifest, bundle) and confirmed presence. Reused the 43-row/37-candidate audit; no 200-session rebuild, no Part-34 2,958-pair rerun, no archive replay.
+- Official NSE securities-available-for-trading page lists a 62 KB “Changes in Symbols” CSV; its bytes/retrieval receipt/hash were not captured in Part-36, so no bulk acceptance is claimed.
+- Direct NSE listing/approval evidence recovered for 4/37 candidates: ABCOTS→ABCIND (NSE/LIST/420, effective 02-Nov-2026); AKZOINDIA→JSWDULUX (NSE/CML/73652, Circular 0592/2026, effective 15-Apr-2026); ARISINFRA→ARIS (NSE/CML/72592, Circular 0166/2026, effective 09-Feb-2026); LTIM→LTM (NSE/CML/72948, Circular 0300/2026, effective 27-Feb-2026).
+- One corroborative-only source: NSE Clearing NCL/CMPT/72587 supports INFIBEAM→CCAVENUE for SLB effective 03-Feb-2026 and cites primary NSE/CML/72519; primary listing circular not retrieved. Remaining 32/37 candidate paths have no official source retrieved in this bounded search; prior 6/43 unknown rows retained.
+- Four records are SOURCE_LEVEL_PASS only; historical per-session ISIN continuity remains NOT ACCEPTED because old-symbol daily rows lack ISIN. INFIBEAM is corroborative-only. Active/eligible membership remains UNKNOWN/BLOCKED. No mapping promotion, ISIN backfill, production/workflow/selector/ranking/CORE-672/Engine changes.
+- Report: docs/RESEARCH_VERIFICATION_106_PART36_OFFICIAL_SYMBOL_CHANGE_EVIDENCE_20261217.md; SHA-256 12fe41c4627ed1fa5ab423db39b774dd451acc4c77104df7abc34562a991eb5e.
+- Evidence CSV: research/part36_official_symbol_change_evidence_20261217.csv; SHA-256 8c6c1f6fcc56ec7a81cf130fbdaeb66095cf428b16ce538faa25976c4a13808b.
+- Manifest: qa/results/part36_sha256_manifest_20261217.json; SHA-256 e769c1532a50532ba3fa295aff4c625cbdf0bb157ce28cfe47a82444e17a61b9. Bundle SHA-256 e32058647ec390bee34229d6c305f14a5ace226723191fb0d19f53d98ee840fa.
+- Decision: PART36_OFFICIAL_SYMBOL_EVIDENCE_RECOVERED__4_DIRECT_NSE_SOURCES__1_NCL_CORROBORATION__32_CANDIDATES_UNVERIFIED__HISTORICAL_IDENTITY_AND_ACTIVE_MEMBERSHIP_STILL_BLOCKED. ₹0; no synthetic rows, fabricated timestamps, guessed mappings, or production changes.
