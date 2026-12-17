@@ -1,0 +1,112 @@
+{
+  "part": "Research Verification 106 Part-47",
+  "date": "2026-12-17",
+  "timezone": "Asia/Kolkata",
+  "continuity_preflight": {
+    "master_ledger_blob_pre_part47": "68f095dc09233be64fb57ab00897111c7e80f353",
+    "part46_report_read": true,
+    "part46_qa_read": true,
+    "part44_report_read": true,
+    "part42_report_and_shortlist_read": true,
+    "run498_artifact_reused": true,
+    "run498_id": 49834373981,
+    "run498_artifact_id": 17017842403,
+    "run498_artifact_sha256": "6da4f120ff24a0a8742830d32625a7ec73f98b4aca3f38a9db9790b5c8b2af99",
+    "candidate_universe_rows": 3027,
+    "candidate_universe_unique_symbols": 3027,
+    "history_rebuild": false,
+    "core672_rebuild": false,
+    "production_changes": false
+  },
+  "raw_input": {
+    "library_path": "/sec_bhavdata_full_17122026.csv",
+    "duplicate_library_path": "/PRECISION-WIRES/Raw_NSE_Market_Data/PRECISION-WIRES_NSE_SEC_BHAVDATA_FULL_2026-12-17.csv",
+    "bytes": 403428,
+    "sha256": "0c2e574dd74e833b28dff49faea05664358cd9191cb99c5f4ea8847c36992b14",
+    "duplicate_copy_bytes_identical": true,
+    "duplicate_copy_sha256": "0c2e574dd74e833b28dff49faea05664358cd9191cb99c5f4ea8847c36992b14",
+    "user_uploaded": true,
+    "official_nse_original_url_receipt_present": false,
+    "retrieval_timestamp_receipt_present": false,
+    "provenance_status": "USER_UPLOADED_BYTES_STRUCTURALLY_VERIFIED__OFFICIAL_ORIGIN_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "bhavcopy_qa": {
+    "rows": 3573,
+    "columns": 15,
+    "columns_exact": [
+      "SYMBOL",
+      "SERIES",
+      "DATE1",
+      "PREV_CLOSE",
+      "OPEN_PRICE",
+      "HIGH_PRICE",
+      "LOW_PRICE",
+      "LAST_PRICE",
+      "CLOSE_PRICE",
+      "AVG_PRICE",
+      "TTL_TRD_QNTY",
+      "TURNOVER_LACS",
+      "NO_OF_TRADES",
+      "DELIV_QTY",
+      "DELIV_PER"
+    ],
+    "date1_unique": ["17-Dec-2026"],
+    "all_date1_17dec": true,
+    "series_counts": {"EQ":2808,"SM":360,"BE":175,"ST":89,"GS":44,"GB":40,"BZ":33,"IV":14,"RR":6,"E1":4},
+    "duplicate_symbol_series": 0,
+    "blank_symbol": 0,
+    "eq_rows": 2808,
+    "eq_missing_delivery_sentinel": 0,
+    "all_series_delivery_dash_rows": 208,
+    "numeric_parse_failures_excl_delivery": {
+      "PREV_CLOSE":0,"OPEN_PRICE":0,"HIGH_PRICE":0,"LOW_PRICE":0,"LAST_PRICE":0,"CLOSE_PRICE":0,"AVG_PRICE":0,"TTL_TRD_QNTY":0,"TURNOVER_LACS":0,"NO_OF_TRADES":0
+    },
+    "ohlc_invalid_rows": 0,
+    "delivery_percent_out_of_range": 0
+  },
+  "separate_security_delivery_file": {
+    "expected_name": "MTO_17122026.DAT",
+    "found": false,
+    "note": "A Library item named upload-08.dat is an OOXML workbook; inspection shows NSE data centre history only through 15-Oct-2026, not the 17-Dec security-wise delivery file. The 17-Dec Full Bhavcopy CSV itself contains DELIV_QTY and DELIV_PER for all 2,808 EQ rows."
+  },
+  "run498_panel_reuse": {
+    "file": "data/processed/nse_eq_200_sessions.csv",
+    "rows": 510542,
+    "unique_dates": 200,
+    "date_min": "2026-03-12",
+    "date_max": "2026-12-16",
+    "symbol_series_date_duplicates": 0,
+    "rebuild": false
+  },
+  "candidate_refresh": {
+    "prior_3027_ranked_rows": 3027,
+    "latest_16dec_rows": 2804,
+    "reapplied_part42_filter_rows": 22,
+    "matched_17dec_eq_rows": 22,
+    "isin_matched_rows": 17,
+    "isin_unknown_rows": 5,
+    "conditional_watch_rows": 2,
+    "conditional_2pct_h1": [
+      {"rank":1,"symbol":"SAMHI","close":158.73,"target_2pct":161.9,"room_to_20d_high_pct":2.78,"rvol20":1.6,"delivery_pct":74.57,"delivery_delta_pp":21.76,"status":"conditional; reclaim/hold trigger required"},
+      {"rank":2,"symbol":"TARC","close":127.55,"target_2pct":130.1,"room_to_20d_high_pct":6.23,"rvol20":1.58,"delivery_pct":44.45,"delivery_delta_pp":-4.75,"status":"conditional; reclaim/hold trigger required"}
+    ],
+    "conditional_5pct_h1_h3": [
+      {"rank":1,"symbol":"TARC","close":127.55,"target_5pct":133.93,"room_to_20d_high_pct":6.23,"room_to_60d_high_pct":9.29,"rvol20":1.58,"delivery_pct":44.45,"delivery_delta_pp":-4.75,"status":"conditional; breakout/hold required"}
+    ],
+    "qualified_10pct_h3": [],
+    "qualified_15_20pct_h5": [],
+    "actionable_finalists": 0,
+    "probability_claims": false
+  },
+  "high_impact_first": {
+    "60_100":"ACTIVE","41_59":"DEFERRED","1_40":"PARKED",
+    "mandatory_provenance_identity_integrity_liquidity_downside_gates_override_score": true
+  },
+  "invariants": {
+    "spend_inr":0,"automated_nse_collection":false,"paid_api":false,"external_contact":false,
+    "synthetic_rows":false,"fabricated_timestamps":false,"production_selector_unchanged":true,
+    "ranking_score_unchanged":true,"plus1_pressure_fade_unchanged":true,"core672_56x12_unchanged":true,
+    "engines_A_E_unchanged":true,"ipo_plx_v2_unchanged":true
+  },
+  "decision": "PART47_USER_UPLOADED_17DEC_BHAVCOPY_STRUCTURAL_QA_PASS__DUPLICATE_BYTES_MATCH__RUN498_3027_UNIVERSE_REUSED__22_PRIOR_FILTER_CANDIDATES_REFRESHED__2_CONDITIONAL_2PCT_AND_5PCT_WATCH_NAMES__DELIVERY_FILE_FIELDS_PRESENT_BUT_ORIGINAL_NSE_RECEIPT_UNKNOWN__ACTIONABLE_FINALISTS_ZERO"
+}
