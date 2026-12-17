@@ -8,7 +8,10 @@ Scope: direct 2%–20% swing-stock discovery; observation-only
 - Read 16-Dec Nightly Review (run #498 / artifact 17017842403) and its ranked candidates, security master, market context, 672 diagnostics summary and walk-forward outputs.
 - Skipped 200-session rebuild, symbol rename/ISIN investigation, Macro-Geo expansion, GCR, and any production/workflow changes.
 
-## Candidate construction
+## Why this Part-42 work is highest-value
+The 16-Dec review showed low row recall and unreconciled JSON/CSV metrics; full-universe missed-winner attribution remains blocked. The immediate value is to produce a clean same-cutoff candidate shortlist from the existing 3,027-row ranked file, not spend another cycle on low-impact identity archaeology.
+
+## Candidate construction (research-only; does not alter production ranking)
 Source: retained GitHub Actions run #498, artifact #17017842403, ZIP `precision-wires-adaptive-498.zip`. Latest full EOD date in artifact: 2026-12-16. Applied: DATA_CONFIDENCE=HIGH; HISTORY_DEPTH>=150; STATE=EXPANSION_READY; EMA20>EMA50; RVOL20>=1.5; RS5>0; RET20_PCT<=12; DELIV20_AVG>=30; symbol must match the artifact's retained security_master ISIN. Result before manual review: 22 symbols. Excluded MTNL from the top list because latest delivery was reported far below its 20-session average despite a volume surge. Removed known invalid/unverified top-rank cases ONIXSOLAR and NIRAJISPAT per the 16-Dec review.
 
 ## Provisional top-five watchlist
