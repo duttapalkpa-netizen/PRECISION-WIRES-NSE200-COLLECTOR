@@ -3937,3 +3937,15 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Evidence CSV: research/part36_official_symbol_change_evidence_20261217.csv; SHA-256 8c6c1f6fcc56ec7a81cf130fbdaeb66095cf428b16ce538faa25976c4a13808b.
 - Manifest: qa/results/part36_sha256_manifest_20261217.json; SHA-256 e769c1532a50532ba3fa295aff4c625cbdf0bb157ce28cfe47a82444e17a61b9. Bundle SHA-256 e32058647ec390bee34229d6c305f14a5ace226723191fb0d19f53d98ee840fa.
 - Decision: PART36_OFFICIAL_SYMBOL_EVIDENCE_RECOVERED__4_DIRECT_NSE_SOURCES__1_NCL_CORROBORATION__32_CANDIDATES_UNVERIFIED__HISTORICAL_IDENTITY_AND_ACTIVE_MEMBERSHIP_STILL_BLOCKED. ₹0; no synthetic rows, fabricated timestamps, guessed mappings, or production changes.
+
+
+## Continuation 106 Part-37 — Library symbol-history cross-check (17-Dec-2026)
+- Mandatory preflight: current Master Continuity Ledger and Part-36 report read; Library Part-33–36 folders checked. Reused Part-35's 43-row audit; no panel rebuild, 2,958-pair rerun or repeated Part-36 source collection.
+- Existing Library reference file `Reference-Data/NSE/NSE_Symbol_Change_History.csv`: 1,091 rows, 70,585 bytes; SHA-256 `ddb7e00772fe21b32cdbc8595b85f8b7dcac749b92b45cf3217d2bfaee462a32`.
+- Exact old/new history matches for 37/37 rename candidates. Six previous unresolved rows: three old symbols have a history row (SETFNN50→SBINEXT50, SHUKRAPHAR→SHUKRAMED, VIRAT→BRAHMVIRAT) but no prior verified expected-new mapping; three (SETFGOLD, SETFNIF50, SETFNIFBK) have no old-symbol row in this file.
+- Critical limitation: Library file has no verified original NSE download URL/retrieval receipt/publication version; not byte-compared to the official NSE download. Treat as unverified reference copy, not source-level official PASS.
+- Historical per-session ISIN continuity accepted 0; active/eligible membership accepted 0; production mapping promotion 0. No changes to production selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX, workflows or acquisition.
+- Part-37 report: `docs/RESEARCH_VERIFICATION_106_PART37_SYMBOL_HISTORY_CROSSCHECK_20261217.md`, SHA-256 `ff4a1b7338e0ee6701ba233f2320a0eba1600bf9f45e7284ed1c0046f694a3da`.
+- QA: `qa/results/part37_symbol_history_qa_20261217.json`; manifest: `qa/results/part37_sha256_manifest_20261217.json`; crosswalk CSV and ZIP bundle saved in Library `/PRECISION-WIRES/Part-37/`.
+- GitHub report commit `50d6f3a64087ca64b322b37ab2ff379030f2d158`; QA commit `0ba446dfa3ce0e0be6501b181762617f53a4243f`; manifest commit `5ea34624be175b5fa2675e740578142aa38af99b`.
+- Decision: `PART37_LIBRARY_HISTORY_CROSSCHECK_COMPLETE__37_OF_37_CANDIDATES_MATCH_REFERENCE_COPY__SOURCE_PROVENANCE_UNVERIFIED__NO_PRODUCTION_PROMOTION`. ₹0.
