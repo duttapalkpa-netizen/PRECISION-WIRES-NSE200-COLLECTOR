@@ -1,0 +1,17 @@
+{
+  "part":"106-Part-37",
+  "date":"2026-12-17",
+  "input_history_rows":1091,
+  "candidate_rows":43,
+  "rename_candidate_rows":37,
+  "exact_old_new_matches":37,
+  "unresolved_six_history_rows_found":3,
+  "unresolved_six_history_rows_absent":3,
+  "all_43_audit_rows_preserved":true,
+  "source_provenance_verified":false,
+  "historical_isin_continuity_accepted":0,
+  "active_membership_accepted":0,
+  "production_mapping_promoted":0,
+  "input_sha256":"ddb7e00772fe21b32cdbc8595b85f8b7dcac749b92b45cf3217d2bfaee462a32",
+  "decision":"37_OF_37_RENAME_CANDIDATES_MATCH_REFERENCE_COPY__SOURCE_PROVENANCE_UNVERIFIED"
+}
