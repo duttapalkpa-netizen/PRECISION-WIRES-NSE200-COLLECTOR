@@ -4103,4 +4103,5 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 ### Part-48 — GitHub read-back / manifest reconciliation addendum
 - Final SHA-256 manifest commit: `15048052164a46cb79176280ec4bb20c4a4049d4`; final manifest blob `65d0499c278cad515a07638c5530b9e8dd2fe612`.
 - Manifest values were recomputed against and verified with exact GitHub read-back content: report 6,036 bytes / SHA-256 `d81f62ff65c76b2fdaa710234b41c56de6f482478e6a832698808989b6b2269c`; CSV 7,964 bytes / SHA-256 `cc4e204bb0d66c94132ef912130798d3df2d79c5169376eddba203a37521467f`; QA 3,183 bytes / SHA-256 `1d8df797894b7f19a50ae20dfe74922fe8c6562e6cceae6b05c3eb186e49c70c`. All three manifest comparisons PASS.
-- Final master ledger is re-read after append; prior Part-48 evidence retained. No research data or decision changed in this addendum.
+- These final hashes and manifest commit supersede the earlier Part-48 hash/manifest values recorded above; no research data or decision changed.
+- Final master ledger is re-read after append; prior Part-48 evidence retained.
