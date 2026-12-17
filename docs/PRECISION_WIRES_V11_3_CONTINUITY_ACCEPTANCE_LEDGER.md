@@ -4116,3 +4116,17 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Next gate: user uploads original `sec_bhavdata_full_18122026.csv` unchanged, with original URL/retrieval time/receipt if available. `MTO_18122026.DAT` is optional corroboration. No automated NSE collection.
 - ₹0; no paid API, external contact, synthetic data, fabricated timestamps, workflow dispatch, 200-session rebuild, CORE-672 rerun or production change. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged.
 - Decision: `PART49_18DEC_EOD_FILE_NOT_PRESENT_IN_SEARCHED_LIBRARY_SCOPE__NO_NEW_MARKET_DATA_OR_RANKING_COMPUTED__PART48_PASS_EVIDENCE_REUSED__WAIT_FOR_USER_UPLOADED_ORIGINAL_BHAVCOPY__NO_PRODUCTION_CHANGE`.
+
+
+## Research Verification 106 — Part-51 (17-Dec-2026)
+- Mandatory preflight: re-read the Master Continuity Ledger through Part-49; reused Run #498 / artifact #17017842403, 3,027-row ranked universe, canonical 200-session panel ending 16-Dec-2026, Part-47 candidate refresh and Part-48/49 evidence. No rebuild, CORE-672/Engine rerun or repeated PASS work.
+- User-uploaded archive verified: /PRECISION-WIRES/NSE_Daily_Multiple_Reports_2026-12-18.zip; 31,635,313 bytes, 74 entries, ZIP integrity PASS; SHA-256 `54b8ba6705ea54954feda8b6f1c8978c31b1ee573b96c37a5a98f78ffd2fc28a`.
+- Archive contains Full Bhavcopy for 17-Dec (3,573 rows; 2,808 EQ; SHA-256 `0c2e574dd74e833b28dff49faea05664358cd9191cb99c5f4ea8847c36992b14`) and 16-Dec (3,563 rows; 2,804 EQ; SHA-256 `affa389793044a6846d9ae6f9d2ea700a4cd360af89a4f482ca0d36e57fdad3e`). No 18-Dec Full Bhavcopy member. 17-Dec bytes match prior Library copy.
+- 18-Dec-specific files found: eq_band_changes (9 rows) and SME bands (589 rows); neither overlaps the 22 Part-47 candidates. These do not supply EOD prices/volume. Other archive market reports are 17-Dec dated.
+- High-Impact-First retained: 60–100 ACTIVE, 41–59 DEFERRED, 1–40 PARKED; hard gates override score. SAMHI/TARC remain observation-only; target-qualified candidates 0; actionable finalists 0. No stale-data promotion.
+- Report: `docs/RESEARCH_VERIFICATION_106_PART51_18DEC_ARCHIVE_DATE_RECONCILIATION_20261217.md`; commit `44323b31951b7f139f0bebc4596422cb8c4eb3fd`; raw SHA-256 `32415352bad69e3186ba56a93aa8eea463431d14121299930923b7e0e80d8189` (3,132 bytes).
+- QA: `qa/results/part51_18dec_archive_qa_20261217.json`; commit `b74c2d28f542a1654352a97f27880f0ba20472c2`; raw SHA-256 `9ad42db7fdd50182a6bed42987bc45af4941e5097b83d8fccf9d470495ff9ac2` (1,007 bytes).
+- Manifest: `qa/results/part51_sha256_manifest_20261217.json`; commit `b9d6d3fcec09a137f3ae40b583eaf0dcfa104eff`; entries record exact report/QA byte sizes and SHA-256.
+- Next gate: obtain original `sec_bhavdata_full_18122026.csv` or archive containing it, with source URL/retrieval receipt if available. No automated NSE collection.
+- ₹0; no paid API, external contact, synthetic data, fabricated timestamps, workflow dispatch or production changes. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged.
+- Decision: `PART51_ARCHIVE_INTEGRITY_PASS__18DEC_SPECIFIC_REPORTS_PRESENT_BUT_FULL_BHAVCOPY_ONLY_17DEC_AND_16DEC__17DEC_DUPLICATE_BYTES_CONFIRMED__NO_18DEC_MARKET_SIGNAL_OR_CANDIDATE_RANKING__WAIT_FOR_TRUE_18DEC_EOD_BHAVCOPY`.
