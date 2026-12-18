@@ -4294,3 +4294,14 @@ C469 (2026-12-07): SAFE official SDDS Metadata §2.4.3 (https://www.safe.gov.cn/
 - Next bounded action: audit/narrow broad push-trigger side effect, then independent review of this research branch diff and evidence. No automatic merge and no full collector execution.
 
 Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REAL_ARTIFACT_7_OF_7_CI_PASS__CSV_JSON_CANONICAL_PARITY_PASS__152_H1_UNKNOWN_PRESERVED__NO_MAIN_MERGE__NO_FULL_PIPELINE_OR_ENGINE_A_E_RERUN__V11_4_NOT_VALIDATED
+
+
+## Research Verification 106 — Part-65 (18-Dec-2026)
+- Mandatory preflight: read main Master Continuity Ledger (pre-Part-65 blob fe6e813ff2376871f2a9822e385d5027569397cb); searched Library for Part-64 report/QA but no dedicated Part-64 report was surfaced. Reused Part-64 branch and accepted 7/7 CI; no repeat CI, no merge, no Engine A–E/CORE-672 or data rebuild.
+- Audited `.github/workflows/persist_imf_emde_panel.yml`: main blob 0dae40f9b3715caeba8d3160f53325c42aa5ec37; fetching same path at Part-64 commit `2a0761b17e05de05c569b424aaa871d1c45cdcb7` returned the identical blob. Trigger stanza contains only `workflow_dispatch`; no push/pull_request/workflow_run/schedule trigger.
+- Prior claim that research-branch pushes caused these failures is NOT CONFIRMED by YAML. Historical failed run records surfaced for workflow ID 423501026: 50235219637 and 50235520655. Sampled run-job lookups returned empty arrays; event, actor, job logs and failure step remain NOT_VERIFIED. Commit association alone does not prove a push-trigger cause.
+- Part-64 metric-shadow CI run 50235522357 remains SUCCESS; not repeated. No workflow edit, dispatch, rerun, branch push or merge performed.
+- Report: `docs/RESEARCH_VERIFICATION_106_PART65_WORKFLOW_TRIGGER_AUDIT_20261218.md`; create commit 13d1cdd29477341ca67c17281f37f4bf682b3173; blob undefined.
+- QA: `qa/results/part65_workflow_trigger_audit_qa_20261218.json`; create commit 6f0a248e4c7c3614428807700de8bec76eb63fa6; blob undefined.
+- Decision: `PART65_WORKFLOW_TRIGGER_AUDIT_PARTIAL__MANUAL_DISPATCH_ONLY_YAML_VERIFIED__REPORTED_FAILURES_EVENT_AND_JOB_CAUSE_UNVERIFIED__NO_WORKFLOW_CHANGE__NO_RERUN__NO_ENGINE_OR_PRODUCTION_CHANGE`.
+- Next: obtain run-level event/actor/head-SHA/workflow-version/job evidence for runs 50235219637 and 50235520655. Only then consider a narrowly scoped fix. ₹0; no paid API/external contact/synthetic rows/fabricated timestamps; production invariants unchanged.
