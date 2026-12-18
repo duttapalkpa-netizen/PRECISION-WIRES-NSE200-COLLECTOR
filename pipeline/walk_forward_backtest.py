@@ -16,8 +16,13 @@ outputs/backtest/diagnostic_separation_672.csv
 """
 from pathlib import Path
 import json
+import sys
 import numpy as np
 import pandas as pd
+
+# Ensure the repository-root research package resolves when this script is
+# invoked as "python pipeline/walk_forward_backtest.py".
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from research.part59_eligible_metric_table import build_eligible_metric_rows, serialize_metric_pair
 
 SRC=Path("data/processed/nse_eq_200_sessions.csv")
@@ -702,6 +707,8 @@ def main():
     eligible_metric_csv, eligible_metric_json=serialize_metric_pair(eligible_metric_rows)
     (OUT/"walk_forward_eligible_metric_table.csv").write_text(
         eligible_metric_csv, encoding="utf-8")
+    (OUT/"walk_forward_eligible_metric_table.json").write_text(
+        eligible_metric_json + "\\n", encoding="utf-8")
     metrics["eligible_universe_metric_table"]=eligible_metric_rows
     metrics["metric_denominator_scope"]="exported_eligible_universe; target-specific valid labels"
     for row in eligible_metric_rows:
