@@ -1,0 +1,30 @@
+{
+  "part": "106-Part-63",
+  "artifact": {
+    "run_id": 50098090645,
+    "artifact_id": 17138800063,
+    "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd"
+  },
+  "inputs": {
+    "universe_csv_sha256": "4b7938401e0c0fc53276525f1dcc8e8e862f9dabc33f1131b05d21695d2fc0af",
+    "predictions_csv_sha256": "5866d5ab9357e2b3deb845138b5d3d4fdc725846d681b31469cc8637834e6227",
+    "original_metrics_json_sha256": "51149e9ba05313016394058cf81c6a3675ece739b3c52fcec600f7c570d5bc3a",
+    "processed_panel_sha256": "bfe1c0ae7d89c977d3ec32f85af83379ff85394473f2ce5b1ce99e94acfd32dd"
+  },
+  "outputs": {
+    "csv_sha256": "560df1dde6c803d704e507b6c36caf1396357c0935c724177ad1673b3387abdc",
+    "json_sha256": "993ae482491bb80323ac5127db7aa4205b255c09075f48b3da661716204d4f61",
+    "sidecar_manifest_sha256": "e4355eeeb920ae97569a31e5865762435d2b9d13474d85e902df6d0177f6c471"
+  },
+  "code": {
+    "commit": "5bb5fc4a67e4fc6d398f1a518994312acfbdd636",
+    "blob_sha1": "214fda2c3d564e925fd7e49dcd6e755469a8cf01"
+  },
+  "tests": {
+    "commit": "d65d7f0653d8b2e9a92236ea2048b7965b7ce003",
+    "blob_sha1": "b2b5f6f4652462477dec48476ab9fec36e4e4373",
+    "local_result": "5/5 PASS",
+    "github_actions": "NOT_RUN"
+  },
+  "status": "PARTIAL_PASS_FAIL_OPEN"
+}
