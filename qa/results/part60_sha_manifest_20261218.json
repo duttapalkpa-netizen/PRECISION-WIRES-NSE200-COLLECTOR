@@ -1,0 +1,77 @@
+{
+  "project": "PRECISION-WIRES V11.3",
+  "part": "106-Part-60",
+  "date": "2026-12-18",
+  "branch": "research/part59-shared-eligible-metrics",
+  "source_artifact": {
+    "workflow_run_id": 50098090645,
+    "artifact_id": 17138800063,
+    "zip_bytes": 63733200,
+    "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd"
+  },
+  "source_inputs": [
+    {
+      "path": "outputs/backtest/walk_forward_universe_probabilities.csv",
+      "rows": 259326,
+      "bytes": 106295295,
+      "sha256": "4b7938401e0c0fc53276525f1dcc8e8e862f9dabc33f1131b05d21695d2fc0af"
+    },
+    {
+      "path": "outputs/backtest/walk_forward_predictions.csv",
+      "rows": 3000,
+      "bytes": 1649668,
+      "sha256": "5866d5ab9357e2b3deb845138b5d3d4fdc725846d681b31469cc8637834e6227"
+    },
+    {
+      "path": "outputs/backtest/walk_forward_metrics.json",
+      "bytes": 5285,
+      "sha256": "51149e9ba05313016394058cf81c6a3675ece739b3c52fcec600f7c570d5bc3a"
+    }
+  ],
+  "generated_outputs": [
+    {
+      "path": "research/part60_run553_eligible_metric_table_20261218.csv",
+      "bytes": 548,
+      "sha256": "aa4053854b045df32bd7b8804d1531d8a823e3ea58fa23f5726547c059981d91",
+      "git_blob": "714794dbd9883de15d6583053ca2c50421b2eeea",
+      "commit": "84b3321ce45dcb34e9c3d7f20840a678ed153586"
+    },
+    {
+      "path": "research/part60_run553_eligible_metric_table_20261218.json",
+      "bytes": 1271,
+      "sha256": "10533e2e1ce8da282d42cb7aed0591e5555acec396018de788b97f65eea448ab",
+      "git_blob": "b1573b950019046b41e6a93df8aa20d788cc61e5",
+      "commit": "53161563cea136c8a2568e9a41f9c3586bfd9924"
+    }
+  ],
+  "records": [
+    {
+      "path": "qa/results/part60_run553_replay_summary_20261218.json",
+      "git_blob": "0953e819aca79246a5d99f1f775b88bea9cffe97",
+      "bytes": 4242,
+      "commit": "c15e68dc231b9f0bb7d4631cd17083533bc02c46"
+    },
+    {
+      "path": "docs/RESEARCH_VERIFICATION_106_PART60_RUN553_ORIGINAL_ARTIFACT_REPLAY_20261218.md",
+      "git_blob": "21d973694b3f08f10f12b33fd7482c51ff1739cb",
+      "bytes": 4940,
+      "commit": "b59d2124da125f05ccb2009bae6e28e7fbb14945"
+    }
+  ],
+  "validation": {
+    "exact_part58_counts": "PASS",
+    "selected_join": "3000/3000 PASS",
+    "same_canonical_table_json_csv_roundtrip": "PASS",
+    "part59_regression_tests": "6/6 PASS",
+    "original_json_precision_parity": "PASS",
+    "original_json_recall_base_rate_parity": "FAIL_ROOT_CAUSE_CONFIRMED_RAW_DATE_ONLY_DENOMINATOR",
+    "corrected_eligible_universe_sidecar": "ACCEPTED_FOR_RESEARCH",
+    "production_change": false,
+    "merge": false,
+    "workflow_dispatch": false,
+    "nse_collection": false,
+    "full_200_session_rebuild": false,
+    "spend_inr": 0
+  },
+  "hash_note": "SHA-256 is supplied only for bytes independently hashed in the active replay. For QA/report files, exact Git blob SHA-1 and byte counts are recorded instead."
+}
