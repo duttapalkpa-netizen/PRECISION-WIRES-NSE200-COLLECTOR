@@ -4316,3 +4316,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part66_push_event_contradiction_qa_20261218.json`; commit 21c384bb41ecd3d2ad98ff0684df504564b51f78.
 - Decision: `PART66_PUSH_EVENT_ASSOCIATION_CONFIRMED_BY_EVENT_FILTER__WORKFLOW_FILE_AT_BOTH_HEADS_MANUAL_ONLY__TRIGGER_CONTRADICTION_UNRESOLVED__JOB_DETAILS_UNAVAILABLE__NO_CHANGE_OR_RERUN`.
 - Next: obtain authoritative run-detail/job evidence (event, actor, head SHA, workflow path/version, jobs/logs) and reconcile before proposing any workflow edit. ₹0, no paid API/external contact/synthetic rows/fabricated timestamps; production invariants unchanged.
+
+
+## Research Verification 106 — Part-67 (18-Dec-2026)
+- Mandatory preflight: re-read current main ledger (pre-Part-67 blob `5bc1b0dae6c5267c9ea1574f9dad8d706e981616`), Part-66 report/QA, and Library search results. No dedicated Part-65/66 Library report surfaced; GitHub remains the durable source. Reused Part-64 CI `50235522357` (7/7 PASS), no rerun.
+- Rechecked explicit `event=push` commit-run associations: run `50235219637` (workflow `423501026`, run 3418; commit `2a0761b17e05de05c569b424aaa871d1c45cdcb7`) and run `50235520655` (workflow `423501026`, run 3423; commit `3e0000271660320b5ec546a3539e08197718b005`), both failed.
+- Re-fetched failed run jobs and artifacts: both jobs arrays empty and both artifact arrays empty. No job IDs, logs or steps available.
+- Re-fetched workflow `.github/workflows/persist_imf_emde_panel.yml` at commit `2a0761b17e05de05c569b424aaa871d1c45cdcb7`; blob `0dae40f9b3715caeba8d3160f53325c42aa5ec37`, declared trigger only `workflow_dispatch`.
+- Inspected commit diffs: `2a0761b17e05de05c569b424aaa871d1c45cdcb7` changes only `pipeline/walk_forward_backtest.py`; `3e0000271660320b5ec546a3539e08197718b005` changes only `pipeline/walk_forward_metric_contract.py`. Neither changes the workflow YAML.
+- Tool discovery found no run-detail action exposing the run payload/actor/historical workflow revision; job log/step actions require a job ID. Root cause remains UNKNOWN; no inferred mechanism.
+- Report: `docs/RESEARCH_VERIFICATION_106_PART67_RUN_DETAIL_LIMIT_AUDIT_20261218.md`; commit `87f61f6e78b76de5a303cd28e71f4ca7d50ff46e`.
+- QA: `qa/results/part67_run_detail_limit_qa_20261218.json`; commit `0de7af1beab21ab5e77a4a328c06c1b9f6fd81f1`.
+- Decision: `PART67_RUN_ASSOCIATIONS_RECHECKED__BOTH_JOB_AND_ARTIFACT_LOOKUPS_EMPTY__COMMIT_DIFFS_DO_NOT_TOUCH_WORKFLOW__RUN_DETAIL_API_UNAVAILABLE__ROOT_CAUSE_UNKNOWN__NO_CHANGE_OR_RERUN`.
+- Controls: no workflow edit, dispatch, rerun, merge, production change, branch push, Engine A–E/CORE-672, selector/ranking changes, NSE collection or 200-session rebuild. ₹0; no paid API, external contact, synthetic rows or fabricated timestamps.
+- Next bounded task: obtain authoritative run-level details (event, actor, head SHA, workflow path/ID, historical workflow revision, jobs and logs) using an endpoint/tool that exposes them; preserve current workflow until reconciled.
