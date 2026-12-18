@@ -1,0 +1,36 @@
+name: Part-64 Run553 Metric Shadow CI
+
+on:
+  push:
+    branches:
+      - research/part64-run553-metric-shadow
+    paths:
+      - "pipeline/walk_forward_backtest.py"
+      - "pipeline/walk_forward_metric_contract.py"
+      - "qa/test_part64_run553_metric_shadow.py"
+      - ".github/workflows/part64_run553_metric_shadow_ci.yml"
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  run553-metric-shadow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout research-only branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download immutable Run #553 artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 50098090645 --repo duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR --name precision-wires-adaptive-553 --dir /tmp/run553
+      - name: Run exact artifact metric regression
+        env:
+          RUN553_ARTIFACT_DIR: /tmp/run553
+        run: python -m unittest qa.test_part64_run553_metric_shadow -v
