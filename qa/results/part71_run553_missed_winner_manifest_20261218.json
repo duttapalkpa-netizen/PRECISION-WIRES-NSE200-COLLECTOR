@@ -13,11 +13,45 @@
     "source_code_commit": "d3085302f60d018840cfacea59b2d46c2a35fb6a",
     "source_code_blob": "d085f7a2d35a88b4c4eaba65144a429a06961b09"
   },
-  "generated_sha256": {
-    "metrics": "6b58e37006f26633394172e05949357892ced64021d77b75111ac7980300217a",
-    "rank_buckets": "e6098cfc717c3492c830ae806be1719e6433a397567624682c0bc85fa897f792",
-    "miss_reason": "b940800b074bdf05d4dd17d567e9d42b9d553aa89d46f75d8ce36b5db0982131",
-    "capacity_curve": "64b7224e95cf849e28014c2c2fec0779cf7b51a7a4bc68fdb780f2af230922f8"
+  "generated": {
+    "report": {
+      "path": "docs/RESEARCH_VERIFICATION_106_PART71_RUN553_MISSED_WINNER_DIAGNOSIS_20261218.md",
+      "blob": "5e37a6033ba5d8d61079e9583c5eb73143ad51d0"
+    },
+    "target_horizon_grid": {
+      "path": "research/results/part71_run553_target_horizon_miss_grid_20261218.csv",
+      "blob": "44a2515a84f2363e44cf0a637398692c1bd007c6",
+      "sha256": "6b58e37006f26633394172e05949357892ced64021d77b75111ac7980300217a"
+    },
+    "topn_capacity_curve": {
+      "path": "research/results/part71_run553_topn_capacity_curve_20261218.csv",
+      "blob": "755bc2eb3e19e331d2394c9db9cd5a4073a3013b",
+      "sha256": "64b7224e95cf849e28014c2c2fec0779cf7b51a7a4bc68fdb780f2af230922f8"
+    },
+    "miss_reason_breakdown": {
+      "path": "research/results/part71_run553_miss_reason_breakdown_20261218.csv",
+      "blob": "b9d7da8066f933d58d5818c1951fddf1a2686097",
+      "sha256": "b940800b074bdf05d4dd17d567e9d42b9d553aa89d46f75d8ce36b5db0982131"
+    },
+    "reproducer": {
+      "path": "research/part71_run553_missed_winner_diagnostic.py",
+      "blob": "18ec6380b5cf11634a54083c0f3a41518dbd0a19"
+    },
+    "qa": {
+      "path": "qa/results/part71_run553_missed_winner_qa_20261218.json",
+      "blob": "fd98a250b62cd230c70765847870446672260be1"
+    }
+  },
+  "counts": {
+    "universe_rows": 259326,
+    "selected_rows": 3000,
+    "cutoffs": 100,
+    "missed_winner_lab_rows": 9676,
+    "reason_counts": {
+      "RANKED_OUT": 6700,
+      "LOW_WINNER_PROBABILITY": 2959,
+      "CONTAMINATED": 17
+    }
   },
   "decision": "PART71_RUN553_MISSED_WINNER_9676_AUDIT_PASS__EXACT_DECIMAL_15_CELL_GRID_PASS__TOP30_RECALL_GAP_CONFIRMED__RANK31_100_SHADOW_CURVE_ONLY__NO_PRODUCTION_CHANGE"
 }
