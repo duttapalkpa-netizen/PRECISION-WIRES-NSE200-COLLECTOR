@@ -1,0 +1,24 @@
+{
+  "part": "106-Part-70",
+  "date": "2026-12-18",
+  "source": {
+    "run_id": 50098090645,
+    "artifact_id": 17138800063,
+    "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+    "universe_csv_sha256": "4b7938401e0c0fc53276525f1dcc8e8e862f9dabc33f1131b05d21695d2fc0af",
+    "predictions_csv_sha256": "5866d5ab9357e2b3deb845138b5d3d4fdc725846d681b31469cc8637834e6227",
+    "processed_panel_sha256": "bfe1c0ae7d89c977d3ec32f85af83379ff85394473f2ce5b1ce99e94acfd32dd",
+    "source_code_commit": "bb9ff16e40ad2d2df855bad48f2e0d8d2567c5dd",
+    "source_code_blob": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "part69_corrected_csv_blob": "3f489406cbcf51129ca82db61c9c5eb86ea09b5a"
+  },
+  "outputs": {
+    "report_sha256": "322bcf6119ebb84ffaec68f1bba5bdc4e15c62b8ae42e2b7644c8e8111aab132",
+    "metrics_csv_sha256": "66edb5398ac3a4422716215e3d552f43564e7bab8d681efbc9f7fdd794ed9032",
+    "bootstrap_csv_sha256": "7b5f276dd7cf15246f9538d2f8bdf54007bdefed9aae180beb3b1e18a683a542",
+    "metrics_json_sha256": "76c05e914c45273bfef67dcb34c07401063b40798a238b85e63712a50a7b066b",
+    "qa_json_sha256": "be5cef7aa34777de18699f9b960b08b835c5af5319c2e726ed856ef93a651256",
+    "reproducer_sha256": "8662fdcd49a3b72779e39dbee4f958158b9752a87a25539b733decf5fbe13b7d"
+  },
+  "decision": "PART70_RUN553_FROZEN_FEATURE_JOIN_AND_SELECTED_PARITY_PASS__70_30_CHRONOLOGICAL_HOLDOUT_PASS__TOP30_DENOMINATOR_PARITY_PASS__NO_ROBUST_INCREMENTAL_EDGE__NO_ENGINE_OR_PRODUCTION_CHANGE"
+}
