@@ -512,7 +512,7 @@ def _feature_ablation_scores(x):
     return pd.DataFrame(out,index=x.index)
 
 def main():
-    df=pd.read_csv(SRC,parse_dates=["DATE"])
+    df=pd.read_csv(SRC,parse_dates=["DATE"],float_precision="round_trip")
     df=add_features(df)
     df=add_tomorrow_features(df)
     df=_transition_features(df)
@@ -708,7 +708,7 @@ def main():
     (OUT/"walk_forward_eligible_metric_table.csv").write_text(
         eligible_metric_csv, encoding="utf-8")
     (OUT/"walk_forward_eligible_metric_table.json").write_text(
-        eligible_metric_json + "\\n", encoding="utf-8")
+        eligible_metric_json + "\n", encoding="utf-8")
     metrics["eligible_universe_metric_table"]=eligible_metric_rows
     metrics["metric_denominator_scope"]="exported_eligible_universe; target-specific valid labels"
     for row in eligible_metric_rows:
