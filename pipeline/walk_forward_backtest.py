@@ -18,7 +18,7 @@ from pathlib import Path
 import json
 import numpy as np
 import pandas as pd
-from walk_forward_metric_contract import build_target_metrics, metrics_from_target_rows
+from walk_forward_metric_contract import build_target_metrics, metrics_from_target_rows, assert_target_metrics_roundtrip
 
 SRC=Path("data/processed/nse_eq_200_sessions.csv")
 OUT=Path("outputs/backtest")
@@ -700,6 +700,7 @@ def main():
     target_metrics=build_target_metrics(
         universe_pred.to_dict(orient="records"),
         pred.to_dict(orient="records"))
+    assert_target_metrics_roundtrip(target_metrics)
     metrics.update(metrics_from_target_rows(target_metrics))
     pd.DataFrame(target_metrics).to_csv(OUT/"walk_forward_target_metrics.csv",index=False)
     if not pred.empty:
