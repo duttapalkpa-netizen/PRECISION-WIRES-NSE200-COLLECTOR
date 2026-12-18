@@ -1,0 +1,24 @@
+{
+  "status":"PASS_WITH_NO_INCREMENTAL_EDGE_ESTABLISHED",
+  "checks":{
+    "run553_zip_sha256_verified":true,
+    "universe_rows":259326,
+    "prediction_rows":3000,
+    "unique_universe_cutoff_symbol_keys":true,
+    "feature_join_rows":259326,
+    "price_volume_rvol_join_missing":0,
+    "delivery_gap_unknown":2,
+    "rs20_unknown":332,
+    "selected_feature_parity_rvol_rs5_rs20_ret5_dist_high20":"3000/3000 each within 1e-7",
+    "chronological_split":"70 historical / 30 held-out",
+    "heldout_cutoffs":"2026-10-30 through 2026-12-10",
+    "top30_selected_before_label_check":true,
+    "selected_rows_per_strategy":900,
+    "unknown_labels_preserved":true,
+    "tp_fp_fn_denominator_reconciled_all_165_cells":true,
+    "reproducer_recreated_165_metrics_rows":true,
+    "paired_cutoff_bootstrap_cells":45,
+    "part69_t20_h5_selected_rows_correction_readback":true
+  },
+  "decision":"No robust incremental predictive edge established; no production or Engine change."
+}
