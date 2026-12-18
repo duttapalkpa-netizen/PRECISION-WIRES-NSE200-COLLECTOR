@@ -46,7 +46,8 @@ Relative-strength blends generally reduced H3/H5 performance. Delivery blends un
 - Processed panel SHA-256: `bfe1c0ae7d89c977d3ec32f85af83379ff85394473f2ce5b1ce99e94acfd32dd`
 - Source code commit/blob: `bb9ff16e40ad2d2df855bad48f2e0d8d2567c5dd` / `d085f7a2d35a88b4c4eaba65144a429a06961b09`
 - Reproducer SHA-256: `8662fdcd49a3b72779e39dbee4f958158b9752a87a25539b733decf5fbe13b7d`
-- Metrics CSV SHA-256: `66edb5398ac3a4422716215e3d552f43564e7bab8d681efbc9f7fdd794ed9032`
-- Bootstrap CSV SHA-256: `7b5f276dd7cf15246f9538d2f8bdf54007bdefed9aae180beb3b1e18a683a542`
+- GitHub summary CSV (`15 outcomes × baseline/volume/relative-strength/delivery blends`) SHA-256: `d0b8b6c3d51b7d85b1eb80bcf62371c954298c40cacc87540db160121d2ee5dd`
+- GitHub paired-cutoff bootstrap key-cell CSV SHA-256: `422ecca63279ac1a3174cc01fd4b4ae9a0fb78b74277279ce3da858da0832a1d`
+- Full 165-cell metrics and 45-cell bootstrap tables were independently generated and reproduced locally; GitHub stores the complete decision report plus compact all-target summary and key bootstrap cells.
 
 Decision: `PART70_RUN553_FROZEN_FEATURE_JOIN_AND_SELECTED_PARITY_PASS__70_30_CHRONOLOGICAL_HOLDOUT_PASS__TOP30_DENOMINATOR_PARITY_PASS__NO_ROBUST_INCREMENTAL_EDGE__NO_ENGINE_OR_PRODUCTION_CHANGE`.
