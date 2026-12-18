@@ -1,0 +1,38 @@
+name: Part-61 Eligible Metric Pipeline CI
+
+on:
+  push:
+    branches:
+      - research/part59-shared-eligible-metrics
+    paths:
+      - ".github/workflows/part61_eligible_metric_ci.yml"
+      - "research/part59_eligible_metric_table.py"
+      - "qa/test_part59_eligible_metric_table.py"
+      - "qa/test_part61_pipeline_metric_integration.py"
+      - "pipeline/walk_forward_backtest.py"
+
+permissions:
+  contents: read
+
+jobs:
+  eligible-metric-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact research branch commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install free test dependencies
+        run: python -m pip install --disable-pip-version-check numpy pandas
+      - name: Verify exact commit and run focused regressions
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "${GITHUB_SHA}"
+          python -m py_compile research/part59_eligible_metric_table.py pipeline/walk_forward_backtest.py
+          python -m unittest qa.test_part59_eligible_metric_table qa.test_part61_pipeline_metric_integration -v
