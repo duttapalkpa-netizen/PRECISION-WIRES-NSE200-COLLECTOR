@@ -6,6 +6,8 @@ This module does not modify ranking, candidate selection, features, or engines.
 """
 from __future__ import annotations
 import csv
+import io
+import json
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
@@ -102,3 +104,26 @@ def build_from_artifact_dir(directory):
         _read(base / "walk_forward_universe_probabilities.csv"),
         _read(base / "walk_forward_predictions.csv"),
     )
+
+def assert_target_metrics_roundtrip(rows):
+    """Prove CSV and JSON representations preserve the same canonical rows."""
+    if len(rows) != 3 or len({r["target"] for r in rows}) != 3:
+        raise AssertionError("expected exactly three unique target rows")
+    fields = list(rows[0].keys())
+    stream = io.StringIO(newline="")
+    writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\\n")
+    writer.writeheader()
+    writer.writerows(rows)
+    csv_rows = list(csv.DictReader(io.StringIO(stream.getvalue())))
+    json_rows = json.loads(json.dumps(rows, allow_nan=False))
+    if len(csv_rows) != len(json_rows):
+        raise AssertionError("CSV/JSON target row count mismatch")
+    for expected, csv_row, json_row in zip(rows, csv_rows, json_rows):
+        for key in fields:
+            value = expected[key]
+            if isinstance(value, float):
+                if csv_row[key] == "" or abs(float(csv_row[key]) - value) > 1e-12 or abs(json_row[key] - value) > 1e-12:
+                    raise AssertionError(f"CSV/JSON numeric parity mismatch: {key}")
+            elif str(value) != csv_row[key] or value != json_row[key]:
+                raise AssertionError(f"CSV/JSON field parity mismatch: {key}")
+    return True
