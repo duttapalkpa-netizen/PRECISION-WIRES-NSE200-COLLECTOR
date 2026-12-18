@@ -1,0 +1,48 @@
+{
+  "part": "106-Part-61",
+  "date": "2026-12-18",
+  "branch": "research/part59-shared-eligible-metrics",
+  "actions_run": {
+    "id": 50229626782,
+    "run_number": 3,
+    "head_sha": "89975de794c9e07741dbf8c396ebe94a5ad85132",
+    "conclusion": "success"
+  },
+  "source_blobs": {
+    "pipeline": {
+      "path": "pipeline/walk_forward_backtest.py",
+      "blob": "b4b6698f15c035246fb1dd8478fe1b3db05104df",
+      "commit": "21f245e59b32a27324075aff1a045d03553a7187"
+    },
+    "part61_test": {
+      "path": "qa/test_part61_pipeline_metric_integration.py",
+      "blob": "813007500abcbf092176fd5f8fd7adb83a51890c",
+      "commit": "89975de794c9e07741dbf8c396ebe94a5ad85132"
+    },
+    "ci_workflow": {
+      "path": ".github/workflows/part61_eligible_metric_ci.yml",
+      "blob": "e778ee7e1420348f1509083f8a34b21031a51e48",
+      "commit": "0460ed79d3d53b26f4c15b8dafe8936872116a26"
+    },
+    "reused_part59_helper": {
+      "path": "research/part59_eligible_metric_table.py",
+      "blob": "ef56c0f1a7a4c59a99e5094bfc621f0367a702d8"
+    },
+    "reused_part59_tests": {
+      "path": "qa/test_part59_eligible_metric_table.py",
+      "blob": "f7648270ed43bb19e4ad3e3e9fa197ee17cfa6e8"
+    },
+    "report": {
+      "path": "docs/RESEARCH_VERIFICATION_106_PART61_PIPELINE_PRECISION_CI_20261218.md",
+      "blob": "90c30229b8682a3970f27bad86e8299c54e4e933",
+      "commit": "9cc65e58f8a57c32bd47ba271822304fd780a2ec"
+    },
+    "qa": {
+      "path": "qa/results/part61_pipeline_precision_ci_20261218.json",
+      "blob": "45b463ccfa1b0f5d4f1c520eb0145593932cbe9f",
+      "commit": "ad6931a143eb7c17624011cc864a70651042bc66"
+    }
+  },
+  "sha256": "Not asserted for Part-61 text files; exact Git blob SHA-1 identities recorded.",
+  "acceptance": "PASS_9_OF_9_CI__NO_PRODUCTION_CHANGE__FULL_WALK_FORWARD_NOT_RUN"
+}
