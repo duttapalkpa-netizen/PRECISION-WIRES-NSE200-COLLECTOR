@@ -1,0 +1,54 @@
+{
+  "project": "PRECISION-WIRES V11.3",
+  "part": "106-Part-59",
+  "date": "2026-12-18",
+  "branch": "research/part59-shared-eligible-metrics",
+  "original_run553_artifact": {
+    "run_id": 50098090645,
+    "artifact_id": 17138800063,
+    "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+    "universe_csv_sha256": "4b7938401e0c0fc53276525f1dcc8e8e862f9dabc33f1131b05d21695d2fc0af",
+    "predictions_csv_sha256": "5866d5ab9357e2b3deb845138b5d3d4fdc725846d681b31469cc8637834e6227",
+    "metrics_json_sha256": "51149e9ba05313016394058cf81c6a3675ece739b3c52fcec600f7c570d5bc3a"
+  },
+  "github_files": [
+    {
+      "path": "research/part59_eligible_metric_table.py",
+      "commit": "dc38c7bc14b9bccd844f20d55489e5b5f87d3893",
+      "blob_sha1": "ef56c0f1a7a4c59a99e5094bfc621f0367a702d8",
+      "bytes": 5302
+    },
+    {
+      "path": "qa/test_part59_eligible_metric_table.py",
+      "commit": "43cc59c9d521f5f60c219a8216c0e910bfccc26f",
+      "blob_sha1": "f7648270ed43bb19e4ad3e3e9fa197ee17cfa6e8",
+      "bytes": 2464
+    },
+    {
+      "path": "pipeline/walk_forward_backtest.py",
+      "commit": "ce95566d3304bc3de05d5c589264a41570ae9c71",
+      "blob_sha1": "0fef2be0980b62b3de33c140d4dc6c4053b03c2b",
+      "bytes": 44076
+    },
+    {
+      "path": "docs/RESEARCH_VERIFICATION_106_PART59_SHARED_ELIGIBLE_METRIC_PRODUCER_20261218.md",
+      "commit": "88e62f5a92e4c904d56c3b9c156bd800ec58e014",
+      "blob_sha1": "145b664b77a76af8db12d5b58eb4b7a3722825fa",
+      "bytes": 5861
+    },
+    {
+      "path": "qa/results/part59_shared_eligible_metric_qa_20261218.json",
+      "commit": "6a8b4c2cbfe98cc7457b23920c91ea1545658730",
+      "blob_sha1": "a8b30ff99bcea0ae1b47755569c27cf1f1a36438",
+      "bytes": 2868
+    }
+  ],
+  "hash_note": "GitHub content blob SHA-1 and exact byte counts are recorded for Part-59 repository files. SHA-256 values are recorded only where independently available from the retained Run #553 audit; no new SHA-256 is claimed for Part-59 files.",
+  "validation": {
+    "focused_tests": "6/6 PASS in local mirror; not CI",
+    "production_change": false,
+    "run553_original_json_recall_base_rate_parity": "FAIL_OPEN",
+    "full_pipeline_run": false,
+    "spend_inr": 0
+  }
+}
