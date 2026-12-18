@@ -1,0 +1,87 @@
+{
+  "part": "106-Part-59",
+  "date": "2026-12-18",
+  "branch": "research/part59-shared-eligible-metrics",
+  "preflight": {
+    "ledger_blob": "041eb0e5ea48e50333edd69de059bc518325f407",
+    "part58_report_blob": "01433f43702c0c4236e50317d4fae4dfdcf3f6ec",
+    "run_id": 50098090645,
+    "attempt": 1,
+    "head_sha": "bb9ff16e40ad2d2df855bad48f2e0d8d2567c5dd",
+    "artifact_id": 17138800063,
+    "source_blob": "d085f7a2d35a88b4c4eaba65144a429a06961b09"
+  },
+  "implementation": {
+    "scope": "research-only branch",
+    "denominator_source": "universe_pred exported eligible universe",
+    "selected_source": "pred",
+    "decimal_semantics": "Decimal(str(value)); exact serialized float boundary preserved",
+    "json_csv": "same canonical metric rows",
+    "production_changed": false
+  },
+  "tests": {
+    "count": 6,
+    "passed": 6,
+    "failed": 0,
+    "execution": "local isolated test run against local mirror; not GitHub Actions/CI",
+    "cases": [
+      "decimal 19.999999999999996 remains below 20",
+      "same-table JSON/CSV parity",
+      "selected key must exist in eligible universe",
+      "selected label must match universe",
+      "duplicate eligible-universe key rejected",
+      "selected censored label fails closed"
+    ]
+  },
+  "historical_counts_part58_authoritative": {
+    "T5_H1": {
+      "universe_rows": 259326,
+      "valid_label_rows": 259174,
+      "censored_unknown_rows": 152,
+      "positives": 23307,
+      "tp": 693,
+      "fp": 2307,
+      "fn": 22614
+    },
+    "T10_H3": {
+      "universe_rows": 259326,
+      "valid_label_rows": 259326,
+      "censored_unknown_rows": 0,
+      "positives": 10209,
+      "tp": 1265,
+      "fp": 1735,
+      "fn": 8944
+    },
+    "T20_H5": {
+      "universe_rows": 259326,
+      "valid_label_rows": 259326,
+      "censored_unknown_rows": 0,
+      "positives": 2083,
+      "tp": 563,
+      "fp": 2437,
+      "fn": 1520
+    }
+  },
+  "acceptance": {
+    "branch_and_readback": "PASS",
+    "research_metric_producer": "ADDED",
+    "focused_tests": "PASS_LOCAL_MIRROR_6_OF_6",
+    "original_run553_json_recall_base_rate_parity": "FAIL_OPEN",
+    "v11_4": "NOT_VALIDATED",
+    "production_change": "NONE",
+    "full_pipeline_run": "NOT_RUN",
+    "nse_collection": "NOT_RUN",
+    "spend_inr": 0
+  },
+  "commits": {
+    "helper": "dc38c7bc14b9bccd844f20d55489e5b5f87d3893",
+    "tests": "43cc59c9d521f5f60c219a8216c0e910bfccc26f",
+    "pipeline_final": "ce95566d3304bc3de05d5c589264a41570ae9c71"
+  },
+  "blobs": {
+    "helper": "ef56c0f1a7a4c59a99e5094bfc621f0367a702d8",
+    "tests": "f7648270ed43bb19e4ad3e3e9fa197ee17cfa6e8",
+    "pipeline_final": "0fef2be0980b62b3de33c140d4dc6c4053b03c2b"
+  },
+  "next_action": "Replay the retained Run #553 raw artifact through the shared metric builder; verify all three exact eligible-universe rows and JSON/CSV denominator parity; no NSE history rebuild."
+}
