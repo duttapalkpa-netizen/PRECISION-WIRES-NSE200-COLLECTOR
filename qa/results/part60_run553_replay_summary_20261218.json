@@ -1,0 +1,132 @@
+{
+  "part": "106-Part-60",
+  "date": "2026-12-18",
+  "branch": "research/part59-shared-eligible-metrics",
+  "artifact": {
+    "run_id": 50098090645,
+    "artifact_id": 17138800063,
+    "zip_bytes": 63733200,
+    "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd"
+  },
+  "inputs": {
+    "universe_csv": {
+      "rows": 259326,
+      "bytes": 106295295,
+      "sha256": "4b7938401e0c0fc53276525f1dcc8e8e862f9dabc33f1131b05d21695d2fc0af"
+    },
+    "predictions_csv": {
+      "rows": 3000,
+      "bytes": 1649668,
+      "sha256": "5866d5ab9357e2b3deb845138b5d3d4fdc725846d681b31469cc8637834e6227"
+    },
+    "original_metrics_json": {
+      "bytes": 5285,
+      "sha256": "51149e9ba05313016394058cf81c6a3675ece739b3c52fcec600f7c570d5bc3a"
+    }
+  },
+  "validation": {
+    "helper": "Part-59 committed helper executed against retained original Run #553 CSV rows",
+    "selected_join": "3000/3000",
+    "universe_unique_keys": 259326,
+    "duplicate_keys": 0,
+    "exact_part58_count_reconciliation": "PASS",
+    "same_canonical_table_json_csv_roundtrip": "PASS",
+    "original_json_precision_parity": "PASS",
+    "original_json_recall_base_rate_parity": "FAIL_EXPECTED_LEGACY_DENOMINATOR",
+    "six_part59_regression_tests": "6/6 PASS",
+    "production_change": false,
+    "workflow_dispatch": false,
+    "nse_collection": false,
+    "full_200_session_rebuild": false,
+    "spend_inr": 0
+  },
+  "target_metrics": [
+    {
+      "target": "T5_H1",
+      "threshold_pct": 5,
+      "horizon_sessions": 1,
+      "universe_rows": 259326,
+      "valid_label_rows": 259174,
+      "censored_unknown_rows": 152,
+      "universe_positives": 23307,
+      "selected_rows": 3000,
+      "tp": 693,
+      "fp": 2307,
+      "fn": 22614,
+      "precision": 0.231,
+      "recall": 0.02973355644227056,
+      "base_rate": 0.08992800203724138,
+      "lift": 2.5687215857896772
+    },
+    {
+      "target": "T10_H3",
+      "threshold_pct": 10,
+      "horizon_sessions": 3,
+      "universe_rows": 259326,
+      "valid_label_rows": 259326,
+      "censored_unknown_rows": 0,
+      "universe_positives": 10209,
+      "selected_rows": 3000,
+      "tp": 1265,
+      "fp": 1735,
+      "fn": 8944,
+      "precision": 0.4216666666666667,
+      "recall": 0.12391027524733078,
+      "base_rate": 0.039367437125471416,
+      "lift": 10.711052012929768
+    },
+    {
+      "target": "T20_H5",
+      "threshold_pct": 20,
+      "horizon_sessions": 5,
+      "universe_rows": 259326,
+      "valid_label_rows": 259326,
+      "censored_unknown_rows": 0,
+      "universe_positives": 2083,
+      "selected_rows": 3000,
+      "tp": 563,
+      "fp": 2437,
+      "fn": 1520,
+      "precision": 0.18766666666666668,
+      "recall": 0.2702832453192511,
+      "base_rate": 0.008032360812259472,
+      "lift": 23.363824291886704
+    }
+  ],
+  "original_json": {
+    "precision": {
+      "T5_H1": 0.231,
+      "T10_H3": 0.4216666666666667,
+      "T20_H5": 0.18766666666666668
+    },
+    "recall": {
+      "T5_H1": 0.02836908465695104,
+      "T10_H3": 0.11588493953829242,
+      "T20_H5": 0.25280646609788954
+    },
+    "base_rate": {
+      "T5_H1": 0.09199990961200954,
+      "T10_H3": 0.04111147098922123,
+      "T20_H5": 0.008387252280413676
+    },
+    "status": "Legacy metrics JSON retains raw date-only denominator; corrected eligible-universe sidecars are authoritative for this replay."
+  },
+  "outputs": {
+    "csv": {
+      "path": "research/part60_run553_eligible_metric_table_20261218.csv",
+      "bytes": 548,
+      "sha256": "aa4053854b045df32bd7b8804d1531d8a823e3ea58fa23f5726547c059981d91"
+    },
+    "json": {
+      "path": "research/part60_run553_eligible_metric_table_20261218.json",
+      "bytes": 1271,
+      "sha256": "10533e2e1ce8da282d42cb7aed0591e5555acec396018de788b97f65eea448ab"
+    },
+    "replay_summary": {
+      "path": "qa/results/part60_run553_replay_summary_20261218.json",
+      "bytes": 1814,
+      "sha256": "0c2800b57c26bbb6fca442c01b307c1ce2d28d0ac2d4adf570961b217c8ef214"
+    }
+  },
+  "decision": "PART60_ORIGINAL_RUN553_ARTIFACT_REPLAYED__PART58_EXACT_COUNTS_REPRODUCED__CANONICAL_JSON_CSV_PARITY_PASS__LEGACY_JSON_RECALL_BASE_RATE_DENOMINATOR_DEFECT_CONFIRMED__CORRECTED_SIDECARS_ACCEPTED_FOR_RESEARCH__NO_PRODUCTION_CHANGE"
+}
