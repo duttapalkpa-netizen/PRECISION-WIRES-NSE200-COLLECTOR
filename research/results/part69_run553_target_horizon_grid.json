@@ -1,0 +1,25 @@
+{
+ "source_run_id":50098090645,
+ "source_artifact_id":17138800063,
+ "source_zip_sha256":"b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+ "method":"Exact Decimal(raw CSV token) >= Decimal(target); same overall Top-30 selection evaluated against cumulative FUTn_HIGH_PCT outcomes.",
+ "scope_limit":"Retrospective outcome grid only; not 15 independently trained or calibrated target/horizon models.",
+ "universe_rows":259326,"unique_universe_keys":259326,"prediction_rows":3000,"unique_prediction_keys":3000,"selected_join_rows":3000,"cutoff_dates":100,"selected_per_cutoff":30,"H1_censored_unknown":152,
+ "metrics":[
+ {"target":"+2% H1","valid":259174,"winners":104700,"TP":1943,"FP":1057,"FN":102757,"precision":0.6476666667,"recall":0.0185577841,"base_rate":0.4039757074,"lift":1.6032317160},
+ {"target":"+5% H1","valid":259174,"winners":23307,"TP":693,"FP":2307,"FN":22614,"precision":0.231,"recall":0.0297335564,"base_rate":0.0899280020,"lift":2.5687215858},
+ {"target":"+10% H1","valid":259174,"winners":4138,"TP":152,"FP":2848,"FN":3986,"precision":0.0506666667,"recall":0.0367327211,"base_rate":0.0159661077,"lift":3.1733887546},
+ {"target":"+15% H1","valid":259174,"winners":1586,"TP":61,"FP":2939,"FN":1525,"precision":0.0203333333,"recall":0.0384615385,"base_rate":0.0061194410,"lift":3.3227435897},
+ {"target":"+20% H1","valid":259174,"winners":55,"TP":6,"FP":2994,"FN":49,"precision":0.002,"recall":0.1090909091,"base_rate":0.0002122126,"lift":9.4245090909},
+ {"target":"+2% H3","valid":259326,"winners":182902,"TP":2935,"FP":65,"FN":179967,"precision":0.9783333333,"recall":0.0160468448,"base_rate":0.7052975791,"lift":1.3871213546},
+ {"target":"+5% H3","valid":259326,"winners":59571,"TP":2523,"FP":477,"FN":57048,"precision":0.841,"recall":0.0423528227,"base_rate":0.2297147220,"lift":3.6610626983},
+ {"target":"+10% H3","valid":259326,"winners":10209,"TP":1265,"FP":1735,"FN":8944,"precision":0.4216666667,"recall":0.1239102752,"base_rate":0.0393674371,"lift":10.7110520129},
+ {"target":"+15% H3","valid":259326,"winners":3034,"TP":540,"FP":2460,"FN":2494,"precision":0.18,"recall":0.1779828609,"base_rate":0.0116995596,"lift":15.3851944628},
+ {"target":"+20% H3","valid":259326,"winners":594,"TP":246,"FP":2754,"FN":348,"precision":0.082,"recall":0.4141414141,"base_rate":0.0022905532,"lift":35.7992121212},
+ {"target":"+2% H5","valid":259326,"winners":208439,"TP":2974,"FP":26,"FN":205465,"precision":0.9913333333,"recall":0.0142679633,"base_rate":0.8037720861,"lift":1.2333512826},
+ {"target":"+5% H5","valid":259326,"winners":94767,"TP":2817,"FP":183,"FN":91950,"precision":0.939,"recall":0.0297255374,"base_rate":0.3654357835,"lift":2.5695349014},
+ {"target":"+10% H5","valid":259326,"winners":22191,"TP":1928,"FP":1072,"FN":20263,"precision":0.6426666667,"recall":0.0868820693,"base_rate":0.0855718285,"lift":7.5102598351},
+ {"target":"+15% H5","valid":259326,"winners":6866,"TP":1038,"FP":1962,"FN":5828,"precision":0.346,"recall":0.1511797262,"base_rate":0.0264763271,"lift":13.0682778911},
+ {"target":"+20% H5","valid":259326,"winners":2083,"TP":563,"FP":2437,"FN":1520,"precision":0.1876666667,"recall":0.2702832453,"base_rate":0.0080323608,"lift":23.3638242919}
+ ]
+}
