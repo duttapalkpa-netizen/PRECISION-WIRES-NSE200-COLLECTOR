@@ -16,6 +16,10 @@ def run(zip_path,out_dir="."):
  selected={(r["CUT_OFF"],r["SYMBOL"]) for r in pred}
  U["RANK"]=U.groupby("CUT_OFF").RANKING_SCORE.rank(method="min",ascending=False)
  rank={(r.CUT_OFF,r.SYMBOL):(int(r.RANK) if pd.notna(r.RANK) else None) for r in U[["CUT_OFF","SYMBOL","RANK"]].itertuples(index=False)}
+ ranked_top30={(k[0],k[1]) for k,v in rank.items() if v is not None and v<=30}
+ assert ranked_top30==selected, "recorded Top-30 does not equal full-universe RANKING_SCORE top-30"
+ from collections import Counter
+ assert set(Counter(r["CUT_OFF"] for r in pred).values())=={30}, "not exactly 30 selected rows per cutoff"
  metrics=[];capacity=[]
  for h in [1,3,5]:
   col=f"FUT{h}_HIGH_PCT"; valid=[r for r in raw if r[col].strip()]
