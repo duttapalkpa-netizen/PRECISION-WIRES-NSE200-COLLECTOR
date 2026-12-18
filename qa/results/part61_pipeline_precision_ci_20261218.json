@@ -1,0 +1,47 @@
+{
+  "part": "106-Part-61",
+  "date": "2026-12-18",
+  "branch": "research/part59-shared-eligible-metrics",
+  "preflight": {
+    "ledger_through": "Part-60",
+    "library_search": true,
+    "prior_pass_reused": true,
+    "engine_rebuild": false,
+    "nse_collection": false
+  },
+  "fixes": {
+    "pandas_csv_float_precision": "round_trip",
+    "decimal_boundary": "19.999999999999996 remains below 20",
+    "json_sidecar_newline": "real newline escape"
+  },
+  "tests": {
+    "part59_existing": 6,
+    "part61_added": 3,
+    "total": 9,
+    "ci_status": "PASS",
+    "local_boundary_reproduction": "PASS"
+  },
+  "github_actions": {
+    "workflow": "Part-61 Eligible Metric Pipeline CI",
+    "run_id": 50229626782,
+    "run_number": 3,
+    "head_sha": "89975de794c9e07741dbf8c396ebe94a5ad85132",
+    "job": "eligible-metric-regression",
+    "conclusion": "success",
+    "initial_failed_run_id": 50229506789,
+    "initial_failure_cause": "version-dependent default pandas parser expectation and over-escaped newline assertion; tests corrected"
+  },
+  "git": {
+    "branch": "research/part59-shared-eligible-metrics",
+    "commits_ahead_main": 19,
+    "commits_behind_main": 0,
+    "merged": false
+  },
+  "limits": {
+    "full_walk_forward_run": false,
+    "v11_4_full_validation": false,
+    "production_change": false,
+    "spend_inr": 0
+  },
+  "decision": "PART61_PIPELINE_FLOAT_ROUNDTRIP_INGRESS_FIXED__JSON_SIDECAR_NEWLINE_FIXED__BRANCH_CI_PASS_9_OF_9__NO_PRODUCTION_CHANGE__FULL_WALK_FORWARD_NOT_RUN"
+}
