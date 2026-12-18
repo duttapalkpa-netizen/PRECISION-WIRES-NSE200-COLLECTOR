@@ -5,7 +5,7 @@ Set RUN553_ARTIFACT_DIR to the extracted artifact root. No synthetic market rows
 import os
 import unittest
 from pathlib import Path
-from pipeline.walk_forward_metric_contract import build_from_artifact_dir, metrics_from_target_rows
+from pipeline.walk_forward_metric_contract import build_from_artifact_dir, metrics_from_target_rows, assert_target_metrics_roundtrip
 
 ROOT = Path(os.environ.get("RUN553_ARTIFACT_DIR", "/mnt/data/part64_run553_artifact"))
 
@@ -37,6 +37,9 @@ class Run553MetricShadowTests(unittest.TestCase):
         self.assertEqual(self.metrics["recall"]["T10_H3"], self.rows[1]["recall"])
         self.assertEqual(self.metrics["base_rate"]["T20_H5"], self.rows[2]["base_rate"])
         self.assertEqual(len(self.metrics["target_metrics"]), 3)
+
+    def test_csv_json_roundtrip_exact_parity(self):
+        self.assertTrue(assert_target_metrics_roundtrip(self.rows))
 
     def test_count_identities_for_every_target(self):
         for r in self.rows:
