@@ -114,7 +114,8 @@ def assert_target_metrics_roundtrip(rows):
     writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\\n")
     writer.writeheader()
     writer.writerows(rows)
-    csv_rows = list(csv.DictReader(io.StringIO(stream.getvalue())))
+    stream.seek(0)
+    csv_rows = list(csv.DictReader(stream))
     json_rows = json.loads(json.dumps(rows, allow_nan=False))
     if len(csv_rows) != len(json_rows):
         raise AssertionError("CSV/JSON target row count mismatch")
