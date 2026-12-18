@@ -111,7 +111,7 @@ def assert_target_metrics_roundtrip(rows):
         raise AssertionError("expected exactly three unique target rows")
     fields = list(rows[0].keys())
     stream = io.StringIO(newline="")
-    writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\\n")
+    writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\n")
     writer.writeheader()
     writer.writerows(rows)
     stream.seek(0)
