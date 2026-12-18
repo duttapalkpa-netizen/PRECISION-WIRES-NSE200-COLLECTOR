@@ -4305,3 +4305,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part65_workflow_trigger_audit_qa_20261218.json`; create commit 6f0a248e4c7c3614428807700de8bec76eb63fa6; read-back blob 5e005d9b84ac59663725aa1d436b29927b91efbf.
 - Decision: `PART65_WORKFLOW_TRIGGER_AUDIT_PARTIAL__MANUAL_DISPATCH_ONLY_YAML_VERIFIED__REPORTED_FAILURES_EVENT_AND_JOB_CAUSE_UNVERIFIED__NO_WORKFLOW_CHANGE__NO_RERUN__NO_ENGINE_OR_PRODUCTION_CHANGE`.
 - Next: obtain run-level event/actor/head-SHA/workflow-version/job evidence for runs 50235219637 and 50235520655. Only then consider a narrowly scoped fix. ₹0; no paid API/external contact/synthetic rows/fabricated timestamps; production invariants unchanged.
+
+
+## Research Verification 106 — Part-66 (18-Dec-2026)
+- Preflight: read main Master Continuity Ledger (pre-Part-66 blob 99fde5873dee95b0a4315c47443876c798f71bb8), Part-65 report/QA, and searched Library for Part-65/64 and related earlier reports. No dedicated Part-65 Library record surfaced; GitHub remains durable source. Reused Part-64 CI 50235522357 (7/7 PASS), no rerun, no Engines A–E/CORE-672 or 200-session rebuild.
+- GitHub commit-workflow-runs queried with explicit `event=push` returned failed run 50235219637 (workflow 423501026, run 3418) for commit `2a0761b17e05de05c569b424aaa871d1c45cdcb7`, and failed run 50235520655 (workflow 423501026, run 3423) for commit `3e0000271660320b5ec546a3539e08197718b005`. The same commit lookups surfaced Part-64 CI success runs 50235221824 and 50235522357.
+- Fetched `.github/workflows/persist_imf_emde_panel.yml` at main and both commit heads. All three have identical blob `0dae40f9b3715caeba8d3160f53325c42aa5ec37`; YAML declares only `workflow_dispatch`. Evidence contradiction: event=push-filtered lookup returns runs, while exact workflow file at both heads is manual-only. Mechanism/root cause not established.
+- Job-list lookups for both failed runs returned empty arrays; run actor, payload, logs and failure step remain unavailable. No workflow change, dispatch, rerun, branch push or merge.
+- Report: `docs/RESEARCH_VERIFICATION_106_PART66_PUSH_EVENT_CONTRADICTION_20261218.md`; commit 123f6997da0087b922b1adc553621475a52d4523.
+- QA: `qa/results/part66_push_event_contradiction_qa_20261218.json`; commit 21c384bb41ecd3d2ad98ff0684df504564b51f78.
+- Decision: `PART66_PUSH_EVENT_ASSOCIATION_CONFIRMED_BY_EVENT_FILTER__WORKFLOW_FILE_AT_BOTH_HEADS_MANUAL_ONLY__TRIGGER_CONTRADICTION_UNRESOLVED__JOB_DETAILS_UNAVAILABLE__NO_CHANGE_OR_RERUN`.
+- Next: obtain authoritative run-detail/job evidence (event, actor, head SHA, workflow path/version, jobs/logs) and reconcile before proposing any workflow edit. ₹0, no paid API/external contact/synthetic rows/fabricated timestamps; production invariants unchanged.
