@@ -18,6 +18,7 @@ from pathlib import Path
 import json
 import numpy as np
 import pandas as pd
+from research.part59_eligible_metric_table import build_eligible_metric_rows, serialize_metric_pair
 
 SRC=Path("data/processed/nse_eq_200_sessions.csv")
 OUT=Path("outputs/backtest")
@@ -694,15 +695,21 @@ def main():
              "ranking":"WINNER_PROBABILITY_PCTL with penalty-state adjustment",
              "probability_targets":["P5_H1","P10_H3","P20_H5"],
              "precision":{},"recall":{},"base_rate":{},"lift":{},"state_performance":{}}
-    all_by_date=df[df["DATE"].isin(pd.to_datetime(cutoffs))].copy()
-    for h,t in [(1,5),(3,10),(5,20)]:
-        key=f"T{t}_H{h}"
-        hits=int((pred[f"FUT{h}_HIGH_PCT"]>=t).sum())
-        universe=int((all_by_date[f"FUT{h}_HIGH_PCT"]>=t).sum())
-        metrics["precision"][key]=float(hits/len(pred)) if len(pred) else None
-        metrics["recall"][key]=float(hits/universe) if universe else None
-        metrics["base_rate"][key]=float(universe/len(all_by_date)) if len(all_by_date) else None
-        metrics["lift"][key]=float((hits/len(pred))/(universe/len(all_by_date))) if universe and len(all_by_date) else None
+    # Research branch only: all headline metrics derive from one eligible universe.
+    # The same canonical rows feed the metrics JSON and companion CSV.
+    eligible_metric_rows=build_eligible_metric_rows(
+        universe_pred.to_dict("records"), pred.to_dict("records"))
+    eligible_metric_csv, eligible_metric_json=serialize_metric_pair(eligible_metric_rows)
+    (OUT/"walk_forward_eligible_metric_table.csv").write_text(
+        eligible_metric_csv, encoding="utf-8")
+    metrics["eligible_universe_metric_table"]=eligible_metric_rows
+    metrics["metric_denominator_scope"]="exported_eligible_universe; target-specific valid labels"
+    for row in eligible_metric_rows:
+        key=row["target"]
+        metrics["precision"][key]=row["precision"]
+        metrics["recall"][key]=row["recall"]
+        metrics["base_rate"][key]=row["base_rate"]
+        metrics["lift"][key]=row["lift"]
     if not pred.empty:
         for state,g in pred.groupby("STATE"):
             metrics["state_performance"][state]={
