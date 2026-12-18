@@ -18,6 +18,7 @@ from pathlib import Path
 import json
 import numpy as np
 import pandas as pd
+from walk_forward_metric_contract import build_target_metrics, metrics_from_target_rows
 
 SRC=Path("data/processed/nse_eq_200_sessions.csv")
 OUT=Path("outputs/backtest")
@@ -694,15 +695,13 @@ def main():
              "ranking":"WINNER_PROBABILITY_PCTL with penalty-state adjustment",
              "probability_targets":["P5_H1","P10_H3","P20_H5"],
              "precision":{},"recall":{},"base_rate":{},"lift":{},"state_performance":{}}
-    all_by_date=df[df["DATE"].isin(pd.to_datetime(cutoffs))].copy()
-    for h,t in [(1,5),(3,10),(5,20)]:
-        key=f"T{t}_H{h}"
-        hits=int((pred[f"FUT{h}_HIGH_PCT"]>=t).sum())
-        universe=int((all_by_date[f"FUT{h}_HIGH_PCT"]>=t).sum())
-        metrics["precision"][key]=float(hits/len(pred)) if len(pred) else None
-        metrics["recall"][key]=float(hits/universe) if universe else None
-        metrics["base_rate"][key]=float(universe/len(all_by_date)) if len(all_by_date) else None
-        metrics["lift"][key]=float((hits/len(pred))/(universe/len(all_by_date))) if universe and len(all_by_date) else None
+    # One canonical eligible-universe metric table drives JSON and CSV.
+    # No raw date-only denominator; missing future labels remain censored UNKNOWN.
+    target_metrics=build_target_metrics(
+        universe_pred.to_dict(orient="records"),
+        pred.to_dict(orient="records"))
+    metrics.update(metrics_from_target_rows(target_metrics))
+    pd.DataFrame(target_metrics).to_csv(OUT/"walk_forward_target_metrics.csv",index=False)
     if not pred.empty:
         for state,g in pred.groupby("STATE"):
             metrics["state_performance"][state]={
