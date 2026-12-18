@@ -23,7 +23,10 @@
     "capacity_curve_cells": 32,
     "all_tp_fp_fn_reconciled": true,
     "rank_unknown_preserved": true,
-    "engine_or_production_changes": 0
+    "engine_or_production_changes": 0,
+    "recorded_top30_equals_full_universe_ranking_score_top30": true,
+    "selected_30_rows_per_cutoff": true,
+    "rank_unknown_rows_preserved": true
   },
   "miss_reason_counts": {
     "RANKED_OUT": 6700,
