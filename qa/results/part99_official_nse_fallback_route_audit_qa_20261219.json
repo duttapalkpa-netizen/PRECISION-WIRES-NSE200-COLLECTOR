@@ -1,0 +1,111 @@
+{
+  "part": "Research Verification 106 Part-99",
+  "date": "2026-12-19",
+  "priority_score": 100,
+  "decision": "PART99_OFFICIAL_NSE_ROUTE_CATALOGUE_CONFIRMED__ALTERNATE_RAW_PORTAL_IDENTIFIED__18DEC_MII_UDIFF_BYTES_NOT_ACQUIRED__IDENTITY_GATE_BLOCKED",
+  "preflight": "PASS",
+  "reused": [
+    "Part98 report/QA and exact 18-Dec EQ identity reconciliation",
+    "Part97 official NSE All Reports catalogue/source-scope audit",
+    "Part34 20-Nov PIT crosswalk; Part75 18-Dec Full Bhavcopy parity"
+  ],
+  "library_search": {
+    "scope": "Library",
+    "queries": [
+      "exact NSE_CM_security_18122026.csv.gz",
+      "exact BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+      "18-Dec-2026 date-aligned CM-MII / UDiFF raw payload"
+    ],
+    "matching_raw_payloads_found": 0,
+    "existing_full_bhavcopy_found": true
+  },
+  "official_routes": {
+    "all_reports": {
+      "url": "https://www.nseindia.in/all-reports",
+      "cards": [
+        {
+          "file": "sec_bhavdata_full_18122026.csv",
+          "size_kb": 395.53,
+          "role": "Full Bhavcopy and Security Deliverable"
+        },
+        {
+          "file": "BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+          "size_kb": 204.86,
+          "role": "CM-UDiFF Common Bhavcopy Final"
+        },
+        {
+          "file": "NSE_CM_security_18122026.csv.gz",
+          "size_mb": 1.24,
+          "scope": "NSE Listed securities",
+          "target_for_pit": true
+        },
+        {
+          "file": "NSE_CM_security_18122026.csv.gz",
+          "size_mb": 1.51,
+          "scope": "NSE Listed and BSE Exclusive securities",
+          "target_for_pit": false
+        }
+      ]
+    },
+    "mii_specification": {
+      "circular": "NSE/MSD/60315",
+      "url": "https://nsearchives.nseindia.com/content/circulars/MSD60315.pdf",
+      "filename_pattern": "NSE_CM_security_ddmmyyyy.csv.gz",
+      "status": "PASS"
+    },
+    "raw_data_portal": {
+      "url": "https://data.nseindia.com/raw-data",
+      "description": "Official end-of-day raw datasets selectable by dataset and year, prepared as CSV",
+      "status": "ROUTE_IDENTIFIED_DATASET_SPECIFIC_DOWNLOAD_NOT_CONFIRMED"
+    },
+    "securities_available_for_trading": {
+      "url": "https://www.nseindia.in/static/market-data/securities-available-for-trading",
+      "indexed_last_updated": "2026-12-08",
+      "status": "NOT_DATE_ALIGNED_FOR_2026-12-18_PIT"
+    }
+  },
+  "retrieval": {
+    "container_dns_attempts": 3,
+    "successful_http_responses": 0,
+    "response_bytes": 0,
+    "payload_bytes": 0,
+    "http_404_claimed": false,
+    "hashes_computed_for_new_payloads": 0
+  },
+  "carried_forward": {
+    "eq_rows": 2803,
+    "exact_symbol_series_matches": 2767,
+    "unmatched": 36,
+    "isin_conflicts": 3,
+    "neither_source_isin": 10,
+    "run614_only": 26,
+    "pit_active_eligible_membership": "NOT_ACCEPTED",
+    "historical_isin_continuity": "NOT_ESTABLISHED",
+    "fixed_rolling_backtest": "NOT_READY",
+    "same_universe_missed_winner_audit": "BLOCKED"
+  },
+  "gates": {
+    "preflight": "PASS",
+    "official_report_cards": "PASS",
+    "mii_scope_separation": "PASS",
+    "alternate_raw_portal_route": "PASS_ROUTE_ONLY",
+    "mii_udiff_mto_payloads": "NOT_ACQUIRED",
+    "payload_schema_hash_date_qa": "NOT_RUN",
+    "identity_and_pit": "UNKNOWN_BLOCKED",
+    "backtest": "NOT_READY"
+  },
+  "invariants": {
+    "synthetic_rows": false,
+    "guessed_mapping": false,
+    "fabricated_timestamps": false,
+    "forward_fill": false,
+    "date_relabeling": false,
+    "workflow_dispatch": false,
+    "production_changes": false,
+    "paid_api": false,
+    "external_contact": false,
+    "spend_inr": 0,
+    "engine_A_E_rebuilt": false,
+    "core672_rebuilt": false
+  }
+}
