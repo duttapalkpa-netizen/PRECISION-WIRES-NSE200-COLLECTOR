@@ -1,0 +1,75 @@
+{
+  "part": "Research Verification 106 Part-95",
+  "date": "2026-12-19",
+  "status": "BLOCKED_PARTIAL",
+  "decision": "PART95_TWO_SOURCE_ARCHIVES_NOT_IN_LIBRARY__OFFICIAL_ENDPOINT_RETRIEVAL_BLOCKED__198_OF_200_RETAINED__NO_BACKTEST",
+  "continuity_preflight": "PASS",
+  "inputs_reused": [
+    "Part-94 report",
+    "Part-94 QA",
+    "Part-94 198/200 raw recovery manifest",
+    "Part-94 GitHub continuity ledger"
+  ],
+  "inventory": {
+    "entries_inspected": 1067,
+    "missing_archives": [
+      "Reports-Archives-Multiple-01022026.zip",
+      "Reports-Archives-Multiple-08112026.zip"
+    ]
+  },
+  "official_source_attempts": [
+    {
+      "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_01022026.csv",
+      "web_reader": "INACCESSIBLE",
+      "container_download": "FAILED",
+      "bytes_received": 0
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08112026.csv",
+      "web_reader": "INACCESSIBLE",
+      "container_download": "FAILED",
+      "bytes_received": 0
+    }
+  ],
+  "date_legitimacy": {
+    "2026-02-01": "NSE official live trading circular found for Commodity Derivatives; CM segment raw-file availability not independently proven.",
+    "2026-11-08": "NSE official Capital Market circular confirms Muhurat live trading session."
+  },
+  "counts": {
+    "canonical_sessions": 200,
+    "verified_raw_sessions_reused": 198,
+    "newly_recovered": 0,
+    "remaining_unknown": 2,
+    "full_integrity": "NOT_PASS",
+    "fixed_rolling_backtest": "NOT_READY"
+  },
+  "unknown_files": [
+    {
+      "file": "sec_bhavdata_full_01022026.csv",
+      "date": "2026-02-01",
+      "expected_bytes": 349303,
+      "expected_sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "status": "UNKNOWN"
+    },
+    {
+      "file": "sec_bhavdata_full_08112026.csv",
+      "date": "2026-11-08",
+      "expected_bytes": 387893,
+      "expected_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "status": "UNKNOWN"
+    }
+  ],
+  "invariants": {
+    "synthetic_rows": false,
+    "date_relabeling": false,
+    "guessed_mapping": false,
+    "forward_fill": false,
+    "engine_A_E_rebuilt": false,
+    "CORE_672_rebuilt": false,
+    "production_changed": false,
+    "workflow_dispatched": false,
+    "paid_api": false,
+    "external_contact": false,
+    "spend_inr": 0
+  }
+}
