@@ -1,0 +1,24 @@
+{
+  "part": "91",
+  "date": "2026-12-19",
+  "scope": "failure diagnosis and research feedback controls",
+  "evidence_reviewed": [
+    "Part-90 report",
+    "Continuity ledger Parts 63-90"
+  ],
+  "failure_register": [
+    "F-01 session spine",
+    "F-02 denominator mismatch",
+    "F-03 PIT universe/identity",
+    "F-04 label maturity/look-ahead",
+    "F-05 source vintage",
+    "F-06 gross vs executable",
+    "F-07 selector attribution",
+    "F-08 H+5 artifact discrepancy"
+  ],
+  "priority_60_100_only": true,
+  "production_changes": false,
+  "engine_rebuild": false,
+  "formal_selector_backtest": false,
+  "decision": "FAILURE_REGISTER_CREATED__ROOT_CAUSE_AND_RESEARCH_CONTROLS_SPECIFIED__NO_SELECTOR_PERFORMANCE_UPLIFT_CLAIM__NO_PRODUCTION_CHANGE"
+}
