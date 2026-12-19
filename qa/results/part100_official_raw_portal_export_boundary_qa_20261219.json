@@ -1,0 +1,64 @@
+{
+  "part": "Research Verification 106 Part-100",
+  "date": "2026-12-19",
+  "priority_score": 100,
+  "decision": "PART100_OFFICIAL_RAW_PORTAL_RECONFIRMED__DATASET_SPECIFIC_EXPORT_UNVERIFIED__18DEC_IDENTITY_GATE_BLOCKED",
+  "preflight": "PASS",
+  "reused": [
+    "Part99 report/QA and official NSE route audit",
+    "Part98 exact 18-Dec EQ identity reconciliation",
+    "Existing Library MII schema/history evidence; not date-aligned"
+  ],
+  "portal": {
+    "url": "https://data.nseindia.com/raw-data",
+    "official": true,
+    "description": "Select dataset and year (2026), prepare end-of-day raw datasets as CSV",
+    "dataset_specific_export_url": "UNKNOWN",
+    "exact_18dec_mii_availability": "UNVERIFIED"
+  },
+  "all_reports": {
+    "url": "https://www.nseindia.in/all-reports",
+    "mii_nse_listed_variant_mb": 1.24,
+    "mii_nse_bse_exclusive_variant_mb": 1.51,
+    "udiff_final_kb": 204.86,
+    "accepted_pit_variant": "NSE Listed securities only"
+  },
+  "separate_research_program": {
+    "status": "application route; not used; no external contact"
+  },
+  "retrieval": {
+    "exact_mii_payload_bytes": 0,
+    "exact_udiff_payload_bytes": 0,
+    "new_payload_sha256": 0,
+    "schema_qa": "NOT_RUN",
+    "row_date_qa": "NOT_RUN"
+  },
+  "carried_forward": {
+    "eq_rows": 2803,
+    "exact_matches": 2767,
+    "unmatched": 36,
+    "isin_conflicts": 3,
+    "neither_source": 10,
+    "run614_only": 26,
+    "canonical_raw_sessions_verified": 198,
+    "canonical_raw_sessions_unknown": 2,
+    "pit_membership": "NOT_ACCEPTED",
+    "isin_continuity": "NOT_ESTABLISHED",
+    "fixed_rolling_backtest": "NOT_READY",
+    "same_universe_missed_winner_audit": "BLOCKED"
+  },
+  "invariants": {
+    "synthetic_rows": false,
+    "guessed_mapping": false,
+    "fabricated_timestamps": false,
+    "forward_fill": false,
+    "date_relabeling": false,
+    "workflow_dispatch": false,
+    "production_changes": false,
+    "paid_api": false,
+    "external_contact": false,
+    "spend_inr": 0,
+    "engine_A_E_rebuilt": false,
+    "core672_rebuilt": false
+  }
+}
