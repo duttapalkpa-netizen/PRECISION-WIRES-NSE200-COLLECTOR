@@ -4494,3 +4494,13 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART76_PREFLIGHT_PASS__IDENTITY_COVERAGE_DISCREPANCY_IDENTIFIED__OFFICIAL_RAW_DOWNLOAD_BLOCKED__NO_PRODUCTION_RELEASE.
 - Next high-impact task (95/100): exact SYMBOL + SERIES reconciliation of the 2,803 Part-75 18-Dec EQ keys against the already accepted Part-34 20-Nov PIT master/crosswalk; preserve all unmatched rows. Reuse existing artifacts; no rebuild. Retry official raw NSE downloads only when accessible.
 - Engine A-E, CORE-672, selector, RANKING_SCORE, +1 PRESSURE_FADE and Production Top-30 unchanged; Rank 31-50 shadow-only. No workflow dispatch, spend or external contact. UNKNOWN remains neither PASS nor FAIL; candidate release remains fail-closed.
+
+
+## Research Verification 106 — Part-77 (19-Dec-2026)
+- Mandatory preflight: re-read current ledger, Part-76 report/QA and Library. Reused 18-Dec EQ universe (2,803 keys); no Engine A–E, CORE-672 or 200-session rebuild.
+- The retrieved Library `NSE_CM_security_20112026.csv.gz` (1,284,571 bytes) has compressed SHA-256 `1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d`, which does NOT match accepted Part-34 manifest SHA `110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d`. It decompresses to 38,495×120, not accepted 48,153×120. Rejected as wrong/non-identical payload.
+- Exploratory join to rejected payload: 2,769 matches / 34 unmatched; NOT accepted evidence and not for production. Accepted Part-34 direct join remains NOT PERFORMED pending exact hash-verified archive/member.
+- Fixed Rolling Backtest & Continuous Improvement Rule recorded: 2026 first, then 2025, 2024 and earlier; publish each year, diagnose errors/leakage/misses and apply only validated corrections. No performance result claimed in Part-77.
+- Report: docs/RESEARCH_VERIFICATION_106_PART77_PIT_HASH_MISMATCH_AND_ROLLING_RULE_20261219.md (commit 0189c2fad756171fae90f4e1b16ca2584bec4c3d). QA: qa/results/part77_pit_hash_mismatch_rolling_rule_qa_20261219.json (commit e1ab0256abadc4a43cc0d4b01773a951386dd94d).
+- Decision: PART77_PREFLIGHT_PASS__PIT_LIBRARY_PAYLOAD_HASH_MISMATCH__EXPLORATORY_JOIN_REJECTED__ACCEPTED_20NOV_MASTER_RETRIEVAL_REQUIRED__NO_PRODUCTION_RELEASE.
+- Engine A–E, CORE-672, selector, RANKING_SCORE, +1 PRESSURE_FADE and Top-30 unchanged; Rank31–50 shadow-only; ₹0 spend; UNKNOWN remains neither PASS nor FAIL.
