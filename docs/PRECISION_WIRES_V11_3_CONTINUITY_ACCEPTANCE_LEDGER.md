@@ -4447,7 +4447,7 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Metrics CSV: `research/results/part73_run614_new_cutoff_rank_band_metrics_20261219.csv`; blob `84f5285f6b3ea82fa399251b93385c994db25396`; SHA-256 `4af2dff188b721c109418dd7bde6e41e9730bc7487cf318a56171320d2bb9b7b`.
 - Shadow CSV: `research/results/part73_run614_rank31_50_shadow_symbols_20261219.csv`; blob `9a2d3117149566a881366f292605b226abd91fff`; SHA-256 `6e5234c0df2c33442a34fea93c3d1a0aa774b892e80a69dcc626eefbb8662bd7`.
 - QA: `qa/results/part73_run614_single_cutoff_qa_20261219.json`; blob `4b4dd5c54f91d03747c1901b6042e999f7d1093a`; SHA-256 `841aaab0076aa2280e45abdfa75f6f12eec8db06d2d49c1accbcd14dce7baed9`.
-- Manifest: `qa/results/part73_run614_single_cutoff_manifest_20261219.json`; final blob `cb7c7a66d0ebcd639f3e6bb5b1a5cd53a39bd3df`.
+- Manifest: `qa/results/part73_run614_single_cutoff_manifest_20261219.json`; final blob `fe153eac0fca78f062887c48f454339751ea6c3b`.
 - Reproducer: `research/part73_rank31_50_single_cutoff_audit.py`; blob `eb415e36928f8c7259ea2b9efb6a3e2a68143f60`; SHA-256 `b812bee9b899908f66266028d3419d2f513e40374c7398c94c0545db05e656a6`.
 - Decision: `PART73_ONE_NEW_MATURED_CUTOFF_ONLY__RANK31_50_SHADOW_ONLY__INDEPENDENT_VALIDATION_UNKNOWN__AUTO_RERUN_PATH_FILTER_FIXED__TOP30_PRODUCTION_UNCHANGED`.
 - Next high-impact task: Part-74 should acquire/verify official 18-Dec raw bhavcopy + delivery bytes and the missing session spine/manifest, then wait for a sufficiently large new matured cutoff cohort beyond 10-Dec. Continue shadow-only exact-Decimal checks; no engine rebuild or Top-N production change.
