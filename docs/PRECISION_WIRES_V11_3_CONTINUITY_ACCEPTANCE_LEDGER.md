@@ -4504,3 +4504,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: docs/RESEARCH_VERIFICATION_106_PART77_PIT_HASH_MISMATCH_AND_ROLLING_RULE_20261219.md (commit 0189c2fad756171fae90f4e1b16ca2584bec4c3d). QA: qa/results/part77_pit_hash_mismatch_rolling_rule_qa_20261219.json (commit e1ab0256abadc4a43cc0d4b01773a951386dd94d).
 - Decision: PART77_PREFLIGHT_PASS__PIT_LIBRARY_PAYLOAD_HASH_MISMATCH__EXPLORATORY_JOIN_REJECTED__ACCEPTED_20NOV_MASTER_RETRIEVAL_REQUIRED__NO_PRODUCTION_RELEASE.
 - Engine A–E, CORE-672, selector, RANKING_SCORE, +1 PRESSURE_FADE and Top-30 unchanged; Rank31–50 shadow-only; ₹0 spend; UNKNOWN remains neither PASS nor FAIL.
+
+
+## Research Verification 106 — Part-78 (19-Dec-2026)
+- Re-read ledger and Parts75–77 reports/QA; reused Part34 accepted crosswalk and Part75 18-Dec EQ universe. No Engine A–E, CORE-672, 200-session rebuild, workflow dispatch or production changes.
+- Part34 accepted crosswalk SHA-256 `e7eaa97af57314bf11420599ac7b97c8b5f388d4cc6ee1ff0e48013f21bcbb4b` matches its SHA manifest. It contains 3,001 unique SYMBOL+SERIES keys, zero duplicate keys. Its manifest records accepted PIT compressed/decompressed source hashes `110d174b...24fa97d` / `63ec4c...d4de0ad`.
+- 18-Dec Bhavcopy SHA-256 `f483a67f0bff49c691be457e2910642993dd1d942a0584563191ac7b1f146ed2`; 2,803 unique EQ keys. Exact one-to-one SYMBOL+SERIES join: 2,767 matched (98.7157%), all nonblank ISIN, all unique; 36 unmatched retained as UNKNOWN, no inferred mappings. This does not establish 18-Dec active/tradable status.
+- Do not equate Part75 Run614's 365 blank ISIN count with the 36 PIT-unmatched count; different artifacts/vintages. Production identity promotion remains gated by approved PIT join contract and current official evidence.
+- Fixed Rolling Backtest rule reiterated: 2026 then 2025, 2024 and earlier; annual publication; matured H+1/H+3/H+5; target-wise 2/5/10/15/20 metrics; no lookahead; diagnose errors and apply only validated research/shadow corrections. No backtest result claimed in Part78.
+- Report: docs/RESEARCH_VERIFICATION_106_PART78_EXACT_PIT_CROSSWALK_JOIN_20261219.md (commit c91e291ed43a08cd42f12e5edaf43a40a95cf4ed); QA: qa/results/part78_exact_pit_crosswalk_join_qa_20261219.json (commit 5233dc0199d830b37a1f38cb65c4de4687a96643); unmatched CSV: research/results/part78_18dec_eq_unmatched_20nov_pit_crosswalk_20261219.csv (commit 70992e1c622268a224c7cd70adc2c37ff84817b5).
+- Decision: PART78_EXACT_PIT_CROSSWALK_JOIN_PASS_2767_OF_2803__36_RETAINED_UNKNOWN__ROLLING_BACKTEST_READYNESS_NOT_YET_CERTIFIED__NO_PRODUCTION_RELEASE.
+- Engine A–E, CORE-672, selector, RANKING_SCORE, +1 PRESSURE_FADE and Top-30 unchanged; Rank31–50 shadow-only; ₹0 spend; UNKNOWN neither PASS nor FAIL.
