@@ -1,0 +1,29 @@
+{
+  "part": "106-Part-90",
+  "date": "2026-12-19",
+  "status": "PARTIAL_LIBRARY_INVENTORY_PASS__JAN2026_WEEK1_BACKTEST_BLOCKED_NOT_RUN",
+  "preflight": "PASS",
+  "library_index": {
+    "file": "06_Library_Files_Index.json",
+    "bytes": 7455692,
+    "entries": 3732,
+    "jan2026_reports_archives_indexed": 0,
+    "limitation": "Index search does not prove absence from differently named archives or other Library content."
+  },
+  "inspected_archives": 5,
+  "zip_member_check": "PASS",
+  "each_contains": [
+    "sec_bhavdata_full_DDMMYYYY.csv",
+    "NSE_CM_security_DDMMYYYY.csv.gz"
+  ],
+  "jan2026_target_sessions": "NOT_VERIFIED",
+  "dec2025_prior20_sessions": "NOT_ESTABLISHED",
+  "pit_universe_isin_continuity": "NOT_ESTABLISHED",
+  "forward_maturity_h1_h3_h5": "NOT_ESTABLISHED",
+  "backtest": "NOT_RUN",
+  "performance": "UNKNOWN",
+  "production_change": false,
+  "engine_rebuild": false,
+  "workflow_dispatch": false,
+  "merge": false
+}
