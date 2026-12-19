@@ -1,0 +1,26 @@
+{
+  "part": "92",
+  "date": "2026-12-19",
+  "branch": "audit/part90-library-session-coverage",
+  "source_manifest": "PRECISION_WIRES_RESEARCH_ONLY_CANONICAL_200_SESSION_SHA256_MANIFEST_20261216.json",
+  "source_manifest_sha256": "ad31c8b18cb3261211e0a7809e558d57159fbae5a68f4eb5746e05a963e1723d",
+  "outputs": [
+    {
+      "path": "research/part92_session_spine_manifest_qa.py",
+      "sha256": "e0833c2df0d6f78f3e529eec5753854f30e201f9d8e7bf6cc4ddff262e67d5e4"
+    },
+    {
+      "path": "qa/test_part92_session_spine_manifest_qa.py",
+      "sha256": "49b03a3dc2ba95d88cd33d4c4eba8200afd3ef54e04c78168dc2123a7c60a3bf"
+    },
+    {
+      "path": "qa/results/part92_session_spine_manifest_qa_20261219.json",
+      "sha256": "415831de5971206dcb483137af64d4a5517b70833153d8a3c6cb0f36165ca6b0"
+    }
+  ],
+  "raw_bytes_verified": false,
+  "embedded_DATE1_verified": false,
+  "production_change": false,
+  "merge": false,
+  "workflow_dispatch": false
+}
