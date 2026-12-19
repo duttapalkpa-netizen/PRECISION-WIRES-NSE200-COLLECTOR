@@ -1,0 +1,19 @@
+{
+  "part": "91",
+  "date": "2026-12-19",
+  "branch": "audit/part90-library-session-coverage",
+  "files": [
+    "docs/RESEARCH_VERIFICATION_106_PART91_FAILURE_DIAGNOSIS_20261219.md",
+    "qa/results/part91_failure_diagnosis_qa_20261219.json"
+  ],
+  "scope": "research-only failure register; based on retained prior evidence",
+  "constraints": {
+    "spend_inr": 0,
+    "official_free_sources_only": true,
+    "no_synthetic_data": true,
+    "unknown_is_neither_pass_nor_fail": true,
+    "no_engine_rebuild": true,
+    "no_production_change": true,
+    "no_merge": true
+  }
+}
