@@ -4461,3 +4461,12 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - As of 19-Dec, 11-Dec is still the latest matured H+5 cutoff evidenced by Part-73; later cutoffs have not accumulated five subsequent trading sessions. No new matured cutoff result is claimed.
 - Rank 31–50 remains shadow-only; Top-30 Production unchanged. No selector, RANKING_SCORE, +1 PRESSURE_FADE, Engine A–E or CORE-672 changes. ₹0 spend; no paid source, synthetic row, fabricated timestamp or external contact.
 - Decision: `PART74_OFFICIAL_18DEC_FILES_LISTED_BUT_RAW_BYTES_UNAVAILABLE__NO_SHA256_OR_SESSION_MANIFEST_ADMISSION__NO_NEW_MATURED_H5_CUTOFF_AFTER_11DEC__RANK31_50_SHADOW_ONLY__TOP30_UNCHANGED`.
+
+
+## Research Verification 106 — Part-74 Library-file correction (19-Dec-2026)
+- Correction to the initial Part-74 blocker: subsequent Library search located `2026-12-18_Full_Bhavcopy.csv` (file id `file_0000000075d48211a659bb48a7bcd8dd`; Library file id `libfile_b1c2f7f5d5a88191badeb1bb3933ea50`). Exact size 405,026 bytes; SHA-256 `f483a67f0bff49c691be457e2910642993dd1d942a0584563191ac7b1f146ed2`.
+- Structural QA PASS: 3,582 rows, 15 columns, all dates 18-Dec-2026, 2,803 EQ rows, 0 blank symbols, 0 duplicate SYMBOL+SERIES+DATE1 keys, 0 parse errors across 10 core numeric fields, 0 low/high or close-range violations. Embedded DELIV_QTY/DELIV_PER fields present; 206 paired dash rows; 0 dash-pair mismatches.
+- Updated report: `docs/RESEARCH_VERIFICATION_106_PART74_OFFICIAL_18DEC_SOURCE_ACQUISITION_BLOCKER_20261219.md`; updated manifest: `qa/results/part74_18dec2026_session_source_manifest_20261219.json`; updated QA: `qa/results/part74_18dec2026_acquisition_qa_20261219.json`.
+- Original NSE receipt/retrieval timestamp/byte-identity provenance remains UNKNOWN; separate `MTO_18122026.DAT` was not located, although delivery fields are embedded in the full bhavcopy. No new matured H+5 cutoff result is claimed; 11-Dec remains the latest evidenced cutoff in Part-73.
+- No engine rebuild, CORE-672 rerun, selector/ranking/pressure-fade or Top-30 production change. Rank 31–50 remains shadow-only. ₹0 spend.
+- Updated decision: `PART74_LIBRARY_18DEC_FULL_BHAVCOPY_LOCATED__SHA256_AND_STRUCTURAL_QA_PASS__ORIGINAL_NSE_RECEIPT_AND_SEPARATE_MTO_RECONCILIATION_UNKNOWN__NO_NEW_MATURED_H5_CUTOFF__RANK31_50_SHADOW_ONLY__TOP30_UNCHANGED`.
