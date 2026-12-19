@@ -51,10 +51,10 @@ Scope: Paired Top-30 vs Top-50/Top-100 cutoff analysis on immutable Run #553; sh
 ## Provenance
 - Source ZIP SHA-256: `b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd`
 - Per-cutoff CSV SHA-256 (locally reproduced; regenerate with the committed script): `a32e136b6ce43b1357ec76053f53eb0026e468c4de2759f4b2caa3529eae1f6e`
-- Paired bootstrap JSON SHA-256: `49b5ea53201caf5be8837a4ef5bbdb6c4e21040232fbaa2004dd297f595ebe38`
-- Paired bootstrap summary CSV SHA-256: `149278fee6520fca8793ee2864618b0cb8b677cbd2d2d4a66f6e2143011ac4d1`
-- Rank-band CSV SHA-256: `b354bf7f87d2e7a54b83a9e259d8a48e9b353b6763c1cbaf4977618c5f0e6eb1`
-- Rank-band JSON SHA-256: `477a41e919bd251f84030d2c08a3f75b5536864a87de85f344ea8f2d74436df9`
-- Reproducer SHA-256: `d3970479dc9ea9ddd7af34e6dc0db3357e9ac888fbcea675e3e8716ba7712c03`
+- Paired bootstrap JSON SHA-256: `6e02be454d794dd7355f574977e6ac150157db8d75f30513818379993d8269ef`
+- Paired bootstrap summary CSV SHA-256: `bacaa154111aa5eebc15049e9dc3a071fe6990dff3c93dd49f81df75b3138828`
+- Rank-band CSV SHA-256: `e2cda2aa23c66ac6e887053515becee6ad0db81b769f7ea5b1b341bdc13f4666`
+- Rank-band JSON SHA-256: `c43432a6f64a325700eb5397200d1567bfaf9d0f29b9f307f6b58d37a183adaa`
+- Reproducer SHA-256: `f05291af3a97fb8f1339706095f07b4b5f1918ee4860881ebfef4bb082442c0f`
 
 Decision: `PART72_RUN553_PAIRED_CUTOFF_BOOTSTRAP_PASS__RECALL_GAIN_CONFIRMED_PRECISION_TRADEOFF_CONFIRMED__RANK31_50_SHADOW_PRIORITY__TOP30_PRODUCTION_UNCHANGED`.
