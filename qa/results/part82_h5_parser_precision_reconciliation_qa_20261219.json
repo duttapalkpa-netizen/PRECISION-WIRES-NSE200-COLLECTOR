@@ -1,0 +1,86 @@
+{
+  "part": "106-Part-82",
+  "date": "2026-12-19",
+  "preflight": "PASS",
+  "artifacts": {
+    "run416": {
+      "run_id": 44744602064,
+      "artifact_id": 14632139339,
+      "zip_sha256": "b12ea634f24af8241ee9a901635dd743195f4b8a3a1511cc2ffe3c3246282082",
+      "entries": 25,
+      "rows": 3000,
+      "json_implied_h5_hits": 613,
+      "default_pandas_h5_hits": 616,
+      "round_trip_h5_hits": 613,
+      "decimal_h5_hits": 613,
+      "false_parser_hits": 3,
+      "missing_recompute_keys": 0
+    },
+    "run553": {
+      "run_id": 50098090645,
+      "artifact_id": 17138800063,
+      "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+      "entries": 25,
+      "rows": 3000,
+      "json_implied_h5_hits": 563,
+      "default_pandas_h5_hits": 568,
+      "round_trip_h5_hits": 563,
+      "decimal_h5_hits": 563,
+      "false_parser_hits": 5,
+      "missing_recompute_keys": 0
+    }
+  },
+  "root_cause": "Default pandas CSV float parsing rounds decimal token 19.999999999999996 to binary float 20.0 on this runtime; exact Decimal or float_precision=round_trip preserves below-threshold value.",
+  "run416_false_rows": [
+    [
+      "2026-09-25",
+      "REPRO"
+    ],
+    [
+      "2026-10-29",
+      "AVANCE"
+    ],
+    [
+      "2026-10-29",
+      "ANNAPURNA"
+    ]
+  ],
+  "run553_false_rows": [
+    [
+      "2026-09-25",
+      "REPRO"
+    ],
+    [
+      "2026-10-20",
+      "REPL"
+    ],
+    [
+      "2026-10-26",
+      "KRIDHANINF"
+    ],
+    [
+      "2026-10-29",
+      "AVANCE"
+    ],
+    [
+      "2026-10-29",
+      "ANNAPURNA"
+    ]
+  ],
+  "acceptance": {
+    "run416_h5_json_decimal_parity": "PASS_613",
+    "run553_h5_json_decimal_parity": "PASS_563",
+    "parser_root_cause": "PASS",
+    "run553_original_json_recall_base_rate_denominators": "FAIL_OPEN",
+    "v11_4_session_spine": "BLOCKED",
+    "v11_3_g0": "NOT_AUTHORIZED",
+    "annual_rolling_backtest": "NOT_READY"
+  },
+  "prior_reused": {
+    "part63_run553_exact_decimal_sidecar": "PASS_REUSED",
+    "part57_metric_contract_tests": "4_OF_4_PRIOR_PASS_REUSED"
+  },
+  "production_change": false,
+  "workflow_dispatch": false,
+  "spend_inr": 0
+}
