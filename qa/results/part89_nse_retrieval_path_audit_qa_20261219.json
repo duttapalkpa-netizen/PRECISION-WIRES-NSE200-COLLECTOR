@@ -1,0 +1,36 @@
+{
+  "part": "106-Part89",
+  "date": "2026-12-19",
+  "official_source_path_audit": "PASS",
+  "collector_existing_download_support": "CONFIRMED",
+  "direct_download_attempts": [
+    {
+      "date": "2026-01-02",
+      "source": "NSE Full Bhavcopy nsearchives",
+      "result": "INACCESSIBLE_INTERNAL_ERROR",
+      "bytes": 0
+    },
+    {
+      "date": "2026-01-02",
+      "source": "NSE Full Bhavcopy archives",
+      "result": "INACCESSIBLE_INTERNAL_ERROR",
+      "bytes": 0
+    },
+    {
+      "date": "2026-01-02",
+      "source": "NSE CM-UDiFF ZIP",
+      "result": "INACCESSIBLE_INTERNAL_ERROR",
+      "bytes": 0
+    }
+  ],
+  "raw_files_acquired": 0,
+  "sha256_computed": false,
+  "jan_week1_backtest": "BLOCKED_NOT_RUN",
+  "warmup_20_sessions": "NOT_ESTABLISHED",
+  "pit_universe": "NOT_ESTABLISHED",
+  "forward_labels": "NOT_ESTABLISHED",
+  "performance": "UNKNOWN",
+  "external_contact": false,
+  "workflow_dispatch": false,
+  "production_change": false
+}
