@@ -34,23 +34,29 @@
   },
   "generated": {
     "report": {
-      "path": "docs/RESEARCH_VERIFICATION_106_PART73_RUN614_SINGLE_NEW_CUTOFF_SHADOW_AUDIT_20261219.md"
+      "path": "docs/RESEARCH_VERIFICATION_106_PART73_RUN614_SINGLE_NEW_CUTOFF_SHADOW_AUDIT_20261219.md",
+      "blob": "b474f74da9b68f96dc93b5a2214fb868f7cb578b",
+      "sha256": "7ec025968eef0b97e965fe6e47b0a3bc122f0ca8ac70e65084985296235206ab"
     },
     "metrics": {
       "path": "research/results/part73_run614_new_cutoff_rank_band_metrics_20261219.csv",
-      "sha256": "4af2dff188b721c109418dd7bde6e41e9730bc7487cf318a56171320d2bb9b7b"
+      "sha256": "4af2dff188b721c109418dd7bde6e41e9730bc7487cf318a56171320d2bb9b7b",
+      "blob": "84f5285f6b3ea82fa399251b93385c994db25396"
     },
     "shadow": {
       "path": "research/results/part73_run614_rank31_50_shadow_symbols_20261219.csv",
-      "sha256": "6e5234c0df2c33442a34fea93c3d1a0aa774b892e80a69dcc626eefbb8662bd7"
+      "sha256": "6e5234c0df2c33442a34fea93c3d1a0aa774b892e80a69dcc626eefbb8662bd7",
+      "blob": "9a2d3117149566a881366f292605b226abd91fff"
     },
     "qa": {
       "path": "qa/results/part73_run614_single_cutoff_qa_20261219.json",
-      "sha256": "ad4b3cbb2ee40b88130831c2656f2712df46baad03329fd3689a4aac612b87e2"
+      "sha256": "841aaab0076aa2280e45abdfa75f6f12eec8db06d2d49c1accbcd14dce7baed9",
+      "blob": "4b4dd5c54f91d03747c1901b6042e999f7d1093a"
     },
     "reproducer": {
       "path": "research/part73_rank31_50_single_cutoff_audit.py",
-      "sha256": "cad70dcb8b799960058b1f845ceec8bd44517b3fcbd5b07ba3271d0b4e1158c5"
+      "sha256": "b812bee9b899908f66266028d3419d2f513e40374c7398c94c0545db05e656a6",
+      "blob": "eb415e36928f8c7259ea2b9efb6a3e2a68143f60"
     },
     "workflow_guard": {
       "path": ".github/workflows/nse_collector.yml",
