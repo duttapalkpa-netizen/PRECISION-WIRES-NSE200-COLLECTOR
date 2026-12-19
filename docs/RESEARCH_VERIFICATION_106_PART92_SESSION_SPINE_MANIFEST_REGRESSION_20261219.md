@@ -23,7 +23,7 @@ Manifest structural QA PASS. Raw CSV byte/hash recomputation UNKNOWN/NOT RUN; em
 Run this structural preflight before each rolling evaluation to catch manifest count, duplicate, ordering, filename-date and hash-format defects. Do not treat it as a substitute for raw-byte and embedded DATE1 checks. Keep missing provenance explicit.
 
 ## Artifacts and hashes
-- Code `research/part92_session_spine_manifest_qa.py`: `e0833c2df0d6f78f3e529eec5753854f30e201f9d8e7bf6cc4ddff262e67d5e4`.
+- Code `research/part92_session_spine_manifest_qa.py`: `09819a78a72cdb57df7ca58713bf0362676d1c2a74464b6f70e625102fc1523d`.
 - Tests `qa/test_part92_session_spine_manifest_qa.py`: `49b03a3dc2ba95d88cd33d4c4eba8200afd3ef54e04c78168dc2123a7c60a3bf`.
 - Output `qa/results/part92_session_spine_manifest_qa_20261219.json`: `415831de5971206dcb483137af64d4a5517b70833153d8a3c6cb0f36165ca6b0`.
 
