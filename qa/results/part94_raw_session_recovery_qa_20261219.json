@@ -1,0 +1,69 @@
+{
+  "part": "Research Verification 106 Part-94",
+  "date": "2026-12-19",
+  "status": "PARTIAL_PASS",
+  "decision": "PART94_RECOVERED_AND_VERIFIED_10_OF_12_PRIOR_UNKNOWN__198_OF_200_TOTAL__2_REMAIN_UNKNOWN",
+  "sources": {
+    "run398": {
+      "artifact_id": 14757294944,
+      "workflow_run_id": 45027842316,
+      "bytes": 31126264,
+      "sha256": "212a84103f2a9f47681865c7e165fe0247001b02d9563a5cef578636fb0b1898",
+      "canonical_verified": 188
+    },
+    "archive5": {
+      "name": "nse-200-session-raw-archive-5.zip",
+      "bytes": 26279303,
+      "sha256": "3c15ceb5cd6cb3270515090eb8393d22f8ca609a6032d0d7e128c5b78fb57494",
+      "internal_manifest_sha256": "479e93321433d305aab683ad1e8e6300d71f699634f971035822b031a48daf1b",
+      "internal_status": "PASS",
+      "raw_file_count": 200,
+      "sessions_listed": 200,
+      "canonical_verified": 193
+    }
+  },
+  "counts": {
+    "canonical_sessions": 200,
+    "run398_verified": 188,
+    "archive5_verified": 193,
+    "identical_overlap": 183,
+    "unique_verified_union": 198,
+    "byte_size_matches": 198,
+    "sha256_matches": 198,
+    "embedded_DATE1_matches": 198,
+    "mismatches": 0,
+    "unknown": 2
+  },
+  "unknown": [
+    {
+      "file": "sec_bhavdata_full_01022026.csv",
+      "date": "2026-02-01",
+      "expected_bytes": 349303,
+      "expected_sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "expected_archive": "Reports-Archives-Multiple-01022026.zip"
+    },
+    {
+      "file": "sec_bhavdata_full_08112026.csv",
+      "date": "2026-11-08",
+      "expected_bytes": 387893,
+      "expected_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "expected_archive": "Reports-Archives-Multiple-08112026.zip"
+    }
+  ],
+  "acceptance": {
+    "raw_integrity": "PARTIAL_PASS_198_OF_200",
+    "fixed_rolling_backtest": "NOT_READY"
+  },
+  "invariants": {
+    "synthetic_rows": false,
+    "date_relabeling": false,
+    "guessed_mapping": false,
+    "forward_fill": false,
+    "production_changed": false,
+    "engine_A_E_rebuilt": false,
+    "core_672_rebuilt": false,
+    "selector_or_ranking_changed": false,
+    "workflow_dispatched": false,
+    "spend_inr": 0
+  }
+}
