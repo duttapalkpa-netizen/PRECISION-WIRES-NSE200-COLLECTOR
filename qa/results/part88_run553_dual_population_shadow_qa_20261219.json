@@ -1,0 +1,70 @@
+{
+  "part": "Research Verification 106 Part-88",
+  "date": "2026-12-19",
+  "status": "RESEARCH_ONLY_DUAL_POPULATION_SHADOW_EXECUTED",
+  "source": {
+    "run_id": 50098090645,
+    "artifact_id": 17138800063,
+    "workflow_head": "bb9ff16e40ad2d2df855bad48f2e0d8d2567c5dd",
+    "producer_blob_sha1": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "artifact_zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd"
+  },
+  "population": {
+    "raw_date_only_rows": 265522,
+    "eligible_universe_rows": 259326,
+    "excluded_rows": 6196,
+    "cutoffs": 100,
+    "selected_rows": 3000,
+    "raw_positive": {
+      "T5_H1": 24428,
+      "T10_H3": 10916,
+      "T20_H5": 2227
+    },
+    "eligible_positive": {
+      "T5_H1": 23307,
+      "T10_H3": 10209,
+      "T20_H5": 2083
+    },
+    "selected_tp": {
+      "T5_H1": 693,
+      "T10_H3": 1265,
+      "T20_H5": 563
+    },
+    "raw_h1_valid": 265361,
+    "raw_h1_censored_unknown": 161,
+    "eligible_h1_valid": 259174,
+    "eligible_h1_censored_unknown": 152,
+    "raw_h3_h5_valid": "UNKNOWN",
+    "raw_h3_h5_censored": "UNKNOWN"
+  },
+  "parity": {
+    "legacy_json_raw_recall": "3/3 PASS",
+    "legacy_json_raw_base_rate": "3/3 PASS",
+    "legacy_json_eligible_recall": "0/3 FAIL_OPEN",
+    "legacy_json_eligible_base_rate": "0/3 FAIL_OPEN"
+  },
+  "checks": {
+    "source_input_sha256": "PASS",
+    "raw_population_reconstruction": "PASS",
+    "raw_eligible_integer_conservation": "PASS",
+    "target_positive_counts": "3/3 PASS",
+    "selected_tp_counts": "3/3 PASS",
+    "selected_key_and_label_parity": "3000/3000 PASS",
+    "tp_fp_selected_conservation": "6/6 PASS",
+    "tp_fn_positive_conservation": "6/6 PASS",
+    "h1_censor_conservation": "PASS",
+    "unknown_not_coerced": "PASS",
+    "exact_decimal_csv_json_roundtrip": "PASS",
+    "local_unit_tests": "5/5 PASS",
+    "github_actions_ci": "NOT_RUN",
+    "session_spine_semantic_acceptance": "BLOCKED",
+    "pit_universe_identity": "NOT_ESTABLISHED",
+    "forward_label_maturity": "NOT_ACCEPTED",
+    "production_change": false,
+    "workflow_dispatch": false,
+    "merge": false,
+    "engine_rebuild": false,
+    "spend_inr": 0
+  },
+  "decision": "PART88_REAL_RUN553_DUAL_POPULATION_SHADOW_EXECUTED__RAW_AND_ELIGIBLE_COUNTS_RECONCILED__DECIMAL_CSV_JSON_PARITY_PASS__LEGACY_JSON_ELIGIBLE_PARITY_REMAINS_FAIL_OPEN__NO_PRODUCTION_CHANGE"
+}
