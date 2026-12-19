@@ -16,7 +16,7 @@
   "generated": {
     "report": {
       "path": "docs/RESEARCH_VERIFICATION_106_PART71_RUN553_MISSED_WINNER_DIAGNOSIS_20261218.md",
-      "blob": "5e37a6033ba5d8d61079e9583c5eb73143ad51d0"
+      "blob": "38c789f43105e953ce3e4339c5712f49c7c38354"
     },
     "target_horizon_grid": {
       "path": "research/results/part71_run553_target_horizon_miss_grid_20261218.csv",
@@ -25,8 +25,8 @@
     },
     "topn_capacity_curve": {
       "path": "research/results/part71_run553_topn_capacity_curve_20261218.csv",
-      "blob": "755bc2eb3e19e331d2394c9db9cd5a4073a3013b",
-      "sha256": "64b7224e95cf849e28014c2c2fec0779cf7b51a7a4bc68fdb780f2af230922f8"
+      "blob": "aca78ca3a201fff06e907d766561db29b3c9607c",
+      "sha256": "c9d976b7bb9f91e1f8369641e44a839fe3748d0bd92e5e2c88cc3f6cafa95e80"
     },
     "miss_reason_breakdown": {
       "path": "research/results/part71_run553_miss_reason_breakdown_20261218.csv",
@@ -39,7 +39,7 @@
     },
     "qa": {
       "path": "qa/results/part71_run553_missed_winner_qa_20261218.json",
-      "blob": "fd98a250b62cd230c70765847870446672260be1"
+      "blob": "13291e7eddf2ae4f58037d96afc138832bb45e01"
     }
   },
   "counts": {
@@ -53,5 +53,6 @@
       "CONTAMINATED": 17
     }
   },
-  "decision": "PART71_RUN553_MISSED_WINNER_9676_AUDIT_PASS__EXACT_DECIMAL_15_CELL_GRID_PASS__TOP30_RECALL_GAP_CONFIRMED__RANK31_100_SHADOW_CURVE_ONLY__NO_PRODUCTION_CHANGE"
+  "decision": "PART71_RUN553_MISSED_WINNER_9676_AUDIT_PASS__EXACT_DECIMAL_15_CELL_GRID_PASS__TOP30_RECALL_GAP_CONFIRMED__RANK31_100_SHADOW_CURVE_ONLY__NO_PRODUCTION_CHANGE",
+  "correction": "Part-71 H1 Top-100 and Top-200 valid selected denominators now exclude censored UNKNOWN labels; TP and recall unchanged."
 }
