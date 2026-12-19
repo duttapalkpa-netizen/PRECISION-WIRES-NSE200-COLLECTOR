@@ -1,0 +1,28 @@
+{
+  "part": "106-Part-84",
+  "date": "2026-12-19",
+  "branch": "audit/part84-run553-metric-table-validation",
+  "report_path": "docs/RESEARCH_VERIFICATION_106_PART84_RUN553_SHARED_METRIC_TABLE_VALIDATION_20261219.md",
+  "qa_path": "qa/results/part84_run553_shared_metric_table_validation_qa_20261219.json",
+  "inputs": {
+    "artifact_zip": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+    "universe_csv": "4b7938401e0c0fc53276525f1dcc8e8e862f9dabc33f1131b05d21695d2fc0af",
+    "predictions_csv": "5866d5ab9357e2b3deb845138b5d3d4fdc725846d681b31469cc8637834e6227",
+    "original_metrics_json": "51149e9ba05313016394058cf81c6a3675ece739b3c52fcec600f7c570d5bc3a",
+    "corrected_csv": "560df1dde6c803d704e507b6c36caf1396357c0935c724177ad1673b3387abdc",
+    "corrected_json": "993ae482491bb80323ac5127db7aa4205b255c09075f48b3da661716204d4f61",
+    "validator_sha256": "b020b26641c3a28c5e485b805fdcfbe547704a71ff25c399d957daa2fad91269",
+    "test_sha256": "319a3c0878a8518270d44e638d541e33548ac0f5e44359782198c4763d3e2fdd"
+  },
+  "code_paths": [
+    "research/part84_run553_metric_table_validation.py",
+    "qa/test_part84_run553_metric_table_validation.py"
+  ],
+  "reused_code": "research/part63_run553_metric_sidecar.py (unchanged)",
+  "test": "1/1 real-artifact integration test PASS locally; GitHub Actions CI NOT RUN",
+  "generated_csv_sha256": "560df1dde6c803d704e507b6c36caf1396357c0935c724177ad1673b3387abdc",
+  "generated_json_sha256": "993ae482491bb80323ac5127db7aa4205b255c09075f48b3da661716204d4f61",
+  "no_production_change": true,
+  "no_workflow_dispatch": true,
+  "no_merge": true
+}
