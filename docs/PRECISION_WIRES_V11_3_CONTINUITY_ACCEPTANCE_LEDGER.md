@@ -4704,3 +4704,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: docs/RESEARCH_VERIFICATION_107_PART4_NSE_DATE_SELECTED_DOWNLOAD_RECOVERY_20261219.md. QA: qa/results/part4_nse_date_selected_download_recovery_qa_20261219.json.
 - Decision: PART4_OFFICIAL_ALL_REPORTS_DATE_SELECTOR_CONFIRMED__DATE_SELECTED_DOWNLOAD_RESPONSE_NOT_CAPTURED__RAW_FILES_0_OF_30__PIT_ISIN_NOT_ESTABLISHED__BACKTEST_BLOCKED.
 - Next: capture actual date-selected response via authorized interactive NSE session; then acquire originals, hash, verify embedded DATE1 and per-session PIT MII/ISIN; run frozen backtest only after all gates PASS.
+
+
+## Research Verification 107 — Part-5 NSE Historical Reports UI recovery (19-Dec-2026)
+- Preflight re-read Master Ledger, Part-4 report and QA; reused frozen Jan-2026 Week-2 30-session scope and all prior PASS evidence.
+- Opened official NSE All Reports page. Historical Reports tab and Archives of Daily Reports Select/Date/View Data controls are visible. Capital Market rows include Full Bhavcopy and Security Deliverable, CM-UDiFF Common Bhavcopy Final, Security-wise Delivery Positions, Bhavcopy DAT and two MII Security File variants. Legacy CM Bhavcopy/Common Bhavcopy CSV entries are marked discontinued from 08-Jul-2024.
+- Current daily listing shows actual 18-Dec-2026 examples (sec_bhavdata_full_18122026.csv, BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip, NSE_CM_security_18122026.csv.gz); this is current listing evidence only, not Jan-2026 historical availability.
+- Official NSE/MSD/60315 establishes daily MII file nomenclature NSE_CM_security_ddmmyyyy.csv.gz, not exact Jan-2026 download URL or bytes.
+- Exact date-selected historical response/href remains NOT EXPOSED. Original files 0/30; SHA-256/DATE1/schema QA NOT RUN; PIT universe/ISIN continuity NOT ESTABLISHED; matured labels NOT RUN; Fixed Rolling Backtest BLOCKED.
+- No guessed URLs, mirror, undocumented endpoint, automated scraping, reverse engineering, workflow dispatch, production change or Engine A-E/CORE-672 rebuild. ₹0; official sources only; UNKNOWN is neither PASS nor FAIL.
+- Report: docs/RESEARCH_VERIFICATION_107_PART5_NSE_HISTORICAL_REPORTS_UI_RECOVERY_20261219.md; QA: qa/results/part5_nse_historical_reports_ui_recovery_qa_20261219.json.
+- Decision: PART5_OFFICIAL_HISTORICAL_REPORTS_AND_DAILY_ARCHIVE_UI_CONFIRMED__DATE_SELECTED_RESPONSE_AND_DOWNLOAD_HREF_NOT_EXPOSED__RAW_0_OF_30__PIT_ISIN_NOT_ESTABLISHED__BACKTEST_BLOCKED.
+- Next: capture the actual download via an interactive NSE browser session for each frozen date and upload original files for hashing, DATE1 and PIT/ISIN checks. Backtest only after all gates PASS.
