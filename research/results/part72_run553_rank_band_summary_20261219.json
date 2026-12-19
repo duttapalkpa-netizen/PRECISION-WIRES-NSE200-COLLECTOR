@@ -1,0 +1,132 @@
+[
+  {
+    "horizon": "H1",
+    "target_pct": 2,
+    "rank_band": "31_50",
+    "rows": 2000,
+    "hits": 1258,
+    "precision_pct": 62.9,
+    "block_bootstrap_95ci_pct": [
+      59.7,
+      66.2
+    ],
+    "cutoffs_with_hit": 100
+  },
+  {
+    "horizon": "H1",
+    "target_pct": 2,
+    "rank_band": "51_100",
+    "rows": 4990,
+    "hits": 3107,
+    "precision_pct": 62.26,
+    "block_bootstrap_95ci_pct": [
+      59.7,
+      64.82
+    ],
+    "cutoffs_with_hit": 100
+  },
+  {
+    "horizon": "H1",
+    "target_pct": 5,
+    "rank_band": "31_50",
+    "rows": 2000,
+    "hits": 371,
+    "precision_pct": 18.55,
+    "block_bootstrap_95ci_pct": [
+      16.05,
+      21.2
+    ],
+    "cutoffs_with_hit": 96
+  },
+  {
+    "horizon": "H1",
+    "target_pct": 5,
+    "rank_band": "51_100",
+    "rows": 4990,
+    "hits": 855,
+    "precision_pct": 17.13,
+    "block_bootstrap_95ci_pct": [
+      15.43,
+      19.03
+    ],
+    "cutoffs_with_hit": 100
+  },
+  {
+    "horizon": "H3",
+    "target_pct": 10,
+    "rank_band": "31_50",
+    "rows": 2000,
+    "hits": 463,
+    "precision_pct": 23.15,
+    "block_bootstrap_95ci_pct": [
+      19.55,
+      27.45
+    ],
+    "cutoffs_with_hit": 99
+  },
+  {
+    "horizon": "H3",
+    "target_pct": 10,
+    "rank_band": "51_100",
+    "rows": 5000,
+    "hits": 855,
+    "precision_pct": 17.1,
+    "block_bootstrap_95ci_pct": [
+      14.16,
+      20.82
+    ],
+    "cutoffs_with_hit": 100
+  },
+  {
+    "horizon": "H3",
+    "target_pct": 20,
+    "rank_band": "31_50",
+    "rows": 2000,
+    "hits": 61,
+    "precision_pct": 3.05,
+    "block_bootstrap_95ci_pct": [
+      2.15,
+      4.05
+    ],
+    "cutoffs_with_hit": 36
+  },
+  {
+    "horizon": "H3",
+    "target_pct": 20,
+    "rank_band": "51_100",
+    "rows": 5000,
+    "hits": 63,
+    "precision_pct": 1.26,
+    "block_bootstrap_95ci_pct": [
+      0.96,
+      1.56
+    ],
+    "cutoffs_with_hit": 42
+  },
+  {
+    "horizon": "H5",
+    "target_pct": 20,
+    "rank_band": "31_50",
+    "rows": 2000,
+    "hits": 238,
+    "precision_pct": 11.9,
+    "block_bootstrap_95ci_pct": [
+      9.65,
+      14.6
+    ],
+    "cutoffs_with_hit": 83
+  },
+  {
+    "horizon": "H5",
+    "target_pct": 20,
+    "rank_band": "51_100",
+    "rows": 5000,
+    "hits": 380,
+    "precision_pct": 7.6,
+    "block_bootstrap_95ci_pct": [
+      6.1,
+      9.26
+    ],
+    "cutoffs_with_hit": 93
+  }
+]
