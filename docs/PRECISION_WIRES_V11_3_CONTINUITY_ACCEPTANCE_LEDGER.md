@@ -4645,3 +4645,12 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART89_WEEKLY_ROLLING_RULE_ADOPTED__JAN2026_WEEK1_BLOCKED_MISSING_SOURCE_COVERAGE__PART88_EXACT_READBACK_HASH_AUDIT_PARTIAL__NO_PRODUCTION_CHANGE.
 - Next priority 100/100: locate/recover official NSE raw sessions for Jan 2026 Week-1 and the 20 prior December 2025 sessions plus matured forward labels/PIT membership; separately materialize exact Part-88 GitHub read-back bytes to independently recompute SHA-256. Only run the weekly backtest after gates pass.
 - ₹0; official/free sources only; no synthetic rows, fabricated timestamps, paid APIs, external contact, workflow dispatch, merge or production change. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Standing Rule — Verified NSE Session Data Acquisition for Every Weekly Rolling Backtest (19-Dec-2026)
+- The assistant is responsible for sourcing the required historical session files for each weekly rolling-backtest window, rather than relying only on previously stored Library archives.
+- Use official/free NSE sources first: NSE All Reports and NSE Raw Data for Research; use official NSE archive endpoints only when directly verifiable. Do not use paid APIs, unofficial data mirrors as accepted evidence, external contact or user-paid services.
+- For every week, acquire the exact target-week session files, at least 20 preceding verified NSE sessions for warm-up, point-in-time security master/universe and identity evidence, and sufficient forward sessions for H+1/H+3/H+5 maturity.
+- Verify each file's source URL, retrieval time, filename date, embedded DATE1/session date, schema, row counts, duplicate keys, ISIN/symbol continuity and SHA-256. Preserve raw originals and append an immutable manifest.
+- A download attempt or URL pattern is not evidence of acquisition. A file is VERIFIED only after bytes are retrieved and the checks above pass. If NSE blocks access or the file is unavailable, record the exact attempt and mark the affected session/week BLOCKED/UNKNOWN; do not fabricate, relabel, substitute or silently skip a session.
+- This rule applies to every year/month/week rolling evaluation and runs in parallel with current high-impact research tasks. No Engine A–E/CORE-672 rebuild, no production selector/ranking changes, no production workflow dispatch or merge without separate authorization. ₹0 spend.
