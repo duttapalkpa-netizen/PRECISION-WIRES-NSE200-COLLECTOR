@@ -1,34 +1,40 @@
-# PRECISION-WIRES Research Verification 106 — Part-74
+# PRECISION-WIRES Research Verification 106 — Part-74 (Correction: Library file located)
 Date: 19-Dec-2026 (Asia/Kolkata)
-Scope: official 18-Dec-2026 NSE CM raw-source acquisition and next matured-cutoff readiness; Rank 31–50 shadow-only.
+Scope: verify user-saved 18-Dec full bhavcopy, calculate byte hash, structural QA, and retain separate-source provenance boundaries.
 
-## Mandatory continuity preflight / reuse
-- Read current Master Continuity Ledger (blob SHA `316c5877b8a31467a54e310645ea6ca69c40503b`) through Part-73.
-- Read Part-73 report and manifest. Reused Run #553 / artifact 17138800063 and Run #614 / artifact 17294002956; no 200-session rebuild, no Engine A–E / CORE-672 rerun, no selector, RANKING_SCORE, +1 PRESSURE_FADE or Production Top-30 change.
-- Part-73's only non-overlap matured cutoff was 2026-12-11 (99/100 overlap with prior cutoffs). Its Rank 31–50 H3+10 was 4/20 (20%), H5+20 1/20 (5%), H1+5 2/20 (10%); shadow cohort remains non-production.
-- Current GitHub latest workflow run observed: #3495 / run ID 50450153876, workflow `.github/workflows/persist_imf_emde_panel.yml`, commit `e2c84188e6f9a754433dc1702ed97078ad3a3a46`, conclusion FAILURE. It is the unrelated IMF panel persistence workflow; no NSE market-data evidence or new matured cutoff is produced by that run.
+## Continuity / reuse
+- Re-read Master Continuity Ledger and Parts 71–73. Reused Run #553 / artifact 17138800063 and Run #614 / artifact 17294002956. No 200-session rebuild, no Engine A–E / CORE-672 rerun, no production selector/ranking change.
+- Correcting the earlier Part-74 blocker: the Library search initially missed the file, but a subsequent search located `2026-12-18_Full_Bhavcopy.csv`. The earlier statement that no 18-Dec bhavcopy was present is superseded by this correction.
 
-## Official NSE listing verification
-The official NSE All Reports page lists the following 18-Dec-2026 CM files:
-- Full Bhavcopy and Security Deliverable data: `sec_bhavdata_full_18122026.csv` (395.53 KB).
-- Security-wise Delivery Positions: `MTO_18122026.DAT` (129.21 KB).
-- CM-UDiFF Common Bhavcopy Final: `BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip` (204.86 KB).
-Official discovery page: https://www.nseindia.in/all-reports
+## Located Library file
+- Name: `2026-12-18_Full_Bhavcopy.csv`
+- Library file id: `libfile_b1c2f7f5d5a88191badeb1bb3933ea50`
+- File id: `file_0000000075d48211a659bb48a7bcd8dd`
+- Library created_at: `2026-12-19T06:29:17Z` (this is Library ingestion time, not claimed as NSE retrieval time).
+- Exact byte size: 405,026
+- SHA-256: `f483a67f0bff49c691be457e2910642993dd1d942a0584563191ac7b1f146ed2`
+- Parsed rows: 3,582; columns: 15; every DATE1 value is 18-Dec-2026.
+- Series counts: EQ 2,803; SM 358; BE 175; ST 95; GS 56; GB 38; BZ 31; IV 15; RR 6; E1 5.
+- Embedded delivery fields `DELIV_QTY` and `DELIV_PER` are present in this file.
 
-## Acquisition result / provenance boundary
-- The official listing is verified, but the original 18-Dec raw bytes could not be retrieved in this execution environment. NSE All Reports page access returned a regional temporary-unavailable message and direct archive retrieval did not yield file bytes.
-- Therefore no retrieval timestamp, byte count, row count, file SHA-256, ZIP SHA-256, decompressed CSV hash, or row-level QA is asserted for these 18-Dec files.
-- The Library contains the 17-Dec full bhavcopy, not the required 18-Dec original bytes. The processed Run #614 panel is not a substitute for raw-source provenance.
-- Acquisition status: `OFFICIAL_LISTING_CONFIRMED__RAW_BYTES_NOT_ACQUIRED__HASH_AND_ROW_QA_NOT_RUN`.
+## Structural QA
+- PASS: file readable as CSV; 3,582 data rows; 15 expected fields; no blank symbols.
+- PASS: all 3,582 rows have DATE1 = 18-Dec-2026.
+- PASS: duplicate SYMBOL+SERIES+DATE1 keys = 0.
+- PASS: all 10 core numeric fields parse without errors or negative values.
+- PASS: LOW_PRICE <= HIGH_PRICE for all rows; CLOSE_PRICE is within the low/high range for all rows.
+- PASS: delivery dash markers are paired; 206 rows have `-` in both DELIV_QTY and DELIV_PER; no malformed non-dash delivery values.
+- Structural/row-level file QA = PASS.
 
-## Matured-cutoff readiness
-- As of 19-Dec-2026, the 11-Dec cutoff already has five subsequent trading sessions (14–18 Dec) and is the latest matured H+5 cutoff evidenced by Part-73.
-- Cutoffs after 11-Dec have not yet accumulated five subsequent trading sessions; therefore no additional matured H+5 cutoff is presently available. Do not label 12–18 Dec as matured.
-- New 18-Dec session can be added to the raw session spine only after its official original bytes are obtained and hashed. It does not itself create a matured forward-outcome cutoff.
-- Rank 31–50 stays shadow-only; require a genuinely new matured cutoff and later multi-cutoff independent validation. Production Top-30 unchanged.
+## Provenance and separate delivery file boundary
+- The file is now located, byte-hashed and structurally QA-checked. However, the Library record does not by itself establish the original NSE download URL, retrieval receipt/time, or original-source byte identity. Those provenance fields remain UNKNOWN until source receipt or byte-for-byte official comparison is available.
+- Separate official Security-wise Delivery Positions file `MTO_18122026.DAT` has not been located in Library in this search. This is NOT a blocker for the embedded delivery columns in the located full bhavcopy, but separate MTO reconciliation remains pending.
+- The CM-UDiFF zip listing remains a distinct official file; no claim is made that this CSV is byte-identical to that zip's decompressed contents.
 
-## Invariants
-₹0 spend; free official public sources only; no synthetic rows, fabricated timestamps, guessed file hashes, paid APIs, external contact, engine rebuild, production promotion, or selector/ranking changes.
+## Cutoff / production decision
+- Part-73 established 11-Dec-2026 as the latest matured H+5 cutoff. The 18-Dec file is a market session input, not a matured forward-outcome cutoff. No new matured H+5 result is claimed in this correction.
+- Rank 31–50 remains shadow-only; Production Top-30 unchanged. No selector, RANKING_SCORE, +1 PRESSURE_FADE, Engine A–E or CORE-672 changes.
+- ₹0 spend; no paid APIs, synthetic rows, fabricated timestamps or external contact.
 
-## Decision
-`PART74_OFFICIAL_18DEC_FILES_LISTED_BUT_RAW_BYTES_UNAVAILABLE__NO_SHA256_OR_SESSION_MANIFEST_ADMISSION__NO_NEW_MATURED_H5_CUTOFF_AFTER_11DEC__RANK31_50_SHADOW_ONLY__TOP30_UNCHANGED`
+## Updated decision
+`PART74_LIBRARY_18DEC_FULL_BHAVCOPY_LOCATED__SHA256_AND_STRUCTURAL_QA_PASS__ORIGINAL_NSE_RECEIPT_AND_SEPARATE_MTO_RECONCILIATION_UNKNOWN__NO_NEW_MATURED_H5_CUTOFF__RANK31_50_SHADOW_ONLY__TOP30_UNCHANGED`
