@@ -1,0 +1,43 @@
+{
+  "part": "106-Part-90",
+  "branch": "audit/part90-library-session-coverage",
+  "ledger_blob_sha": "8b45b4c1c1ef2a296e5f746e8b12ef24061ef9ec",
+  "archives": [
+    {
+      "name": "Reports-Archives-Multiple-15122025.zip",
+      "sha256": "f1e01c54a47e6338c0c79258a835ffd6c7c50cbb4f55ec33c368448ce1746451",
+      "member_dates": [
+        "2025-12-15"
+      ]
+    },
+    {
+      "name": "Reports-Archives-Multiple-16122025.zip",
+      "sha256": "00780f3698b8d19c9b6da1d24f8f8ac0cb8eaed8ac476ca59e21d3925378a194",
+      "member_dates": [
+        "2025-12-16"
+      ]
+    },
+    {
+      "name": "Reports-Archives-Multiple-17112025.zip",
+      "sha256": "7f02e29699ead449e37aaee64b4751dbce0fd701bee3aba0087e457bbb934641",
+      "member_dates": [
+        "2025-11-17"
+      ]
+    },
+    {
+      "name": "Reports-Archives-Multiple-18112025.zip",
+      "sha256": "f7f61347f577d7432ec2e3fe7eeb8f31e16d4722572793b54cdb2c7298ddceb9",
+      "member_dates": [
+        "2025-11-18"
+      ]
+    },
+    {
+      "name": "Reports-Archives-Multiple-19122025.zip",
+      "sha256": "b323843e9acf65234bde87670f5de52f6d78bdfb3416c7c3c93b25191474fcb8",
+      "member_dates": [
+        "2025-12-19"
+      ]
+    }
+  ],
+  "decision": "PARTIAL_LIBRARY_INVENTORY_PASS__JAN2026_WEEK1_BACKTEST_BLOCKED_NOT_RUN"
+}
