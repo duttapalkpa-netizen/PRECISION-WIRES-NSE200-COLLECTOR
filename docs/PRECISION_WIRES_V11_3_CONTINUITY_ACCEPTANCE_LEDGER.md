@@ -4671,3 +4671,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Detailed per-session reconciliation manifest saved in Library and GitHub: `qa/results/part94_raw_session_recovery_manifest_20261219.json`; SHA-256 `bc99b6a201b7f9dbbdd8c6f76592a6bb6cca314d3fd9c64bb31b9e96c3402520`. Library copies of report, QA and manifest are preserved under `/PRECISION-WIRES/Research-Verification-106/`.
 
 - GitHub manifest read-back verified as valid JSON with 198 verified session records and 2 UNKNOWN records; GitHub blob SHA `ca4de33725453cfb86c6db1e19473b5673fd363e`. No truncated payload accepted.
+
+
+## Research Verification 106 — Part-95 (19-Dec-2026)
+- Mandatory continuity preflight PASS: re-read Part-94 branch ledger/report/QA/198-of-200 manifest and inspected Library inventory metadata. No repeated raw checks, 200-session rebuild or Engine A–E/CORE-672 rebuild.
+- Exact Library inventory audit found neither `Reports-Archives-Multiple-01022026.zip` nor `Reports-Archives-Multiple-08112026.zip` among 1,067 retained metadata entries.
+- Official NSE full-bhavcopy endpoint attempts for `sec_bhavdata_full_01022026.csv` and `sec_bhavdata_full_08112026.csv` returned no retrievable payload: web reader inaccessible; direct downloader failed. Bytes received 0; no new hash/DATE1 claim.
+- Sunday-date guard: NSE CM circular NSE/CMTR/76941 confirms live Muhurat session on 08-Nov-2026. NSE/COM/72351 confirms 01-Feb-2026 live trading for Commodity Derivatives only; it does not independently prove CM full-bhavcopy availability. Do not exclude or relabel either date based only on weekday.
+- Consolidated raw status unchanged at 198/200 verified; two UNKNOWN remain (2026-02-01 expected 349,303 bytes, SHA-256 18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247; 2026-11-08 expected 387,893 bytes, SHA-256 0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8).
+- Fixed Rolling Backtest remains NOT_READY; continue source recovery and PIT universe/session-spine acceptance. Preserve frozen weekly cutoffs, >=20 verified warm-up sessions, PIT/ISIN and source vintage, matured H+1/H+3/H+5, raw/eligible separation, exact Decimal/integer reconciliation, and gross target-touch separate from cost-aware replay.
+- Report: docs/RESEARCH_VERIFICATION_106_PART95_FINAL_TWO_RAW_FILES_RECOVERY_20261219.md; QA: qa/results/part95_final_two_raw_files_recovery_qa_20261219.json.
+- Decision: PART95_TWO_SOURCE_ARCHIVES_NOT_IN_LIBRARY__OFFICIAL_ENDPOINT_RETRIEVAL_BLOCKED__198_OF_200_RETAINED__NO_BACKTEST.
+- ₹0; no synthetic rows, date relabelling, guessed mapping, forward-fill, paid API, external contact, workflow dispatch or production change. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. UNKNOWN is neither PASS nor FAIL.
