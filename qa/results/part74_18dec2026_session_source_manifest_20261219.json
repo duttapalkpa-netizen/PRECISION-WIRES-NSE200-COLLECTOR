@@ -1,0 +1,43 @@
+{
+  "schema": "PRECISION-WIRES-PART74-SESSION-SOURCE-ACQUISITION-STATUS-v1",
+  "part": "106-Part-74",
+  "date": "2026-12-19",
+  "target_session": "2026-12-18",
+  "official_listing_url": "https://www.nseindia.in/all-reports",
+  "sources": [
+    {
+      "role": "full_bhavcopy_and_security_deliverable",
+      "filename": "sec_bhavdata_full_18122026.csv",
+      "listed_size_kb": 395.53,
+      "listing_status": "CONFIRMED",
+      "raw_bytes_acquired": false,
+      "sha256": null,
+      "row_count": null,
+      "qa_status": "NOT_RUN"
+    },
+    {
+      "role": "security_wise_delivery_positions",
+      "filename": "MTO_18122026.DAT",
+      "listed_size_kb": 129.21,
+      "listing_status": "CONFIRMED",
+      "raw_bytes_acquired": false,
+      "sha256": null,
+      "row_count": null,
+      "qa_status": "NOT_RUN"
+    },
+    {
+      "role": "cm_udiff_common_bhavcopy_final",
+      "filename": "BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+      "listed_size_kb": 204.86,
+      "listing_status": "CONFIRMED",
+      "raw_bytes_acquired": false,
+      "sha256": null,
+      "decompressed_csv_sha256": null,
+      "row_count": null,
+      "qa_status": "NOT_RUN"
+    }
+  ],
+  "admission_decision": "NOT_ADMITTED_RAW_BYTES_UNAVAILABLE",
+  "retrieval_timestamp": null,
+  "note": "Null hashes/counts are intentionally unknown, not zero. Official page listing confirmed; original bytes not obtained."
+}
