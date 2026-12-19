@@ -1,0 +1,26 @@
+{
+  "part": "106-Part88/89",
+  "date": "2026-12-19",
+  "library_2026_archives_found": true,
+  "examples": [
+    "Reports-Archives-Multiple-05082026.zip",
+    "Reports-Archives-Multiple-10082026.zip",
+    "Reports-Archives-Multiple-11092026.zip",
+    "Reports-Archives-Multiple-12092026.zip",
+    "Reports-Archives-Multiple-14082026.zip",
+    "Reports-Archives-Multiple-18092026.zip",
+    "Reports-Archives-Multiple-26082026.zip",
+    "Reports-Archives-Multiple-27082026.zip",
+    "Reports-Archives-Multiple-28082026.zip",
+    "BhavCopy_NSE_CM_0_0_0_20261105_F_0000.csv.zip",
+    "BhavCopy_NSE_CM_0_0_0_20261106_F_0000.csv.zip",
+    "BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip"
+  ],
+  "part33_manifest_dates": "2026-02-01..2026-11-20",
+  "part33_session_count": 200,
+  "jan2026_member_inventory": "NOT_COMPLETED",
+  "dec2025_warmup": "NOT_VERIFIED",
+  "backtest": "BLOCKED_NOT_RUN",
+  "production_change": false,
+  "engine_rebuild": false
+}
