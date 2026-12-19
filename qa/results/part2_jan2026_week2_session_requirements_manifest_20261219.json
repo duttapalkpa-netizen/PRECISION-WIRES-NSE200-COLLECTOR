@@ -1,0 +1,62 @@
+{
+  "schema": "PRECISION-WIRES-JAN2026-WEEK2-REQUIRED-SESSION-MANIFEST-v1",
+  "created_date": "2026-12-19",
+  "window": "2026-01-05..2026-01-09",
+  "status": "REQUIREMENTS_FROZEN__NO_RAW_FILES_ACQUIRED",
+  "required_sessions": {
+    "warmup_20": [
+      "2025-12-05",
+      "2025-12-08",
+      "2025-12-09",
+      "2025-12-10",
+      "2025-12-11",
+      "2025-12-12",
+      "2025-12-15",
+      "2025-12-16",
+      "2025-12-17",
+      "2025-12-18",
+      "2025-12-19",
+      "2025-12-22",
+      "2025-12-23",
+      "2025-12-24",
+      "2025-12-26",
+      "2025-12-29",
+      "2025-12-30",
+      "2025-12-31",
+      "2026-01-01",
+      "2026-01-02"
+    ],
+    "target_5": [
+      "2026-01-05",
+      "2026-01-06",
+      "2026-01-07",
+      "2026-01-08",
+      "2026-01-09"
+    ],
+    "forward_5": [
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-15",
+      "2026-01-16"
+    ]
+  },
+  "counts": {
+    "warmup": 20,
+    "target": 5,
+    "forward": 5,
+    "total": 30
+  },
+  "per_session_acceptance": [
+    "official NSE source URL",
+    "retrieval timestamp/receipt",
+    "original filename and date",
+    "raw byte count",
+    "SHA-256",
+    "schema and unique DATE1",
+    "row count and duplicate-key QA",
+    "SYMBOL+SERIES/ISIN reconciliation",
+    "point-in-time eligibility evidence"
+  ],
+  "backtest_gate": "Do not run until all 30 sessions, PIT universe/ISIN continuity and matured H+1/H+3/H+5 labels are VERIFIED"
+}
