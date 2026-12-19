@@ -12,8 +12,10 @@
     "processed_panel_sha256": "bfe1c0ae7d89c977d3ec32f85af83379ff85394473f2ce5b1ce99e94acfd32dd"
   },
   "outputs": {
-    "report_sha256": "PENDING_READBACK",
-    "qa_sha256": "PENDING_READBACK"
+    "report_sha256": "PENDING_INDEPENDENT_SHA256",
+    "qa_sha256": "PENDING_INDEPENDENT_SHA256",
+    "report_git_blob_sha1": "0fb7cd4bb9e3bc4768b2a7ad6dfd9a4cad4b2a03",
+    "qa_git_blob_sha1": "73c5d7814772e2d06b8cf0a1180f3a255a353cf1"
   },
   "status": "PROTOCOL_ONLY_BACKTEST_NOT_RUN",
   "checks": {
@@ -21,5 +23,11 @@
     "workflow_dispatch": false,
     "merge": false,
     "engine_rebuild": false
+  },
+  "readback": {
+    "report": "GITHUB_FETCH_PASS",
+    "qa": "GITHUB_FETCH_PASS",
+    "manifest": "GITHUB_FETCH_PASS",
+    "ledger_main": "GITHUB_FETCH_PASS"
   }
 }
