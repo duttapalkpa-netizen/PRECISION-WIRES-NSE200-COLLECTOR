@@ -4665,3 +4665,13 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART90_LIBRARY_INDEX_AND_FIVE_ZIP_MEMBER_AUDIT_PARTIAL_PASS__JAN2026_WEEK1_BACKTEST_BLOCKED_NOT_RUN__NO_PRODUCTION_CHANGE.
 - Next priority: complete December-2025 prior-session archive inspection; search remaining Library content for January raw sessions and alternative archive names; verify PIT identity and matured forward sessions; only then run the frozen weekly evaluation.
 - ₹0, free official sources only. No synthetic rows, fabricated timestamps, paid APIs, external contact, workflow dispatch, merge, production change, selector/ranking change, or Engine A–E/CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 106 — Part-90 result supplement (19-Dec-2026)
+- Corrected the incomplete Part-90 Library inventory: `NSE_MASTER_DATA_1.xlsx` contains an NSE equity Bhavcopy sheet with 666,867 rows, 208 DATE1 values spanning 2025-12-01 to 2026-10-05. Workbook SHA-256 `d98a484dfe32474cf9a31d7a21c95dadaaafa543185d2c0790ab0d794097e676`.
+- Extracted five Week-1 cutoff dates (2026-01-01, 01-02, 01-05, 01-06, 01-07), 20 preceding observed sessions (2025-12-03 to 2025-12-31), and forward data through 2026-01-14. 2,453 distinct EQ symbols in the Dec/Jan extracted window.
+- Provisional pooled gross target-touch baseline (cutoff CLOSE to subsequent HIGH within horizon): H+1 +2/+5/+10/+15/+20 = 3,601/653/116/49/2 of 11,914 observations (30.2249/5.4809/0.9736/0.4113/0.0168%); H+3 = 5,259/1,516/381/168/70 of 11,891 (44.2267/12.7491/3.2041/1.4128/0.5887%); H+5 = 5,724/1,949/560/229/95 of 11,873 (48.2102/16.4154/4.7166/1.9287/0.8001%).
+- This is a market-wide EQ-universe baseline, NOT the frozen PRECISION-WIRES selector backtest. Workbook lacks per-session NSE retrieval/vintage evidence, PIT membership and ISIN continuity; no frozen selector candidate list/predictions were available. Symbol-only matching; gross high-touch only; no costs, stops, circuits, liquidity or corporate-action adjustment. Formal strategy precision/recall and cost-aware replay remain NOT_ESTABLISHED.
+- Updated Part-90 report and added QA/manifest: `docs/RESEARCH_VERIFICATION_106_PART90_LIBRARY_SESSION_COVERAGE_20261219.md`; `qa/results/part90_jan2026_w1_target_touch_qa_20261219.json`; `qa/results/part90_jan2026_w1_target_touch_manifest_20261219.json`.
+- Decision: PART90_LIBRARY_WORKBOOK_JAN2026_WEEK1_PROVISIONAL_MARKET_WIDE_TARGET_TOUCH_CALCULATED__NOT_SELECTOR_BACKTEST__FORMAL_ACCEPTANCE_BLOCKED__NO_PRODUCTION_CHANGE.
+- No Engine A–E/CORE-672 rebuild, selector/ranking change, workflow dispatch, merge or production integration. ₹0 spend; UNKNOWN is neither PASS nor FAIL.
