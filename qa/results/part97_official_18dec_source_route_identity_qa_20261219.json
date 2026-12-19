@@ -1,0 +1,85 @@
+{
+  "part": "Research Verification 106 Part-97",
+  "date": "2026-12-19",
+  "status": "PARTIAL_OFFICIAL_SOURCE_ROUTE_CONFIRMED_RAW_ACQUISITION_BLOCKED",
+  "decision": "PART97_OFFICIAL_CATALOGUE_ROUTE_CONFIRMED__RAW_PAYLOADS_NOT_ACQUIRED__365_EQ_ISIN_GAPS_REMAIN_UNKNOWN",
+  "continuity_preflight": "PASS",
+  "reused": [
+    "Part96 ledger",
+    "Part95 report and QA",
+    "Part74 18-Dec source manifest",
+    "Part75 18-Dec parity QA",
+    "Part79 source triage QA",
+    "Part80 PIT readiness manifest",
+    "2026-12-18_Full_Bhavcopy.csv"
+  ],
+  "full_bhavcopy": {
+    "bytes": 405026,
+    "sha256": "f483a67f0bff49c691be457e2910642993dd1d942a0584563191ac7b1f146ed2",
+    "rows": 3582,
+    "columns": 15,
+    "eq_rows": 2803,
+    "internal_parity": "PASS_2803_OF_2803"
+  },
+  "identity": {
+    "isin_present": 2438,
+    "isin_missing": 365,
+    "coverage_pct": 86.9782,
+    "status": "365_UNKNOWN_NO_GUESSED_MAPPING"
+  },
+  "official_catalogue": {
+    "full_bhavcopy": "sec_bhavdata_full_18122026.csv listed",
+    "cm_udiff": "BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip listed",
+    "mii_nse_listed": {
+      "filename": "NSE_CM_security_18122026.csv.gz",
+      "listed_size": "1.24 MB",
+      "scope": "NSE Listed securities"
+    },
+    "mii_expanded": {
+      "filename": "NSE_CM_security_18122026.csv.gz",
+      "listed_size": "1.51 MB",
+      "scope": "NSE Listed and BSE Exclusive securities"
+    },
+    "mto": {
+      "filename": "MTO_18122026.DAT",
+      "listed_size": "129.21 KB",
+      "scope": "Security-wise Delivery Positions"
+    },
+    "sources": [
+      "https://www.nseindia.in/all-reports",
+      "https://www.nseindia.in/all-reports-derivatives",
+      "https://nsearchives.nseindia.com/content/circulars/MSD60315.pdf"
+    ]
+  },
+  "retrieval_attempts": {
+    "mii": "web-reader inaccessible; downloader did not return payload",
+    "mto": "web-reader inaccessible; downloader did not return payload",
+    "udiff": "web-reader inaccessible; downloader did not return payload",
+    "bytes_received": 0,
+    "hashes_computed": 0
+  },
+  "gates": {
+    "official_catalogue_existence": "PASS",
+    "mii_route": "PASS",
+    "mii_scope_distinction": "PASS",
+    "raw_mii": "NOT_ACQUIRED",
+    "raw_mto": "NOT_ACQUIRED",
+    "raw_udiff": "NOT_ACQUIRED",
+    "pit_universe": "BLOCKED",
+    "fixed_rolling_backtest": "NOT_READY"
+  },
+  "invariants": {
+    "synthetic_rows": false,
+    "guessed_mapping": false,
+    "fabricated_timestamps": false,
+    "forward_fill": false,
+    "date_relabeling": false,
+    "workflow_dispatch": false,
+    "production_changes": false,
+    "paid_api": false,
+    "external_contact": false,
+    "spend_inr": 0,
+    "engine_A_E_rebuilt": false,
+    "core672_rebuilt": false
+  }
+}
