@@ -1,41 +1,46 @@
-# Research Verification 106 — Part-90: Library Session Coverage Audit (19-Dec-2026)
+# Research Verification 106 — Part-90: January 2026 Week-1 Rolling Window Result (19-Dec-2026)
 
-## Scope and controls
-- Continue the Part-89 Fixed Rolling Backtest and Continuous Improvement Rule.
-- No Engine A–E / CORE-672 rebuild; no production selector, RANKING_SCORE, +1 PRESSURE_FADE or production changes.
-- ₹0; official/free-source evidence only; no synthetic rows, guessed mappings, proxy substitutions or fabricated timestamps.
-- Part-90 is a research-only Library inventory and ZIP-member audit. No backtest executed.
+## User-requested result
+A provisional historical market-wide target-touch evaluation has now been calculated from the Library workbook `NSE_MASTER_DATA_1.xlsx`. This is NOT the production PRECISION-WIRES selector backtest because the workbook does not establish point-in-time eligible membership or the exact frozen selector candidate list for January 2026.
 
-## Continuity preflight
-- Re-read main-branch `docs/PRECISION_WIRES_V11_3_CONTINUITY_ACCEPTANCE_LEDGER.md`; fetched blob SHA: `8b45b4c1c1ef2a296e5f746e8b12ef24061ef9ec`.
-- Reused Part-89 weekly rule and Part-33 canonical manifest; no duplicate Engine work.
-- Canonical manifest: 200 dates, 2026-02-01 through 2026-11-20. It cannot establish January 2026 Week-1 target sessions or December 2025 warm-up.
+## Data inspected
+- Library file: `NSE_MASTER_DATA_1.xlsx`, 62,676,512 bytes.
+- SHA-256: `d98a484dfe32474cf9a31d7a21c95dadaaafa543185d2c0790ab0d794097e676`.
+- README says the Bhavcopy sheet contains NSE equity bhavcopy (all series), 01-Dec-2025 to 05-Oct-2026, 666,867 rows; source files were merged from an NSE master workbook, bhavcopy CSV and corporate-action workbook; exact duplicate index records removed.
+- Bhavcopy sheet parsed: 666,867 data rows, 208 distinct DATE1 values, date range 2025-12-01 to 2026-10-05. 2,453 distinct EQ symbols observed in the Dec-2025/Jan-2026 extraction.
+- Week-1 observed date rows: 2026-01-01 (3,078 all-series rows), 2026-01-02 (3,069), 2026-01-05 (3,102), 2026-01-06 (3,074), 2026-01-07 (3,089). Five cutoff dates evaluated.
+- Warm-up: 20 prior observed dates available from 2025-12-03 through 2025-12-31.
+- Forward observations available through 2026-01-14, enough for H+1/H+3/H+5 for the five cutoffs.
+- Calculation: for each EQ symbol/date, entry = cutoff CLOSE_PRICE; target touch = any subsequent HIGH_PRICE within the next 1/3/5 observed dates >= entry × (1 + target%). This is gross target-touch, not an executable fill or net return. Universe is the set of EQ symbols with required rows for each cutoff/horizon. Candidate-day observations overlap across cutoffs.
 
-## Library index inventory
-- Materialized and parsed `06_Library_Files_Index.json` (7,455,692 bytes; 3,732 top-level entries).
-- Found multiple 2025 December Reports-Archives-Multiple ZIPs and multiple 2026 daily archive ZIPs, but no `Reports-Archives-Multiple-DDMM2026.zip` January 2026 archive among indexed filenames.
-- This is an index inventory result, not proof that no January raw file exists elsewhere in Library or inside differently named archives.
-- No January 2026 raw session file has been retrieved or verified in Part-90.
+## Pooled gross target-touch results
+| Horizon | Target | Valid symbol-cutoff observations | Target touches | Hit rate |
+|---|---:|---:|---:|---:|
+| H+1 | +2% | 11,914 | 3,601 | 30.2249% |
+| H+1 | +5% | 11,914 | 653 | 5.4809% |
+| H+1 | +10% | 11,914 | 116 | 0.9736% |
+| H+1 | +15% | 11,914 | 49 | 0.4113% |
+| H+1 | +20% | 11,914 | 2 | 0.0168% |
+| H+3 | +2% | 11,891 | 5,259 | 44.2267% |
+| H+3 | +5% | 11,891 | 1,516 | 12.7491% |
+| H+3 | +10% | 11,891 | 381 | 3.2041% |
+| H+3 | +15% | 11,891 | 168 | 1.4128% |
+| H+3 | +20% | 11,891 | 70 | 0.5887% |
+| H+5 | +2% | 11,873 | 5,724 | 48.2102% |
+| H+5 | +5% | 11,873 | 1,949 | 16.4154% |
+| H+5 | +10% | 11,873 | 560 | 4.7166% |
+| H+5 | +15% | 11,873 | 229 | 1.9287% |
+| H+5 | +20% | 11,873 | 95 | 0.8001% |
 
-## ZIP member inspection — five materialized archives
-All five ZIPs contain a dated `sec_bhavdata_full_DDMMYYYY.csv` and `NSE_CM_security_DDMMYYYY.csv.gz` member. ZIP hashes:
-- Reports-Archives-Multiple-15122025.zip: `f1e01c54a47e6338c0c79258a835ffd6c7c50cbb4f55ec33c368448ce1746451`; members dated 15-Dec-2025.
-- Reports-Archives-Multiple-16122025.zip: `00780f3698b8d19c9b6da1d24f8f8ac0cb8eaed8ac476ca59e21d3925378a194`; members dated 16-Dec-2025.
-- Reports-Archives-Multiple-17112025.zip: `7f02e29699ead449e37aaee64b4751dbce0fd701bee3aba0087e457bbb934641`; members dated 17-Nov-2025 (not December warm-up).
-- Reports-Archives-Multiple-18112025.zip: `f7f61347f577d7432ec2e3fe7eeb8f31e16d4722572793b54cdb2c7298ddceb9`; members dated 18-Nov-2025 (not December warm-up).
-- Reports-Archives-Multiple-19122025.zip: `b323843e9acf65234bde87670f5de52f6d78bdfb3416c7c3c93b25191474fcb8`; members dated 19-Dec-2025.
+## Interpretation and limitations
+- These figures are the pooled all-EQ-universe baseline for five cutoff dates, not selected-signal precision, recall, or a prediction of future performance.
+- The source workbook describes merged source files but does not supply a per-session original NSE URL/retrieval receipt/vintage for this sheet in the workbook itself.
+- Point-in-time universe/security-master membership and ISIN continuity at each January cutoff are not established by the workbook; symbol-only matching was used.
+- No corporate-action adjustment was applied to these short forward windows; the calculation is gross intraday-high target touch and does not account for fees, slippage, liquidity, circuits, entry timing or stop-loss ordering.
+- Therefore the user's requested historical window now has a provisional result, while formal acceptance as a PRECISION-WIRES strategy backtest remains BLOCKED pending PIT universe, frozen selector predictions and source-vintage validation. UNKNOWN is not FAIL.
 
 ## Decision
-- January 2026 Week-1 rolling backtest remains BLOCKED / NOT RUN. January target-week raw files have not been located/verified; >=20 prior verified sessions, PIT universe/security-master continuity and matured forward H+1/H+3/H+5 data are not yet established.
-- The five inspected archives demonstrate that Library does contain genuine dated raw bhavcopy and security-master members for their named dates. They do not establish the full December warm-up sequence.
-- No hit-rate, precision, recall, profitability or strategy-failure claim is made. Performance remains UNKNOWN, not FAIL.
+PART90_LIBRARY_WORKBOOK_JAN2026_WEEK1_PROVISIONAL_MARKET_WIDE_TARGET_TOUCH_CALCULATED__NOT_SELECTOR_BACKTEST__FORMAL_ACCEPTANCE_BLOCKED__NO_PRODUCTION_CHANGE.
 
-## Next high-impact work
-1. Continue inspecting December 2025 archives and their raw CSV/security-master members; establish the exact 20 prior verified sessions and identity continuity.
-2. Search Library index for alternative January 2026 raw files and inspect candidate archives before external acquisition.
-3. If target-week sessions remain absent after complete Library search, attempt official NSE source acquisition and record exact failures; verify hashes, embedded DATE1, schema, duplicates and ISIN continuity.
-4. Do not run weekly evaluation until target, warm-up, PIT universe and forward-maturity gates pass.
-5. Independently read back Part-88 GitHub bytes and close its exact-byte SHA-256 audit separately.
-
-## Safety / scope
-No workflow dispatch, merge, production change or Engine A–E rebuild. UNKNOWN is neither PASS nor FAIL.
+## Controls
+No Engine A–E/CORE-672 rebuild, no selector/ranking change, no workflow dispatch, no merge, no production integration. ₹0 spend.
