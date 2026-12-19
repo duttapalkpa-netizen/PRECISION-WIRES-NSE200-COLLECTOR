@@ -1,0 +1,30 @@
+{
+  "schema": "PRECISION_WIRES_PART89_WEEKLY_ROLLING_BACKTEST_GATE_MANIFEST_v1",
+  "date": "2026-12-19",
+  "branch": "audit/part89-weekly-rolling-backtest-gate",
+  "report_path": "docs/RESEARCH_VERIFICATION_106_PART89_WEEKLY_ROLLING_BACKTEST_JAN2026_W1_20261219.md",
+  "qa_path": "qa/results/part89_weekly_rolling_backtest_jan2026_w1_qa_20261219.json",
+  "manifest_path": "qa/results/part89_weekly_rolling_backtest_jan2026_w1_manifest_20261219.json",
+  "inputs_reused": [
+    "main/docs/PRECISION_WIRES_V11_3_CONTINUITY_ACCEPTANCE_LEDGER.md through Part-88",
+    "Library PRECISION_WIRES_RESEARCH_ONLY_CANONICAL_200_SESSION_SHA256_MANIFEST_20261216.json",
+    "Library PRECISION_WIRES_RESEARCH_ONLY_CANONICAL_200_SESSION_QA_20261216.json",
+    "audit/part88-dual-population-shadow Part-88 report and seven files"
+  ],
+  "findings": {
+    "canonical_session_span": "2026-02-01..2026-11-20",
+    "jan2026_week1": "BLOCKED_NOT_RUN",
+    "part88_hash_readback": "PARTIAL"
+  },
+  "sha256_policy": "Do not claim independent SHA-256 for GitHub read-back bytes until exact fetched bytes are materialized and hashed.",
+  "invariants": [
+    "₹0",
+    "official/free sources only",
+    "no synthetic data",
+    "no Engine A–E rebuild",
+    "no CORE-672 rebuild",
+    "no production changes",
+    "no workflow dispatch",
+    "UNKNOWN is neither PASS nor FAIL"
+  ]
+}
