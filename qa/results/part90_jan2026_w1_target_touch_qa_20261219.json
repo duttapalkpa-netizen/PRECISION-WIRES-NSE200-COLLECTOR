@@ -1,0 +1,142 @@
+{
+  "part": "106-Part-90",
+  "status": "PROVISIONAL_MARKET_WIDE_TARGET_TOUCH_CALCULATED__FORMAL_SELECTOR_BACKTEST_BLOCKED",
+  "source_file": "NSE_MASTER_DATA_1.xlsx",
+  "source_sha256": "d98a484dfe32474cf9a31d7a21c95dadaaafa543185d2c0790ab0d794097e676",
+  "bhavcopy_rows": 666867,
+  "distinct_dates": 208,
+  "range": [
+    "2025-12-01",
+    "2026-10-05"
+  ],
+  "distinct_eq_symbols_in_window": 2453,
+  "cutoff_dates": [
+    "2026-01-01",
+    "2026-01-02",
+    "2026-01-05",
+    "2026-01-06",
+    "2026-01-07"
+  ],
+  "warmup_sessions": 20,
+  "warmup_range": [
+    "2025-12-03",
+    "2025-12-31"
+  ],
+  "forward_data_through": "2026-01-14",
+  "method": "entry cutoff CLOSE_PRICE; touch if any next-session HIGH_PRICE >= entry*(1+target)",
+  "metrics": [
+    {
+      "horizon": "H+1",
+      "target_pct": 2,
+      "valid": 11914,
+      "touches": 3601,
+      "rate_pct": 30.2249
+    },
+    {
+      "horizon": "H+1",
+      "target_pct": 5,
+      "valid": 11914,
+      "touches": 653,
+      "rate_pct": 5.4809
+    },
+    {
+      "horizon": "H+1",
+      "target_pct": 10,
+      "valid": 11914,
+      "touches": 116,
+      "rate_pct": 0.9736
+    },
+    {
+      "horizon": "H+1",
+      "target_pct": 15,
+      "valid": 11914,
+      "touches": 49,
+      "rate_pct": 0.4113
+    },
+    {
+      "horizon": "H+1",
+      "target_pct": 20,
+      "valid": 11914,
+      "touches": 2,
+      "rate_pct": 0.0168
+    },
+    {
+      "horizon": "H+3",
+      "target_pct": 2,
+      "valid": 11891,
+      "touches": 5259,
+      "rate_pct": 44.2267
+    },
+    {
+      "horizon": "H+3",
+      "target_pct": 5,
+      "valid": 11891,
+      "touches": 1516,
+      "rate_pct": 12.7491
+    },
+    {
+      "horizon": "H+3",
+      "target_pct": 10,
+      "valid": 11891,
+      "touches": 381,
+      "rate_pct": 3.2041
+    },
+    {
+      "horizon": "H+3",
+      "target_pct": 15,
+      "valid": 11891,
+      "touches": 168,
+      "rate_pct": 1.4128
+    },
+    {
+      "horizon": "H+3",
+      "target_pct": 20,
+      "valid": 11891,
+      "touches": 70,
+      "rate_pct": 0.5887
+    },
+    {
+      "horizon": "H+5",
+      "target_pct": 2,
+      "valid": 11873,
+      "touches": 5724,
+      "rate_pct": 48.2102
+    },
+    {
+      "horizon": "H+5",
+      "target_pct": 5,
+      "valid": 11873,
+      "touches": 1949,
+      "rate_pct": 16.4154
+    },
+    {
+      "horizon": "H+5",
+      "target_pct": 10,
+      "valid": 11873,
+      "touches": 560,
+      "rate_pct": 4.7166
+    },
+    {
+      "horizon": "H+5",
+      "target_pct": 15,
+      "valid": 11873,
+      "touches": 229,
+      "rate_pct": 1.9287
+    },
+    {
+      "horizon": "H+5",
+      "target_pct": 20,
+      "valid": 11873,
+      "touches": 95,
+      "rate_pct": 0.8001
+    }
+  ],
+  "limitations": [
+    "Not the frozen PRECISION-WIRES selector backtest; no candidate list or predictions.",
+    "PIT universe and ISIN continuity not established; symbol-only matching.",
+    "Per-session NSE source URLs, retrieval receipts and vintage not established in workbook.",
+    "Gross intraday high target touch only; no costs, liquidity, circuits, stops or corporate-action adjustment."
+  ],
+  "production_change": false,
+  "engine_rebuild": false
+}
