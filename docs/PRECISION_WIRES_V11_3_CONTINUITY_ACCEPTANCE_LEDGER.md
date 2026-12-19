@@ -4675,3 +4675,13 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Updated Part-90 report and added QA/manifest: `docs/RESEARCH_VERIFICATION_106_PART90_LIBRARY_SESSION_COVERAGE_20261219.md`; `qa/results/part90_jan2026_w1_target_touch_qa_20261219.json`; `qa/results/part90_jan2026_w1_target_touch_manifest_20261219.json`.
 - Decision: PART90_LIBRARY_WORKBOOK_JAN2026_WEEK1_PROVISIONAL_MARKET_WIDE_TARGET_TOUCH_CALCULATED__NOT_SELECTOR_BACKTEST__FORMAL_ACCEPTANCE_BLOCKED__NO_PRODUCTION_CHANGE.
 - No Engine A–E/CORE-672 rebuild, selector/ranking change, workflow dispatch, merge or production integration. ₹0 spend; UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 106 — Part-91: Failure Diagnosis & Research Feedback Loop (19-Dec-2026)
+- Preflight: re-read Part-90 report and current ledger through Part-90; reused prior findings without duplicate collection or Engine A–E/CORE-672 rebuild.
+- Created eight-item research failure register: F-01 session spine (188 unique DATE1 / 200 labels; 12 holiday duplicates); F-02 Run #553 raw-vs-eligible denominator mismatch (265,522 vs 259,326; 6,196 excluded); F-03 PIT identity (36 unresolved of 2,803); F-04 forward-label maturity/look-ahead; F-05 per-session source vintage; F-06 gross target-touch vs executable outcomes; F-07 frozen January selector predictions absent; F-08 historical H+5 JSON/CSV discrepancy (619 vs 622).
+- Impact priorities: 100/100 session spine, denominator, PIT identity, label maturity/leakage and frozen selector attribution; 90/100 source-vintage, H+5 discrepancy and separately authorized cost-aware replay. Root cause, risk, research use and acceptance condition are documented for each.
+- Part-90 rates remain market-wide gross baselines, not scanner success or profitability. Research improvement order is measurement integrity first, then frozen missed-mover/selected-hit attribution using pre-cutoff features and holdout separation.
+- Part-91 report/QA/manifest: docs/RESEARCH_VERIFICATION_106_PART91_FAILURE_DIAGNOSIS_20261219.md; qa/results/part91_failure_diagnosis_qa_20261219.json; qa/results/part91_failure_diagnosis_manifest_20261219.json. Report commit a217eb1c6312ee267ca461336ef451dbbc4a130f; QA commit 9321e35ac2e43bea0ce4b6d71d2fa01f27cd9aa5; manifest commit 51d628def9c4d510c61bc93338419a0057a2fe45.
+- Decision: FAILURE_REGISTER_CREATED__ROOT_CAUSE_AND_RESEARCH_CONTROLS_SPECIFIED__NO_SELECTOR_PERFORMANCE_UPLIFT_CLAIM__NO_PRODUCTION_CHANGE. Remediation remains OPEN/UNKNOWN; this is not a PASS.
+- No selector/ranking change, Engine A–E/CORE-672 rebuild, workflow dispatch, merge or production integration. ₹0; official/free sources only; UNKNOWN is neither PASS nor FAIL.
