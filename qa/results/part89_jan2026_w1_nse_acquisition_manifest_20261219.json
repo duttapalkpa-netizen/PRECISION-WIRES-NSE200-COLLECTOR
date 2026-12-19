@@ -1,0 +1,19 @@
+{
+  "schema": "PART89-JAN2026-W1-ACQUISITION-ATTEMPT-v1",
+  "created_date": "2026-12-19",
+  "report_path": "docs/RESEARCH_VERIFICATION_106_PART89_JAN2026_W1_NSE_ACQUISITION_ADDENDUM_20261219.md",
+  "qa_path": "qa/results/part89_jan2026_w1_nse_acquisition_qa_20261219.json",
+  "official_portals": [
+    {
+      "url": "https://www.nseindia.in/all-reports",
+      "status": "DISCOVERED_NOT_DOWNLOADED"
+    },
+    {
+      "url": "https://data.nseindia.com/raw-data",
+      "status": "DISCOVERED_NOT_DOWNLOADED"
+    }
+  ],
+  "files_acquired": 0,
+  "sha256_manifest_entries": 0,
+  "decision": "BLOCKED_NOT_RUN"
+}
