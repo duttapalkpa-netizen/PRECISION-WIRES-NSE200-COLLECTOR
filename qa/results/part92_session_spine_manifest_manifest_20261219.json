@@ -7,7 +7,7 @@
   "outputs": [
     {
       "path": "research/part92_session_spine_manifest_qa.py",
-      "sha256": "e0833c2df0d6f78f3e529eec5753854f30e201f9d8e7bf6cc4ddff262e67d5e4"
+      "sha256": "09819a78a72cdb57df7ca58713bf0362676d1c2a74464b6f70e625102fc1523d"
     },
     {
       "path": "qa/test_part92_session_spine_manifest_qa.py",
