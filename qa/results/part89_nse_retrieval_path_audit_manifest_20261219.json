@@ -1,0 +1,20 @@
+{
+  "schema": "PART89-NSE-RETRIEVAL-PATH-AUDIT-v1",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "name": "NSE Raw Data for Research",
+      "url": "https://data.nseindia.com/raw-data",
+      "status": "OFFICIAL_PORTAL_DISCOVERED"
+    },
+    {
+      "name": "NSE All Reports",
+      "url": "https://betanseapi.nseindia.com/all-reports",
+      "status": "OFFICIAL_REPORTS_LISTED"
+    }
+  ],
+  "existing_collector": "collector/nse_download.py",
+  "direct_file_bytes": 0,
+  "verified_files": 0,
+  "decision": "OFFICIAL_PATHS_IDENTIFIED_BUT_DIRECT_FILE_RETRIEVAL_BLOCKED"
+}
