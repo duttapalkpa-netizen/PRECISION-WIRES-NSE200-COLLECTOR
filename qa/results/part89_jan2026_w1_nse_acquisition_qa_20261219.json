@@ -1,0 +1,28 @@
+{
+  "part": "106-Part89",
+  "date": "2026-12-19",
+  "window_start": "2026-01-01",
+  "window_end": "2026-01-07",
+  "status": "BLOCKED_NOT_RUN",
+  "official_sources": [
+    "https://www.nseindia.in/all-reports",
+    "https://data.nseindia.com/raw-data"
+  ],
+  "download_attempts": [
+    {
+      "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_02012026.csv",
+      "result": "DNS resolution failure in runtime",
+      "bytes_retrieved": 0
+    }
+  ],
+  "verified_target_week_files": 0,
+  "verified_prior_sessions": 0,
+  "pit_universe": "NOT_ESTABLISHED",
+  "forward_maturity": "NOT_ESTABLISHED",
+  "metrics": "NOT_COMPUTED",
+  "strategy_result": "UNKNOWN",
+  "production_change": false,
+  "engine_rebuild": false,
+  "workflow_dispatch": false,
+  "merge": false
+}
