@@ -44,5 +44,17 @@
     "engine_rebuild": false,
     "spend_inr": 0
   },
-  "status": "RESEARCH_ONLY_DUAL_POPULATION_SHADOW_EXECUTED__NOT_PRODUCTION_ACCEPTANCE"
+  "status": "RESEARCH_ONLY_DUAL_POPULATION_SHADOW_EXECUTED__NOT_PRODUCTION_ACCEPTANCE",
+  "ledger_main_commit_sha": "069881433e82fec0f00410b7cd22d06c62d988fb",
+  "ledger_main_blob_sha1": "1a38fa38d3506c1a0837b6d7b17e3e2697ab4018",
+  "readback": {
+    "report": "PASS",
+    "code": "PASS",
+    "tests": "PASS",
+    "csv": "PASS",
+    "json": "PASS",
+    "qa": "PASS",
+    "manifest": "PASS",
+    "main_ledger": "PASS"
+  }
 }
