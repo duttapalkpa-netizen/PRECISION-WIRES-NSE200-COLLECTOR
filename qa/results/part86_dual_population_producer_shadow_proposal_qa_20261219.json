@@ -1,0 +1,52 @@
+{
+  "part": "Research Verification 106 Part-86",
+  "date": "2026-12-19",
+  "branch": "audit/part86-producer-shadow-proposal",
+  "status": "PROPOSAL_ONLY",
+  "source": {
+    "run_id": 50098090645,
+    "artifact_id": 17138800063,
+    "workflow_head": "bb9ff16e40ad2d2df855bad48f2e0d8d2567c5dd",
+    "producer_blob_sha1": "d085f7a2d35a88b4c4eaba65144a429a06961b09"
+  },
+  "population": {
+    "raw_date_only_rows": 265522,
+    "eligible_universe_rows": 259326,
+    "excluded_rows": 6196,
+    "raw_positive": {
+      "T5_H1": 24428,
+      "T10_H3": 10916,
+      "T20_H5": 2227
+    },
+    "eligible_positive": {
+      "T5_H1": 23307,
+      "T10_H3": 10209,
+      "T20_H5": 2083
+    },
+    "selected_tp": {
+      "T5_H1": 693,
+      "T10_H3": 1265,
+      "T20_H5": 563
+    },
+    "raw_h1_censored_unknown": 161,
+    "eligible_h1_censored_unknown": 152
+  },
+  "proposal_checks": {
+    "explicit_population_id_required": "PASS",
+    "explicit_recall_and_base_rate_denominator_fields_required": "PASS",
+    "unknown_not_zero_or_negative": "PASS",
+    "integer_conservation_assertions_specified": "PASS",
+    "exact_decimal_and_csv_json_parity_specified": "PASS",
+    "production_or_original_producer_change": false,
+    "workflow_dispatch": false,
+    "branch_merge": false
+  },
+  "not_yet_executed": [
+    "Producer shadow implementation",
+    "Runtime dual-population sidecar generation",
+    "Unit and round-trip regression execution",
+    "Output artifact SHA-256 and independent read-back"
+  ],
+  "decision": "PART86_RESEARCH_ONLY_DUAL_POPULATION_PRODUCER_SHADOW_PROPOSAL_DOCUMENTED__NO_IMPLEMENTATION__NO_PRODUCTION_CHANGE",
+  "spend_inr": 0
+}
