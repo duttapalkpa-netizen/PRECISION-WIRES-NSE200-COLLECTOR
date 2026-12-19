@@ -4451,3 +4451,13 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Reproducer: `research/part73_rank31_50_single_cutoff_audit.py`; blob `eb415e36928f8c7259ea2b9efb6a3e2a68143f60`; SHA-256 `b812bee9b899908f66266028d3419d2f513e40374c7398c94c0545db05e656a6`.
 - Decision: `PART73_ONE_NEW_MATURED_CUTOFF_ONLY__RANK31_50_SHADOW_ONLY__INDEPENDENT_VALIDATION_UNKNOWN__AUTO_RERUN_PATH_FILTER_FIXED__TOP30_PRODUCTION_UNCHANGED`.
 - Next high-impact task: Part-74 should acquire/verify official 18-Dec raw bhavcopy + delivery bytes and the missing session spine/manifest, then wait for a sufficiently large new matured cutoff cohort beyond 10-Dec. Continue shadow-only exact-Decimal checks; no engine rebuild or Top-N production change.
+
+
+
+## Research Verification 106 — Part-74 (19-Dec-2026)
+- Re-read Parts 71–73 and current ledger. Reused Run #553 / artifact 17138800063 and Run #614 / artifact 17294002956; no 200-session rebuild, Engine A–E / CORE-672 rerun, or production selector/ranking change.
+- Official NSE All Reports listing confirms 18-Dec CM files: `sec_bhavdata_full_18122026.csv` (395.53 KB), `MTO_18122026.DAT` (129.21 KB), and `BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip` (204.86 KB). Official listing URL: https://www.nseindia.in/all-reports . Listing confirmed; original raw bytes not acquired, so no retrieval timestamp, byte count, SHA-256, row count or row-level QA is asserted.
+- Part-74 acquisition-status manifest: `qa/results/part74_18dec2026_session_source_manifest_20261219.json`; QA: `qa/results/part74_18dec2026_acquisition_qa_20261219.json`; report: `docs/RESEARCH_VERIFICATION_106_PART74_OFFICIAL_18DEC_SOURCE_ACQUISITION_BLOCKER_20261219.md`. These are blocker/status records, not an admitted raw session manifest.
+- As of 19-Dec, 11-Dec is still the latest matured H+5 cutoff evidenced by Part-73; later cutoffs have not accumulated five subsequent trading sessions. No new matured cutoff result is claimed.
+- Rank 31–50 remains shadow-only; Top-30 Production unchanged. No selector, RANKING_SCORE, +1 PRESSURE_FADE, Engine A–E or CORE-672 changes. ₹0 spend; no paid source, synthetic row, fabricated timestamp or external contact.
+- Decision: `PART74_OFFICIAL_18DEC_FILES_LISTED_BUT_RAW_BYTES_UNAVAILABLE__NO_SHA256_OR_SESSION_MANIFEST_ADMISSION__NO_NEW_MATURED_H5_CUTOFF_AFTER_11DEC__RANK31_50_SHADOW_ONLY__TOP30_UNCHANGED`.
