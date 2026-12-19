@@ -4667,3 +4667,5 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: `docs/RESEARCH_VERIFICATION_106_PART94_RAW_SESSION_RECOVERY_20261219.md`; QA: `qa/results/part94_raw_session_recovery_qa_20261219.json`.
 - Decision: PART94_RECOVERED_AND_VERIFIED_10_OF_12_PRIOR_UNKNOWN__198_OF_200_TOTAL__2_REMAIN_UNKNOWN__NO_PRODUCTION_CHANGE.
 - ₹0; no synthetic rows, guessed mappings, date relabelling, forward-fill, paid APIs, external contact, workflow dispatch or production change. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. UNKNOWN is neither PASS nor FAIL.
+
+- Detailed per-session reconciliation manifest saved in Library and GitHub: `qa/results/part94_raw_session_recovery_manifest_20261219.json`; SHA-256 `bc99b6a201b7f9dbbdd8c6f76592a6bb6cca314d3fd9c64bb31b9e96c3402520`. Library copies of report, QA and manifest are preserved under `/PRECISION-WIRES/Research-Verification-106/`.
