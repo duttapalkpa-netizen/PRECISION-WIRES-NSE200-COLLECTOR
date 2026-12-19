@@ -2,10 +2,10 @@
 """Research-only structural QA for retained canonical 200-session manifest. Does not verify raw CSV bytes or embedded DATE1."""
 import argparse,datetime as dt,hashlib,json,re,sys
 from pathlib import Path
-DATE_RE=re.compile(r"^(\\d{2})(\\d{2})(\\d{4})$")
+DATE_RE=re.compile(r"^(\d{2})(\d{2})(\d{4})$")
 SHA_RE=re.compile(r"^[0-9a-f]{64}$")
 def filename_date(name):
- m=re.search(r"_(\\d{8})\\.csv$",name)
+ m=re.search(r"_(\d{8})\.csv$",name)
  if not m:return None
  d,mo,y=DATE_RE.match(m.group(1)).groups()
  try:return dt.date(int(y),int(mo),int(d))
@@ -38,7 +38,7 @@ def main():
  ap=argparse.ArgumentParser();ap.add_argument("manifest");ap.add_argument("--out");a=ap.parse_args()
  raw=Path(a.manifest).read_bytes();d=json.loads(raw);errors,warnings=validate(d)
  out={"check_scope":"manifest-structure-only; raw bytes and embedded DATE1 not verified","manifest_sha256":hashlib.sha256(raw).hexdigest(),"manifest_bytes":len(raw),"declared_sessions":d.get("session_count"),"actual_entries":len(d.get("session_entries",[])),"unique_dates":len({e.get("date") for e in d.get("session_entries",[])}),"first_date":d.get("first_date"),"last_date":d.get("last_date"),"errors":errors,"warnings_count":len(warnings),"warnings_sample":warnings[:10],"status":"PASS" if not errors else "FAIL","raw_file_hash_reconciliation":"UNKNOWN","embedded_DATE1_reconciliation":"UNKNOWN"}
- s=json.dumps(out,indent=2)+"\\n";print(s,end="")
+ s=json.dumps(out,indent=2)+"\n";print(s,end="")
  if a.out:Path(a.out).write_text(s)
  return 0 if not errors else 1
 if __name__=="__main__":sys.exit(main())
