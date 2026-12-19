@@ -39,8 +39,13 @@ Scope: Run #553 missed-winner anti-miss diagnosis; exact Decimal labels; shadow-
 - H3 +10: Top-30 recall 12.39% / precision 42.17%; Top-50 16.93% / 34.56%; Top-100 25.30% / 25.83%.
 - H3 +20: Top-30 41.41% / 8.20%; Top-50 51.68% / 6.14%; Top-100 62.29% / 3.70%.
 - H5 +20: Top-30 27.03% / 18.77%; Top-50 38.45% / 16.02%; Top-100 56.70% / 11.81%.
-- H1 +5: Top-30 2.97% / 23.10%; Top-50 4.57% / 21.28%; Top-100 8.23% / 19.19%.
+- H1 +5: Top-30 2.97% / 23.10%; Top-50 4.57% / 21.28%; Top-100 8.23% / 19.21%.
 - This is a retrospective capacity trade-off, not a validated recommendation to increase production shortlist size. Wider lists improve recall while reducing precision and create materially more review burden.
+
+## Part-71 post-audit correction (19-Dec-2026)
+- Rechecked H+1 Top-100/Top-200 capacity denominators against raw labels. Censored H+1 rows had been counted as non-winners in the earlier capacity CSV. UNKNOWN must not be FAIL.
+- Corrected valid selected denominators: Top-100 = 9,990 (10 UNKNOWN); Top-200 = 19,983 (17 UNKNOWN). H+1 Top-100 precision is +2: 63.143%, +5: 19.209%; Top-200 precision is +2: 60.006%, +5: 16.984%. TP counts and recall unchanged.
+- Corrected capacity CSV blob: `aca78ca3a201fff06e907d766561db29b3c9607c`; SHA-256 `c9d976b7bb9f91e1f8369641e44a839fe3748d0bd92e5e2c88cc3f6cafa95e80`.
 
 ## Decision
 - Source hash, key uniqueness, exact Decimal labels, Top-30 join, cutoff count, missed-lab key join, rank attribution and TP/FP/FN reconciliation: PASS.
