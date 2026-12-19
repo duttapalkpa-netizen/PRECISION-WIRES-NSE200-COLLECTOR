@@ -19,7 +19,7 @@ def run(zip_path,out_dir,reps=30000):
  for n,expected in [(30,3000),(50,5000),(100,10000)]:
   keys=set(zip(raw.loc[raw.RANK<=n,'CUT_OFF'],raw.loc[raw.RANK<=n,'SYMBOL']))
   assert len(keys)==expected
-  if n==30: assert keys==selected
+  assert all(v==n for v in raw.loc[raw.RANK<=n].groupby('CUT_OFF').size().values)\n  if n==30: assert keys==selected
  rows=[]
  for hz,t,col in SPEC:
   valid=raw[col].ne(''); win=pd.Series(False,index=raw.index)
