@@ -4693,3 +4693,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report commit: a6fd643b3aa18e4a303f8e0c7e88757e7b2bc459; QA commit: efbfdc02c0105c01fc0f006b85fb83dfea468c66; acquisition ledger commit: bcd29b9de54cd26ff3b89814fb79b209a854e3f0.
 - Decision: PART3_OFFICIAL_NSE_REPORT_TYPES_AND_FILE_NOMENCLATURE_CONFIRMED__HISTORICAL_DOWNLOAD_HREF_NOT_EXPOSED__30_RAW_SESSIONS_NOT_ACQUIRED__BACKTEST_BLOCKED.
 - ₹0; official/free sources only; no paid API, external contact, third-party mirror acceptance, guessed URL, synthetic row, fabricated timestamp, guessed mapping, forward-fill, date relabelling, workflow dispatch, merge or production integration. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-4 NSE date-selected download recovery (19-Dec-2026)
+- Preflight re-read Master Ledger, Part-3 report, QA and 30-session acquisition ledger; reused frozen 30-session scope and did not rebuild prior PASS work.
+- Current official Beta All Reports indexed representation exposes a Date selector and report options including Full Bhavcopy + Security Deliverable, CM-UDiFF Common Bhavcopy Final, Security-wise Delivery Positions and MII Security File. Legacy CM Bhavcopy(csv)/Common Bhavcopy(csv) are shown discontinued from 08-Jul-2024.
+- Actual historical date-selected response/download href still NOT CAPTURED; browser reader open returned internal error. Raw files acquired 0/30; SHA-256/DATE1/schema QA NOT RUN; PIT Universe and historical ISIN continuity NOT ESTABLISHED; matured labels NOT RUN; fixed rolling backtest BLOCKED.
+- Library UDiFF format workbook and Nov-2026 MII crosswalk reused as schema/semantics references only; neither is January-2026 raw/PIT evidence. No guessed URL, proxy, merged workbook, automated scrape, workflow dispatch, code/production change, Engine A-E or CORE-672 rebuild.
+- NSE Data Sharing Policy distinguishes freely available daily historical reports from separately chargeable >2GB bulk historical EOD datasets; this does not supply date-specific download bytes. NSE/MSD/74764 confirms current Bhavcopy DAT report dissemination route but not January-2026 URL.
+- Report: docs/RESEARCH_VERIFICATION_107_PART4_NSE_DATE_SELECTED_DOWNLOAD_RECOVERY_20261219.md. QA: qa/results/part4_nse_date_selected_download_recovery_qa_20261219.json.
+- Decision: PART4_OFFICIAL_ALL_REPORTS_DATE_SELECTOR_CONFIRMED__DATE_SELECTED_DOWNLOAD_RESPONSE_NOT_CAPTURED__RAW_FILES_0_OF_30__PIT_ISIN_NOT_ESTABLISHED__BACKTEST_BLOCKED.
+- Next: capture actual date-selected response via authorized interactive NSE session; then acquire originals, hash, verify embedded DATE1 and per-session PIT MII/ISIN; run frozen backtest only after all gates PASS.
