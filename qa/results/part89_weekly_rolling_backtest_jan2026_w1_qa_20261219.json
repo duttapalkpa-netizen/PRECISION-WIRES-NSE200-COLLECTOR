@@ -1,0 +1,61 @@
+{
+  "part": 89,
+  "date": "2026-12-19",
+  "scope": "research-only",
+  "preflight": "PASS",
+  "weekly_rule": "ADOPTED_RESEARCH_ONLY",
+  "requested_week": {
+    "start": "2026-01-01",
+    "end": "2026-01-07",
+    "basis": "calendar-week slice; actual NSE sessions require official raw evidence"
+  },
+  "canonical_manifest": {
+    "first_date": "2026-02-01",
+    "last_date": "2026-11-20",
+    "unique_sessions": 200,
+    "jan_2026_coverage": "NOT_PRESENT_IN_INSPECTED_MANIFEST"
+  },
+  "week1_backtest": {
+    "status": "BLOCKED_NOT_RUN",
+    "performance": "UNKNOWN",
+    "reason": "January raw session files and >=20 preceding verified December 2025 sessions are absent from inspected canonical manifest; PIT universe and forward maturity not evidenced"
+  },
+  "part88_readback": {
+    "status": "PARTIAL",
+    "github_files_refetched": 7,
+    "local_git_blob_sha1_match": [
+      "qa/results/part88_run553_dual_population_shadow.csv"
+    ],
+    "local_git_blob_sha1_mismatch": [
+      "docs/RESEARCH_VERIFICATION_106_PART88_RUN553_DUAL_POPULATION_SHADOW_20261219.md",
+      "research/part88_run553_dual_population_shadow.py",
+      "qa/test_part88_run553_dual_population_shadow.py",
+      "qa/results/part88_run553_dual_population_shadow.json",
+      "qa/results/part88_run553_dual_population_shadow_qa_20261219.json",
+      "qa/results/part88_run553_dual_population_shadow_manifest_20261219.json"
+    ],
+    "independent_sha256_exact_github_bytes": "NOT_VERIFIED"
+  },
+  "gates": {
+    "session_spine": "BLOCKED",
+    "pit_universe_isin": "NOT_ESTABLISHED",
+    "forward_label_maturity": "NOT_ACCEPTED",
+    "leakage": "NOT_RUN",
+    "fixed_rolling_backtest": "NOT_READY"
+  },
+  "invariants": {
+    "engine_A_E_unchanged": true,
+    "core672_unchanged": true,
+    "production_selector_unchanged": true,
+    "ranking_score_unchanged": true,
+    "pressure_fade_unchanged": true,
+    "synthetic_rows": 0,
+    "fabricated_timestamps": 0,
+    "paid_sources": 0,
+    "spend_inr": 0,
+    "workflow_dispatch": false,
+    "merge": false,
+    "production_change": false
+  },
+  "decision": "PART89_WEEKLY_ROLLING_RULE_ADOPTED__JAN2026_WEEK1_BLOCKED_MISSING_SOURCE_COVERAGE__PART88_EXACT_READBACK_HASH_AUDIT_PARTIAL__NO_PRODUCTION_CHANGE"
+}
