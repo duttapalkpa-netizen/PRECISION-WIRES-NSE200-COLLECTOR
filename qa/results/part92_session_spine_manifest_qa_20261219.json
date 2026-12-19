@@ -1,0 +1,20 @@
+{
+  "part": "92",
+  "date": "2026-12-19",
+  "manifest_sha256": "ad31c8b18cb3261211e0a7809e558d57159fbae5a68f4eb5746e05a963e1723d",
+  "manifest_bytes": 107377,
+  "declared_sessions": 200,
+  "actual_entries": 200,
+  "unique_dates": 200,
+  "first_date": "2026-02-01",
+  "last_date": "2026-11-20",
+  "manifest_structural_status": "PASS",
+  "metadata_errors": 0,
+  "provenance_warning_entries": 12,
+  "raw_file_hash_reconciliation": "UNKNOWN",
+  "embedded_DATE1_reconciliation": "UNKNOWN",
+  "tests_passed": 6,
+  "tests_total": 6,
+  "production_change": false,
+  "decision": "PART92_MANIFEST_STRUCTURAL_QA_PASS_200_UNIQUE_CHRONOLOGICAL_DATES_AND_FILENAME_DATE_ALIGNMENT__6_OF_6_TESTS_PASS__RAW_BYTES_AND_EMBEDDED_DATE1_UNKNOWN__NO_PRODUCTION_CHANGE"
+}
