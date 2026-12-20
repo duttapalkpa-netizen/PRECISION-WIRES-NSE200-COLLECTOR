@@ -26,7 +26,7 @@
 
 ## 3. February Week-1 raw evidence — bounded finding
 The retained canonical manifest lists:
-- 2026-02-02: `sec_bhavdata_full_02022026.csv`, 352,360 bytes, SHA-256 `bb4f282a7e7295? [see canonical manifest for exact digest]`, Part-32 individual QA PASS.
+- 2026-02-02: `sec_bhavdata_full_02022026.csv`, 352,360 bytes, SHA-256 `bb4f282a5b59034d6c767526fa4717af22eca6203dac8f2e2587c75afa7350bd`, Part-32 individual QA PASS.
 - 2026-02-03: `sec_bhavdata_full_03022026.csv`, 357,071 bytes, SHA-256 `9212a0a4ffaee43a49b24b4d6ba3de432c150270715d5cfae7e87003988c6146`, Part-32 individual QA PASS.
 - 2026-02-04: `sec_bhavdata_full_04022026.csv`, 353,946 bytes, SHA-256 `beb729e3e9f9c7da7b550586982ca9dca43f2df7d050f6480342a41ebb3f8e30`, Part-32 individual QA PASS.
 - 2026-02-05: `sec_bhavdata_full_05022026.csv`, 350,963 bytes, SHA-256 `3e0a4556e27e16fc1144fcfc804ef35f99cae533f891e50cd56a1c97c4adab75`, Part-32 individual QA PASS.
