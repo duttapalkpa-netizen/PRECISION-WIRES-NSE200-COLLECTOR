@@ -1,0 +1,54 @@
+{
+  "part": 48,
+  "date": "2026-12-21",
+  "scope": "research-only PF01-PF12 fold eligibility and offline isolation",
+  "branch": "research-only/part48-pf01-pf12",
+  "preflight": {
+    "master_continuity_ledger_blob_sha1": "72c9fe1bc9f74ad935a028995cf51c797f595a73",
+    "part47_report_blob_sha1": "91ed85fffd80d3a4b29ae70efa6ebe1df2073fbf",
+    "reused_prior_pass_work": true,
+    "engine_a_e_rebuilt": false,
+    "core_672_rebuilt": false,
+    "production_selector_changed": false
+  },
+  "research_only_files": {
+    "pipeline/fold_label_eligibility_research.py": "a23695f415dc2901562e6a00c42886229a35fe46",
+    "qa/test_pf01_pf12_fold_eligibility.py": "94b23c913b7a977c27f680b5e36253aab9030b17"
+  },
+  "execution": {
+    "mode": "isolated local offline mirror of the research-only helper and PF test cases",
+    "python": "3.13.5",
+    "command": "PYTHONPATH=. python -m unittest -v qa.test_pf01_pf12_fold_eligibility",
+    "test_methods": 14,
+    "pf_assertion_groups": 12,
+    "result": "PASS",
+    "passed": 14,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "network_denial_sentinel": "PASS",
+    "network_calls": "none; socket, urllib and requests entry points patched to fail",
+    "local_mirror_stdout_sha256": "4c36b42d0c0aac9cb059f13f02b307b6ea5e30373f1e16b77ebbe954a54cc573"
+  },
+  "test_design": {
+    "exchange_session_fixture": "explicit weekday-only fixture: 2026-01-02, 2026-01-05, 2026-01-06, 2026-01-07, 2026-01-08",
+    "fold_cutoff": "2026-01-12T15:30:00+00:00",
+    "pf12": "mutates both a future-session row and a same-session revision first available after cutoff; closed-fold result remains unchanged",
+    "pf11": "checks after-cutoff publication, same-day post-cutoff publication, and unknown availability"
+  },
+  "issues_found_and_fixed": [
+    "Added explicit timezone-aware fold_cutoff_at to research helper contract and compared full timestamps rather than date-only values.",
+    "Replaced consecutive calendar-day fixtures with an explicit weekday session spine.",
+    "Corrected PF11 late-publication fixture so its timestamp is genuinely after the revised fold cutoff.",
+    "Excluded post-cutoff revisions from closed-fold eligible observations while retaining UNKNOWN for unknown availability."
+  ],
+  "workflow_dispatch": false,
+  "production_integration": false,
+  "nse_acquisition_or_processing": false,
+  "fixed_rolling_backtest": "BLOCKED / NOT RUN",
+  "pit_membership_and_isin_continuity": "0 accepted / BLOCKED",
+  "nse_downstream_simulation_use_permission": "UNRESOLVED / HARD GATE",
+  "spend_inr": 0,
+  "decision": "PART48_RESEARCH_ONLY_PF01_PF12_OFFLINE_MIRROR_14_OF_14_PASS__POST_CUTOFF_REVISION_INVARIANCE_ADDED__NO_PRODUCTION_OR_WORKFLOW_DISPATCH"
+}
