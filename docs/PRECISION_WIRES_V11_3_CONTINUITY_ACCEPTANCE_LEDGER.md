@@ -4726,3 +4726,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: docs/RESEARCH_VERIFICATION_107_PART6_OFFICIAL_ARCHIVE_ROUTE_RECHECK_20261220.md; QA: qa/results/part6_official_archive_route_recheck_qa_20261220.json.
 - Decision: PART6_OFFICIAL_CAPITAL_MARKET_ARCHIVE_ROUTE_CORROBORATED__DATE_SPECIFIC_DOWNLOAD_RESPONSE_NOT_CAPTURED__RAW_0_OF_30__PIT_ISIN_NOT_ESTABLISHED__BACKTEST_BLOCKED.
 - ₹0; official/free sources only; no guessed URL, mirror, reverse engineering, scraping, synthetic data, fabricated timestamps, proxy substitution, workflow dispatch, merge or production change. Engine A-E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-7 Official NSE archive retrieval gate (20-Dec-2026)
+- Preflight re-read current ledger through Part-6 and reused Parts-4–6 evidence and frozen Jan-2026 Week-2 30-session scope; no prior PASS rebuild.
+- Official NSE Data Sharing Policy lists Historical Reports / All Reports and daily/monthly Bhavcopy archives as first-basket research data. Official Beta All Reports exposes Historical Reports, date input and separate Full Bhavcopy + Security Deliverable, CM-UDiFF, Bhavcopy DAT and MII report families. Official Daily Market Reports page links to Archives of Daily / Monthly Reports (EQ).
+- Exact indexed searches for 05-Jan-2026 Full Bhavcopy, UDiFF and MII filename patterns returned no results; recorded only as no indexed result, not proof of nonexistence or 404.
+- Exact date-selected response/download href, headers/body and original bytes remain NOT CAPTURED; no authenticated interactive date selection was completed. Raw files 0/30; SHA-256/DATE1/schema/row/duplicate QA NOT RUN; PIT universe/ISIN continuity NOT ESTABLISHED; matured labels NOT RUN; Fixed Rolling Backtest BLOCKED.
+- Report: docs/RESEARCH_VERIFICATION_107_PART7_OFFICIAL_ARCHIVE_RETRIEVAL_GATE_20261220.md; QA: qa/results/part7_official_archive_retrieval_gate_qa_20261220.json.
+- Report commit: 1e09bbcebe677d35a56662e99c8244dfe87530f5; QA commit: a7f9b095d56f2ff8a79f443c1cdf7d501857023a.
+- Decision: PART7_OFFICIAL_ARCHIVE_RETRIEVAL_ROUTE_CORROBORATED__DATE_SELECTED_RAW_RESPONSE_NOT_CAPTURED__RAW_0_OF_30__PIT_ISIN_NOT_ESTABLISHED__BACKTEST_BLOCKED.
+- ₹0; official/free sources only; no guessed URL, mirror, scraping, reverse engineering, synthetic data, fabricated timestamps, proxy substitution, workflow dispatch, merge or production change. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. UNKNOWN is neither PASS nor FAIL.
