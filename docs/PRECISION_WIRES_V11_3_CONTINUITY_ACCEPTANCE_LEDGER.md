@@ -4923,3 +4923,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part21_ci_continuation_rule_qa_20261220.json`; commit `9f66a60f28925df321220cc10ecd30cb2d0f3b3e`.
 - No NSE download/scraping/endpoint probing, external contact, spend, raw processing, code/test/workflow/merge/deployment/backtest. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill or proxy labels. UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART21_CI_RULE_DOCUMENTED__NO_NEW_ADMISSIBLE_JANUARY_RAW_OR_PIT_EVIDENCE_SURFACED__BACKTEST_BLOCKED`.
+
+
+## Research Verification 107 — Part-22 January-2026 evidence recovery and scope-contamination guard (20-Dec-2026)
+- Mandatory continuity preflight PASS: re-read Master Ledger and Part-21 CI report/QA; reused Parts-2/12/19/20 and Part-21 findings. No Engine A–E, CORE-672, Part-19 workbook, or Feb–Nov 200-session panel rebuild.
+- New exact-date/filename Library searches covered January original NSE daily raw Bhavcopy, January CM-MII snapshots, receipts/hashes, and written simulation-use permission. No new admissible January raw payload, date-aligned PIT MII package, or authoritative written permission evidence surfaced in bounded results.
+- Scope guard: Part-93/94 canonical missing-file references concern February 2026 dates (and one November date), not the January 30-slot cohort; they are explicitly excluded. Feb–Nov panel, November MII snapshots, consolidated workbook rows and current master files cannot substitute for January original bytes or PIT identity.
+- January raw status remains 0/30 evidenced; source receipts/vintage NOT VERIFIED; raw SHA-256/schema/DATE1/duplicate QA NOT RUN; PIT MII and SYMBOL+SERIES+ISIN UNKNOWN; A1 19-Jan admission UNKNOWN; NSE downstream simulation permission UNRESOLVED; matured exact-session H+1/H+3/H+5 NOT VERIFIED; Fixed Rolling Backtest BLOCKED/NOT RUN; 2%–20% performance UNKNOWN/NOT ACCEPTED.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART22_JAN2026_EVIDENCE_RECOVERY_AND_SCOPE_CONTAMINATION_GUARD_20261220.md`; commit `47a2c4cadcdf52696c268ef934cef45d413258e7`.
+- QA: `qa/results/part22_jan2026_evidence_recovery_scope_guard_qa_20261220.json`; commit `3ce516b8ac72ba2e794e282abaa8274f23a8c977`.
+- No NSE download/scraping/endpoint probe, external contact, spend, raw processing, workflow/code/test/merge/deployment/backtest. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, relabelling, forward-fill, proxy labels or cross-window substitution. UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART22_NO_NEW_JANUARY_RAW_OR_PIT_OR_PERMISSION_EVIDENCE__FEBRUARY_CANONICAL_GAPS_EXCLUDED__BACKTEST_BLOCKED`.
