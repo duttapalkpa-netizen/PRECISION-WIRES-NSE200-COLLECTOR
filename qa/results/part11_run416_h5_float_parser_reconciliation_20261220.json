@@ -1,0 +1,124 @@
+{
+  "part": "107-Part-11",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "decision": "PART11_RUN416_ORIGINAL_ARTIFACT_SHA256_VERIFIED__H5_613_VS_616_EXPLAINED_BY_FLOAT_PARSER_PRECISION__METRICS_RECONCILED__PERFORMANCE_STILL_NOT_ADMISSIBLE",
+  "preflight": {
+    "master_ledger": "READ_BACK",
+    "part10_report": "READ_BACK",
+    "part10_qa": "READ_BACK",
+    "library_search": "COMPLETED",
+    "prior_run416_reference_reused": true
+  },
+  "artifact": {
+    "run_id": 44744602064,
+    "artifact_id": 14632139339,
+    "artifact_name": "precision-wires-adaptive-416",
+    "head_branch": "main",
+    "head_sha": "6572a69776272cbda3fde4fec457bddbf7c58ad5",
+    "job_id": 136316543188,
+    "job_conclusion": "success",
+    "created_at": "2026-11-20T13:38:39Z",
+    "size_bytes": 61990061,
+    "github_digest": "b12ea634f24af8241ee9a901635dd743195f4b8a3a1511cc2ffe3c3246282082",
+    "downloaded_zip_sha256": "b12ea634f24af8241ee9a901635dd743195f4b8a3a1511cc2ffe3c3246282082",
+    "digest_match": true
+  },
+  "files_sha256": {
+    "predictions_csv": "8ed2d51044373c300ecc5f64e3103b246217794af849f494d80629c967195256",
+    "metrics_json": "7f6fa6895c736798368411ab9963ea4ef2680ad663ef57f770925958d00a8482",
+    "universe_csv": "ec1361ce5275370ce1eb6fce97ba2cf86d4f7e39fc52b5b29fb435f537b43aec",
+    "processed_panel": "d6810409dbd800e5146e08a1eb1e8b48207354461876acb62cbb2f656fba51db"
+  },
+  "source": {
+    "path": "pipeline/walk_forward_backtest.py",
+    "blob_sha1": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "label_logic": "per-symbol shift(-1) plus rolling(h,min_periods=1)"
+  },
+  "h5_discrepancy": {
+    "prior_reported_json_hits": 613,
+    "default_pandas_csv_parser_hits": 616,
+    "round_trip_float_parser_hits": 613,
+    "disputed_rows": [
+      {
+        "cutoff": "2026-09-25",
+        "symbol": "REPRO",
+        "raw_csv_value": "19.999999999999996"
+      },
+      {
+        "cutoff": "2026-10-29",
+        "symbol": "AVANCE",
+        "raw_csv_value": "19.999999999999996"
+      },
+      {
+        "cutoff": "2026-10-29",
+        "symbol": "ANNAPURNA",
+        "raw_csv_value": "19.999999999999996"
+      }
+    ],
+    "root_cause": "default pandas float parser rounds three near-threshold CSV values to 20.0; round_trip parser preserves exact raw decimal representation",
+    "true_h5_hits": 613,
+    "artifact_row_count_mismatch": false
+  },
+  "metric_reconciliation": {
+    "parser": "pandas float_precision=round_trip",
+    "raw_date_only_rows": 258034,
+    "eligible_universe_probability_rows": 252020,
+    "selected_rows": 3000,
+    "max_absolute_delta": 0,
+    "targets": {
+      "T5_H1": {
+        "selected_hits": 655,
+        "precision": 0.21833333333333332,
+        "raw_date_only_winners": 23639,
+        "recall": 0.027708447903887642,
+        "base_rate": 0.09161195811404699,
+        "lift": 2.3832405488105812
+      },
+      "T10_H3": {
+        "selected_hits": 1204,
+        "precision": 0.4013333333333333,
+        "raw_date_only_winners": 10460,
+        "recall": 0.11510516252390057,
+        "base_rate": 0.04053729353496051,
+        "lift": 9.90034850223072
+      },
+      "T20_H5": {
+        "selected_hits": 613,
+        "precision": 0.20433333333333334,
+        "raw_date_only_winners": 2093,
+        "recall": 0.2928810320114668,
+        "base_rate": 0.008111334165265043,
+        "lift": 25.191088071348943
+      }
+    },
+    "all_12_json_metric_checks_match": true,
+    "population_denominators_distinguished": true
+  },
+  "acceptance": {
+    "arithmetic_reconciled": true,
+    "performance_admissible": false,
+    "reason": [
+      "per-symbol shift/partial rolling label defect",
+      "188/200 session spine issue",
+      "PIT MII/ISIN continuity unresolved",
+      "Run416 source panel does not cover Jan-2026 Week-2"
+    ],
+    "jan2026_raw_sessions": "0/30",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "prospective_2_to_20_percent_mover_accuracy": "UNKNOWN_NOT_ACCEPTED"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "official_free_sources_only": true,
+    "engine_a_e_rebuilt": false,
+    "core672_rebuilt": false,
+    "production_changed": false,
+    "selector_or_ranking_changed": false,
+    "workflow_dispatched": false,
+    "merge_performed": false,
+    "synthetic_rows": false,
+    "guessed_urls": false,
+    "unknown_is_neither_pass_nor_fail": true
+  }
+}
