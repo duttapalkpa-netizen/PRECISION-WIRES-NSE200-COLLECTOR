@@ -1,0 +1,87 @@
+{
+  "part": "107-Part-29",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "rule": "Fixed Rolling Backtest and Continuous Improvement Rule — January 2026 Week-2",
+  "decision": "PART29_OFFICIAL_POLICY_REVIEW_IDENTIFIES_MATERIAL_SIMULATION_AND_AUTOMATED_COLLECTION_RESTRICTIONS__NO_PROJECT_PERMISSION_ESTABLISHED__JAN2026_BACKTEST_BLOCKED",
+  "preflight": {
+    "ledger_blob_before_part29": "3382db3e2798fc9943ac48dfbb894465f0212b1f",
+    "part28_report_blob": "964139c84ae519b7af79464b95071e474e8da5a5",
+    "part28_qa_blob": "8fb021b348619204b51cd7632a0040adba1bb50e",
+    "pass_work_reused": [
+      "Part-28 frozen-window gap register",
+      "Part-24 date manifest A1 parity",
+      "Part-23 frozen date-key recovery"
+    ],
+    "duplicate_library_search": "NOT_REPEATED_NO_NEW_EXACT_ARTIFACT_ID_SURFACED"
+  },
+  "official_policy_sources": [
+    {
+      "id": "P01",
+      "source": "NSE Terms of Use",
+      "url": "https://www.nseindia.in/static/nse-terms-of-use",
+      "finding": "Website content reproduction/storage requires prior written permission; website/app data may not be used for gaming/virtual trading/simulation; systematic/automated collection prohibited."
+    },
+    {
+      "id": "P02",
+      "source": "NSE Disclaimer",
+      "url": "https://www.nseindia.in/static/nse-disclaimer",
+      "finding": "Research-oriented free data threshold subject to eligible accredited academic/research institution categories, applicable terms, possible NDA and reporting."
+    },
+    {
+      "id": "P03",
+      "source": "NSE Data for Research",
+      "url": "https://www.nse.in/static/research/initiatives-data-for-research",
+      "finding": "Approved academic/policy projects; academic and non-commercial use; request form route."
+    },
+    {
+      "id": "P04",
+      "source": "SEBI Circular 2024/178 dated 2024-12-20",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2024/policy-for-sharing-data-for-the-purpose-of-research-analysis_90088.html",
+      "finding": "Research sharing framework for accredited academic institutions; up to 2GB per researcher/year in scope; not blanket personal or website scraping/simulation permission."
+    },
+    {
+      "id": "P05",
+      "source": "NSE Data Sharing & Usage Policy",
+      "url": "https://www.nseindia.in/static/market-data/nse-data-policy",
+      "finding": "Market data access governed by relevant agreements; not blanket free authorization."
+    },
+    {
+      "id": "P06",
+      "source": "NSE Data for Analytics / Data Room",
+      "url": "https://www.nse.in/static/research/initiatives-data-for-analytics",
+      "finding": "Research proposal and approval route; no project approval evidenced."
+    }
+  ],
+  "gates": {
+    "website_automated_collection": "RESTRICTED_DO_NOT_RUN",
+    "website_data_simulation": "RESTRICTED_DO_NOT_RUN",
+    "research_eligibility": "NOT_ESTABLISHED",
+    "project_specific_permission": "UNKNOWN_NOT_ESTABLISHED",
+    "public_mandated_disclosure_scope": "PARTIAL_SOURCE_BY_SOURCE_ADJUDICATION_REQUIRED",
+    "jan_raw": "0/30_EVIDENCED",
+    "jan_pit_mii_isin": "UNKNOWN",
+    "exact_session_matured_horizons": "NOT_VERIFIED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN"
+  },
+  "actions": {
+    "NSE_request": false,
+    "NSE_download": false,
+    "NSE_scraping": false,
+    "NSE_endpoint_probe": false,
+    "raw_processing": false,
+    "external_contact": false,
+    "paid_license": false,
+    "tests": false,
+    "code_edit": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "spend_inr": 0,
+    "engine_ABCDE_changed": false,
+    "CORE_672_changed": false,
+    "production_selector_changed": false,
+    "RANKING_SCORE_changed": false,
+    "PRESSURE_FADE_changed": false
+  },
+  "decision_boundary": "This desk review is not a legal opinion and does not adjudicate every dataset-specific public disclosure exception. Project permission remains unresolved and fail-closed."
+}
