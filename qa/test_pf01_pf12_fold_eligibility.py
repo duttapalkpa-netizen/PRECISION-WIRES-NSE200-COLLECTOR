@@ -9,12 +9,12 @@ from pipeline.fold_label_eligibility_research import evaluate_fold_horizon
 
 
 class PF01PF12ResearchOnlyTests(unittest.TestCase):
-    cutoff = "2026-01-10"
+    cutoff = "2026-01-12"
     vintage = ["2026-01-08T12:00:00+00:00"]
 
     def sessions(self, n):
-        start = date(2026, 1, 2)
-        return [(start + timedelta(days=i)).isoformat() for i in range(n)]
+        sessions = ["2026-01-02", "2026-01-05", "2026-01-06", "2026-01-07", "2026-01-08"]
+        return sessions[:n]
 
     def rows(self, sessions, returns=None):
         returns = returns or [1.0] * len(sessions)
@@ -29,7 +29,7 @@ class PF01PF12ResearchOnlyTests(unittest.TestCase):
     def evaluate(self, horizon, sessions, rows=None, **kwargs):
         return evaluate_fold_horizon(
             fold_cutoff=kwargs.get("fold_cutoff", self.cutoff),
-            fold_cutoff_at=kwargs.get("cutoff_at", "2026-01-10T15:30:00+00:00"),
+            fold_cutoff_at=kwargs.get("cutoff_at", "2026-01-12T15:30:00+00:00"),
             horizon=horizon,
             expected_sessions=sessions,
             observations=self.rows(sessions) if rows is None else rows,
@@ -98,7 +98,7 @@ class PF01PF12ResearchOnlyTests(unittest.TestCase):
         self.assertEqual([x["target"] for x in results], [0, None, None])
 
     def test_pf10_label_end_equal_to_fold_cutoff_is_excluded(self):
-        s = ["2026-01-08", "2026-01-09", "2026-01-10"]
+        s = ["2026-01-08", "2026-01-09", "2026-01-12"]
         result = self.evaluate(3, s, rows=self.rows(s))
         self.assertEqual(result["state"], "POST_CUTOFF")
         self.assertIsNone(result["target"])
@@ -111,7 +111,7 @@ class PF01PF12ResearchOnlyTests(unittest.TestCase):
         self.assertEqual(result["state"], "POST_CUTOFF")
         self.assertIsNone(result["target"])
         same_day_late = self.rows(s)
-        same_day_late[0]["available_at"] = "2026-01-10T15:30:01+00:00"
+        same_day_late[0]["available_at"] = "2026-01-12T15:30:01+00:00"
         result = self.evaluate(1, s, rows=same_day_late)
         self.assertEqual(result["state"], "POST_CUTOFF")
         self.assertIsNone(result["target"])
@@ -126,7 +126,7 @@ class PF01PF12ResearchOnlyTests(unittest.TestCase):
         base = self.rows(s, [2.5])
         before = self.evaluate(1, s, rows=base)
         mutated = base + [{
-            "session_date": "2026-01-11", "high_return_pct": 9999.0,
+            "session_date": "2026-01-13", "high_return_pct": 9999.0,
             "available_at": "2026-01-12T00:00:00+00:00",
             "source_valid": True, "identity_valid": True,
             "action_adjustment_valid": True,
@@ -136,7 +136,7 @@ class PF01PF12ResearchOnlyTests(unittest.TestCase):
 
     def test_feature_vintage_after_cutoff_is_excluded(self):
         s = self.sessions(1)
-        result = self.evaluate(1, s, vintages=["2026-01-10T15:30:01+00:00"])
+        result = self.evaluate(1, s, vintages=["2026-01-12T15:30:01+00:00"])
         self.assertEqual(result["state"], "POST_CUTOFF")
         self.assertIsNone(result["target"])
 
