@@ -1,0 +1,220 @@
+{
+  "part": "Research Verification 107 Part-19",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "status": "CANDIDATE_DATE_SPINE_PARTIAL__BACKTEST_BLOCKED",
+  "decision": "PART19_CANDIDATE_WORKBOOK_CONTAINS_20_PRE_CUTOFF_DATES_AND_5_CUTOFFS_BUT_ONLY_4_OF_5_FORWARD_DATES__NOT_FROZEN_MANIFEST__BACKTEST_STILL_BLOCKED",
+  "preflight": {
+    "master_ledger_part18_report_qa_readback": "PASS",
+    "prior_pass_evidence_reused": true,
+    "duplicate_work_created": false
+  },
+  "candidate_workbook": {
+    "name": "NSE_MASTER_DATA_1.xlsx",
+    "library_file_id": "file_00000000608082119a46115d216d569b",
+    "bytes": 62676512,
+    "sha256": "d98a484dfe32474cf9a31d7a21c95dadaaafa543185d2c0790ab0d794097e676",
+    "sheet": "Bhavcopy",
+    "worksheet_rows_including_header": 666868,
+    "readme_claimed_data_rows": 666867,
+    "readme_period_start": "2025-12-01",
+    "readme_period_end": "2026-10-05",
+    "source_description": "merged NSE equity bhavcopy CSV and related workbook data; original per-session raw payload/receipt not present"
+  },
+  "candidate_date_spine": {
+    "distinct_DATE1_dates_total": 208,
+    "warmup_dates": [
+      "2025-12-05",
+      "2025-12-08",
+      "2025-12-09",
+      "2025-12-10",
+      "2025-12-11",
+      "2025-12-12",
+      "2025-12-15",
+      "2025-12-16",
+      "2025-12-17",
+      "2025-12-18",
+      "2025-12-19",
+      "2025-12-22",
+      "2025-12-23",
+      "2025-12-24",
+      "2025-12-26",
+      "2025-12-29",
+      "2025-12-30",
+      "2025-12-31",
+      "2026-01-01",
+      "2026-01-02"
+    ],
+    "cutoff_dates": [
+      "2026-01-05",
+      "2026-01-06",
+      "2026-01-07",
+      "2026-01-08",
+      "2026-01-09"
+    ],
+    "forward_dates_present": [
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-16"
+    ],
+    "forward_date_missing": [
+      "2026-01-15"
+    ],
+    "candidate_population_counts": {
+      "warmup": 20,
+      "cutoffs": 5,
+      "forward": 4,
+      "total": 29
+    },
+    "frozen_manifest_recovered": false
+  },
+  "row_level_candidate_counts": {
+    "2025-12-05": {
+      "rows": 3039,
+      "distinct_symbols": 3037
+    },
+    "2025-12-08": {
+      "rows": 3101,
+      "distinct_symbols": 3099
+    },
+    "2025-12-09": {
+      "rows": 3066,
+      "distinct_symbols": 3064
+    },
+    "2025-12-10": {
+      "rows": 3054,
+      "distinct_symbols": 3052
+    },
+    "2025-12-11": {
+      "rows": 3053,
+      "distinct_symbols": 3052
+    },
+    "2025-12-12": {
+      "rows": 3056,
+      "distinct_symbols": 3054
+    },
+    "2025-12-15": {
+      "rows": 3080,
+      "distinct_symbols": 3078
+    },
+    "2025-12-16": {
+      "rows": 3063,
+      "distinct_symbols": 3061
+    },
+    "2025-12-17": {
+      "rows": 3073,
+      "distinct_symbols": 3071
+    },
+    "2025-12-18": {
+      "rows": 3061,
+      "distinct_symbols": 3058
+    },
+    "2025-12-19": {
+      "rows": 3064,
+      "distinct_symbols": 3063
+    },
+    "2025-12-22": {
+      "rows": 3107,
+      "distinct_symbols": 3105
+    },
+    "2025-12-23": {
+      "rows": 3094,
+      "distinct_symbols": 3091
+    },
+    "2025-12-24": {
+      "rows": 3090,
+      "distinct_symbols": 3088
+    },
+    "2025-12-26": {
+      "rows": 3092,
+      "distinct_symbols": 3090
+    },
+    "2025-12-29": {
+      "rows": 3123,
+      "distinct_symbols": 3121
+    },
+    "2025-12-30": {
+      "rows": 3091,
+      "distinct_symbols": 3089
+    },
+    "2025-12-31": {
+      "rows": 3088,
+      "distinct_symbols": 3087
+    },
+    "2026-01-01": {
+      "rows": 3078,
+      "distinct_symbols": 3077
+    },
+    "2026-01-02": {
+      "rows": 3069,
+      "distinct_symbols": 3068
+    },
+    "2026-01-05": {
+      "rows": 3102,
+      "distinct_symbols": 3100
+    },
+    "2026-01-06": {
+      "rows": 3074,
+      "distinct_symbols": 3071
+    },
+    "2026-01-07": {
+      "rows": 3089,
+      "distinct_symbols": 3087
+    },
+    "2026-01-08": {
+      "rows": 3092,
+      "distinct_symbols": 3090
+    },
+    "2026-01-09": {
+      "rows": 3079,
+      "distinct_symbols": 3078
+    },
+    "2026-01-12": {
+      "rows": 3090,
+      "distinct_symbols": 3090
+    },
+    "2026-01-13": {
+      "rows": 3081,
+      "distinct_symbols": 3080
+    },
+    "2026-01-14": {
+      "rows": 3080,
+      "distinct_symbols": 3079
+    },
+    "2026-01-16": {
+      "rows": 3098,
+      "distinct_symbols": 3097
+    }
+  },
+  "duplicate_SYMBOL_SERIES_DATE1_keys": 0,
+  "acceptance": {
+    "workbook_hash_identity": "PASS",
+    "candidate_date_extraction": "PASS_WORKBOOK_INTERNAL",
+    "original_frozen_manifest": "UNKNOWN",
+    "original_january_raw_files": "UNKNOWN_NOT_RECOVERED",
+    "pit_mii_symbol_series_isin": "UNKNOWN",
+    "nse_permission": "UNRESOLVED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "prospective_2_to_20_accuracy": "UNKNOWN_NOT_ACCEPTED"
+  },
+  "invariants": {
+    "engine_a_e_rebuilt": false,
+    "core672_rebuilt": false,
+    "selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "nse_requests": 0,
+    "data_downloaded": false,
+    "external_contact": false,
+    "code_changed": false,
+    "tests_run": false,
+    "workflow_dispatched": false,
+    "backtest_run": false,
+    "synthetic_rows": false,
+    "fabricated_timestamps": false,
+    "guessed_dates": false,
+    "spend_inr": 0,
+    "unknown_is_neither_pass_nor_fail": true
+  }
+}
