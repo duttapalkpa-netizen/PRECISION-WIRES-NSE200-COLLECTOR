@@ -5037,3 +5037,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part31_raw_session_status_conflict_audit_qa_20261220.json` (commit returned in Part-31 QA write).
 - No NSE request/download/scraping/endpoint probe, raw processing, backtest, external contact or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill or proxy labels. UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART31_RAW_STATUS_CONFLICT_AUDIT_COMPLETE__20260201_MANIFEST_QA_PASS_CONFLICTS_WITH_PART94_UNKNOWN__20261108_UNKNOWN_CONFIRMED__NO_BACKTEST`.
+
+
+## Research Verification 107 — Part-32 Two raw-gap recovery search and status-registry erratum (20-Dec-2026)
+- Mandatory preflight PASS: refreshed Master Ledger and Part-31 report; reused Part-30/31 and canonical/Part-94 evidence; no Engine A–E, CORE-672, scanner, selector, ranking or canonical dataset rebuild.
+- Targeted Library searches covered exact names `sec_bhavdata_full_01022026.csv`, `sec_bhavdata_full_08112026.csv`, `Reports-Archives-Multiple-01022026.zip`, and `Reports-Archives-Multiple-08112026.zip`. No exact raw payload or expected source ZIP surfaced in returned results. A bounded recursive listing sampled 100 items and returned a next cursor; therefore this is not proof of global absence.
+- Both sessions remain `UNKNOWN_RAW_BYTES_NOT_RETRIEVED`: 2026-02-01 expected 349,303 bytes / SHA-256 `18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247`; 2026-11-08 expected 387,893 bytes / SHA-256 `0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8`. These are reference values only; no raw-byte/hash/DATE1 recheck was run.
+- Canonical manifest's `PART31_INDIVIDUAL_QA_PASS` labels for both sessions conflict with Part-94's explicit two-entry `unknown_sessions` list. Fail-closed resolution: retain historical records; append status overlay/erratum; do not accept stale labels as raw-byte admission evidence.
+- Prior verified union remains 198/200. PIT eligible universe NOT ACCEPTED; applicable NSE simulation-use permission UNRESOLVED/BLOCKED; warm-up and matured H+1/H+3/H+5 NOT VERIFIED; Fixed Rolling Backtest BLOCKED/NOT RUN; no performance metrics computed.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART32_TWO_RAW_GAP_RECOVERY_AND_STATUS_REGISTRY_ERRATUM_20261220.md`; commit `a1439f01227acb98926dc1c0c92b2f79895c9a23`.
+- QA: `qa/results/part32_two_raw_gap_recovery_and_status_registry_erratum_qa_20261220.json`; commit `f0e41e4a486f7dc532b2801a600eea936695574a`.
+- No NSE request/download/scraping/endpoint probe, raw processing, backtest, workflow dispatch, external contact or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill or proxy labels. UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART32_BOUNDED_LIBRARY_RECOVERY_SEARCH_NO_RAW_PAYLOADS_SURFACED__BOTH_GAPS_REMAIN_UNKNOWN__STATUS_ERRATUM_REQUIRED__NO_BACKTEST`.
