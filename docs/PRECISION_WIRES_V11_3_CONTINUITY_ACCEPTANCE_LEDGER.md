@@ -4865,3 +4865,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - No NSE request/download, external contact, code change, workflow dispatch, test run, merge, deployment or backtest. ₹0.
 - Decision: `PART17_JAN2026_FROZEN_MANIFEST_NOT_FOUND__200_SESSION_MANIFEST_SCOPE_STARTS_2026_02_01__WARMUP_DATES_UNKNOWN__BACKTEST_BLOCKED`.
 - Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill or proxy substitution. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-18 January-2026 historical artifact recovery (20-Dec-2026)
+- Mandatory continuity preflight PASS: re-read the current Master Ledger, Part-17 report and QA; reused canonical 200-session manifest and Part-93/94 evidence. Part-17 was not duplicated.
+- Targeted Library and conversation searches for the January Week-2 30-session frozen manifest, 20 warm-up date keys, 05–09 Jan cutoffs, 12–16 Jan forward dates, original January NSE raw Bhavcopy/sec_bhavdata_full/Reports-Archives bundles and prior January backtest package did not surface a matching January source artifact. This is a bounded search result, not a claim that no such artifact exists anywhere.
+- Reconfirmed scope: canonical 200-session manifest SHA-256 ad31c8b18cb3261211e0a7809e558d57159fbae5a68f4eb5746e05a963e1723d spans 2026-02-01 to 2026-11-20 and cannot evidence January. Part-94's 198/200 is a separate Feb–Nov population.
+- January 20 warm-up date keys remain UNKNOWN; previously specified cutoff and forward dates are not manifest-verified; original January raw coverage remains 0/30 evidenced; PIT MII/SYMBOL-SERIES-ISIN, source-vintage, matured H+1/H+3/H+5 and NSE permission gates remain UNKNOWN/UNRESOLVED. Fixed Rolling Backtest BLOCKED/NOT RUN; prospective 2%–20% accuracy UNKNOWN/NOT ACCEPTED.
+- Report: docs/RESEARCH_VERIFICATION_107_PART18_JAN2026_HISTORICAL_ARTIFACT_RECOVERY_20261220.md; commit 5485de2379ea94e252f4635056adf947a03922bd.
+- QA: qa/results/part18_jan2026_historical_artifact_recovery_qa_20261220.json; commit fbddc6fd91e083bcdc3570ccec7d1da85114ce7d.
+- No NSE request/download, external contact, spend, code/test/workflow/merge/deployment/backtest. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed dates, date relabelling, forward-fill or proxy substitution. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART18_NO_JAN2026_FROZEN_MANIFEST_OR_RAW_BUNDLE_SURFACED__JAN_WINDOW_UNKNOWN__FIXED_ROLLING_BACKTEST_BLOCKED.
