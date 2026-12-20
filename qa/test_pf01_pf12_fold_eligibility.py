@@ -29,6 +29,7 @@ class PF01PF12ResearchOnlyTests(unittest.TestCase):
     def evaluate(self, horizon, sessions, rows=None, **kwargs):
         return evaluate_fold_horizon(
             fold_cutoff=kwargs.get("fold_cutoff", self.cutoff),
+            fold_cutoff_at=kwargs.get("cutoff_at", "2026-01-10T15:30:00+00:00"),
             horizon=horizon,
             expected_sessions=sessions,
             observations=self.rows(sessions) if rows is None else rows,
@@ -109,6 +110,11 @@ class PF01PF12ResearchOnlyTests(unittest.TestCase):
         result = self.evaluate(1, s, rows=late)
         self.assertEqual(result["state"], "POST_CUTOFF")
         self.assertIsNone(result["target"])
+        same_day_late = self.rows(s)
+        same_day_late[0]["available_at"] = "2026-01-10T15:30:01+00:00"
+        result = self.evaluate(1, s, rows=same_day_late)
+        self.assertEqual(result["state"], "POST_CUTOFF")
+        self.assertIsNone(result["target"])
         unknown = self.rows(s)
         unknown[0]["available_at"] = None
         result = self.evaluate(1, s, rows=unknown)
@@ -130,7 +136,7 @@ class PF01PF12ResearchOnlyTests(unittest.TestCase):
 
     def test_feature_vintage_after_cutoff_is_excluded(self):
         s = self.sessions(1)
-        result = self.evaluate(1, s, vintages=["2026-01-11T00:00:00+00:00"])
+        result = self.evaluate(1, s, vintages=["2026-01-10T15:30:01+00:00"])
         self.assertEqual(result["state"], "POST_CUTOFF")
         self.assertIsNone(result["target"])
 
