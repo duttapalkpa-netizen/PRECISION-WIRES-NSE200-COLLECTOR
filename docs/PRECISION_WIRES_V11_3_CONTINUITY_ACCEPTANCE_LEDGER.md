@@ -1,5 +1,5 @@
 # PRECISION-WIRES V11.3 — Continuity & Acceptance Ledger
-Last reconciled: 2026-12-05 (Asia/Kolkata)
+Last reconciled: 2026-12-20 (Asia/Kolkata)
 Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR
 
 ## 1. Non-negotiable project invariants
@@ -5073,3 +5073,24 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part33_runtime_overlay_gate_verification_qa_20261220.json`; commit `9cccd059e74276eacd2678337eb6cd164ec93a0c`.
 - ₹0; no NSE access, raw processing, backtest, external contact, synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill or proxy labels. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged.
 - Decision: `PART33_OVERLAY_HELPER_RUNTIME_CHECKS_6_OF_6_PASS__NO_PRODUCTION_WIRING__ROLLING_BACKTEST_STILL_BLOCKED`.
+
+## Research Verification 107 — Part-34 Continuity ledger and PIT membership audit (20-Dec-2026)
+- Mandatory preflight: re-read full Master Ledger and Part-33 report/runtime addendum; rechecked Library Part-34/39 identity evidence and dated MII inventory. Existing Part-33 runtime helper result 6/6 PASS reused; no Engine A–E, CORE-672, canonical 200-session panel, crosswalk or raw-byte QA rebuilt.
+- Master Ledger at preflight was stale: header last reconciled 05-Dec-2026 and no Part-33 runtime/addendum records. Part-34 report and QA were committed and read back.
+- Part-34 reused the 502,866-row / 200-date EQ panel and 20-Nov-2026 PIT master. Exact SYMBOL+SERIES join 2,958/3,001; 43 unmatched retained. The PIT anchor does not establish historical per-session ISIN continuity or dated active/eligible membership.
+- Existing 08/09-Nov MII and 20-Nov PIT payloads do not fill the missing effective-date vintages. Active/eligible membership accepted 0; historical per-session ISIN continuity accepted 0; no production mapping promoted.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART34_CONTINUITY_LEDGER_AND_PIT_MEMBERSHIP_AUDIT_20261220.md`; commit `026d911b89abd277ad7c9d59f12afcd60a078be1`; blob `32b2106a8af1a3b8faca49bbc995a723f1836c9f`.
+- QA: `qa/results/part34_continuity_ledger_and_pit_membership_audit_20261220.json`; commit `507bface1485ac9d28738566dbedb188e4547102`; blob `c2c2f87b93677021e10e3a9617c34bd50197b040`.
+- Decision: `PART34_CONTINUITY_PREFLIGHT_AND_EVIDENCE_RECONCILIATION_PASS__LEDGER_HEADER_STALE__PIT_MEMBERSHIP_AND_ISIN_CONTINUITY_BLOCKED`.
+
+## Research Verification 107 — Part-35 Fixed Rolling Backtest continuity sync (20-Dec-2026)
+- Mandatory preflight: re-read the complete 5,076-line Master Ledger, exact branch head, Part-34 report/QA, and prior Part-8/28/31/32/33 and Part-81 fixed rolling evidence. Reused all existing PASS work; no duplicate broad search or rebuild.
+- Append-only update: preserved prior ledger content, advanced header to 20-Dec-2026 and appended Part-34 and Part-35 records. Existing historical entries and status labels were not deleted or rewritten.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART35_FIXED_ROLLING_BACKTEST_CONTINUITY_LEDGER_SYNC_20261220.md`; commit `c634326f7291c03e9f2439c73ed08949a436d420`.
+- QA: `qa/results/part35_fixed_rolling_backtest_continuity_ledger_sync_qa_20261220.json`; commit `26071cedc8f9e6b6ae05bf5c7ed0819a1cde7731`.
+- Current gate state retained: canonical raw archive 198/200 with 2026-02-01 and 2026-11-08 UNKNOWN; January-2026 Week-2 raw originals 0/30; PIT active/eligible membership 0 accepted; historical per-session ISIN continuity 0 accepted; NSE downstream simulation/backtest permission UNRESOLVED/BLOCKED; source vintage and exact matured H+1/H+3/H+5 NOT VERIFIED; V11.4 session-spine static gap HIGH-IMPACT/NOT PASS; H+5 613-vs-616 discrepancy OPEN; V11.3 cost replay G0 NOT AUTHORIZED.
+- Fixed Rolling Backtest remains BLOCKED/NOT RUN; no metrics or 2%–20% accuracy claim. Do not substitute 198/200 Feb–Nov evidence for the January frozen 30-session window.
+- Next 100/100 queue: resolve applicable permission only through an already-authorized route; admit newly surfaced exact-identity raw and dated PIT artifacts only; prove exact session spine/maturity/no-lookahead; reproduce H+5 parity from immutable Run #416/#553 row-level artifacts if available. Backtest only after every mandatory gate PASS.
+- Part-81/Part-8 require separate explicit authorization before V11.4 research-only code implementation or workflow/test execution; Part-35 does not infer that authorization. No code edit, workflow dispatch, NSE acquisition, endpoint probe, external contact or spend.
+- Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART35_LEDGER_SYNC_THROUGH_PART34_PASS__FIXED_ROLLING_ADMISSION_GATES_RETAINED_BLOCKED__NO_BACKTEST`.
