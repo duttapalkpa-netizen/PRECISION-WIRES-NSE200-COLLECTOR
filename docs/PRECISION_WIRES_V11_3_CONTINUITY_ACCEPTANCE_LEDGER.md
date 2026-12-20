@@ -5026,3 +5026,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part30_sequential_rolling_window_triage_qa_20261220.json`; commit `d4cd102bca38a1b4eae4f5edeba6285dd91e218f`.
 - No NSE request/download/scraping/endpoint probe, raw processing, tests, workflow dispatch, code edit, backtest, external contact or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill, proxy labels or cross-window substitution. UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART30_SEQUENTIAL_WINDOW_TRIAGE_COMPLETE__JAN2026_W3_W4_NOT_EVIDENCED_IN_BOUNDED_SEARCH__FEB2026_W1_RAW_HASH_DATE_QA_5_OF_5_BUT_PROVENANCE_PERMISSION_AND_WARMUP_GATES_BLOCK__NO_BACKTEST`.
+
+
+## Research Verification 107 — Part-31 Raw-session status conflict audit (20-Dec-2026)
+- Mandatory preflight PASS: refreshed Master Ledger and reused Part-30, canonical manifest/QA and Part-93/94 evidence; no Engine A–E, CORE-672 or 200-session rebuild.
+- High-impact conflict: canonical manifest labels `sec_bhavdata_full_01022026.csv` (2026-02-01) `PART31_INDIVIDUAL_QA_PASS`, but Part-94 explicitly says raw bytes were not retrieved and classifies it `UNKNOWN_RAW_BYTES_NOT_RETRIEVED`. Exact-file/expected-archive Library search in Part-31 did not surface the original raw payload. Keep status UNKNOWN for raw-byte acceptance; preserve the historical label conflict as an audit defect, not as a verified PASS.
+- `sec_bhavdata_full_08112026.csv` (2026-11-08) remains UNKNOWN; expected 387,893 bytes and digest are reference values only. Exact source ZIP/raw bytes were not surfaced.
+- Part-94 verified union remains 198/200. PIT eligible universe NOT ACCEPTED; simulation permission UNRESOLVED/BLOCKED; exact matured H+1/H+3/H+5 and warm-up NOT VERIFIED; Fixed Rolling Backtest BLOCKED/NOT RUN.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART31_RAW_SESSION_STATUS_CONFLICT_AUDIT_AND_ROLLING_BACKTEST_GATE_20261220.md`; commit `22b1effe23d60ab729f70677cfc0f3515068cea0`.
+- QA: `qa/results/part31_raw_session_status_conflict_audit_qa_20261220.json` (commit returned in Part-31 QA write).
+- No NSE request/download/scraping/endpoint probe, raw processing, backtest, external contact or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill or proxy labels. UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART31_RAW_STATUS_CONFLICT_AUDIT_COMPLETE__20260201_MANIFEST_QA_PASS_CONFLICTS_WITH_PART94_UNKNOWN__20261108_UNKNOWN_CONFIRMED__NO_BACKTEST`.
