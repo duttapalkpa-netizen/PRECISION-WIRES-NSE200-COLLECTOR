@@ -4888,3 +4888,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part19_jan2026_candidate_date_spine_qa_20261220.json; commit 340e1099203e53cd1f5f5bb1d293ea8bf200dcb8.
 - No NSE request/download, external contact, code/test/workflow/merge/deployment/backtest or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed dates, date relabelling, forward-fill or proxy promotion. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART19_CANDIDATE_WORKBOOK_CONTAINS_20_PRE_CUTOFF_DATES_AND_5_CUTOFFS_BUT_ONLY_4_OF_5_FORWARD_DATES__NOT_FROZEN_MANIFEST__BACKTEST_STILL_BLOCKED.
+
+
+## Research Verification 107 — Part-20 January-2026 official holiday and frozen forward-session specification audit (20-Dec-2026)
+- Mandatory continuity preflight PASS: re-read current Master Ledger, Part-19 report/QA and Part-2 frozen Week-2 specification. Reused Part-19 workbook DATE1 evidence; no duplicate workbook scan or Engine A–E/CORE-672 rebuild.
+- Official NSE Capital Market Circular No. 07/2026, Download Ref NSE/CMTR/72260, dated 12-Jan-2026, confirms 15-Jan-2026 (Thursday) was a trading holiday in the Capital Market Segment due to Municipal Corporation Election in Maharashtra. Official PDF: https://archives.nseindia.com/content/circulars/CMTR72260.pdf. NSE 2026 holiday page also lists 15-Jan.
+- Part-2's frozen forward dates 12,13,14,15,16-Jan therefore contain only four valid trading sessions. Part-19 workbook's absence of 15-Jan is consistent with the official holiday; the workbook itself remains a consolidated candidate source, not original raw proof.
+- 19-Jan-2026 is a candidate fifth forward session, but replacing 15-Jan changes the frozen specification. No silent date substitution or refreeze was made. A separately versioned, explicitly authorized correction is required before any evaluation.
+- Original January frozen manifest and original daily raw files/receipts remain UNKNOWN / NOT RECOVERED; PIT MII/ISIN UNKNOWN; NSE collection/simulation permission UNRESOLVED; matured exact-session H+1/H+3/H+5 labels NOT VERIFIED; Fixed Rolling Backtest BLOCKED / NOT RUN; 2%–20% accuracy UNKNOWN / NOT ACCEPTED.
+- Report: docs/RESEARCH_VERIFICATION_107_PART20_JAN15_OFFICIAL_HOLIDAY_AND_FORWARD_SESSION_SPEC_AUDIT_20261220.md.
+- QA: qa/results/part20_jan15_official_holiday_forward_session_qa_20261220.json.
+- No NSE request/download, external contact, spend, code/test/workflow/merge/deployment/backtest. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, relabelling, forward-fill or silent refreeze. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART20_JAN15_OFFICIAL_NSE_TRADING_HOLIDAY_CONFIRMED__ORIGINAL_FORWARD_SESSION_SPEC_INVALID__NO_SILENT_REFREEZE__BACKTEST_BLOCKED.
