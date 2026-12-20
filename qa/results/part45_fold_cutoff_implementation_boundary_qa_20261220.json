@@ -1,0 +1,60 @@
+{
+  "part": 45,
+  "date": "2026-12-20",
+  "priority": 100,
+  "rule": "Fixed Rolling Backtest and Continuous Improvement Rule",
+  "decision": "PART45_PRODUCTION_FOLD_CUTOFF_GUARD_ABSENT__RESEARCH_HELPER_HAS_NO_CUTOFF_OR_AVAILABILITY_FIELDS__EXISTING_TEST_NAME_DOES_NOT_PROVE_FOLD_CUTOFF__PATCH_BOUNDARY_SPECIFIED__NO_AUTHORIZED_CODE_OR_TEST_EXECUTION",
+  "preflight": "PASS",
+  "pre_part45_ledger_blob_sha1": "4f21e4fb4a52977d7472f1402c47d3deabb4461b",
+  "source_blobs": {
+    "production_walk_forward": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "research_forward_label_helper": "9d70ba2da93e37f94905b732c73cbaee85ee0ffc",
+    "research_forward_label_tests": "1716eedb33ef10d81b254f1edf9a7e4b65ffaadb",
+    "part28_raw_date1_tests": "72fba2c08d65615adf0ab17887b20a64ab9a3ae0",
+    "udiff_strict_validator_tests": "fbc335e6431e4d0d4bf659b344002e4146cd0ef0"
+  },
+  "production_lines": {
+    "future_outcomes": 514,
+    "cutoffs": 517,
+    "fold_loop": 524,
+    "prior_training_rows": 530,
+    "target_cast_before_dropna": 532,
+    "dropna": 534,
+    "calibrated_probability": 537
+  },
+  "findings": {
+    "per_horizon_label_end_before_fold_cutoff": "ABSENT",
+    "label_available_at_or_before_fold_cutoff": "ABSENT",
+    "feature_source_vintage_cutoff_guard": "ABSENT",
+    "research_helper_training_cutoff_argument": "ABSENT",
+    "research_helper_publication_vintage_fields": "ABSENT",
+    "existing_test_name_exclude_cutoff": "EVALUATION_ENDPOINT_ONLY_NOT_FOLD_CUTOFF",
+    "partial_missing_future_return_boolean_cast_risk": "STATIC_RISK_BOOL_TO_INT_BEFORE_DROPNA",
+    "exact_session_spine_partial_window": "OPEN_REUSED_PART8_PART10"
+  },
+  "test_counts": {
+    "forward_label_v2": 8,
+    "part28_date1": 9,
+    "udiff_strict": 18,
+    "existing_inventory_total": 35
+  },
+  "implementation": "NOT_IMPLEMENTED",
+  "tests_changed": 0,
+  "tests_executed": 0,
+  "code_changed": 0,
+  "workflow_dispatches": 0,
+  "backtests": 0,
+  "nse_requests": 0,
+  "external_contact": 0,
+  "spend_inr": 0,
+  "part44_decision_sync": "CORRECTED_REPORT_HEADING_TO_MATCH_QA_AND_LEDGER",
+  "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+  "pit_membership_isin": "BLOCKED_ZERO_ACCEPTED",
+  "nse_simulation_permission": "UNRESOLVED_HARD_GATE",
+  "engine_a_e_changes": 0,
+  "core672_changes": 0,
+  "production_selector_changes": 0,
+  "ranking_score_changes": 0,
+  "pressure_fade_changes": 0,
+  "unknown_is_neither_pass_nor_fail": true
+}
