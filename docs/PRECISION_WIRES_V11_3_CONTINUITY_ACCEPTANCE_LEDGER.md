@@ -4750,3 +4750,12 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report commit: 6edad93c44f73116c52eba718079d222f881f5f2; QA commit: 1bc3f7191fad864cf0a43229ede6a592eb18d38b.
 - Decision: PART8_CONTINUITY_AND_LIBRARY_PREFLIGHT_PASS__JAN2026_WEEK2_RAW_0_OF_30__LABEL_SESSION_SPINE_GAP_HIGH_IMPACT__PIT_AND_VINTAGE_BLOCKED__BACKTEST_NOT_RUN.
 - ₹0; official/free sources only; no synthetic rows, fabricated timestamps, guessed mappings, forward-fill, date relabelling or proxy substitution. UNKNOWN is neither PASS nor FAIL. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged.
+
+
+## Research Verification 107 — Part-8 Addendum (20-Dec-2026)
+- Continuity/Library preflight and Part-2 frozen manifest + Part-7 official route evidence were re-read; prior PASS work reused. No Engine A–E / CORE-672 rebuild, no repeat panel/raw-byte QA.
+- January-2026 Week-2 remains frozen: 20 warm-up + 5 target (05–09 Jan) + 5 forward (12–16 Jan) = 30 distinct sessions. New targeted Library search surfaced no exact January raw payloads, date-aligned PIT MII vintage series, or immutable Run #416/#553 H+5 reconciliation artifacts.
+- Raw files remain 0/30; PIT membership and SYMBOL/SERIES/ISIN continuity NOT ESTABLISHED; exchange-wide session spine NOT ACCEPTED; matured H+1/H+3/H+5 labels NOT RUN; source vintage UNKNOWN; H+5 JSON/CSV parity OPEN (613 vs 616); Fixed Rolling Backtest BLOCKED / NOT RUN.
+- Formalized 100% acceptance as 100% data-integrity/reproducibility gates, not a promise of 100% profitable trades or hit rate. Any mandatory UNKNOWN/FAIL blocks the frozen window. Exact-session H+1/H+3/H+5 labels, maturity, integer conservation and CSV/JSON Decimal parity are mandatory.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART8_CONTINUATION_RETRIEVAL_AND_ACCEPTANCE_ADDENDUM_20261220.md`; commit 0636de068e98f3d2e99b2bd1bca28996e89018b4. QA: `qa/results/part8_continuation_retrieval_and_acceptance_addendum_20261220.json`; commit 6a5b275c6d0947a5c23da62fcab85418729f6f4a. No code, selector, ranking, production, or workflow change. ₹0; official/free sources only.
+- Next 100/100 action: capture actual date-selected official NSE All Reports responses and 30 original daily files with receipts; establish date-aligned PIT MII/identity; only then validate labels and run the frozen backtest.
