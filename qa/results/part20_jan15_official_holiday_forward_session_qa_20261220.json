@@ -1,0 +1,78 @@
+{
+  "part": "Research Verification 107 Part-20",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "status": "OFFICIAL_HOLIDAY_CONFIRMED__FROZEN_FORWARD_SPEC_INVALID__BACKTEST_BLOCKED",
+  "decision": "PART20_JAN15_OFFICIAL_NSE_TRADING_HOLIDAY_CONFIRMED__ORIGINAL_FORWARD_SESSION_SPEC_INVALID__NO_SILENT_REFREEZE__BACKTEST_BLOCKED",
+  "preflight": {
+    "master_ledger_part19_report_qa_readback": "PASS",
+    "part2_frozen_spec_readback": "PASS",
+    "prior_work_reused": true,
+    "duplicate_work_created": false
+  },
+  "authoritative_evidence": {
+    "issuer": "National Stock Exchange of India Limited",
+    "circular_ref": "NSE/CMTR/72260",
+    "circular_no": "07/2026",
+    "date": "2026-01-12",
+    "segment": "Capital Market",
+    "holiday_date": "2026-01-15",
+    "weekday": "Thursday",
+    "reason": "Municipal Corporation Election in Maharashtra",
+    "official_url": "https://archives.nseindia.com/content/circulars/CMTR72260.pdf",
+    "holiday_page": "https://www.nseindia.in/resources/exchange-communication-holidays",
+    "status": "PASS"
+  },
+  "frozen_spec_audit": {
+    "part2_forward_dates": [
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-15",
+      "2026-01-16"
+    ],
+    "valid_forward_dates_in_that_span": [
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-16"
+    ],
+    "invalid_date": [
+      "2026-01-15"
+    ],
+    "candidate_next_fifth_session": "2026-01-19",
+    "candidate_only_not_adopted": true,
+    "formal_refreeze": "NOT_AUTHORIZED_NOT_DONE"
+  },
+  "acceptance": {
+    "holiday_evidence": "PASS",
+    "workbook_gap_explanation": "RESOLVED_AT_EXCHANGE_CALENDAR_LEVEL",
+    "original_frozen_manifest": "UNKNOWN_NOT_RECOVERED",
+    "original_january_raw_files": "UNKNOWN_NOT_RECOVERED",
+    "pit_mii_symbol_series_isin": "UNKNOWN",
+    "nse_permission": "UNRESOLVED",
+    "matured_h1_h3_h5": "NOT_VERIFIED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "prospective_2_to_20_accuracy": "UNKNOWN_NOT_ACCEPTED"
+  },
+  "invariants": {
+    "engine_a_e_rebuilt": false,
+    "core672_rebuilt": false,
+    "selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "nse_requests": 0,
+    "data_downloaded": false,
+    "external_contact": false,
+    "code_changed": false,
+    "tests_run": false,
+    "workflow_dispatched": false,
+    "backtest_run": false,
+    "synthetic_rows": false,
+    "fabricated_timestamps": false,
+    "guessed_dates": false,
+    "silent_refreeze": false,
+    "spend_inr": 0,
+    "unknown_is_neither_pass_nor_fail": true
+  }
+}
