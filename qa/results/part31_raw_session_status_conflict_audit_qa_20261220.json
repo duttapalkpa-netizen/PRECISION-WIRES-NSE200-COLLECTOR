@@ -1,0 +1,60 @@
+{
+  "part": "107-Part-31",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "rule": "Fixed Rolling Backtest and Continuous Improvement Rule",
+  "decision": "PART31_RAW_STATUS_CONFLICT_AUDIT_COMPLETE__20260201_MANIFEST_QA_PASS_CONFLICTS_WITH_PART94_UNKNOWN__20261108_UNKNOWN_CONFIRMED__NO_BACKTEST",
+  "preflight": {
+    "ledger_refreshed": true,
+    "part30_reused": true,
+    "part93_part94_reused": true,
+    "canonical_manifest_and_qa_reused": true,
+    "engine_rebuild": false
+  },
+  "findings": [
+    {
+      "date": "2026-02-01",
+      "file": "sec_bhavdata_full_01022026.csv",
+      "manifest_expected_bytes": 349303,
+      "manifest_expected_sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "manifest_qa_label": "PART31_INDIVIDUAL_QA_PASS",
+      "part94_status": "UNKNOWN_RAW_BYTES_NOT_RETRIEVED",
+      "resolution": "UNKNOWN; direct recovery evidence takes precedence for actual raw-byte verification; preserve historical label conflict"
+    },
+    {
+      "date": "2026-11-08",
+      "file": "sec_bhavdata_full_08112026.csv",
+      "manifest_expected_bytes": 387893,
+      "manifest_expected_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "part94_status": "UNKNOWN_RAW_BYTES_NOT_RETRIEVED",
+      "resolution": "UNKNOWN"
+    }
+  ],
+  "gates": {
+    "canonical_sessions_listed": 200,
+    "raw_byte_verified_union_part94": 198,
+    "raw_unknown": 2,
+    "pit_eligible_universe": "NOT_ACCEPTED",
+    "simulation_permission": "UNRESOLVED_BLOCKED",
+    "warmup_and_maturity": "NOT_VERIFIED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN"
+  },
+  "actions": {
+    "library_exact_filename_search": true,
+    "original_raw_bytes_recovered": false,
+    "NSE_request": false,
+    "NSE_download": false,
+    "scraping": false,
+    "endpoint_probe": false,
+    "raw_processing": false,
+    "backtest": false,
+    "external_contact": false,
+    "spend_inr": 0,
+    "engine_A_E_changed": false,
+    "CORE_672_changed": false,
+    "selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false
+  },
+  "next": "Recover only the two exact raw files from already-held archives; re-hash bytes and DATE1; reconcile manifest QA status; then PIT, permission and maturity gates."
+}
