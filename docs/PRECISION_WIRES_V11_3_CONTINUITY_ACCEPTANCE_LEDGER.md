@@ -4956,3 +4956,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part24_jan2026_date_manifest_a1_parity_qa_20261220.json`; commit `96766228ed27b7d758279fe3e2551d5e25da1199`.
 - No NSE download/scraping/endpoint probe, external contact, spend, raw processing, workflow/test/merge/deployment/backtest. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill, proxy labels or cross-window substitution. UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART24_MANIFEST_QA_AND_A1_DATE_PARITY_PASS__JANUARY_RAW_PIT_PERMISSION_GATES_UNCHANGED_BLOCKED`.
+
+
+## Research Verification 107 — Part-25 Part-13 fail-open findings vs Part-14 network-free test design coverage audit (20-Dec-2026)
+- Mandatory continuity preflight PASS: re-fetched current Master Ledger, Part-24 report/QA, Part-13 report/QA and Part-14 report/QA. Reused Part-24's bounded Library search; no duplicate Library search. No Engine A–E/CORE-672, canonical 200-session panel, Part-19 workbook or raw archive rebuild.
+- Read-only crosswalk confirms all Part-13 fail-open families are represented in Part-14's D01–D12, C01–C12 and L01–L12 deterministic test design, plus network fail-fast sentinels, Decimal/round-trip and denominator conservation, three-state semantics and release gates: 20/20 coverage assertions PASS; 36 named test cases.
+- This is design coverage only. Runtime tests remain NOT IMPLEMENTED / NOT RUN; Part-13 source defects remain open; no code or test files were edited. Separate explicit authorization remains required for code edits/test execution against project code. Collector was not invoked.
+- January raw remains 0/30 evidenced; PIT MII/ISIN UNKNOWN; NSE simulation-use permission UNRESOLVED; matured H+1/H+3/H+5 NOT VERIFIED; Fixed Rolling Backtest BLOCKED/NOT RUN; prospective 2%–20% performance UNKNOWN/NOT ACCEPTED.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART25_FAIL_CLOSED_TEST_SPEC_COVERAGE_AUDIT_20261220.md`; commit `5cdf1f9627c213995452dbd633802f5461147230`.
+- QA: `qa/results/part25_fail_closed_test_spec_coverage_qa_20261220.json`; commit `3ba70e27b2b9c72f0c3683780881b03f4b57b7bf`.
+- No NSE request/download/scraping/endpoint probe, external contact, spend, raw processing, code/test/workflow/merge/deployment/backtest. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic research rows, fabricated timestamps, guessed mappings, forward-fill or date relabelling. UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART25_PART13_FAIL_OPEN_FINDINGS_COVERED_BY_PART14_TEST_DESIGN_20_OF_20__IMPLEMENTATION_NOT_AUTHORIZED_OR_RUN__JAN2026_BACKTEST_BLOCKED`.
