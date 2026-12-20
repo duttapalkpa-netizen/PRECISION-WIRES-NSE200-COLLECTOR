@@ -24,7 +24,7 @@ Changes are confined to the research-only branch `research-only/part48-pf01-pf12
 Command: `python -m unittest discover -s qa -p "test_pf01_pf12_fold_eligibility.py" -v`  
 Runtime: Python 3.13.5  
 Result: **14 tests run; 14 passed; 0 failures; 0 errors; exit code 0.**  
-Runtime: 0.012 seconds.
+Runtime: 0.004 seconds.
 
 | Test | Verified behavior | Result |
 |---|---|---|
