@@ -4852,3 +4852,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part16_jan2026_week2_evidence_gap_register_qa_20261220.json`; commit 78b9be9a9ed4dd1640926010a34a303c3b666396.
 - Decision: `PART16_EVIDENCE_REGISTER_COMPLETE__JAN2026_RAW_0_OF_30__PIT_IDENTITY_AND_SESSION_SPINE_UNKNOWN__NSE_USE_PERMISSION_UNRESOLVED__FIXED_BACKTEST_BLOCKED`.
 - Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic research rows, fabricated timestamps, guessed mappings, forward-fill or filename-date substitution. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-17 January-2026 frozen manifest scope reconciliation (20-Dec-2026)
+- Mandatory preflight PASS: re-read Master Ledger (pre-Part-17 blob `a6b28803afc74ba84180f65932de05461ff4253d`), Part-16 report (blob `5eb1faa16407b902118e6f379f59602b2a73c22b`) and QA (blob `73c7d7fd7f56182f96c8d3a58413f32729af3a36`). Reused Library Part-33, Part-93, Part-94 and canonical manifest evidence.
+- Definitive scope finding: canonical manifest `PRECISION_WIRES_RESEARCH_ONLY_CANONICAL_200_SESSION_SHA256_MANIFEST_20261216.json`, SHA-256 `ad31c8b18cb3261211e0a7809e558d57159fbae5a68f4eb5746e05a963e1723d`, declares 200 sessions from 2026-02-01 through 2026-11-20. It contains no January-2026 session and cannot recover the January Week-2 30-session window.
+- Targeted Library searches for January-specific NSE raw Bhavcopy, Reports-Archives bundles, exact date-key manifest and 20+5+5 window did not surface the required January frozen manifest or original raw archive. This does not prove no such artifact exists anywhere in Library/history.
+- A NIFTY 50 historical index CSV with visible rows beginning 2026-01-21 was found; it is not an exchange-wide official session manifest nor security-level raw evidence and was not substituted.
+- January 20 warm-up date keys remain UNKNOWN. Previously specified cutoffs 05–09 Jan and forward dates 12–16 Jan are not independently manifest-verified in Part-17. January raw originals remain 0/30 evidenced; PIT MII/ISIN and NSE permission gates remain unresolved; Fixed Rolling Backtest BLOCKED/NOT RUN.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART17_JAN2026_FROZEN_MANIFEST_SCOPE_RECONCILIATION_20261220.md`; commit 9121296e5b737b7ce8645538b3db1a0e096435d4.
+- QA: `qa/results/part17_jan2026_frozen_manifest_scope_reconciliation_qa_20261220.json`; commit 6449cc914aed251f06e988807de4348a9766ae3b.
+- No NSE request/download, external contact, code change, workflow dispatch, test run, merge, deployment or backtest. ₹0.
+- Decision: `PART17_JAN2026_FROZEN_MANIFEST_NOT_FOUND__200_SESSION_MANIFEST_SCOPE_STARTS_2026_02_01__WARMUP_DATES_UNKNOWN__BACKTEST_BLOCKED`.
+- Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill or proxy substitution. UNKNOWN is neither PASS nor FAIL.
