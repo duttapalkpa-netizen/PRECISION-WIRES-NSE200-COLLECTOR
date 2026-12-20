@@ -1,0 +1,68 @@
+{
+  "part": "107-Part-34",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "decision": "PART34_CONTINUITY_PREFLIGHT_AND_EVIDENCE_RECONCILIATION_PASS__LEDGER_HEADER_STALE__PIT_MEMBERSHIP_AND_ISIN_CONTINUITY_BLOCKED",
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "preflight": {
+    "master_ledger_read_back": true,
+    "master_ledger_blob_sha1": "ab600e87b3332eb27c43d277a4e7752704b85be0",
+    "master_ledger_last_reconciled_header": "2026-12-05",
+    "master_ledger_contains_part33_decisions": false,
+    "part33_report_blob_sha1": "aac294044d0fccbe450d4ca5ad2955f315120d09",
+    "part33_runtime_addendum_blob_sha1": "c3edeaf4ff134be67c961e20318219c8bac30e94",
+    "part33_runtime_assertions": "6/6 PASS (reused; isolated helper harness)"
+  },
+  "reused_identity_evidence": {
+    "panel_rows": 502866,
+    "panel_distinct_dates": 200,
+    "panel_eq_symbol_series_pairs": 3001,
+    "pit_master_asof": "2026-11-20",
+    "pit_master_rows": 48153,
+    "pit_master_columns": 120,
+    "exact_pair_matches": 2958,
+    "unmatched_pairs": 43,
+    "matched_nonblank_unique_isin": 2958,
+    "crosswalk_sha256": "e7eaa97af57314bf11420599ac7b97c8b5f388d4cc6ee1ff0e48013f21bcbb4b",
+    "qa_sha256": "0273ff53385eb9b22cbaf97922d3fa6b2d6fab62ec4bedf0c30b96ebdc1556c9",
+    "rerun": false
+  },
+  "dated_mii_inventory": {
+    "retained_dates": [
+      "2026-11-08 NSE-only",
+      "2026-11-08 NSE+BSE-exclusive",
+      "2026-11-09 NSE-only",
+      "2026-11-20 PIT master"
+    ],
+    "missing_boundary_dates": [
+      "2026-02-09",
+      "2026-02-27",
+      "2026-04-15",
+      "2026-11-02"
+    ],
+    "new_matching_boundary_payloads_found": 0,
+    "active_eligible_membership_accepted": 0,
+    "historical_per_session_isin_continuity_accepted": 0,
+    "production_mapping_promoted": 0,
+    "mii_delfg_semantics": "UNKNOWN"
+  },
+  "gates": {
+    "ledger_sync": "NOT_PASS_STALE_HEADER_AND_TAIL",
+    "dated_active_eligible_membership": "UNKNOWN_BLOCKED",
+    "historical_isin_continuity": "UNKNOWN_BLOCKED",
+    "unmatched_43_resolution": "UNKNOWN",
+    "nse_simulation_use_permission": "UNRESOLVED_BLOCKED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN"
+  },
+  "no_repeat": {
+    "engine_a_to_e_rebuilt": false,
+    "core672_rebuilt": false,
+    "panel_200_session_rebuilt": false,
+    "crosswalk_rebuilt": false,
+    "raw_qa_repeated": false,
+    "workflow_dispatched": false,
+    "production_changed": false
+  },
+  "spend_inr": 0
+}
