@@ -1,0 +1,49 @@
+{
+  "part": "Research Verification 107 Part-33 Runtime Verification Addendum",
+  "date": "2026-12-20",
+  "status": "PASS_WITH_BACKTEST_BLOCKED",
+  "decision": "PART33_OVERLAY_HELPER_RUNTIME_CHECKS_6_OF_6_PASS__NO_PRODUCTION_WIRING__ROLLING_BACKTEST_STILL_BLOCKED",
+  "method": "isolated local Python harness using source-equivalent copy of exact helper content fetched from GitHub; temporary test overlay; no NSE data access or processing",
+  "tests": {
+    "count": 6,
+    "passed": 6,
+    "failed": 0,
+    "assertions": {
+      "both_listed_raw_gaps_blocked_and_unknown": true,
+      "historical_pass_labels_preserved_for_audit": true,
+      "unlisted_file_gets_no_new_pass": true,
+      "window_with_blocked_file_returns_blocked": true,
+      "caller_input_record_not_mutated": true,
+      "invalid_schema_rejected": true
+    }
+  },
+  "limits": {
+    "github_actions_run": false,
+    "repository_ci_run": false,
+    "production_integration_test": false,
+    "raw_file_qa": false
+  },
+  "gates": {
+    "raw_byte_union": "198/200",
+    "two_raw_gaps": "UNKNOWN",
+    "historical_isin_continuity": "NOT_ESTABLISHED",
+    "active_eligible_membership": "UNKNOWN_BLOCKED",
+    "simulation_permission": "UNRESOLVED_BLOCKED",
+    "warmup": "NOT_VERIFIED",
+    "matured_h1_h3_h5": "NOT_VERIFIED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "metrics_computed": false
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "nse_access": false,
+    "raw_processing": false,
+    "backtest": false,
+    "engine_A_E_changed": false,
+    "core_672_changed": false,
+    "production_wiring": false,
+    "selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false
+  }
+}
