@@ -5183,6 +5183,6 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - The production-path Part-42 training-label maturity gap and Parts 8/10 exact-session/partial-window gap remain open. The research-only helper is not imported into production and does not close those defects.
 - Reused statuses: Run #416 and #553 H+5 parser discrepancies RESOLVED (Part-36); Run #553 original JSON recall/base-rate denominator mismatch FAIL/OPEN (Parts 36/37); Part-39 raw archive 200/200 byte-size/SHA-256/DATE1 PASS with provenance caveat; Part-40 PIT membership/ISIN continuity 0 accepted/BLOCKED; Part-41 NSE downstream simulation-use permission UNRESOLVED/HARD GATE. Fixed Rolling Backtest remains BLOCKED/NOT RUN.
 - Report: `docs/RESEARCH_VERIFICATION_107_PART43_STRICT_TRAINING_CUTOFF_BOUNDARY_AUDIT_20261220.md`; report blob ``.
-- QA: `qa/results/part43_strict_training_cutoff_boundary_qa_20261220.json`; QA blob ``.
+- QA: `qa/results/part43_strict_training_cutoff_boundary_qa_20261220.json`; QA blob `a6b3a0ab4ad262f22fda9dfea397c9a07e2613ef`.
 - No production/research code edits, test edits/execution, workflow dispatches, backtests, NSE requests/processing, external contact or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. ₹0; UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART43_STRICT_TRAINING_CUTOFF_BOUNDARY_CONTRACT_DEFINED__EXISTING_RESEARCH_HELPER_DOES_NOT_ENFORCE_TRAINING_CUTOFF__DIRECT_NEGATIVE_TESTS_MISSING__NO_CODE_OR_TEST_EXECUTION`.
