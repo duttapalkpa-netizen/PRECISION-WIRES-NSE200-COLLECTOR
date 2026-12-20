@@ -5049,3 +5049,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part32_two_raw_gap_recovery_and_status_registry_erratum_qa_20261220.json`; commit `f0e41e4a486f7dc532b2801a600eea936695574a`.
 - No NSE request/download/scraping/endpoint probe, raw processing, backtest, workflow dispatch, external contact or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill or proxy labels. UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART32_BOUNDED_LIBRARY_RECOVERY_SEARCH_NO_RAW_PAYLOADS_SURFACED__BOTH_GAPS_REMAIN_UNKNOWN__STATUS_ERRATUM_REQUIRED__NO_BACKTEST`.
+
+
+## Research Verification 107 — Part-33 Append-only raw status overlay and admission helper (20-Dec-2026)
+- Mandatory preflight PASS: refreshed Master Ledger and Part-32 report/QA; reused Part-94, Part-34 and Part-39 evidence. No Engine A–E/CORE-672 or canonical dataset rebuild.
+- Added `config/RAW_SESSION_STATUS_OVERLAY_PART32_20261220.json`, commit `5ad0446640f3436c1c704c84a86347991fe00ff4`. Exact raw files `sec_bhavdata_full_01022026.csv` and `sec_bhavdata_full_08112026.csv` receive effective raw-admission status `UNKNOWN_RAW_BYTES_NOT_RETRIEVED` and `BLOCK`. Historical manifest labels remain preserved; overlay applies only to raw-byte admission and does not rewrite source history or assert panel-build failure.
+- Added research-only helper `qa/part33_raw_session_status_overlay_gate.py`, commit `36d4ea64d6036da281a97a955d133258ba9ff91f`. Exact filename overrides block raw-byte admission; unlisted files receive no inferred PASS. Helper is not wired into production.
+- Reused Part-34 identity evidence: 2,958/3,001 symbol+series pairs matched a 20-Nov anchor; 43 unmatched; anchor does not establish historical per-session ISIN continuity or dated active/eligible membership. Part-39 reports historical ISIN continuity accepted 0 and active/eligible membership accepted 0. No duplicate crosswalk work.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART33_APPEND_ONLY_RAW_STATUS_OVERLAY_AND_ADMISSION_GATE_20261220.md`; commit `d395ad56de4a087cf732c59e95b8b608162eb435`.
+- QA: `qa/results/part33_raw_status_overlay_admission_gate_qa_20261220.json`; commit `b1eef4a252a02199a465e1b60c2e546b98c4ccb0`.
+- Static artifact review PASS; runtime helper execution and unit tests NOT RUN. Do not describe runtime validation as PASS.
+- Raw union remains 198/200; PIT identity/membership NOT ACCEPTED; simulation-use permission UNRESOLVED/BLOCKED; warm-up and exact matured H+1/H+3/H+5 NOT VERIFIED; Fixed Rolling Backtest BLOCKED/NOT RUN; no performance metrics computed.
+- No NSE request/download/scraping/endpoint probe, raw processing, external contact or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill or proxy labels. UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART33_APPEND_ONLY_OVERLAY_AND_RESEARCH_GATE_HELPER_CREATED__TWO_STALE_PASS_LABELS_OVERRIDDEN_FOR_RAW_ADMISSION__RUNTIME_TEST_NOT_EXECUTED__BACKTEST_BLOCKED`.
