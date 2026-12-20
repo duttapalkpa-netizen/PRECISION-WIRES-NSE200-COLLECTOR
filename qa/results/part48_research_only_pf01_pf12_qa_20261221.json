@@ -1,0 +1,63 @@
+{
+  "part": 48,
+  "date": "2026-12-21",
+  "timezone": "Asia/Kolkata",
+  "priority": 100,
+  "decision": "PART48_RESEARCH_ONLY_PF01_PF12_IMPLEMENTED_AND_OFFLINE_UNIT_TESTS_PASS_14_OF_14__PRODUCTION_AND_WORKFLOWS_UNCHANGED",
+  "branch": "research-only/part48-pf01-pf12",
+  "base_main_commit": "00774d54ca1ff1a0724c47c3b4e4324ce39b6f3a",
+  "changed_files": [
+    "pipeline/fold_label_eligibility_research.py",
+    "qa/test_pf01_pf12_fold_eligibility.py"
+  ],
+  "tests": {
+    "command": "python -m unittest discover -s qa -p \"test_pf01_pf12_fold_eligibility.py\" -v",
+    "python": "3.13.5",
+    "run": 14,
+    "passed": 14,
+    "failed": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "elapsed_seconds": 0.012
+  },
+  "pf_cases": {
+    "PF01": "PASS",
+    "PF02": "PASS",
+    "PF03": "PASS",
+    "PF04": "PASS",
+    "PF05": "PASS",
+    "PF06": "PASS",
+    "PF07": "PASS",
+    "PF08": "PASS",
+    "PF09": "PASS",
+    "PF10": "PASS",
+    "PF11": "PASS",
+    "PF12": "PASS"
+  },
+  "additional_tests": {
+    "feature_vintage_after_cutoff": "PASS",
+    "network_denial_sentinel_self_test": "PASS"
+  },
+  "network_scope": "In-process sentinels active and self-tested; no OS-level network namespace proof claimed.",
+  "production_code_changed": 0,
+  "production_selector_changed": 0,
+  "ranking_score_changed": 0,
+  "pressure_fade_changed": 0,
+  "core672_changed": 0,
+  "engines_a_e_changed": 0,
+  "workflow_yaml_changed": 0,
+  "workflow_dispatches": 0,
+  "main_merge": 0,
+  "nse_requests": 0,
+  "nse_downloads": 0,
+  "collector_invocations": 0,
+  "backtests": 0,
+  "external_contact": 0,
+  "spend_inr": 0,
+  "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+  "pit_membership_isin": "BLOCKED",
+  "nse_downstream_simulation_permission": "UNRESOLVED_HARD_GATE",
+  "candidate_release_allowed": false,
+  "performance_claim": "NOT_MADE",
+  "unknown_is_neither_pass_nor_fail": true
+}
