@@ -34,6 +34,7 @@ def _timestamp(value: Any) -> datetime | None:
 def evaluate_fold_horizon(
     *,
     fold_cutoff: str,
+    fold_cutoff_at: str,
     horizon: int,
     expected_sessions: Iterable[str],
     observations: Iterable[Mapping[str, Any]],
@@ -51,6 +52,9 @@ def evaluate_fold_horizon(
     if horizon not in (1, 3, 5):
         raise ValueError("horizon must be one of 1, 3, 5")
     cutoff = _date(fold_cutoff, "fold_cutoff")
+    cutoff_ts = _timestamp(fold_cutoff_at)
+    if cutoff_ts is None or cutoff_ts.date() != cutoff:
+        raise ValueError("fold_cutoff_at must be a timezone-aware timestamp on fold_cutoff")
     expected = list(expected_sessions)
     expected_dates = [_date(x, "expected_session") for x in expected]
     if len(expected) != horizon or expected_dates != sorted(set(expected_dates)):
@@ -101,10 +105,7 @@ def evaluate_fold_horizon(
     if any(ts is None for ts in availability):
         base.update(state="AVAILABILITY_UNKNOWN", reason="LABEL_AVAILABILITY_TIMESTAMP_UNKNOWN")
         return base
-    cutoff_ts = _timestamp(fold_cutoff + "T23:59:59+00:00")
-    # The date cutoff is the fold boundary; timestamps are compared by date
-    # after requiring explicit timezone-aware source timestamps.
-    if any(ts.date() > cutoff for ts in availability if ts is not None):
+    if any(ts > cutoff_ts for ts in availability if ts is not None):
         base.update(state="POST_CUTOFF", reason="LABEL_PUBLISHED_AFTER_FOLD_CUTOFF")
         return base
 
@@ -113,7 +114,7 @@ def evaluate_fold_horizon(
     if not parsed_vintages or any(ts is None for ts in parsed_vintages):
         base.update(state="AVAILABILITY_UNKNOWN", reason="FEATURE_VINTAGE_TIMESTAMP_UNKNOWN")
         return base
-    if any(ts.date() > cutoff for ts in parsed_vintages if ts is not None):
+    if any(ts > cutoff_ts for ts in parsed_vintages if ts is not None):
         base.update(state="POST_CUTOFF", reason="FEATURE_VINTAGE_AFTER_FOLD_CUTOFF")
         return base
 
