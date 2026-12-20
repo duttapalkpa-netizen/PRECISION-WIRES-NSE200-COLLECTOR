@@ -4900,3 +4900,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part20_jan15_official_holiday_forward_session_qa_20261220.json.
 - No NSE request/download, external contact, spend, code/test/workflow/merge/deployment/backtest. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, relabelling, forward-fill or silent refreeze. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART20_JAN15_OFFICIAL_NSE_TRADING_HOLIDAY_CONFIRMED__ORIGINAL_FORWARD_SESSION_SPEC_INVALID__NO_SILENT_REFREEZE__BACKTEST_BLOCKED.
+
+
+## Part-21 — January 2026 Forward-Session Amendment A1 (20-Dec-2026)
+- Re-read Part-17, Part-20, Part-12, Part-16 and the Part-2 frozen 30-slot manifest; reused the exact 20 warm-up and five cutoff date keys.
+- Approved/documented a versioned research-scope correction replacing the invalid 15-Jan-2026 forward slot (official NSE CM holiday, Circular NSE/CMTR/72260) with 19-Jan-2026 as a candidate fifth session. The original freeze is preserved; no silent overwrite.
+- 19-Jan admission remains conditional on original NSE raw file, embedded DATE1 and session-spine verification; the 2026 holiday list alone is not treated as raw-session proof.
+- January raw originals remain 0/30 evidenced; SHA-256/schema/DATE1/duplicate QA NOT RUN; PIT MII/ISIN UNKNOWN; matured H+1/H+3/H+5 NOT VERIFIED; backtest BLOCKED/NOT RUN.
+- Part-12 downstream NSE simulation-use permission conflict remains unresolved. Under ₹0/no-external-contact constraints, no NSE download, scraping, permission request, workflow, or processing was performed.
+- Evidence: `docs/RESEARCH_VERIFICATION_107_PART21_JAN2026_FORWARD_SESSION_AMENDMENT_A1_20261220.md`; QA: `qa/results/part21_jan2026_forward_session_amendment_a1_qa_20261220.json`.
+- Commits: report `4a3c7ede08054c8bc859457368d91a14bf085610`; QA `c5507362857ae0b60366d5af8e3506c591c6e415`.
+- Decision: `PART21_AMENDMENT_A1_APPROVED_FOR_RESEARCH_SCOPE__JAN19_SESSION_ADMISSION_PENDING__RAW_AND_PIT_GATES_BLOCKED`.
+- No Engine A–E/CORE-672 rebuild; Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged; ₹0; UNKNOWN remains neither PASS nor FAIL.
