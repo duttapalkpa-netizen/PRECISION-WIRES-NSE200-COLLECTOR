@@ -4979,3 +4979,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part26_existing_fail_closed_test_harness_readiness_qa_20261220.json; commit 0b3fb5fb5ea5e644ed7742d8092061ee82ff637a.
 - January raw remains 0/30; PIT MII/ISIN UNKNOWN; NSE downstream simulation-use permission UNRESOLVED; matured H+1/H+3/H+5 NOT VERIFIED; Fixed Rolling Backtest BLOCKED/NOT RUN; prospective 2%–20% performance UNKNOWN/NOT ACCEPTED.
 - Decision: PART26_EXISTING_RESEARCH_TESTS_PARTIALLY_COVER_DESIGN__36_CASES_NOT_FULLY_IMPLEMENTED__PRODUCTION_FAIL_OPEN_PATHS_REMAIN_OPEN__NO_RUNTIME_TESTS_RUN.
+
+
+## Research Verification 107 — Part-27 network-free workflow boundary audit (20-Dec-2026)
+- Mandatory preflight PASS: re-fetched Master Ledger, Part-26 report/QA and Part-14 design/QA. Reused Part-26/Part-14 findings; no duplicate test inventory or data/library search.
+- Inspected three workflow YAML files. Dedicated `.github/workflows/nse_udiff_validator_tests.yml` (blob 118a3abe914cdd30ea374ea242e53775773f79a6) is narrow: contents:read, 3-minute timeout, one strict UDiFF unittest discovery command. It was not dispatched; YAML alone does not prove runtime network isolation.
+- `.github/workflows/prospective_watchlist_tracking.yml` (blob 850b7c266bfa29e01f70722dbf342988730fc351) is unsafe for test-only use: contents:write, 120-minute timeout, explicit NSE collector, backtest, audit stages and branch push. `.github/workflows/nse_collector.yml` (blob f1b87584fd2b859c7b0e57f60804f0ab0b47a423) is also unsafe: it collects NSE data and runs backtest/Engines A–E/diagnostics/final selection.
+- No dedicated isolated workflow was verified for Part-28 DATE1 guard or forward-label-v2 tests in the bounded search; no unified Part-14 36-case workflow exists because the unified suite is not implemented.
+- Report: docs/RESEARCH_VERIFICATION_107_PART27_NETWORK_FREE_WORKFLOW_BOUNDARY_AUDIT_20261220.md; commit 9003dcd995f11cd8988bc4cf2f8fbd40ca0f7612.
+- QA: qa/results/part27_network_free_workflow_boundary_qa_20261220.json; commit b528c7fd7f58db9b1e54f3a14b3d347986ffc73e.
+- No workflow dispatch, test execution, source/workflow edit, collector invocation, NSE request/download, raw processing, backtest, merge/deployment, external contact or spend. No production selector/ranking/pressure fade/CORE-672/Engine A–E change.
+- January raw 0/30; PIT MII/ISIN UNKNOWN; NSE simulation-use permission UNRESOLVED; matured H+1/H+3/H+5 NOT VERIFIED; Fixed Rolling Backtest BLOCKED/NOT RUN; prospective 2%–20% performance UNKNOWN/NOT ACCEPTED.
+- Decision: PART27_UDIFF_TEST_WORKFLOW_ISOLATED_READ_ONLY__PROSPECTIVE_AND_MAIN_COLLECTOR_WORKFLOWS_UNSAFE_FOR_TEST_ONLY_EXECUTION__NO_DISPATCH.
