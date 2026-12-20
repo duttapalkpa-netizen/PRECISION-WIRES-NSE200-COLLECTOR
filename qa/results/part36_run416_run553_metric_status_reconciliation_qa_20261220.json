@@ -1,0 +1,89 @@
+{
+  "part": "107-Part-36",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "decision": "PART36_H5_PARSER_DEFECTS_RESOLVED_BY_PART11_AND_PART82__RUN553_RAW_VS_ELIGIBLE_DENOMINATOR_DEFECT_CONFIRMED_BY_PART83__LEDGER_ERRATUM_REQUIRED__NO_BACKTEST",
+  "sources": {
+    "part11_report_blob": "47ff90380d655a6cdd8477667fc921bcba377d12",
+    "part11_qa_blob": "e30fdda1f04fb2eec1a3b3453f9a8a4179dda3fb",
+    "part82_report_blob": "8a0dcd1aa83c3ecce97879a9fd1ef297713b5ae3",
+    "part56_report_blob": "111563cbc76601b24f2a313bf38b8875fe08c14c",
+    "part56_qa_blob": "200342ca36b93bb13899add8cbbe12d0513619ab",
+    "part83_report_blob": "ca88b5cd897713dd115410ad0c2c9427056e15bb",
+    "part83_qa_blob": "ca88b5cd897713dd115410ad0c2c9427056e15bb",
+    "run553_source_blob": "d085f7a2d35a88b4c4eaba65144a429a06961b09"
+  },
+  "h5_parser": {
+    "run416": {
+      "json_exact_decimal": 613,
+      "default_parser": 616,
+      "status": "RESOLVED"
+    },
+    "run553": {
+      "json_exact_decimal": 563,
+      "default_parser": 568,
+      "status": "RESOLVED"
+    }
+  },
+  "denominator": {
+    "raw_date_only_rows": 265522,
+    "eligible_rows": 259326,
+    "excluded_rows": 6196,
+    "conservation": "PASS",
+    "excluded_reason_partition": "NOT_ESTABLISHED",
+    "targets": [
+      {
+        "target": "T5_H1",
+        "valid": 259174,
+        "positives": 23307,
+        "tp": 693,
+        "fp": 2307,
+        "fn": 22614,
+        "raw_json_positive_count": 24428,
+        "censored_unknown": 152
+      },
+      {
+        "target": "T10_H3",
+        "valid": 259326,
+        "positives": 10209,
+        "tp": 1265,
+        "fp": 1735,
+        "fn": 8944,
+        "raw_json_positive_count": 10916,
+        "censored_unknown": 0
+      },
+      {
+        "target": "T20_H5",
+        "valid": 259326,
+        "positives": 2083,
+        "tp": 563,
+        "fp": 2437,
+        "fn": 1520,
+        "raw_json_positive_count": 2227,
+        "censored_unknown": 0
+      }
+    ],
+    "raw_json_denominator_parity": "FAIL_OPEN",
+    "integer_conservation": "PASS"
+  },
+  "acceptance": {
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "jan2026_week2_raw": "0/30",
+    "pit_membership": "UNKNOWN_BLOCKED",
+    "historical_isin_continuity": "UNKNOWN_BLOCKED",
+    "source_vintage": "NOT_VERIFIED",
+    "nse_simulation_permission": "UNRESOLVED_BLOCKED",
+    "v114_session_spine": "HIGH_IMPACT_NOT_PASS",
+    "v113_g0": "NOT_AUTHORIZED_NOT_RUN",
+    "performance_admissible": false
+  },
+  "actions": {
+    "engine_a_e_rebuilt": false,
+    "core672_rebuilt": false,
+    "workflow_dispatched": false,
+    "production_changed": false,
+    "code_edited": false,
+    "backtest_run": false,
+    "spend_inr": 0
+  }
+}
