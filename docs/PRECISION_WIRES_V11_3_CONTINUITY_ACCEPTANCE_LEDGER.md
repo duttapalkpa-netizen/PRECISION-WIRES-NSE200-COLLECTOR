@@ -5062,3 +5062,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Raw union remains 198/200; PIT identity/membership NOT ACCEPTED; simulation-use permission UNRESOLVED/BLOCKED; warm-up and exact matured H+1/H+3/H+5 NOT VERIFIED; Fixed Rolling Backtest BLOCKED/NOT RUN; no performance metrics computed.
 - No NSE request/download/scraping/endpoint probe, raw processing, external contact or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill or proxy labels. UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART33_APPEND_ONLY_OVERLAY_AND_RESEARCH_GATE_HELPER_CREATED__TWO_STALE_PASS_LABELS_OVERRIDDEN_FOR_RAW_ADMISSION__RUNTIME_TEST_NOT_EXECUTED__BACKTEST_BLOCKED`.
+
+
+## Research Verification 107 — Part-33 runtime overlay gate verification addendum (20-Dec-2026)
+- Refreshed Master Ledger, Part-32 report/QA, Part-33 report/QA, and exact overlay/helper source. Reused existing Part-33 implementation; no duplicate code or Engine A–E/CORE-672/selector/ranking rebuild.
+- Isolated local Python runtime harness using a source-equivalent copy of the exact GitHub helper content: 6/6 assertions PASS (both listed gaps BLOCK+UNKNOWN; historical PASS retained for audit; unlisted file gets no new PASS; rolling window containing blocked file returns BLOCKED; caller input unchanged; invalid schema rejected).
+- This is not a GitHub Actions/CI run, production integration test, or raw-file QA. No production wiring or code modification.
+- PIT historical ISIN continuity NOT ESTABLISHED; active/eligible membership UNKNOWN; simulation permission UNRESOLVED/BLOCKED; warm-up and matured H+1/H+3/H+5 NOT VERIFIED; Fixed Rolling Backtest BLOCKED/NOT RUN; no metrics.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART33_RUNTIME_OVERLAY_GATE_VERIFICATION_20261220.md`; commit `18d65236faeddf383d3b22916a7fa9c27cfe4b42`.
+- QA: `qa/results/part33_runtime_overlay_gate_verification_qa_20261220.json`; commit `9cccd059e74276eacd2678337eb6cd164ec93a0c`.
+- ₹0; no NSE access, raw processing, backtest, external contact, synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill or proxy labels. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged.
+- Decision: `PART33_OVERLAY_HELPER_RUNTIME_CHECKS_6_OF_6_PASS__NO_PRODUCTION_WIRING__ROLLING_BACKTEST_STILL_BLOCKED`.
