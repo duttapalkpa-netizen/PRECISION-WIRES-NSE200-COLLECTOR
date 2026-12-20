@@ -42,7 +42,7 @@
 **Coverage count (bounded inspected inventory):**
 - Directly implemented fold-cutoff cases: **0/16 verified**.
 - Adjacent reusable existing cases: **4/16** (TC09–TC12).
-- Partial/spec-only overlap: **3/16** (TC01, TC03, TC07, TC15 — four cases; count corrected: 4/16).
+- Partial/specification overlap: **4/16** (TC01, TC03, TC07, TC15).
 - No direct or adequate adjacent coverage: **8/16** (TC02, TC04, TC05, TC06, TC08, TC13, TC14, TC16).
 - No runtime status is assigned: this is a read-only source/spec traceability result, not a test run.
 
