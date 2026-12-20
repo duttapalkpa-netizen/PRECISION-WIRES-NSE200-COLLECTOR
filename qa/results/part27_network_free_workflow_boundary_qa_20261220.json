@@ -1,0 +1,80 @@
+{
+  "part": "107-Part-27",
+  "date": "2026-12-20",
+  "priority_score": 97,
+  "decision": "PART27_UDIFF_TEST_WORKFLOW_ISOLATED_READ_ONLY__PROSPECTIVE_AND_MAIN_COLLECTOR_WORKFLOWS_UNSAFE_FOR_TEST_ONLY_EXECUTION__NO_DISPATCH",
+  "preflight": {
+    "ledger_blob": "61bbd012699ebc045f73a34688229ca800755e91",
+    "part26_report_blob": "249b8a3051ea2310f1d0c325263482edd490bb6c",
+    "part26_qa_blob": "77f39a9665dd8d2a3da58a2476746edbb237dc6d",
+    "part14_design_blob": "1b037433a263d49a0b2cca1c6614ce0942c328c9",
+    "part14_qa_blob": "41d055a8104998e0bb660b16ef4c0fc6a932b1a2"
+  },
+  "workflows": {
+    "udiff": {
+      "path": ".github/workflows/nse_udiff_validator_tests.yml",
+      "blob": "118a3abe914cdd30ea374ea242e53775773f79a6",
+      "permissions": "contents:read",
+      "timeout_minutes": 3,
+      "scope": "one unittest discovery command for strict UDiFF validator",
+      "dispatch": false,
+      "network_isolation_proven": false
+    },
+    "prospective": {
+      "path": ".github/workflows/prospective_watchlist_tracking.yml",
+      "blob": "850b7c266bfa29e01f70722dbf342988730fc351",
+      "permissions": "contents:write",
+      "timeout_minutes": 120,
+      "contains_nse_collector": true,
+      "contains_backtest": true,
+      "contains_branch_push": true,
+      "test_only_safe": false,
+      "dispatch": false
+    },
+    "main_collector": {
+      "path": ".github/workflows/nse_collector.yml",
+      "blob": "f1b87584fd2b859c7b0e57f60804f0ab0b47a423",
+      "contains_nse_collector": true,
+      "contains_engines_ABCDE": true,
+      "contains_backtest": true,
+      "test_only_safe": false,
+      "dispatch": false
+    }
+  },
+  "test_routes": {
+    "udiff": "DEDICATED_NARROW_WORKFLOW",
+    "part28": "NO_DEDICATED_ISOLATED_WORKFLOW_VERIFIED",
+    "forward_label_v2": "NO_DEDICATED_ISOLATED_WORKFLOW_VERIFIED",
+    "unified_part14": "NOT_IMPLEMENTED"
+  },
+  "status": {
+    "workflow_yaml_readback": "PASS",
+    "runtime_workflow_tests": "NOT_RUN",
+    "network_isolation": "NOT_VERIFIED",
+    "part13_defects": "OPEN_NOT_FIXED",
+    "january_raw": "0/30_EVIDENCED",
+    "pit_identity": "UNKNOWN",
+    "NSE_simulation_permission": "UNRESOLVED_BLOCKED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "prospective_performance": "UNKNOWN_NOT_ACCEPTED"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "workflow_dispatch": false,
+    "tests_executed": false,
+    "source_edit": false,
+    "workflow_edit": false,
+    "NSE_request": false,
+    "NSE_download": false,
+    "collector_invoked": false,
+    "backtest": false,
+    "external_contact": false,
+    "merge_deployment": false,
+    "engines_ABCDE_changed": false,
+    "CORE_672_changed": false,
+    "production_selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "unknown_is_neither_pass_nor_fail": true
+  }
+}
