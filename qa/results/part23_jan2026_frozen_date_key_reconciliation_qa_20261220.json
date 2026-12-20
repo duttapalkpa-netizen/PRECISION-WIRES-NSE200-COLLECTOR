@@ -1,0 +1,107 @@
+{
+  "project": "PRECISION-WIRES V11.3",
+  "part": "Research Verification 107 Part-23",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "preflight": {
+    "current_master_ledger_refetched": true,
+    "part22_report_and_qa_refetched": true,
+    "part21_amendment_reused": true,
+    "engine_A_E_rebuilt": false,
+    "CORE_672_rebuilt": false,
+    "canonical_200_session_panel_rebuilt": false,
+    "part19_workbook_rescanned": false
+  },
+  "date_key_reconciliation": {
+    "original_part2_manifest_found_in_github": true,
+    "manifest_git_blob_sha": "9c143772015bf850a4bde9afd64e2006f002d565",
+    "warmup_count": 20,
+    "target_count": 5,
+    "original_forward_count": 5,
+    "original_total_distinct_date_keys": 30,
+    "warmup_keys": [
+      "2025-12-05",
+      "2025-12-08",
+      "2025-12-09",
+      "2025-12-10",
+      "2025-12-11",
+      "2025-12-12",
+      "2025-12-15",
+      "2025-12-16",
+      "2025-12-17",
+      "2025-12-18",
+      "2025-12-19",
+      "2025-12-22",
+      "2025-12-23",
+      "2025-12-24",
+      "2025-12-26",
+      "2025-12-29",
+      "2025-12-30",
+      "2025-12-31",
+      "2026-01-01",
+      "2026-01-02"
+    ],
+    "target_keys": [
+      "2026-01-05",
+      "2026-01-06",
+      "2026-01-07",
+      "2026-01-08",
+      "2026-01-09"
+    ],
+    "original_forward_keys": [
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-15",
+      "2026-01-16"
+    ],
+    "A1_forward_candidate_keys": [
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-16",
+      "2026-01-19"
+    ],
+    "jan15_holiday_excluded": true,
+    "jan19_actual_raw_session_verified": false,
+    "date_key_specification": "PASS_REQUIREMENTS_ONLY"
+  },
+  "part17_correction": {
+    "library_search_did_not_surface_manifest": true,
+    "github_manifest_directly_refetched": true,
+    "previous_not_recovered_status_scope": "LIBRARY_SEARCH_ONLY",
+    "correction": "DATE_KEYS_RECOVERED_FROM_CANONICAL_PART2_GITHUB_MANIFEST"
+  },
+  "remaining_gates": {
+    "january_raw": "0/30_EVIDENCED",
+    "receipts_hash_schema_DATE1_duplicate_QA": "NOT_VERIFIED_NOT_RUN",
+    "PIT_MII_SYMBOL_SERIES_ISIN": "UNKNOWN",
+    "NSE_simulation_permission": "UNRESOLVED_BLOCKED",
+    "matured_H1_H3_H5": "NOT_VERIFIED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "performance_2_to_20_percent": "UNKNOWN_NOT_ACCEPTED"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "external_contact": false,
+    "NSE_download": false,
+    "scraping": false,
+    "endpoint_probe": false,
+    "raw_processing": false,
+    "synthetic_rows": false,
+    "fabricated_timestamps": false,
+    "guessed_mappings": false,
+    "date_relabeling": false,
+    "forward_fill": false,
+    "proxy_labels": false,
+    "engine_A_E_changed": false,
+    "CORE_672_changed": false,
+    "production_selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "workflow_dispatched": false,
+    "backtest_run": false,
+    "unknown_is_neither_pass_nor_fail": true
+  },
+  "decision": "PART23_JAN2026_DATE_KEYS_RECOVERED_FROM_PART2_GITHUB_MANIFEST__PART17_LIBRARY_SEARCH_LIMITATION_CLARIFIED__RAW_PIT_PERMISSION_GATES_STILL_BLOCKED"
+}
