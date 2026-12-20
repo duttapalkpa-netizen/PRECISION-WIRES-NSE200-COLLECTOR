@@ -1,0 +1,86 @@
+{
+  "part": "107-Part-12",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "decision": "PART12_OFFICIAL_HISTORICAL_REPORTS_ROUTE_CONFIRMED__NSE_TERMS_CREATE_SIMULATION_USE_AND_AUTOMATED_COLLECTION_GATE__JAN2026_RAW_0_OF_30__FIXED_BACKTEST_BLOCKED_NOT_RUN",
+  "preflight": {
+    "master_ledger": "READ_BACK",
+    "part11_report": "READ_BACK",
+    "part11_qa": "READ_BACK",
+    "part4_report": "READ_BACK",
+    "part5_report": "READ_BACK",
+    "library_targeted_search": "COMPLETED_NO_NEW_QUALIFYING_JAN_RAW_OR_PIT_EVIDENCE"
+  },
+  "frozen_window": {
+    "warmup_sessions": 20,
+    "warmup_start": "2025-12-05",
+    "warmup_end": "2026-01-02",
+    "signal_cutoffs": [
+      "2026-01-05",
+      "2026-01-06",
+      "2026-01-07",
+      "2026-01-08",
+      "2026-01-09"
+    ],
+    "forward_maturity_sessions": [
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-15",
+      "2026-01-16"
+    ],
+    "total_sessions": 30
+  },
+  "official_route": {
+    "all_reports_page_discovered": true,
+    "historical_reports_date_control_discovered": true,
+    "full_bhavcopy_and_security_deliverable_listed": true,
+    "cm_udiff_final_listed": true,
+    "mii_security_file_variants_listed": 2,
+    "legacy_cm_bhavcopy_csv_discontinued_since": "2024-07-08",
+    "date_selected_response_captured": false,
+    "download_href_captured": false,
+    "raw_payloads_acquired": 0
+  },
+  "terms_gate": {
+    "official_terms_page_reviewed": true,
+    "automated_collection_prohibited_without_authorization": true,
+    "content_storage_copy_restriction_subject_to_downloadable_content_exception": true,
+    "website_content_simulation_use_restriction_present": true,
+    "project_fixed_backtest_is_historical_simulation": true,
+    "downstream_use_permission": "UNRESOLVED",
+    "legal_interpretation_claimed": false,
+    "external_contact_made": false,
+    "automated_collection_performed": false
+  },
+  "acceptance": {
+    "jan2026_raw_files": "0/30",
+    "sha256_date1_schema_qa": "NOT_RUN",
+    "pit_mii_membership": "NOT_ESTABLISHED",
+    "symbol_series_isin_continuity": "NOT_ESTABLISHED",
+    "exchange_session_spine": "NOT_ACCEPTED",
+    "matured_h1_h3_h5_labels": "NOT_RUN",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "prospective_2_to_20_percent_accuracy": "UNKNOWN_NOT_ACCEPTED"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "official_sources_only": true,
+    "engine_a_e_rebuilt": false,
+    "core672_rebuilt": false,
+    "production_changed": false,
+    "selector_or_ranking_changed": false,
+    "workflow_dispatched": false,
+    "merge_performed": false,
+    "synthetic_rows": false,
+    "guessed_urls": false,
+    "automated_scraping": false,
+    "unknown_is_neither_pass_nor_fail": true
+  },
+  "sources": [
+    "https://www.nseindia.in/all-reports",
+    "https://betanseapi.nseindia.com/static/nse-terms-of-use",
+    "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Data%20list%20under%20NSE%20Data%20Sharing%20Policy%20for%20Research%20and%20Analysis_20250728.pdf",
+    "https://nsearchives.nseindia.com/content/circulars/MSD60315.pdf"
+  ]
+}
