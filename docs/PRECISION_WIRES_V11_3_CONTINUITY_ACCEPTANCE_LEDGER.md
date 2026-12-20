@@ -5249,3 +5249,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - No production source, selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engine A–E, workflow YAML, CI configuration, secrets or deployment changed. No workflow dispatch, main merge, NSE request/download, collector invocation, data rebuild, backtest, candidate release, external contact or spend.
 - Fixed Rolling Backtest remains BLOCKED/NOT RUN; PIT membership/ISIN remains BLOCKED; NSE downstream simulation-use permission remains UNRESOLVED/HARD GATE; no 2%–20% accuracy/performance claim. ₹0; UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART48_RESEARCH_ONLY_PF01_PF12_IMPLEMENTED_AND_OFFLINE_UNIT_TESTS_PASS_14_OF_14__PRODUCTION_AND_WORKFLOWS_UNCHANGED`.
+
+
+## Research Verification 107 — Part-48 PF01–PF12 research-only implementation and isolated offline test (21-Dec-2026)
+- Mandatory preflight: re-read the Master Continuity Ledger through Part-47 and Part-47 report/QA; reused Parts 14, 26, 42–47. No prior PASS work, Engine A–E, CORE-672, selector or 200-session dataset was rebuilt.
+- Research-only branch: `research-only/part48-pf01-pf12`. Updated helper blob `a23695f415dc2901562e6a00c42886229a35fe46`; updated test blob `94b23c913b7a977c27f680b5e36253aab9030b17`.
+- Added exact timezone-aware fold cutoff timestamp enforcement and post-cutoff revision exclusion in the research-only helper. Unknown publication remains UNKNOWN/fail-closed. PF12 now tests both a future-session row and a same-session revision published after cutoff.
+- Replaced consecutive calendar-day test fixtures with a deterministic weekday-only session fixture and corrected PF11's late-publication timestamp.
+- Isolated local offline mirror test run: Python 3.13.5; command `PYTHONPATH=. python -m unittest -v qa.test_pf01_pf12_fold_eligibility`; 14 methods PASS, 0 FAIL, 0 ERROR, 0 SKIP; exit code 0. Network denial sentinels PASS. This is not a GitHub-hosted workflow run and not a production-path test.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART48_PF01_PF12_ISOLATED_OFFLINE_TESTS_20261221.md`; commit `d35b48f9f2068e745d165e7505f5b6bbf0364983`.
+- QA: `qa/results/part48_pf01_pf12_isolated_offline_qa_20261221.json`; commit `ade6e7f6eec96a789e756bd3e5bcc16ca03caef2`.
+- Fixed Rolling Backtest remains BLOCKED/NOT RUN; PIT membership/ISIN continuity 0 accepted/BLOCKED; NSE downstream simulation-use permission UNRESOLVED/HARD GATE. No performance claim.
+- No workflow dispatch, production integration, merge, NSE acquisition/processing, external contact or spend. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engine A–E and CORE-672 unchanged. ₹0; UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART48_RESEARCH_ONLY_PF01_PF12_OFFLINE_MIRROR_14_OF_14_PASS__POST_CUTOFF_REVISION_INVARIANCE_ADDED__NO_PRODUCTION_OR_WORKFLOW_DISPATCH`.
