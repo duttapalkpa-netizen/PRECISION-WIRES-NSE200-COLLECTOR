@@ -40,8 +40,8 @@ Part-83 and Part-56 confirm the source-level defect in the original Run #553 pro
 - Conservation: 259,326 + 6,196 = 265,522 (PASS).
 - The exact reason partition of all 6,196 exclusions is NOT ESTABLISHED in Part-83; do not invent counts by reason.
 
-Part-83 QA blob: `ca88b5cd897713dd115410ad0c2c9427056e15bb`.
-Part-83 report blob: `ca88b5cd897713dd115410ad0c2c9427056e15bb` is not asserted; report blob is separately read back as `ca88b5cd897713dd115410ad0c2c9427056e15bb` only if confirmed by GitHub. (The QA source manifest references Part-83; no unsupported report/commit identity is added here.)
+Part-83 report blob: `ca88b5cd897713dd115410ad0c2c9427056e15bb`.
+Part-83 QA blob: `225db7263e10e1f8089f0f7df1711aebe3b94c4d`.
 Part-56 report blob: `111563cbc76601b24f2a313bf38b8875fe08c14c`.
 Part-56 QA blob: `200342ca36b93bb13899add8cbbe12d0513619ab`.
 
