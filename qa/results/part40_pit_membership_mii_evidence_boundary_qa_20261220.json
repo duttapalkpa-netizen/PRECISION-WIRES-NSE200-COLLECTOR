@@ -1,0 +1,49 @@
+{
+  "schema": "PRECISION-WIRES-PART40-PIT-MII-EVIDENCE-BOUNDARY-QA-v1",
+  "date": "2026-12-20",
+  "part": "107-Part-40",
+  "priority": 100,
+  "preflight": {
+    "master_ledger_read": true,
+    "part39_report_read": true,
+    "part39_qa_read": true,
+    "library_prior_mii_evidence_reviewed": true,
+    "prior_pass_work_reused": true,
+    "no_engine_rebuild": true,
+    "no_200_session_rebuild": true
+  },
+  "evidence": {
+    "nse_msd_60315_daily_mii_dissemination": "PASS_CIRCULAR_LEVEL",
+    "nse_msd_67344_two_report_categories": "PASS_CIRCULAR_LEVEL",
+    "page25_raw_payload_dates": [
+      "2026-11-08",
+      "2026-11-09"
+    ],
+    "page25_payload_scope": "USER_PROVIDED_TWO_DATE_AUDIT",
+    "library_recursive_inventory": "INCOMPLETE_TRAVERSAL_LIMIT_WARNING",
+    "date_aligned_200_session_mii_series": "NOT_ESTABLISHED",
+    "mii_delflg_semantics": "UNKNOWN_UNRESOLVED",
+    "identity_key": "TckrSymb+SctySrs+ISIN"
+  },
+  "acceptance": {
+    "raw_session_integrity": "REUSED_PASS_200_OF_200_FROM_PART39",
+    "active_eligible_membership_accepted": 0,
+    "historical_per_session_isin_continuity_accepted": 0,
+    "source_vintage_permission": "UNRESOLVED_BLOCKED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN"
+  },
+  "invariants": {
+    "engine_a_e_unchanged": true,
+    "core_672_unchanged": true,
+    "production_selector_unchanged": true,
+    "ranking_score_unchanged": true,
+    "pressure_fade_unchanged": true,
+    "no_synthetic_rows": true,
+    "no_guessed_mapping": true,
+    "no_forward_fill": true,
+    "spend_inr": 0,
+    "workflow_dispatch": false,
+    "production_integration": false
+  },
+  "decision": "PART40_LIBRARY_MII_COVERAGE_NOT_SUFFICIENT_FOR_DATED_200_SESSION_PIT_MEMBERSHIP__DELFLG_SEMANTICS_UNRESOLVED__NO_ISIN_OR_MEMBERSHIP_PROMOTION__BACKTEST_BLOCKED"
+}
