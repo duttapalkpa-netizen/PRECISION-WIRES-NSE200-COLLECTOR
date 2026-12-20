@@ -1,0 +1,76 @@
+{
+  "part": "107-Part-26",
+  "date": "2026-12-20",
+  "priority_score": 98,
+  "decision": "PART26_EXISTING_RESEARCH_TESTS_PARTIALLY_COVER_DESIGN__36_CASES_NOT_FULLY_IMPLEMENTED__PRODUCTION_FAIL_OPEN_PATHS_REMAIN_OPEN__NO_RUNTIME_TESTS_RUN",
+  "preflight": {
+    "master_ledger_blob": "36adbf116c84049c95eda9974c9d1eecb4f3855b",
+    "part25_report": "3a2cc9c960520cb7bcfb0c893b4b30db65bb50aa",
+    "part25_qa": "f970d175c3f64ec0c67bcd4043bf09647051f3a6",
+    "part14_report": "1b037433a263d49a0b2cca1c6614ce0942c328c9",
+    "part14_qa": "41d055a8104998e0bb660b16ef4c0fc6a932b1a2"
+  },
+  "sources": {
+    "collector": "1450b0ad5f577187c426f4be42cf9e65fce1d816",
+    "builder": "a5677a5f3d8a32f20e2e97a6593269f1127eb1d8",
+    "dataset_qa": "35bc5d1961fe726ccb005751f4de1ce4d3b20ae5",
+    "production_label_pipeline": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "part28_test": "72fba2c08d65615adf0ab17887b20a64ab9a3ae0",
+    "part28_guard": "5f09f4a1866ea4408ce13189597587e9852bc5f7",
+    "udiff_test": "fbc335e6431e4d0d4bf659b344002e4146cd0ef0",
+    "udiff_validator": "ec78b9447f60eb021db5f75b436b3b869ac08c2c",
+    "forward_label_test": "1716eedb33ef10d81b254f1edf9a7e4b65ffaadb",
+    "forward_label_helper": "9d70ba2da93e37f94905b732c73cbaee85ee0ffc",
+    "requirements": "4ccd0ae6dced34ce2c2ce827beb7cde8a7f58340"
+  },
+  "existing_test_methods": {
+    "part28": 9,
+    "udiff": 18,
+    "forward_label_v2": 8,
+    "total": 35,
+    "executed_in_part26": false
+  },
+  "coverage": {
+    "D01_D12": "PARTIAL",
+    "C01_C12": "PARTIAL",
+    "L01_L12": "SUBSTANTIAL_RESEARCH_ONLY_NOT_PRODUCTION",
+    "network_sentinels": "NOT_VERIFIED",
+    "decimal_roundtrip_denominator_conservation": "NOT_VERIFIED_IN_BOUNDED_INVENTORY",
+    "three_state_release_gate": "PARTIAL",
+    "unified_36_case_suite_implemented": false,
+    "unified_36_case_suite_executed": false,
+    "source_defects_fixed": false
+  },
+  "status": {
+    "january_raw": "0/30_EVIDENCED",
+    "PIT_MII_ISIN": "UNKNOWN",
+    "NSE_simulation_permission": "UNRESOLVED_BLOCKED",
+    "matured_H1_H3_H5": "NOT_VERIFIED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "prospective_2_to_20_percent_performance": "UNKNOWN_NOT_ACCEPTED"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "external_contact": false,
+    "NSE_request": false,
+    "NSE_download": false,
+    "collector_invoked": false,
+    "raw_processing": false,
+    "code_changed": false,
+    "test_files_changed": false,
+    "tests_executed": false,
+    "workflow_dispatched": false,
+    "merge_or_deployment": false,
+    "engine_A_E_changed": false,
+    "CORE_672_changed": false,
+    "production_selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "synthetic_research_rows": false,
+    "fabricated_timestamps": false,
+    "guessed_mappings": false,
+    "forward_fill": false,
+    "date_relabeling": false,
+    "unknown_is_neither_pass_nor_fail": true
+  }
+}
