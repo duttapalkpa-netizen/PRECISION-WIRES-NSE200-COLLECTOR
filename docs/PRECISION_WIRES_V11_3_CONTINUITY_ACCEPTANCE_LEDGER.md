@@ -5262,3 +5262,6 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Fixed Rolling Backtest remains BLOCKED/NOT RUN; PIT membership/ISIN continuity 0 accepted/BLOCKED; NSE downstream simulation-use permission UNRESOLVED/HARD GATE. No performance claim.
 - No workflow dispatch, production integration, merge, NSE acquisition/processing, external contact or spend. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engine A–E and CORE-672 unchanged. ₹0; UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART48_RESEARCH_ONLY_PF01_PF12_OFFLINE_MIRROR_14_OF_14_PASS__POST_CUTOFF_REVISION_INVARIANCE_ADDED__NO_PRODUCTION_OR_WORKFLOW_DISPATCH`.
+
+- Final post-read-back exact-branch rerun: 14/14 passed (0 failures/errors; Python 3.13.5; 0.004 seconds). PF12 includes both a later-session row and a late same-session revision; both leave the closed-fold label unchanged.
+- Final report update commit: `f8f59f3f47f100d10fc7774869718215efb0abc3`; final QA update commit: `054f0817c2b454bd5512c84d3a42141d74d5f205`. No change to the production/workflow boundary.
