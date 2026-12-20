@@ -4,7 +4,7 @@
 **Scope:** Fold-level leakage test readiness; mapping Part-43 TC01–TC16 against Part-14 L01–L12 and Part-26's inspected test harness. Read-only specification audit.
 
 ## Decision
-`PART44_TC01_TC16_MAPPED__ZERO_DIRECT_FOLD_CUTOFF_TESTS_IMPLEMENTED__ADJACENT_COVERAGE_REUSED__NINE_CASES_UNCOVERED__SEPARATE_AUTHORIZATION_REQUIRED__NO_TEST_EXECUTION`
+`PART44_TC01_TC16_MAPPED__ZERO_DIRECT_FOLD_CUTOFF_TESTS_IMPLEMENTED__FOUR_PARTIAL_OVERLAPS__EIGHT_CASES_NO_ADEQUATE_COVERAGE__SEPARATE_AUTHORIZATION_REQUIRED__NO_TEST_EXECUTION`
 
 ## 1. Mandatory continuity preflight and PASS reuse
 - Re-fetched the current Master Continuity Ledger through Part-43; pre-Part-44 blob SHA-1: `659aaf0c2fbfdf32f7375c3ecc0208414630ef2d`.
