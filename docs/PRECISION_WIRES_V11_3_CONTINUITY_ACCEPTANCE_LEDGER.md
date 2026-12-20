@@ -4716,3 +4716,13 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: docs/RESEARCH_VERIFICATION_107_PART5_NSE_HISTORICAL_REPORTS_UI_RECOVERY_20261219.md; QA: qa/results/part5_nse_historical_reports_ui_recovery_qa_20261219.json.
 - Decision: PART5_OFFICIAL_HISTORICAL_REPORTS_AND_DAILY_ARCHIVE_UI_CONFIRMED__DATE_SELECTED_RESPONSE_AND_DOWNLOAD_HREF_NOT_EXPOSED__RAW_0_OF_30__PIT_ISIN_NOT_ESTABLISHED__BACKTEST_BLOCKED.
 - Next: capture the actual download via an interactive NSE browser session for each frozen date and upload original files for hashing, DATE1 and PIT/ISIN checks. Backtest only after all gates PASS.
+
+
+## Research Verification 107 — Part-6 Official NSE archive route recheck (20-Dec-2026)
+- Preflight re-read Master Ledger, Part-5 report and QA; retained the frozen 30-session Jan-2026 Week-2 window; no duplicate Engine A-E/CORE-672 or production work.
+- New official-source corroboration: NSE Beta “Daily Market Reports - Capital Market” indexes an “Archives of Daily / Monthly Reports (EQ)” route; NSE Beta All Reports indexes the “Archives of Daily Reports” date selector; NSE Data Sharing Policy lists historical daily/monthly website archives including Bhavcopy. Official NSE circular CMTR53595 documents PRddmmyy.zip dissemination on All Reports, but this is not treated as the required Full Bhavcopy+delivery/UDiFF raw file.
+- Indexed pages could not be opened interactively by the web reader. No frozen date was selected; no generated response/download href or raw bytes captured. This is source-discovery corroboration only.
+- Raw originals 0/30; SHA-256/DATE1/schema/row/duplicate QA NOT RUN; PIT universe/ISIN continuity NOT ESTABLISHED; matured labels NOT RUN; Fixed Rolling Backtest BLOCKED.
+- Report: docs/RESEARCH_VERIFICATION_107_PART6_OFFICIAL_ARCHIVE_ROUTE_RECHECK_20261220.md; QA: qa/results/part6_official_archive_route_recheck_qa_20261220.json.
+- Decision: PART6_OFFICIAL_CAPITAL_MARKET_ARCHIVE_ROUTE_CORROBORATED__DATE_SPECIFIC_DOWNLOAD_RESPONSE_NOT_CAPTURED__RAW_0_OF_30__PIT_ISIN_NOT_ESTABLISHED__BACKTEST_BLOCKED.
+- ₹0; official/free sources only; no guessed URL, mirror, reverse engineering, scraping, synthetic data, fabricated timestamps, proxy substitution, workflow dispatch, merge or production change. Engine A-E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. UNKNOWN is neither PASS nor FAIL.
