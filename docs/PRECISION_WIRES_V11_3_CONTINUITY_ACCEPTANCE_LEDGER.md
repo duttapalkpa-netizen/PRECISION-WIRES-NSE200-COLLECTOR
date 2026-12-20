@@ -5168,7 +5168,7 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - This finding is distinct from the already-known per-symbol shift/partial-window/session-spine defect in Part-81/Part-10. Both remain high-impact blockers to V11.4 performance claims.
 - Corrected status reuse: Run #416 613-vs-616 and Run #553 563-vs-568 H+5 parser discrepancies are RESOLVED by Part-11/82/36; Run #553 original JSON recall/base-rate raw-vs-eligible denominator mismatch remains FAIL/OPEN; Part-37 separately reconciles the 6,196 exclusions to HISTORY_DEPTH_AT_T < 20. Do not reopen resolved parser work.
 - Part-39 raw byte-size/SHA-256/DATE1 remains 200/200 PASS. Part-40 PIT membership and historical ISIN continuity remain 0 accepted/BLOCKED. NSE simulation-use permission remains UNRESOLVED. Fixed Rolling Backtest remains BLOCKED/NOT RUN; no performance claim.
-- Report: `docs/RESEARCH_VERIFICATION_107_PART42_TRAINING_LABEL_MATURITY_NOLOOKAHEAD_STATIC_AUDIT_20261220.md`; report blob `b2a1f83d7b3c6b16f3f1a4e9b6d6d3a6a6b9f1c2` (recorded as the report artifact identifier; verify final GitHub blob on read-back).
-- QA: `qa/results/part42_training_label_maturity_nolookahead_qa_20261220.json`; QA blob `475c42875e1d4d64ac08fe0d8d8f9c9a20e88ad5`.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART42_TRAINING_LABEL_MATURITY_NOLOOKAHEAD_STATIC_AUDIT_20261220.md`; report blob `abfd7ce58a0b97bac7450957434645ab2e5e1289`.
+- QA: `qa/results/part42_training_label_maturity_nolookahead_qa_20261220.json`; QA blob `2370ad85f4533e03405ec7f943e03e237ce727b4`.
 - No code edits, tests, workflow dispatches, backtests, NSE acquisition, external contact or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. ₹0; UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART42_TRAINING_LABEL_MATURITY_LOOKAHEAD_GAP_CONFIRMED_STATICALLY__PART41_AND_PART42_LEDGER_SYNC_REQUIRED__NO_CODE_CHANGE_NO_BACKTEST`.
