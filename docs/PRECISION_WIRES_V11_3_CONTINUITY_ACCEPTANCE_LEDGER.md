@@ -4737,3 +4737,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report commit: 1e09bbcebe677d35a56662e99c8244dfe87530f5; QA commit: a7f9b095d56f2ff8a79f443c1cdf7d501857023a.
 - Decision: PART7_OFFICIAL_ARCHIVE_RETRIEVAL_ROUTE_CORROBORATED__DATE_SELECTED_RAW_RESPONSE_NOT_CAPTURED__RAW_0_OF_30__PIT_ISIN_NOT_ESTABLISHED__BACKTEST_BLOCKED.
 - ₹0; official/free sources only; no guessed URL, mirror, scraping, reverse engineering, synthetic data, fabricated timestamps, proxy substitution, workflow dispatch, merge or production change. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-8 Fixed Rolling Backtest & Continuous Improvement (20-Dec-2026)
+- Mandatory continuity preflight PASS: re-read Master Ledger through Part-7, Parts-2–7 reports/QA, fixed Jan-2026 Week-2 manifest, Part-81 static audit, V2 specification and rolling acceptance contract. Library search/read completed for Part-33/34, Part-93/94, MII crosswalk and recovered work index. Prior PASS work reused; no Engine A–E/CORE-672/200-session rebuild.
+- Frozen window retained: 20 warm-up sessions (05-Dec-2025..02-Jan-2026), five target cutoffs (05–09 Jan 2026), five forward-maturity sessions (12–16 Jan 2026), total 30. Original January Week-2 official raw files remain 0/30; 2026-02-01..2026-11-20 canonical panel and Part-94 198/200 raw QA do not cover this window.
+- Static source audit reuses `pipeline/walk_forward_backtest.py` blob SHA-1 d085f7a2d35a88b4c4eaba65144a429a06961b09. `future_outcomes()` uses per-symbol shift(-1) and rolling(h,min_periods=1), not explicit exchange-wide T+1..T+h joins; missing middle sessions can compress and partial horizons can produce numeric labels. HIGH-IMPACT 100/100 contract gap; no code change or runtime replay.
+- Existing Run #416 H+5 JSON/CSV discrepancy 613 vs 616 remains OPEN; exact immutable Run #416/#553 row-level reproduction NOT RUN. Part-57 metric utility 4/4 prior PASS reused only.
+- Part-34 identity crosswalk and Part-35 audit reused: 43-symbol evidence gap; accepted historical old-symbol-to-new-symbol ISIN continuity 0/43. Dated Jan-2026 PIT membership, historical ISIN continuity and source-vintage/cutoff availability remain UNKNOWN/BLOCKED.
+- Backtest NOT RUN; V11.3 cost-aware replay NOT AUTHORIZED/NOT RUN; V2 implementation NOT AUTHORIZED. No workflow dispatch, production code change, selector/ranking change or Engine A–E/CORE-672 rebuild.
+- Report: docs/RESEARCH_VERIFICATION_107_PART8_JAN2026_WEEK2_FIXED_ROLLING_CONTINUOUS_IMPROVEMENT_20261220.md; QA: qa/results/part8_jan2026_week2_fixed_rolling_continuous_improvement_qa_20261220.json.
+- Report commit: 6edad93c44f73116c52eba718079d222f881f5f2; QA commit: 1bc3f7191fad864cf0a43229ede6a592eb18d38b.
+- Decision: PART8_CONTINUITY_AND_LIBRARY_PREFLIGHT_PASS__JAN2026_WEEK2_RAW_0_OF_30__LABEL_SESSION_SPINE_GAP_HIGH_IMPACT__PIT_AND_VINTAGE_BLOCKED__BACKTEST_NOT_RUN.
+- ₹0; official/free sources only; no synthetic rows, fabricated timestamps, guessed mappings, forward-fill, date relabelling or proxy substitution. UNKNOWN is neither PASS nor FAIL. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged.
