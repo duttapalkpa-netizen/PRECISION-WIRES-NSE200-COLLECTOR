@@ -75,6 +75,8 @@ def evaluate_fold_horizon(
         base.update(state="POST_CUTOFF", reason="LABEL_END_NOT_STRICTLY_BEFORE_FOLD_CUTOFF")
         return base
 
+    # Ignore revisions first published after this fold cutoff. They must not
+    # retroactively change the training label for an already closed fold.
     rows_by_session: dict[str, list[Mapping[str, Any]]] = {}
     expected_set = set(expected)
     for row in observations:
@@ -82,15 +84,34 @@ def evaluate_fold_horizon(
         if session in expected_set:
             rows_by_session.setdefault(str(session), []).append(row)
 
-    counts = [len(rows_by_session.get(session, [])) for session in expected]
+    eligible_by_session: dict[str, list[Mapping[str, Any]]] = {}
+    post_cutoff_seen = False
+    for session, session_rows in rows_by_session.items():
+        for row in session_rows:
+            available_at = _timestamp(row.get("available_at"))
+            if available_at is None:
+                base.update(state="AVAILABILITY_UNKNOWN", reason="LABEL_AVAILABILITY_TIMESTAMP_UNKNOWN")
+                return base
+            if available_at > cutoff_ts:
+                post_cutoff_seen = True
+                continue
+            eligible_by_session.setdefault(session, []).append(row)
+
+    counts = [len(eligible_by_session.get(session, [])) for session in expected]
     if sum(counts) == 0:
-        base.update(state="IMMATURE_FUTURE", reason="NO_FUTURE_OBSERVATIONS")
+        if post_cutoff_seen:
+            base.update(state="POST_CUTOFF", reason="LABEL_PUBLISHED_AFTER_FOLD_CUTOFF")
+        else:
+            base.update(state="IMMATURE_FUTURE", reason="NO_FUTURE_OBSERVATIONS")
         return base
     if any(count != 1 for count in counts):
-        base.update(state="INCOMPLETE_SOURCE", reason="MISSING_OR_DUPLICATE_EXPECTED_SESSION")
+        if post_cutoff_seen and any(count == 0 for count in counts):
+            base.update(state="POST_CUTOFF", reason="EXPECTED_LABEL_ONLY_AVAILABLE_AFTER_FOLD_CUTOFF")
+        else:
+            base.update(state="INCOMPLETE_SOURCE", reason="MISSING_OR_DUPLICATE_EXPECTED_SESSION")
         return base
 
-    selected = [rows_by_session[session][0] for session in expected]
+    selected = [eligible_by_session[session][0] for session in expected]
     if any(row.get("source_valid") is not True for row in selected):
         base.update(state="INCOMPLETE_SOURCE", reason="SOURCE_NOT_VALIDATED")
         return base
