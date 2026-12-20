@@ -106,7 +106,7 @@ class PF01PF12ResearchOnlyTests(unittest.TestCase):
     def test_pf11_post_cutoff_or_unknown_publication_is_not_eligible(self):
         s = self.sessions(1)
         late = self.rows(s)
-        late[0]["available_at"] = "2026-01-11T00:01:00+00:00"
+        late[0]["available_at"] = "2026-01-13T00:01:00+00:00"
         result = self.evaluate(1, s, rows=late)
         self.assertEqual(result["state"], "POST_CUTOFF")
         self.assertIsNone(result["target"])
