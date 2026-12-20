@@ -125,12 +125,20 @@ class PF01PF12ResearchOnlyTests(unittest.TestCase):
         s = self.sessions(1)
         base = self.rows(s, [2.5])
         before = self.evaluate(1, s, rows=base)
-        mutated = base + [{
-            "session_date": "2026-01-13", "high_return_pct": 9999.0,
-            "available_at": "2026-01-12T00:00:00+00:00",
-            "source_valid": True, "identity_valid": True,
-            "action_adjustment_valid": True,
-        }]
+        mutated = base + [
+            {
+                "session_date": "2026-01-13", "high_return_pct": 9999.0,
+                "available_at": "2026-01-13T00:00:00+00:00",
+                "source_valid": True, "identity_valid": True,
+                "action_adjustment_valid": True,
+            },
+            {
+                "session_date": s[0], "high_return_pct": 9999.0,
+                "available_at": "2026-01-13T00:00:00+00:00",
+                "source_valid": True, "identity_valid": True,
+                "action_adjustment_valid": True,
+            },
+        ]
         after = self.evaluate(1, s, rows=mutated)
         self.assertEqual(before, after)
 
