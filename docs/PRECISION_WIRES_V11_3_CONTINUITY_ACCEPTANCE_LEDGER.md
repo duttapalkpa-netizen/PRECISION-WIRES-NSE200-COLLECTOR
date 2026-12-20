@@ -4912,3 +4912,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Commits: report `4a3c7ede08054c8bc859457368d91a14bf085610`; QA `c5507362857ae0b60366d5af8e3506c591c6e415`.
 - Decision: `PART21_AMENDMENT_A1_APPROVED_FOR_RESEARCH_SCOPE__JAN19_SESSION_ADMISSION_PENDING__RAW_AND_PIT_GATES_BLOCKED`.
 - No Engine A–E/CORE-672 rebuild; Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged; ₹0; UNKNOWN remains neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-21 Fixed Rolling Backtest and Continuous Improvement Rule continuation (20-Dec-2026)
+- Mandatory preflight PASS: re-read current Master Ledger, Part-21 Amendment A1, Part-2 exact 30-slot requirements manifest; reused Parts-17–20 and Part-19 workbook evidence. No Engine A–E/CORE-672, canonical 200-session dataset or Part-19 workbook rebuild.
+- Bounded targeted Library recovery checked January 2026 original daily NSE raw Bhavcopy/security files, January date-aligned CM-MII snapshots and acquisition receipts/hashes. No new admissible January raw payload or PIT MII/ISIN package surfaced. Results were previously known material only (Part-19 consolidated NSE_MASTER_DATA_1.xlsx, NSE/MSD/60315 MII dissemination circular, and Feb–Nov artifacts outside January); bounded search is not an exhaustive absence claim.
+- Fixed Rolling Backtest and Continuous Improvement Rule — January 2026 Week-2 is documented: preserve 20 warm-up + 5 cutoffs; apply Part-21 A1 forward candidates 12,13,14,16,19-Jan with 15-Jan holiday excluded; require all 30 original source/hash/DATE1/schema/duplicate gates, PIT MII+SYMBOL/SERIES/ISIN, permission, exact-session matured H+1/H+3/H+5, then evaluate 2/5/10/15/20% targets. Priority 60–100 first; defer 1–40 except material gate/risk work.
+- New evidence status: January raw 0/30 evidenced; raw QA NOT RUN; PIT MII/ISIN UNKNOWN; 19-Jan session admission UNKNOWN; NSE downstream simulation-use permission UNRESOLVED; matured H+1/H+3/H+5 NOT VERIFIED; Fixed Rolling Backtest BLOCKED/NOT RUN; 2%–20% performance UNKNOWN/NOT ACCEPTED.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART21_CI_CONTINUATION_RULE_AND_NEXT_GATE_20261220.md`; commit `2a1ce27faed9dc68d39d80733825b040f92eec3e`.
+- QA: `qa/results/part21_ci_continuation_rule_qa_20261220.json`; commit `9f66a60f28925df321220cc10ecd30cb2d0f3b3e`.
+- No NSE download/scraping/endpoint probing, external contact, spend, raw processing, code/test/workflow/merge/deployment/backtest. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed mappings, date relabelling, forward-fill or proxy labels. UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART21_CI_RULE_DOCUMENTED__NO_NEW_ADMISSIBLE_JANUARY_RAW_OR_PIT_EVIDENCE_SURFACED__BACKTEST_BLOCKED`.
