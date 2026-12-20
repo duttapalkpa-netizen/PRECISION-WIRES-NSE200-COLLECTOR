@@ -4840,3 +4840,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Design/review only: no tests implemented or run, no code/config/workflow/selector/ranking changes, no dispatch/merge/deployment, no NSE request/download or external contact. ₹0.
 - Decision: `PART15_PART14_TEST_TRACEABILITY_AND_ROLLBACK_REVIEW_COMPLETE__DESIGN_ONLY__NO_TEST_RUN_OR_CODE_CHANGE__JAN2026_FIXED_BACKTEST_BLOCKED`.
 - Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic research rows, fabricated timestamps, guessed mappings, forward-fill or filename-date substitution. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-16 January-2026 Week-2 Fixed Rolling Backtest Evidence Gap Register (20-Dec-2026)
+- Mandatory preflight PASS: re-read Master Ledger (pre-Part-16 blob `e89d17c3d3337469efe1f7a6e10a6b61c2f64ca3`), Part-15 report (blob `e14bdb3386d13d63a239e5999ae633700b1500e7`) and QA (blob `17b6be9d0d344f1b2234b4bc83b3181a6779e267`); targeted Library search re-used Part-94 report, QA and manifest. Parts-10–15 findings reused; no duplicate Engine A–E/CORE-672 or completed parser/raw archive work.
+- Created a 15-gate evidence gap register and acceptance checklist for the frozen Jan-2026 Week-2 30-session evaluation. Signal cutoffs remain 05–09 Jan; forward maturity remains 12–16 Jan; 20 warm-up sessions retained but their exact date keys were not re-established from the frozen manifest in Part-16 and were not guessed.
+- Explicit scope distinction: Part-94's 198/200 verification relates to a separate February–November 2026 canonical 200-session dataset, not the January Week-2 evaluation. January originals remain 0/30 evidenced.
+- Open gates: exact warm-up manifest keys; Jan raw originals/provenance; all-row DATE1/manifest/calendar parity; versioned exchange session spine; dated PIT MII membership; SYMBOL/SERIES/ISIN and corporate-action continuity; source-vintage cutoff; matured exact-session H+1/H+3/H+5; no-lookahead; population/Decimal parity; NSE data-use and simulation permission.
+- NSE permission/use gate remains unresolved; no NSE requests/downloads, endpoint probing, permission request or external contact. No tests, code edits, workflow dispatch, merge, deployment or backtest. ₹0.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART16_JAN2026_WEEK2_EVIDENCE_GAP_REGISTER_AND_ACCEPTANCE_CHECKLIST_20261220.md`; commit 912feaa5c6463bc22d3d44958c674562cc1929e6.
+- QA: `qa/results/part16_jan2026_week2_evidence_gap_register_qa_20261220.json`; commit 78b9be9a9ed4dd1640926010a34a303c3b666396.
+- Decision: `PART16_EVIDENCE_REGISTER_COMPLETE__JAN2026_RAW_0_OF_30__PIT_IDENTITY_AND_SESSION_SPINE_UNKNOWN__NSE_USE_PERMISSION_UNRESOLVED__FIXED_BACKTEST_BLOCKED`.
+- Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic research rows, fabricated timestamps, guessed mappings, forward-fill or filename-date substitution. UNKNOWN is neither PASS nor FAIL.
