@@ -18,7 +18,7 @@
     "failed": 0,
     "errors": 0,
     "exit_code": 0,
-    "elapsed_seconds": 0.012
+    "elapsed_seconds": 0.004
   },
   "pf_cases": {
     "PF01": "PASS",
@@ -32,7 +32,7 @@
     "PF09": "PASS",
     "PF10": "PASS",
     "PF11": "PASS",
-    "PF12": "PASS"
+    "PF12": "PASS — later-session row and late same-session revision ignored"
   },
   "additional_tests": {
     "feature_vintage_after_cutoff": "PASS",
