@@ -1,0 +1,62 @@
+{
+  "part": "Research Verification 107 Part-21",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "decision": "PART21_AMENDMENT_A1_APPROVED_FOR_RESEARCH_SCOPE__JAN19_SESSION_ADMISSION_PENDING__RAW_AND_PIT_GATES_BLOCKED",
+  "amendment": {
+    "original_forward_dates": [
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-15",
+      "2026-01-16"
+    ],
+    "holiday_excluded": "2026-01-15",
+    "amended_forward_candidate_dates": [
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-16",
+      "2026-01-19"
+    ],
+    "january_19_status": "CANDIDATE_SESSION_PENDING_RAW_DATE1_AND_SESSION_SPINE_VERIFICATION",
+    "amendment_scope": "single forward-slot replacement only",
+    "warmup_dates_reused": true,
+    "cutoff_dates_reused": true
+  },
+  "evidence": {
+    "official_holiday_circular": "NSE/CMTR/72260",
+    "official_holiday_date": "2026-01-15",
+    "january_19_not_listed_in_2026_holiday_circular": true,
+    "january_19_actual_session_verified": false
+  },
+  "acceptance": {
+    "warmup_date_keys": "20_REUSED_PASS",
+    "cutoff_date_keys": "5_REUSED_PASS",
+    "amended_research_scope": "APPROVED_CONDITIONAL",
+    "original_january_raw_files": "0/30_EVIDENCED",
+    "sha256_byte_schema_date1_duplicate_qa": "NOT_RUN",
+    "pit_mii_symbol_series_isin": "UNKNOWN",
+    "downstream_simulation_permission": "BLOCKED_UNRESOLVED",
+    "matured_h1_h3_h5": "NOT_VERIFIED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "prospective_2_to_20_accuracy": "UNKNOWN_NOT_ACCEPTED"
+  },
+  "invariants": {
+    "engine_a_e_rebuilt": false,
+    "core672_rebuilt": false,
+    "selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "nse_requests": 0,
+    "data_downloaded": 0,
+    "external_contact": false,
+    "code_changed": false,
+    "workflow_dispatched": false,
+    "backtest_run": false,
+    "synthetic_rows": false,
+    "fabricated_timestamps": false,
+    "unknown_is_neither_pass_nor_fail": true,
+    "spend_inr": 0
+  }
+}
