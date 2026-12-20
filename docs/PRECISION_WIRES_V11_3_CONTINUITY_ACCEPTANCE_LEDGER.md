@@ -5152,3 +5152,23 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Active/eligible membership accepted remains 0; historical per-session ISIN continuity accepted remains 0; applicable NSE simulation/backtest-use permission remains UNRESOLVED/BLOCKED. Fixed Rolling Backtest remains BLOCKED/NOT RUN.
 - Report: `docs/RESEARCH_VERIFICATION_107_PART40_PIT_MEMBERSHIP_MII_EVIDENCE_BOUNDARY_20261220.md`; QA: `qa/results/part40_pit_membership_mii_evidence_boundary_qa_20261220.json`. Decision: `PART40_LIBRARY_MII_COVERAGE_NOT_SUFFICIENT_FOR_DATED_200_SESSION_PIT_MEMBERSHIP__DELFLG_SEMANTICS_UNRESOLVED__NO_ISIN_OR_MEMBERSHIP_PROMOTION__BACKTEST_BLOCKED`.
 - Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. ₹0; no synthetic rows, fabricated timestamps, guessed mappings, forward-fill, paid API, external contact, new NSE acquisition, workflow dispatch or production integration. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-41 NSE MII route and permission gate (20-Dec-2026)
+- Official All Reports route and the separate NSE Listed vs NSE Listed + BSE Exclusive MII categories were corroborated; the indexed catalogue showed a 17-Dec-2026 NSE Listed filename, but no date-selected response, generated href, HTTP receipt or raw payload was captured.
+- Reused Part-39 200/200 raw integrity and Part-40 MII/PIT evidence; no duplicate acquisition or identity audit.
+- NSE downstream simulation/backtest-use permission remains UNRESOLVED/HARD GATE under the existing no-external-contact/₹0 constraints. Fixed Rolling Backtest remains BLOCKED/NOT RUN.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART41_NSE_MII_ROUTE_AND_PERMISSION_GATE_20261220.md`; report blob `f9c31ec2fbbae88507ef26d39cd68765e0f735fa`.
+- QA: `qa/results/part41_nse_mii_route_permission_qa_20261220.json`; QA blob `9dd4d1178758376bedb916dfbaee22510ad44c52`.
+- Decision: `PART41_OFFICIAL_MII_CATEGORY_AND_ROUTE_CORROBORATED__DATE_SELECTED_RESPONSE_AND_RAW_BYTES_NOT_CAPTURED__TERMS_OF_USE_SIMULATION_AND_AUTOMATED_COLLECTION_GATE_UNRESOLVED__NO_BACKTEST`.
+
+## Research Verification 107 — Part-42 training-label maturity / no-lookahead static audit (20-Dec-2026)
+- Mandatory preflight PASS: read complete Master Ledger through Part-40 and Part-41 report/QA; Library search distinguished an older Research Verification 106 Part-41 from the current Research Verification 107 Part-41. Reused Part-81, Part-10, Part-36, Part-37, Part-39 and Part-40 evidence. No prior PASS work or Engine A–E/CORE-672/panel/archive was rebuilt.
+- Re-fetched current main source `pipeline/walk_forward_backtest.py`, blob `d085f7a2d35a88b4c4eaba65144a429a06961b09`. Static review found the training frame is restricted to `DATE < dt`, then target labels are attached from precomputed FUT1/FUT3/FUT5 outcomes, but there is no explicit rule requiring each training row's full outcome horizon to mature strictly before the current evaluation cutoff. `_calibrated_probability()` has no evaluation-cutoff maturity guard. This is a confirmed static implementation-to-contract gap; affected row count was not computed and no runtime leakage test was run.
+- This finding is distinct from the already-known per-symbol shift/partial-window/session-spine defect in Part-81/Part-10. Both remain high-impact blockers to V11.4 performance claims.
+- Corrected status reuse: Run #416 613-vs-616 and Run #553 563-vs-568 H+5 parser discrepancies are RESOLVED by Part-11/82/36; Run #553 original JSON recall/base-rate raw-vs-eligible denominator mismatch remains FAIL/OPEN; Part-37 separately reconciles the 6,196 exclusions to HISTORY_DEPTH_AT_T < 20. Do not reopen resolved parser work.
+- Part-39 raw byte-size/SHA-256/DATE1 remains 200/200 PASS. Part-40 PIT membership and historical ISIN continuity remain 0 accepted/BLOCKED. NSE simulation-use permission remains UNRESOLVED. Fixed Rolling Backtest remains BLOCKED/NOT RUN; no performance claim.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART42_TRAINING_LABEL_MATURITY_NOLOOKAHEAD_STATIC_AUDIT_20261220.md`; report blob `b2a1f83d7b3c6b16f3f1a4e9b6d6d3a6a6b9f1c2` (recorded as the report artifact identifier; verify final GitHub blob on read-back).
+- QA: `qa/results/part42_training_label_maturity_nolookahead_qa_20261220.json`; QA blob `475c42875e1d4d64ac08fe0d8d8f9c9a20e88ad5`.
+- No code edits, tests, workflow dispatches, backtests, NSE acquisition, external contact or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. ₹0; UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART42_TRAINING_LABEL_MATURITY_LOOKAHEAD_GAP_CONFIRMED_STATICALLY__PART41_AND_PART42_LEDGER_SYNC_REQUIRED__NO_CODE_CHANGE_NO_BACKTEST`.
