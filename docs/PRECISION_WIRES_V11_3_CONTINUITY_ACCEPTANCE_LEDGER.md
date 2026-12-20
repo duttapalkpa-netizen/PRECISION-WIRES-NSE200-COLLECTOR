@@ -4876,3 +4876,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part18_jan2026_historical_artifact_recovery_qa_20261220.json; commit fbddc6fd91e083bcdc3570ccec7d1da85114ce7d.
 - No NSE request/download, external contact, spend, code/test/workflow/merge/deployment/backtest. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed dates, date relabelling, forward-fill or proxy substitution. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART18_NO_JAN2026_FROZEN_MANIFEST_OR_RAW_BUNDLE_SURFACED__JAN_WINDOW_UNKNOWN__FIXED_ROLLING_BACKTEST_BLOCKED.
+
+
+## Research Verification 107 — Part-19 January-2026 candidate DATE1 spine forensic audit (20-Dec-2026)
+- Mandatory preflight PASS: re-read current Master Ledger, Part-18 report and QA; reused Parts-17/18 and canonical/Part-94 PASS evidence. No duplicate work or Engine A–E/CORE-672 rebuild.
+- New retained Library lead inspected: NSE_MASTER_DATA_1.xlsx (62,676,512 bytes; SHA-256 d98a484dfe32474cf9a31d7a21c95dadaaafa543185d2c0790ab0d794097e676). README describes merged NSE equity Bhavcopy, all series, 01-Dec-2025 to 05-Oct-2026; Bhavcopy tab 666,868 worksheet rows including header. This is a consolidated workbook, not original per-session raw files, frozen manifest or original NSE acquisition receipt.
+- Workbook-internal DATE1 scan identified 20 candidate pre-cutoff dates (2025-12-05 through 2026-01-02), all five previously specified cutoffs (05–09 Jan), but only four of five previously specified forward dates (12, 13, 14 and 16 Jan). 15-Jan is absent from this workbook's DATE1 set; reason is UNKNOWN and not inferred. Candidate grouping = 20+5+4=29, not a valid frozen 30-session manifest.
+- Candidate 29-date population has rows on each date and zero duplicate (SYMBOL,SERIES,DATE1) keys; counts are in QA. These are workbook-internal structural checks only and do not prove raw authenticity, PIT universe, full market completeness, official session calendar or source vintage.
+- Original January frozen manifest and original raw per-session payload/provenance remain NOT RECOVERED; PIT MII/ISIN UNKNOWN; NSE use/simulation permission UNRESOLVED; Fixed Rolling Backtest BLOCKED/NOT RUN; prospective 2%–20% accuracy UNKNOWN/NOT ACCEPTED.
+- Report: docs/RESEARCH_VERIFICATION_107_PART19_JAN2026_CANDIDATE_DATE_SPINE_FORENSIC_AUDIT_20261220.md; commit 0f8cd888949be9016d13072759ef106b69c2f256.
+- QA: qa/results/part19_jan2026_candidate_date_spine_qa_20261220.json; commit 340e1099203e53cd1f5f5bb1d293ea8bf200dcb8.
+- No NSE request/download, external contact, code/test/workflow/merge/deployment/backtest or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. No synthetic rows, fabricated timestamps, guessed dates, date relabelling, forward-fill or proxy promotion. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART19_CANDIDATE_WORKBOOK_CONTAINS_20_PRE_CUTOFF_DATES_AND_5_CUTOFFS_BUT_ONLY_4_OF_5_FORWARD_DATES__NOT_FROZEN_MANIFEST__BACKTEST_STILL_BLOCKED.
