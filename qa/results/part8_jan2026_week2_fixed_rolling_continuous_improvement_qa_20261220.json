@@ -1,0 +1,49 @@
+{
+  "part": "107-Part-8",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "decision": "PART8_CONTINUITY_AND_LIBRARY_PREFLIGHT_PASS__JAN2026_WEEK2_RAW_0_OF_30__LABEL_SESSION_SPINE_GAP_HIGH_IMPACT__PIT_AND_VINTAGE_BLOCKED__BACKTEST_NOT_RUN",
+  "continuity_preflight": "PASS",
+  "library_search": "COMPLETED",
+  "frozen_window": {
+    "warmup_sessions": 20,
+    "target_sessions": 5,
+    "forward_sessions": 5,
+    "total_sessions": 30,
+    "target_dates": [
+      "2026-01-05",
+      "2026-01-06",
+      "2026-01-07",
+      "2026-01-08",
+      "2026-01-09"
+    ]
+  },
+  "jan2026_week2_raw_files_acquired": 0,
+  "jan2026_week2_raw_files_verified": 0,
+  "raw_sha256_date1_schema_duplicate_qa": "NOT_RUN",
+  "reused_canonical_panel": {
+    "rows": 502866,
+    "distinct_dates": 200,
+    "symbols": 3001,
+    "date_start": "2026-02-01",
+    "date_end": "2026-11-20",
+    "sha256": "3346bda8a9cd8c937a6ebc94c16419a018fa4615fc1dfdbde411c0d04bfa641d",
+    "status": "RESEARCH_ONLY_STRUCTURAL_QA_PASS_NOT_JANUARY_WINDOW_EVIDENCE"
+  },
+  "canonical_archive_198_of_200": "REUSED_PRIOR_PASS_WITH_2_UNKNOWN_NOT_RELEVANT_TO_JANUARY_WINDOW",
+  "future_label_source_blob": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+  "future_label_finding": "PER_SYMBOL_SHIFT_AND_PARTIAL_ROLLING_WINDOWS_DO_NOT_ENFORCE_EXACT_EXCHANGE_SESSION_SPINE",
+  "future_label_impact_score": 100,
+  "h5_json_csv": "613_vs_616_OPEN_EXACT_REPRODUCTION_NOT_RUN",
+  "pit_membership": "UNKNOWN_BLOCKED",
+  "historical_isin_continuity": "UNKNOWN_BLOCKED",
+  "source_vintage": "UNKNOWN_BLOCKED",
+  "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+  "v11_3_cost_aware_replay": "NOT_AUTHORIZED_NOT_RUN",
+  "v2_implementation": "NOT_AUTHORIZED_NO_CODE_CHANGED",
+  "engines_A_E_rebuilt": false,
+  "core672_rebuilt": false,
+  "production_changed": false,
+  "workflow_dispatched": false,
+  "spend_inr": 0
+}
