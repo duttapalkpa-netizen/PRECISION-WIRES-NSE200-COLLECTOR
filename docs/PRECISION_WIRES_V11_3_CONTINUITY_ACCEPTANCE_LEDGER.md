@@ -5265,3 +5265,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 
 - Final post-read-back exact-branch rerun: 14/14 passed (0 failures/errors; Python 3.13.5; 0.004 seconds). PF12 includes both a later-session row and a late same-session revision; both leave the closed-fold label unchanged.
 - Final report update commit: `f8f59f3f47f100d10fc7774869718215efb0abc3`; final QA update commit: `054f0817c2b454bd5512c84d3a42141d74d5f205`. No change to the production/workflow boundary.
+
+
+## Research Verification 107 — Part-49 duplicate/unknown revision and row-conservation audit (21-Dec-2026)
+- Mandatory continuity preflight PASS: re-read main Master Ledger through Part-48 (blob `72c9fe1bc9f74ad935a028995cf51c797f595a73`), Part-48 branch ledger (blob `c667706987feea8ccab1d7a77a9225d14a972d2d`), Part-47/48 reports and QA, and exact Part-48 helper/test blobs `a23695f415dc2901562e6a00c42886229a35fe46` / `94b23c913b7a977c27f680b5e36253aab9030b17`. Library reused Mother File Continuation 1–53, RV106 Part-94 raw-session recovery and Part-34 identity reconciliation. No PASS, Engine A–E, CORE-672 or archive work rebuilt.
+- Created isolated branch `research-only/part49-fold-integrity-audit` from Part-48 head `43e987e5755137a551eb0471ce5cf9a02c0b9db8`.
+- Static helper review: two pre-cutoff rows for an expected session cause `INCOMPLETE_SOURCE` and null target; no silent deduplication. A known post-cutoff revision is ignored for the closed fold. Missing/malformed/timezone-naive availability causes `AVAILABILITY_UNKNOWN` and null target, including when a valid pre-cutoff row coexists with an unknown revision. These are source-level findings; no tests run in Part-49.
+- Gaps: no direct regression tests for duplicate pre-cutoff rows or unknown revision coexisting with a valid row; one-fold helper has no stable candidate-ID disposition ledger or population row-conservation counts; malformed/non-string session dates can be ignored if not in expected set; bool is float-coercible as an outcome; exchange-wide session spine is caller-supplied, not independently validated by helper.
+- Specified DUP01–DUP04, UNK01–UNK04, ROW01–ROW03, KEY01, VAL01–VAL02 test/acceptance matrix; all are SPECIFIED_NOT_RUN. Separate explicit test-only authorization remains required under Parts 14/26. No code/test edits or execution.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART49_DUPLICATE_UNKNOWN_REVISION_AND_ROW_CONSERVATION_AUDIT_20261221.md`; blob to be recorded after read-back.
+- QA: `qa/results/part49_fold_integrity_static_audit_qa_20261221.json`; blob to be recorded after read-back.
+- Fixed Rolling Backtest remains BLOCKED/NOT RUN; PIT membership/ISIN remains 0 accepted/BLOCKED; NSE downstream simulation-use permission UNRESOLVED/HARD GATE; Part-94 raw archive 198/200 with two original raw files UNKNOWN. No 2%–20% performance claim or candidate release.
+- No workflow dispatch, backtest, NSE requests/downloads/processing, external contact, main merge, production integration or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART49_RESEARCH_HELPER_DUPLICATE_AND_UNKNOWN_REVISION_BEHAVIOUR_STATICALLY_REVIEWED__ROW_CONSERVATION_NOT_IMPLEMENTED__DIRECT_TESTS_PENDING_SEPARATE_AUTHORIZATION__FIXED_BACKTEST_BLOCKED`.
