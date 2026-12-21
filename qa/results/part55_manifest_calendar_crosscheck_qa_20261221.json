@@ -1,0 +1,101 @@
+{
+  "part": 55,
+  "date": "2026-12-21",
+  "timezone": "Asia/Kolkata",
+  "priority": 100,
+  "branch": "research-only/part55-manifest-calendar-crosscheck",
+  "base_commit": "53b54621d1635c455a8ea35a1c43939e1c346cfd",
+  "scope": "read-only canonical manifest to retained calendar reconciliation and official NSE exception checks",
+  "preflight": {
+    "part54_commit": "53b54621d1635c455a8ea35a1c43939e1c346cfd",
+    "reused_library": [
+      "PRECISION_WIRES_RESEARCH_ONLY_CANONICAL_200_SESSION_SHA256_MANIFEST_20261216.json",
+      "NIFTY50_calendar_reconciliation_2026-01-21_to_2026-12-09(2).csv",
+      "RESEARCH_VERIFICATION_106_PART93_RAW_BYTE_DATE1_RECONCILIATION_20261219.md",
+      "RESEARCH_VERIFICATION_106_PART94_RAW_SESSION_RECOVERY_20261219.md",
+      "PART94_RAW_SESSION_RECOVERY_MANIFEST_20261219.json"
+    ]
+  },
+  "manifest_calendar": {
+    "manifest_entries": 200,
+    "unique_manifest_dates": 200,
+    "calendar_rows": 323,
+    "calendar_range": [
+      "2026-01-21",
+      "2026-12-09"
+    ],
+    "manifest_range": [
+      "2026-02-01",
+      "2026-11-20"
+    ],
+    "covered_dates": 200,
+    "unmatched_dates": 0,
+    "expected_observation_true": 200,
+    "observation_present_true": 200,
+    "reconciliation_match": 200,
+    "nontrading_or_holiday_dates": 0,
+    "duplicate_manifest_dates": 0,
+    "special_weekend_sessions": [
+      "2026-02-01",
+      "2026-11-08"
+    ],
+    "calendar_source_type": "retained project NIFTY50 reconciliation; not independent NSE-issued calendar"
+  },
+  "official_circulars": {
+    "annual_holidays": "NSE/CMTR/71775 dated 2025-12-12; 15 holidays",
+    "additional_holiday": "NSE/CMTR/72260 dated 2026-01-12; 15-Jan-2026",
+    "budget_session": "NSE/CMTR/72349; 01-Feb-2026 special live session",
+    "muhurat_session": "NSE/CMTR/76941 dated 2026-10-19; 08-Nov-2026 special live session",
+    "mock_session": "NSE/CMTR/77645; 28-Nov-2026 mock trading, not ordinary live session"
+  },
+  "raw_archive": {
+    "verified": 198,
+    "expected": 200,
+    "unknown": 2,
+    "mismatches": 0,
+    "unknown_files": [
+      "sec_bhavdata_full_01022026.csv",
+      "sec_bhavdata_full_08112026.csv"
+    ]
+  },
+  "gates": {
+    "manifest_calendar_consistency": "PASS_WITH_SCOPE_LIMITATION",
+    "independent_official_complete_session_calendar": "NOT ESTABLISHED",
+    "raw_archive": "BLOCKED_198_OF_200",
+    "pit_active_eligible_membership": "0 accepted / BLOCKED",
+    "historical_session_isin_continuity": "NOT ESTABLISHED",
+    "nse_retention_downstream_use_permission": "UNRESOLVED / HARD GATE",
+    "matured_labels_row_disposition": "NOT ACCEPTED",
+    "same_population_metrics": "NOT ACCEPTED",
+    "fixed_rolling_backtest": "BLOCKED / NOT RUN"
+  },
+  "authorization": {
+    "read_only": "PERFORMED",
+    "part14_26_test_only": "PENDING",
+    "nse_retention_backtest_use": "UNRESOLVED",
+    "workflow_dispatch": "NOT AUTHORIZED",
+    "production_change_merge": "NOT AUTHORIZED",
+    "fixed_rolling_backtest": "NOT AUTHORIZED"
+  },
+  "non_actions": {
+    "code_edits": 0,
+    "test_edits": 0,
+    "tests_executed": 0,
+    "workflow_dispatches": 0,
+    "backtests": 0,
+    "nse_requests_downloads_processing": 0,
+    "external_contact": 0,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "synthetic_rows": false,
+    "date_relabeling": false,
+    "guessed_mappings": false,
+    "forward_fill": false,
+    "production_changed": false,
+    "engines_A_E_changed": false,
+    "core_672_changed": false,
+    "selector_changed": false
+  },
+  "decision": "PART55_MANIFEST_CALENDAR_200_OF_200_MATCH__OFFICIAL_EXCEPTION_RULES_CHECKED__RAW_BYTES_198_OF_200__DOWNSTREAM_GATES_BLOCKED__READ_ONLY"
+}
