@@ -5379,3 +5379,13 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Lessons: no new immutable lesson; carry-forward linkage for Part-59 denominator separation, Part-62/63 decimal precision and Part-33/65 raw fail-closed status. No duplicate IDs.
 - Next actions: recover exact two original raw payloads; resolve dated PIT membership/per-session ISIN continuity; after permitted 21-Dec EOD package appears, verify provenance and reconcile full-universe movers.
 - No 120-minute workflow, fresh NSE acquisition, external contact or spend. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged. ₹0; Observation-only; UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-66 special-session date and raw-source route audit (21-Dec-2026)
+- Mandatory preflight: re-read current ledger through Part-65; reused Part-65 198/200 recovery inventory, Part-64 Run #553 full-artifact shadow metrics and Library Parts 34/35/39/41. No accepted PASS work repeated.
+- Highest-impact finding: both missing canonical dates are Sundays but are valid NSE special trading dates. 01-Feb-2026 had a live Budget-day CM session (NSE/CMTR/72349, Circular 11/2026); 08-Nov-2026 had Muhurat trading (NSE/CMTR/76941, Circular 149/2026). Do not reject either date on weekday grounds.
+- NSE All Reports publicly lists Full Bhavcopy and Security Deliverable data. A secondary dataset catalog documents the official-host URL pattern `https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_{DDMMYYYY}.csv`; the two exact candidate URLs were tested with web open and runtime retrieval but were inaccessible / DNS resolution failed. This is a candidate route, not proof of payload availability.
+- No raw bytes, HTTP response metadata, actual size, SHA-256, embedded DATE1, receipt or provenance were obtained. The two expected sizes/hashes remain manifest references only. Raw integrity remains 198/200, NOT PASS; PIT membership/ISIN and source-permission gates remain open.
+- No workflow dispatch, automated NSE acquisition, fresh backtest, 200-session rebuild, production change, Engine A–E/CORE-672 rebuild, external contact or spend. ₹0; UNKNOWN is neither PASS nor FAIL.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART66_SPECIAL_SESSION_DATE_AND_RAW_ROUTE_AUDIT_20261221.md`; QA: `qa/results/part66_special_session_date_raw_route_qa_20261221.json`. Report commit dbc7244167ec2feb5cd8f48ad01658aa48284831; QA commit e62d6246b9884717ecc8a0502537600adbf82e10.
+- Decision: `PART66_BOTH_SUNDAY_DATES_CONFIRMED_AS_NSE_SPECIAL_TRADING_SESSIONS__OFFICIAL_REPORT_ROUTE_LISTED__RAW_PAYLOAD_DOWNLOAD_UNAVAILABLE__198_OF_200_GATE_STILL_BLOCKED`.
