@@ -5344,3 +5344,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Part-54 read-only: code/test edits 0; tests executed 0; workflow dispatches 0; backtests 0; NSE requests/downloads/processing 0; external contact 0; spend ₹0.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged; UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART54_SPECIAL_SESSION_DATES_CONFIRMED__RAW_ARCHIVE_198_OF_200__FULL_SESSION_SPINE_AND_DOWNSTREAM_GATES_BLOCKED__READ_ONLY`.
+
+
+## Research Verification 107 — Part-55 canonical manifest × calendar cross-check (21-Dec-2026)
+- Mandatory preflight PASS: re-read Part-54 ledger/report/QA; reused canonical 200-session manifest, retained NIFTY50 calendar reconciliation (2026-01-21 to 2026-12-09), and Parts 93–94 raw evidence. No prior PASS or raw archive rebuilt.
+- Exact comparison: manifest 200 entries / 200 unique dates; retained calendar 323 rows; all 200 manifest dates covered, expected and observed index observation TRUE, reconciliation MATCH; 0 unmatched, 0 manifest dates classified as weekend-no-session or official weekday holiday, 0 duplicate dates.
+- Both special weekend sessions appear in manifest and retained calendar: 01-Feb-2026 Union Budget and 08-Nov-2026 Diwali Muhurat. Official circulars checked: NSE/CMTR/71775 (2026 holidays), NSE/CMTR/72260 (15-Jan additional holiday), NSE/CMTR/72349 (01-Feb live session), NSE/CMTR/76941 (08-Nov Muhurat), NSE/CMTR/77645 (28-Nov mock session; not treated as ordinary live market).
+- Scope limitation: calendar reconciliation is a retained project NIFTY50 artifact, not an NSE-issued independent complete 200-date calendar. Thus 200/200 cross-artifact date consistency is accepted, but independent official complete calendar acceptance is NOT ESTABLISHED.
+- Part-94 raw status unchanged: 198/200 exact raw byte-size/SHA-256/DATE1 verified; 2 files UNKNOWN. Manifest/calendar match does not authenticate missing raw bytes.
+- PIT active/eligible membership 0 accepted/BLOCKED; historical session-level ISIN continuity NOT ESTABLISHED; NSE retention/downstream-use permission UNRESOLVED; matured labels/row disposition and same-population metrics NOT ACCEPTED; Fixed Rolling Backtest BLOCKED/NOT RUN.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART55_MANIFEST_CALENDAR_CROSSCHECK_20261221.md`; creation commit `bad5d3a256ad8b2745d69558412ba9eb0f2fb63d`.
+- QA: `qa/results/part55_manifest_calendar_crosscheck_qa_20261221.json`; creation commit `fbcbc7325bddbd70d92451d85369021410c8390b`.
+- Part-55 read-only: code/test edits 0; tests executed 0; workflow dispatches 0; backtests 0; NSE requests/downloads/processing 0; external contact 0; spend ₹0.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged; UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART55_MANIFEST_CALENDAR_200_OF_200_MATCH__OFFICIAL_EXCEPTION_RULES_CHECKED__RAW_BYTES_198_OF_200__DOWNSTREAM_GATES_BLOCKED__READ_ONLY`.
