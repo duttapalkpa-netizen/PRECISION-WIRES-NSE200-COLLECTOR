@@ -5299,3 +5299,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report commit 3745391fb35d7ea83d4416ea88b0d0ae2a34f715; QA commit 3dff0984f2d3f5cd3357a0cefd3b5ab9b825ef74; module commit 0ef830e2b4bf423386acdbce8df0b9bed699c3e0; tests commit 239ad5cb06d8122443a360ea6019dc9d6f89a11b; SHA-256 manifest commit 9521cb15e52b8b11c837e2371746cf2e97677073.
 - No production selector, RANKING_SCORE, +1 PRESSURE_FADE, pipeline/walk_forward_backtest.py, Engine A–E, CORE-672 or IPO-PLX change. No workflow dispatch, fresh backtest, NSE acquisition, 200-session rebuild, external contact or spend. ₹0. V11.4 NOT VALIDATED; PIT membership/ISIN, session-spine and source-permission hard gates remain open. UNKNOWN remains neither PASS nor FAIL.
 - Decision: PART59_RAW_AND_ELIGIBLE_SHADOW_METRICS_SEPARATED__ELIGIBLE_PRIMARY_DENOMINATOR_ENFORCED__5_OF_5_REGRESSION_TESTS_PASS__NO_PRODUCTION_CHANGE.
+
+
+## Part-61 — Run #553 T20_H5 lineage reconciliation (21-Dec-2026)
+- Re-read continuity ledger and Parts 58–60; re-used immutable Run #553 / artifact #17138800063. ZIP size 63,733,200 bytes; SHA-256 b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd verified.
+- Archived eligible universe CSV: 259,326 unique CUT_OFF+SYMBOL rows; T5_H1 positives 23,307; T10_H3 10,209; T20_H5 2,187.
+- Archived prediction CSV: 3,000 unique selected rows; TP 693 / 1,265 / 568. All 3,000 keys join to eligible universe and matched FUT5_HIGH_PCT values are identical.
+- Independently recomputed raw date-only population: 265,522 rows; positives 24,428 / 10,916 / 2,227. Raw-to-eligible T20 difference is 40, not 144.
+- Original walk_forward_metrics.json implies T20 TP=563 (precision 0.1876667), recall=563/2,227 and base rate=2,227/265,522. Thus JSON denominator is raw date-only population and its selected TP numerator differs from prediction CSV's 568.
+- Part-58's T20 eligible positive 2,083 / TP 563 are not reproduced by exact artifact CSV pair. Keep historical record; do not silently overwrite. No corrected metric promoted. Source of stale/alternate JSON TP numerator cannot be identified from retained files alone.
+- Decision: PART61_CONFIRMED_ARTIFACT_CSV_JSON_T20_H5_DIVERGENCE__ELIGIBLE_CSV_2187_POSITIVES__PREDICTION_CSV_568_TP__JSON_IMPLIES_563_TP_AND_RAW_DENOMINATORS__PART58_2083_NOT_REPRODUCED__NO_METRIC_PROMOTION.
+- Evidence: docs/RESEARCH_VERIFICATION_106_PART61_T20_LINEAGE_RECONCILIATION_20261221.md; QA: qa/results/part61_t20_lineage_reconciliation_qa_20261221.json; manifest: qa/results/part61_t20_lineage_reconciliation_manifest_20261221.json. No production changes, workflow dispatch, NSE acquisition, or spend.
+- Next: inspect retained Run #553 execution logs/pre-serialization outputs for JSON numerator 563 vs CSV 568. If unavailable, formally mark original JSON T20_H5 metric unreconciled/NOT_ACCEPTED; do not infer a hidden row set.
