@@ -5319,3 +5319,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Fixed Rolling Backtest remains BLOCKED/NOT RUN; raw archive 198/200 with two files UNKNOWN; session spine unresolved; PIT membership/ISIN 0 accepted/BLOCKED; NSE downstream simulation/backtest-use permission UNRESOLVED/HARD GATE. No performance claim or candidate release.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged; UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART52_CLOSEOUT_PLAN_AND_MATURED_METRIC_CONTRACT_SPECIFIED__IMPLEMENTATION_AND_ACCEPTANCE_GATES_PENDING__FIXED_ROLLING_BACKTEST_BLOCKED`.
+
+
+## Research Verification 107 — Part-53 hard-gate evidence and authorization register (21-Dec-2026)
+- Mandatory preflight PASS: re-read Part-52 ledger/report/QA blobs `e5d20b69f730c5f7a6435e370d02990cf78da618`, `73beb41443e813f3ddddd4b392d4fe530d8696d4`, `011f75ffb4f8aaa4dc92f9179d172060608be8dc`; reused Library Parts 34–41 identity and official-source evidence plus Mother File 1–53 / Master Research Archive 1–81. No prior PASS, raw archive, Engine A–E or CORE-672 work repeated.
+- Created isolated branch `research-only/part53-hard-gate-evidence-register` from Part-52 ledger commit `3038e6e209f8e9b1a9deccbaec15f1901ffbeb7c`.
+- Reconciled the remaining acceptance gates: raw archive 198/200 with two exact raw files UNKNOWN; session-spine semantic acceptance BLOCKED; PIT active/eligible membership 0 accepted; historical session-level ISIN continuity NOT ESTABLISHED; NSE retention/downstream simulation-use permission UNRESOLVED; matured-label/row disposition and same-population metrics NOT ACCEPTED; Fixed Rolling Backtest BLOCKED/NOT RUN.
+- Reused Part-34 counts: 2,958/3,001 exact symbol+series matches (98.57%), 43 unmatched. Current 20-Nov anchor is not historical PIT membership or session-level ISIN proof. Part-36 direct NSE symbol-change evidence was only 4/37 candidates, plus one NCL corroboration; Part-37 Library history remains provenance-unverified. No mapping promoted.
+- Separate authorization matrix recorded: Part-14/26 test-only authorization PENDING; NSE retention/backtest-use permission UNRESOLVED; workflow, production, merge and backtest not authorized.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART53_HARD_GATE_EVIDENCE_AND_AUTHORIZATION_REGISTER_20261221.md`; creation commit `3a1159a356c51b356bcd444f05ad54e1d8fffc20`.
+- QA: `qa/results/part53_hard_gate_evidence_register_qa_20261221.json`; creation commit `4e47231161669d664991ae857909475d590559ed`.
+- Part-53 read-only: code/test edits 0; tests executed 0; workflow dispatches 0; backtests 0; NSE requests/downloads/processing 0; external contact 0; spend ₹0.
+- Decision: `PART53_HARD_GATE_EVIDENCE_REGISTER_RECONCILED__THREE_EXTERNAL_ACCEPTANCE_DEPENDENCIES_REMAIN_BLOCKING__READ_ONLY`. Documentation closeout by 31-Dec remains feasible; full research acceptance/backtest by 31-Dec is not guaranteed absent missing official evidence and applicable permission.
