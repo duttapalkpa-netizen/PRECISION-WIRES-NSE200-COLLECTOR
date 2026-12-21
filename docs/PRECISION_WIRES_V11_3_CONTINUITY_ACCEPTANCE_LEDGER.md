@@ -5401,3 +5401,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - No workflow dispatch, fresh NSE acquisition, backtest, 200-session rebuild, production/selector/ranking/threshold change, Engine A–E/CORE-672 rebuild, external contact or spend. ₹0; UNKNOWN is neither PASS nor FAIL.
 - Report: docs/RESEARCH_VERIFICATION_107_PART67_PIT_MEMBERSHIP_ISIN_GATE_CONTRACT_AUDIT_20261221.md; QA: qa/results/part67_pit_membership_isin_gate_contract_qa_20261221.json. Report commit c6ee0d9a2321d1d6c2fa73e3ad8a542a8c66fbd4; QA commit 592983c57bfe46e86b1a5dab621a2c085e9fce23.
 - Decision: PART67_PIT_GATE_EVIDENCE_BOUNDARIES_FORMALIZED__2958_IDENTITY_ANCHORS_ONLY__0_ACTIVE_MEMBERSHIP_ACCEPTED__0_HISTORICAL_ISIN_CONTINUITY_ACCEPTED__NO_PROMOTION.
+
+
+## Research Verification 107 — Part-68 official Raw Data For Research portal route audit (21-Dec-2026)
+- Mandatory preflight: re-read ledger through Part-67 (pre-task blob SHA 2462adfa19014490063e9f48897a501eeab79895); reused Library Parts 34, 35, 39, 41, 94 and Parts 65–67. No duplicate PASS work.
+- New official route discovered: NSE Investor Information Corner / Exchange Market Data Portal / Raw Data For Research at https://data.nseindia.com/raw-data. Search-indexed page says EOD raw datasets for academic and market research can be selected by segment/year and prepared as CSV; 2026 shown.
+- NSE All Reports page lists Full Bhavcopy and Security Deliverable data, CM-UDiFF Common Bhavcopy Final and CM-MII Security File. NSE/MSD/60315 (19-Jan-2024) documents daily website MII security master dissemination; NSE/MSD/74764 (18-Jun-2026) documents website Bhavcopy DAT availability via All Reports.
+- Direct portal open failed in this environment; no interactive download, exact dataset selection, applicable portal terms, free/no-agreement entitlement, CSV bytes, size, SHA-256, DATE1, receipt or retrieval timestamp verified. The general NSE Data Sharing & Usage Policy describes agreement/subscription requirements for subscribers, but does not conclusively classify this specific research portal.
+- No evidence that portal exports exact missing canonical payloads for 2026-02-01 and 2026-11-08. Treat as a new candidate route only, not accepted source or substitute.
+- Canonical raw integrity remains NOT PASS at 198/200; two originals missing. PIT active/eligible membership, MII semantics, historical per-session ISIN and 43 unmatched remain BLOCKED/UNKNOWN. V11.4 NOT_VALIDATED.
+- Next bounded test: inspect portal directly for dataset/segment/year options and terms, determine whether exact dates and canonical format are downloadable under ₹0/free official conditions; if so verify CRC/size/SHA-256/DATE1/receipt. Stop if paid/agreement/contact is required; no substitution.
+- No synthetic rows, workflow dispatch, fresh backtest, 200-session rebuild, production change, Engine A–E / CORE-672 rebuild, external contact or spend. ₹0; UNKNOWN is neither PASS nor FAIL.
+- Report: docs/RESEARCH_VERIFICATION_107_PART68_OFFICIAL_RAW_RESEARCH_PORTAL_ROUTE_AUDIT_20261221.md; QA: qa/results/part68_official_raw_research_portal_route_qa_20261221.json.
+- Report commit 3e5e8fa511fc1d894fd54745285c8242991edcdc; QA commit 092eb27dac582f973e610ebc2136dd2749b01ddf.
+- Decision: PART68_OFFICIAL_RAW_RESEARCH_PORTAL_ROUTE_DISCOVERED__DIRECT_ACCESS_AND_TERMS_UNVERIFIED__NO_EXACT_PAYLOAD_RECOVERED__198_OF_200_RAW_GATE_STILL_BLOCKED.
