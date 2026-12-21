@@ -5331,3 +5331,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part53_hard_gate_evidence_register_qa_20261221.json`; creation commit `4e47231161669d664991ae857909475d590559ed`.
 - Part-53 read-only: code/test edits 0; tests executed 0; workflow dispatches 0; backtests 0; NSE requests/downloads/processing 0; external contact 0; spend ₹0.
 - Decision: `PART53_HARD_GATE_EVIDENCE_REGISTER_RECONCILED__THREE_EXTERNAL_ACCEPTANCE_DEPENDENCIES_REMAIN_BLOCKING__READ_ONLY`. Documentation closeout by 31-Dec remains feasible; full research acceptance/backtest by 31-Dec is not guaranteed absent missing official evidence and applicable permission.
+
+
+## Research Verification 107 — Part-54 special-session and session-spine semantic audit (21-Dec-2026)
+- Mandatory preflight PASS: re-read Part-53 ledger/report/QA and reused Library Parts 93–94 plus the canonical 200-session manifest. No accepted PASS or raw archive work rebuilt.
+- Official exchange evidence confirms 01-Feb-2026 was a special live equity session for Union Budget (NSE/CMTR/72349, Circular 11/2026; NSE Clearing NCL/CMPT/72389 corroboration) and 08-Nov-2026 was a special live Muhurat equity session (NSE/CMTR/76941, Circular 149/2026; NSE official holiday page note). Sunday status alone is not grounds to reject either date.
+- Corrected stale prior count: Part-94 cross-archive union supersedes Part-93 archive-only 188/200; latest raw evidence remains 198/200 exact byte-size/SHA-256/DATE1 verified, 2 UNKNOWN. Special-session classification does not substitute for missing raw bytes.
+- Remaining UNKNOWN raw files: `sec_bhavdata_full_01022026.csv`, `sec_bhavdata_full_08112026.csv`. Expected manifest hashes are reference-only. Full 200-session raw spine remains BLOCKED pending original raw payloads and independent DATE1 checks.
+- Part-54 does not prove the remaining 198 dates form a complete official session spine; PIT membership, session-level ISIN continuity and NSE downstream-use permission remain unresolved. Matured labels/row disposition and same-population metrics not accepted; Fixed Rolling Backtest BLOCKED/NOT RUN.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART54_SPECIAL_SESSION_AND_SESSION_SPINE_SEMANTIC_AUDIT_20261221.md`; creation commit `f9732612a7fa752d15532f5939fe4568385d4bf1`.
+- QA: `qa/results/part54_special_session_session_spine_audit_qa_20261221.json`; creation commit `5714e30f6a0cc3d1e20265832743f0a7703716bb`.
+- Part-54 read-only: code/test edits 0; tests executed 0; workflow dispatches 0; backtests 0; NSE requests/downloads/processing 0; external contact 0; spend ₹0.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged; UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART54_SPECIAL_SESSION_DATES_CONFIRMED__RAW_ARCHIVE_198_OF_200__FULL_SESSION_SPINE_AND_DOWNSTREAM_GATES_BLOCKED__READ_ONLY`.
