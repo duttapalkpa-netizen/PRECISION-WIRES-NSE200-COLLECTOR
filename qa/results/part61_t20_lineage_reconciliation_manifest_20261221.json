@@ -5,8 +5,9 @@
   "files": [
     {
       "path": "docs/RESEARCH_VERIFICATION_106_PART61_T20_LINEAGE_RECONCILIATION_20261221.md",
-      "bytes": 4079,
-      "sha256": "ac7dcf8a910ec175f936608ee467a2e0cda3e066329c3741e8c4d29930cee451"
+      "readback_bytes": 4073,
+      "github_blob_sha": "865f791d326d3f377f8fb45e6c4c1511da655ebe",
+      "sha256": "NOT_CLAIMED"
     },
     {
       "path": "qa/results/part61_t20_lineage_reconciliation_qa_20261221.json",
