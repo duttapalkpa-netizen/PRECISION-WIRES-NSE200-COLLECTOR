@@ -1,0 +1,12 @@
+{
+  "part":"Part-58 denominator root-cause closure",
+  "date":"2026-12-21",
+  "files":[
+    {"path":"research/part58_metric_population_contract.py","bytes":3506,"sha256":"0b83d75c3be73bb3e1817994393e943c65e3dfab98d5b99cc37f78225818cf8c"},
+    {"path":"qa/test_part58_metric_population_contract.py","bytes":2201,"sha256":"31c9f1a1d3eaed8455759accad73af48abbcd236965474521984a5eee73eda25"},
+    {"path":"docs/RESEARCH_VERIFICATION_106_PART58_DENOMINATOR_ROOT_CAUSE_20261221.md","bytes":7502,"sha256":"4799ed5dbdf3bd1cf834fb8f5b9ba2f78f988394440fd2a74741ce06026e6dc8"},
+    {"path":"qa/results/part58_denominator_root_cause_qa_20261221.json","bytes":3619,"sha256":"da52f2f7b58f8d74c00cafaf2b73cc260dff4981ce6acb83ee20b84d43c0cd9e"},
+    {"path":"qa/results/part58_run553_population_reconciliation_20261221.json","bytes":1336,"sha256":"c4b2623432847df2324afe859458356ed4935392dc3c0892656250546432dabb"}
+  ],
+  "note":"SHA-256 values are over exact fetched GitHub UTF-8 file bytes. The original Run #553 ZIP remains immutable and is identified by its original SHA-256 in the report and QA."
+}
