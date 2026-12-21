@@ -1,0 +1,80 @@
+{
+  "part": 49,
+  "date": "2026-12-21",
+  "timezone": "Asia/Kolkata",
+  "priority": 100,
+  "branch": "research-only/part49-fold-integrity-audit",
+  "base_commit": "43e987e5755137a551eb0471ce5cf9a02c0b9db8",
+  "scope": "read-only static audit of Part-48 research-only fold helper duplicate/unknown revision and row-conservation behavior",
+  "inspected": {
+    "master_ledger_blob": "72c9fe1bc9f74ad935a028995cf51c797f595a73",
+    "part48_branch_ledger_blob": "c667706987feea8ccab1d7a77a9225d14a972d2d",
+    "part47_report_blob": "91ed85fffd80d3a4b29ae70efa6ebe1df2073fbf",
+    "part48_implementation_report_blob": "4a007f53406697d29abedbcbb895472575b7de2d",
+    "part48_offline_report_blob": "2eacb8844211fc8c5fdb03b9a085916740f1ea0e",
+    "helper_blob": "a23695f415dc2901562e6a00c42886229a35fe46",
+    "test_blob": "94b23c913b7a977c27f680b5e36253aab9030b17",
+    "library_reused": [
+      "PRECISION_WIRES_V11_3_MOTHER_FILE_CONTINUATION_1_53_20261122.md",
+      "RESEARCH_VERIFICATION_106_PART94_RAW_SESSION_RECOVERY_20261219.md",
+      "RESEARCH_VERIFICATION_106_PART34_SYMBOL_SERIES_ISIN_RECONCILIATION_20261216.md"
+    ]
+  },
+  "findings": {
+    "duplicate_pre_cutoff": "FAIL_CLOSED_INCOMPLETE_SOURCE_NULL_TARGET_STATICALLY_CONFIRMED",
+    "identical_duplicate": "NO_SILENT_DEDUPLICATION_STATICALLY_CONFIRMED",
+    "known_post_cutoff_revision": "IGNORED_FOR_CLOSED_FOLD_STATICALLY_CONFIRMED",
+    "unknown_or_malformed_availability": "AVAILABILITY_UNKNOWN_NULL_TARGET_STATICALLY_CONFIRMED",
+    "unknown_revision_plus_valid_row": "CONSERVATIVE_UNKNOWN_BEHAVIOUR_STATICALLY_CONFIRMED",
+    "direct_duplicate_unknown_tests": "NOT_PRESENT",
+    "row_conservation": "NOT_IMPLEMENTED_IN_SINGLE_FOLD_HELPER",
+    "malformed_session_key": "CAN_BE_IGNORED_IF_NOT_IN_EXPECTED_SET_CALLER_VALIDATION_REQUIRED",
+    "boolean_return_value": "FLOAT_COERCIBLE_INPUT_CONTRACT_GAP",
+    "official_session_spine": "CALLER_SUPPLIED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "test_matrix": {
+    "DUP01": "SPECIFIED_NOT_RUN",
+    "DUP02": "SPECIFIED_NOT_RUN",
+    "DUP03": "SPECIFIED_NOT_RUN",
+    "DUP04": "SPECIFIED_NOT_RUN",
+    "UNK01": "SPECIFIED_NOT_RUN",
+    "UNK02": "SPECIFIED_NOT_RUN",
+    "UNK03": "SPECIFIED_NOT_RUN",
+    "UNK04": "SPECIFIED_NOT_RUN",
+    "ROW01": "SPECIFIED_NOT_RUN",
+    "ROW02": "SPECIFIED_NOT_RUN",
+    "ROW03": "SPECIFIED_NOT_RUN",
+    "KEY01": "SPECIFIED_NOT_RUN",
+    "VAL01": "SPECIFIED_NOT_RUN",
+    "VAL02": "SPECIFIED_NOT_RUN"
+  },
+  "execution": {
+    "source_edits": 0,
+    "test_edits": 0,
+    "tests_executed": 0,
+    "workflow_dispatches": 0,
+    "backtests": 0,
+    "nse_requests": 0,
+    "nse_downloads": 0,
+    "external_contact": 0,
+    "spend_inr": 0
+  },
+  "hard_gates": {
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "pit_membership_isin": "0_ACCEPTED_BLOCKED",
+    "nse_downstream_use_permission": "UNRESOLVED_HARD_GATE",
+    "raw_archive": "198_OF_200_TWO_UNKNOWN",
+    "candidate_release_allowed": false,
+    "performance_claim": "NOT_ACCEPTED"
+  },
+  "invariants": {
+    "engine_a_e_changed": false,
+    "core672_changed": false,
+    "production_selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "ipo_plx_changed": false,
+    "unknown_is_neither_pass_nor_fail": true
+  },
+  "decision": "PART49_RESEARCH_HELPER_DUPLICATE_AND_UNKNOWN_REVISION_BEHAVIOUR_STATICALLY_REVIEWED__ROW_CONSERVATION_NOT_IMPLEMENTED__DIRECT_TESTS_PENDING_SEPARATE_AUTHORIZATION__FIXED_BACKTEST_BLOCKED"
+}
