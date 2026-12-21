@@ -5351,3 +5351,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Library archive: /PRECISION-WIRES Research Archive/Part-64/ contains report, QA, manifest, full metrics JSON, and raw reconstructed CSV. The 20 MB raw derived CSV is kept in the private Library archive, not published in the public repository.
 - No workflow dispatch, fresh backtest, NSE acquisition, 200-session rebuild, production/selector/ranking/threshold change, Engine A–E or CORE-672 rebuild, external contact or spend. ₹0. V11.4 NOT_VALIDATED; PIT membership/ISIN, session-spine and source-permission gates remain OPEN/BLOCKED.
 - Decision: PART64_PART59_FULL_RUN553_ARTIFACT_EXECUTION_PASS__265522_RAW_259326_ELIGIBLE_3000_SELECTED__ALL_SHARED_OUTCOMES_RECONCILED__PRECISION_PARITY_3_OF_3__NO_PRODUCTION_CHANGE.
+
+
+## Research Verification 107 — Part-65 raw session source recovery inventory (21-Dec-2026)
+- 100/100 impact priority: canonical 200-session raw source integrity is a hard prerequisite for trustworthy session-spine validation and downstream V11.4 / 2%–20% outcome research.
+- Mandatory preflight completed: re-read current Master Continuity Ledger through Part-64 and relevant Library Part-33, Part-93, Part-94, canonical session manifest and QA. Reused accepted evidence; no previous PASS work repeated.
+- Part-94 already verified 198/200 raw session files using Run #398 artifact #14757294944 and retained archive-5. Two original payloads remain UNKNOWN: `sec_bhavdata_full_01022026.csv` (2026-02-01; expected 349,303 bytes; expected SHA-256 18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247) and `sec_bhavdata_full_08112026.csv` (2026-11-08; expected 387,893 bytes; expected SHA-256 0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8).
+- Library searches for both exact source bundle names (`Reports-Archives-Multiple-01022026.zip`, `Reports-Archives-Multiple-08112026.zip`) and both exact raw CSV names returned no original payload. Run #398 artifact inventory contained no matching source bundle. Archive-5 is already reconciled in Part-94 and recovers 10/12; no duplicate recovery was repeated.
+- Part-65 did not locate new raw bytes. Expected hashes remain manifest references only; no hash/DATE1 claim is made for missing bytes. Status stays UNKNOWN, not PASS or FAIL. The canonical raw integrity gate remains NOT PASS at 198/200.
+- Do not promote 200-session backtest, V11.4 validation, cost-aware replay or candidate probability metrics until the two originals and existing PIT membership/ISIN/source-permission gates are resolved.
+- Next admissible step: locate the two exact original bundles or original raw CSV payloads; verify CRC, exact byte count, SHA-256 and exactly one embedded DATE1 against manifest; keep source receipt/publication provenance separate.
+- No synthetic rows, substitutions, relabelling, guessed mappings, fresh NSE acquisition, external contact, workflow dispatch, fresh backtest, Engine A–E/CORE-672 rebuild or production change. ₹0.
+- Report: docs/RESEARCH_VERIFICATION_107_PART65_RAW_SESSION_SOURCE_RECOVERY_INVENTORY_20261221.md; QA: qa/results/part65_raw_session_source_recovery_qa_20261221.json.
+- Decision: PART65_SOURCE_RECOVERY_INVENTORY_COMPLETE__198_OF_200_RAW_FILES_VERIFIED__2_ORIGINAL_PAYLOADS_NOT_FOUND__GATE_REMAINS_BLOCKED.
