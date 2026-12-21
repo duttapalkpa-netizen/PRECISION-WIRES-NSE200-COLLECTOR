@@ -1,0 +1,82 @@
+{
+  "part": 54,
+  "date": "2026-12-21",
+  "timezone": "Asia/Kolkata",
+  "priority": 100,
+  "branch": "research-only/part54-special-session-spine-audit",
+  "base_commit": "f612b5b0bb5f0cf6fdb7af3c6d72130eafdc3982",
+  "scope": "read-only special-session and session-spine semantic evidence audit",
+  "preflight": {
+    "part53_commit": "f612b5b0bb5f0cf6fdb7af3c6d72130eafdc3982",
+    "reused_library": [
+      "RESEARCH_VERIFICATION_106_PART93_RAW_BYTE_DATE1_RECONCILIATION_20261219.md",
+      "RESEARCH_VERIFICATION_106_PART94_RAW_SESSION_RECOVERY_20261219.md",
+      "PART94_RAW_SESSION_RECOVERY_QA_20261219.json",
+      "PART94_RAW_SESSION_RECOVERY_MANIFEST_20261219.json",
+      "PRECISION_WIRES_RESEARCH_ONLY_CANONICAL_200_SESSION_SHA256_MANIFEST_20261216.json"
+    ]
+  },
+  "special_sessions": {
+    "2026-02-01": {
+      "classification": "PASS_SPECIAL_LIVE_EQUITY_SESSION",
+      "evidence": "NSE/CMTR/72349, Circular 11/2026, 16-Jan-2026; NSE Clearing NCL/CMPT/72389 corroborates live session",
+      "market_hours": "09:15-15:30",
+      "raw_payload": "UNKNOWN_NOT_RETRIEVED"
+    },
+    "2026-11-08": {
+      "classification": "PASS_SPECIAL_LIVE_EQUITY_SESSION",
+      "evidence": "NSE/CMTR/76941, Circular 149/2026, 19-Oct-2026; official NSE holidays page notes Muhurat",
+      "market_hours": "14:20-15:40",
+      "raw_payload": "UNKNOWN_NOT_RETRIEVED"
+    }
+  },
+  "raw_archive": {
+    "verified": 198,
+    "expected": 200,
+    "unknown": 2,
+    "unknown_files": [
+      "sec_bhavdata_full_01022026.csv",
+      "sec_bhavdata_full_08112026.csv"
+    ],
+    "mismatches": 0
+  },
+  "correction": "Part-94's 198/200 cross-archive union supersedes Part-93's archive-only 188/200. Part-53's 188 distinct observed DATE1 note is stale; 200-session spine still not accepted.",
+  "gates": {
+    "full_200_session_raw_spine": "BLOCKED",
+    "pit_active_eligible_membership": "0 accepted / BLOCKED",
+    "historical_session_isin_continuity": "NOT ESTABLISHED",
+    "nse_retention_downstream_use_permission": "UNRESOLVED / HARD GATE",
+    "matured_labels_row_disposition": "NOT ACCEPTED",
+    "same_population_metrics": "NOT ACCEPTED",
+    "fixed_rolling_backtest": "BLOCKED / NOT RUN"
+  },
+  "authorization": {
+    "read_only": "PERFORMED",
+    "part14_26_test_only": "PENDING",
+    "nse_retention_backtest_use": "UNRESOLVED",
+    "workflow_dispatch": "NOT AUTHORIZED",
+    "production_change_merge": "NOT AUTHORIZED",
+    "fixed_rolling_backtest": "NOT AUTHORIZED"
+  },
+  "non_actions": {
+    "code_edits": 0,
+    "test_edits": 0,
+    "tests_executed": 0,
+    "workflow_dispatches": 0,
+    "backtests": 0,
+    "nse_requests_downloads_processing": 0,
+    "external_contact": 0,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "synthetic_rows": false,
+    "date_relabeling": false,
+    "guessed_mappings": false,
+    "forward_fill": false,
+    "production_changed": false,
+    "engines_A_E_changed": false,
+    "core_672_changed": false,
+    "selector_changed": false
+  },
+  "decision": "PART54_SPECIAL_SESSION_DATES_CONFIRMED__RAW_ARCHIVE_198_OF_200__FULL_SESSION_SPINE_AND_DOWNSTREAM_GATES_BLOCKED__READ_ONLY"
+}
