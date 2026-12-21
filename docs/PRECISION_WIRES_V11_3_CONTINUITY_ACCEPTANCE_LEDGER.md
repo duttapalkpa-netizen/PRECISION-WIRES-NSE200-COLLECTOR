@@ -5247,3 +5247,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: docs/RESEARCH_VERIFICATION_107_PART48_TWO_RAW_SESSION_RETRIEVAL_AUDIT_20261221.md; commit 395d273199f269587f107067a4e2a8e9bdda3fb6.
 - QA: qa/results/part48_two_raw_session_retrieval_qa_20261221.json; commit 58779ea717c11d047983eff7160967d6b592cdab.
 - Decision: PART48_TWO_CANONICAL_RAW_FILES_STILL_UNAVAILABLE__OFFICIAL_ENDPOINT_PATTERN_CONFIRMED_BUT_LIVE_RETRIEVAL_BLOCKED__NO_SUBSTITUTION.
+
+
+## Research Verification 107 — Part-49 PIT MII source-contract audit (21-Dec-2026)
+- Mandatory continuity preflight PASS: ledger re-read through Part-48 (pre-Part-49 blob d7f595b285788bec09614137f91a06767219e0aa; Part-48 ledger commit 5a88307c561db2b46923a02b03e3b5a121dae29c). Reused Part-34/35/39/40/41 crosswalk, rename, MII and PIT evidence; no 200-session panel rebuild or 2,958-pair crosswalk rerun.
+- Official NSE circular NSE/MSD/60315 confirms daily CM MII security file dissemination on All Reports, effective 05-Feb-2024, filename NSE_CM_security_ddmmyyyy.csv.gz. Official circular NSE/MSD/67344 confirms two distinct CM MII payload variants under the same basename: NSE Listed securities and NSE Listed + BSE Exclusive securities. Variant is mandatory provenance; basename alone is insufficient.
+- Reused 20-Nov-2026 MII anchor: 48,153×120; decompressed CSV SHA-256 63ec4c552e1332aebe3792b8c438185dc645c226aaf7bf2191a0acdabd4de0ad. This proves a single-date identity anchor only, not date-aligned active/eligible membership.
+- Acceptance contract specified: preserve exact official date, source variant, original compressed bytes, receipt/retrieval time, byte count, compressed and decompressed SHA-256, gzip integrity, schema/row QA, composite TckrSymb+SctySrs uniqueness, raw status fields and date-specific membership decision. No active/eligible inference until field semantics are validated; no symbol-only joins or backfilled membership.
+- Current acceptance: full date-aligned 200-session MII payload spine NOT ESTABLISHED; active/eligible field semantics UNKNOWN; full-universe PIT decision ledger NOT BUILT; historical per-session ISIN continuity 0 accepted; active/eligible membership 0 accepted; four 2026 identity/ISIN exception cases remain unresolved. Part-48's two missing raw Bhavcopy sessions remain UNKNOWN. Fixed Rolling Backtest BLOCKED/NOT RUN.
+- No MII download, code/test change, workflow dispatch, backtest, external contact or spend. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged; ₹0; UNKNOWN is neither PASS nor FAIL.
+- Report: docs/RESEARCH_VERIFICATION_107_PART49_PIT_MII_SOURCE_CONTRACT_AUDIT_20261221.md; commit 250e2a0b7e2f5f8367453b8df99d37a76138bee2.
+- QA: qa/results/part49_pit_mii_source_contract_qa_20261221.json; commit c6bbb2d2d622716999bf390d5d93ab1667876b4b.
+- Decision: PART49_OFFICIAL_DAILY_MII_SOURCE_AND_TWO_VARIANT_CONTRACT_CONFIRMED__20NOV_ANCHOR_IS_IDENTITY_ONLY__DATE_ALIGNED_MEMBERSHIP_EVIDENCE_MISSING__PIT_GATE_BLOCKED.
