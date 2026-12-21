@@ -1,0 +1,15 @@
+{
+  "contract": "PART59_SHADOW_METRICS_V1",
+  "diagnostic_population": "raw_date_only_population_not_comparable_as_scanner_recall",
+  "eligible_keys_subset_of_raw": true,
+  "eligible_rows": 259326,
+  "primary_population": "eligible_scanner_universe",
+  "raw_rows": 265522,
+  "raw_rows_outside_eligible": 6196,
+  "selected_rows": 3000,
+  "targets": [
+    {"target":"T5_H1","raw_diagnostic":{"universe_rows":265522,"valid_label_rows":265361,"censored_unknown_rows":161,"universe_positives":24428,"selected_rows":3000,"tp":693,"fp":2307,"fn":23735,"precision":0.231,"recall":0.02836908465695104,"base_rate":0.09205572785752239},"eligible_primary":{"universe_rows":259326,"valid_label_rows":259174,"censored_unknown_rows":152,"universe_positives":23307,"selected_rows":3000,"tp":693,"fp":2307,"fn":22614,"precision":0.231,"recall":0.02973355644227056,"base_rate":0.08992800203724138},"parity":{"selected_precision_equal":true,"recall_denominator_equal":false,"base_rate_denominator_equal":false}},
+    {"target":"T10_H3","raw_diagnostic":{"universe_rows":265522,"valid_label_rows":265522,"censored_unknown_rows":0,"universe_positives":10916,"selected_rows":3000,"tp":1265,"fp":1735,"fn":9651,"precision":0.4216666666666667,"recall":0.11588493953829242,"base_rate":0.04111147098922123},"eligible_primary":{"universe_rows":259326,"valid_label_rows":259326,"censored_unknown_rows":0,"universe_positives":10209,"selected_rows":3000,"tp":1265,"fp":1735,"fn":8944,"precision":0.4216666666666667,"recall":0.12391027524733078,"base_rate":0.039367437125471416},"parity":{"selected_precision_equal":true,"recall_denominator_equal":false,"base_rate_denominator_equal":false}},
+    {"target":"T20_H5","raw_diagnostic":{"universe_rows":265522,"valid_label_rows":265522,"censored_unknown_rows":0,"universe_positives":2227,"selected_rows":3000,"tp":563,"fp":2437,"fn":1664,"precision":0.18766666666666668,"recall":0.25280646609788954,"base_rate":0.008387252280413676},"eligible_primary":{"universe_rows":259326,"valid_label_rows":259326,"censored_unknown_rows":0,"universe_positives":2083,"selected_rows":3000,"tp":563,"fp":2437,"fn":1520,"precision":0.18766666666666668,"recall":0.2702832453192511,"base_rate":0.008032360812259472},"parity":{"selected_precision_equal":true,"recall_denominator_equal":false,"base_rate_denominator_equal":false}}
+  ]
+}
