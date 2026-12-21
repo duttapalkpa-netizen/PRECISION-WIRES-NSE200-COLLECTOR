@@ -5305,3 +5305,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Fixed Rolling Backtest remains BLOCKED/NOT RUN; raw archive 198/200 with two UNKNOWN; PIT membership/ISIN 0 accepted/BLOCKED; NSE downstream use permission UNRESOLVED/HARD GATE. No performance claim or candidate release.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged; UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART51_METRIC_DENOMINATORS_MIX_TOP30_ELIGIBLE_AND_RAW_DATE_POPULATIONS__IMMATURE_LABELS_CAN_COUNT_AS_NONWINNERS__METRICS_NOT_ACCEPTABLE_FOR_FIXED_ROLLING_BACKTEST__STATIC_ONLY`.
+
+
+## Research Verification 107 — Part-52 December closeout plan and matured metric contract (21-Dec-2026)
+- Mandatory preflight PASS: re-read Part-51 branch ledger blob `3cbcb8be4aa2a53b8c6327f75e61f094dfbe3a41`, report/QA blobs `a36c77e7bddb6a3446f494a31a40505c768ea836` / `8db5a9bef061d0b055e7b1c26543eca56b06a907`; reused Library Mother File Continuation 1–53 and Master Research Archive 1–81. No accepted PASS, Engine A–E, CORE-672 or raw archive work rebuilt.
+- Created isolated branch `research-only/part52-december-closeout-metric-contract` from Part-51 commit `578405f549437143bdbb2f1746b4239c6f9d2f38`.
+- Static re-read of production `pipeline/walk_forward_backtest.py`, blob `d085f7a2d35a88b4c4eaba65144a429a06961b09`, confirms the inspected metrics path does not publish complete per-cutoff × target × horizon dispositions, same-population matured denominators, or explicit UNKNOWN/censored counts. No runtime rows or performance metrics measured.
+- Specified metric contract at frozen cutoff × target × horizon × population grain; distinct RAW_DATE_ONLY and ELIGIBLE_UNIVERSE; terminal row dispositions; exact integer conservation; matured-only precision/recall/base-rate/lift/calibration; UNKNOWN/censored labels never coerced to zero. Contract is SPECIFIED_NOT_IMPLEMENTED.
+- Added conditional 21–31 Dec closeout plan. It explicitly conditions research-only tests on separate Part-14/26 authorization, NSE-dependent work on documented source/use permission, and fixed rolling backtest on all upstream hard gates. No promise of unavailable external evidence.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART52_DECEMBER_CLOSEOUT_PLAN_AND_MATURED_METRIC_CONTRACT_20261221.md`; creation commit `413bb5f277e4a883e629d22f1f40f1459b25f00c`.
+- QA: `qa/results/part52_december_closeout_metric_contract_qa_20261221.json`; creation commit `be757e0fe20dfba201cb30baaf7c46a40598e208`.
+- Part-52 read-only: research code/test edits 0; tests executed 0; workflow dispatches 0; backtests 0; NSE requests/downloads/processing 0; external contact 0; spend ₹0.
+- Fixed Rolling Backtest remains BLOCKED/NOT RUN; raw archive 198/200 with two files UNKNOWN; session spine unresolved; PIT membership/ISIN 0 accepted/BLOCKED; NSE downstream simulation/backtest-use permission UNRESOLVED/HARD GATE. No performance claim or candidate release.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged; UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART52_CLOSEOUT_PLAN_AND_MATURED_METRIC_CONTRACT_SPECIFIED__IMPLEMENTATION_AND_ACCEPTANCE_GATES_PENDING__FIXED_ROLLING_BACKTEST_BLOCKED`.
