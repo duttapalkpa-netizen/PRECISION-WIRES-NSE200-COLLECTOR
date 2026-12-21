@@ -1,0 +1,55 @@
+{
+  "part": 50,
+  "date": "2026-12-21",
+  "timezone": "Asia/Kolkata",
+  "priority": 100,
+  "branch": "research-only/part50-candidate-row-conservation-static-audit",
+  "base_commit": "4c350805f451579026900b372d926b2060343f37",
+  "scope": "read-only static audit of production walk-forward candidate/label disposition and row-conservation observability",
+  "inspected": {
+    "part49_ledger_blob": "9fcf4967904350c7db13b23975b2a3d4f8d2357d",
+    "part49_report_blob": "f2493edc1497e2bf6d6f28cbd6c48bf2153e3e31",
+    "part49_qa_blob": "4aebe19451130f30ca1208b857472c612778d67c",
+    "part48_helper_blob": "a23695f415dc2901562e6a00c42886229a35fe46",
+    "part48_test_blob": "94b23c913b7a977c27f680b5e36253aab9030b17",
+    "production_walk_forward_blob": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "library_reused": [
+      "PRECISION_WIRES_V11_3_MOTHER_FILE_CONTINUATION_1_53_20261122.md",
+      "RESEARCH_VERIFICATION_106_PART94_RAW_SESSION_RECOVERY_20261219.md",
+      "RESEARCH_VERIFICATION_106_PART34_SYMBOL_SERIES_ISIN_RECONCILIATION_20261216.md"
+    ]
+  },
+  "findings": {
+    "candidate_disposition_ledger": false,
+    "stable_candidate_row_id": false,
+    "explicit_exact_horizon_maturity_mask": false,
+    "label_integerized_before_dropna": true,
+    "raw_date_only_vs_eligible_universe_reconciliation": false,
+    "per_horizon_matured_denominator_ledger": false,
+    "row_conservation_proven": false
+  },
+  "tests": {
+    "implemented": 0,
+    "executed": 0,
+    "authorization_pending": true
+  },
+  "non_actions": {
+    "production_edits": 0,
+    "research_code_edits": 0,
+    "workflow_dispatches": 0,
+    "backtests": 0,
+    "nse_requests": 0,
+    "external_contact": 0,
+    "spend_inr": 0
+  },
+  "hard_gates": {
+    "raw_sessions_verified": 198,
+    "raw_sessions_required": 200,
+    "raw_sessions_unknown": 2,
+    "pit_membership_isin": "BLOCKED_0_ACCEPTED",
+    "nse_downstream_use_permission": "UNRESOLVED_HARD_GATE",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "candidate_release_allowed": false
+  },
+  "decision": "PART50_PRODUCTION_WALK_FORWARD_HAS_NO_CANDIDATE_DISPOSITION_LEDGER__HORIZON_LABELS_ARE_INTEGERIZED_BEFORE_MATURITY_FILTER__RAW_DATE_AND_ELIGIBLE_POPULATIONS_NOT_RECONCILED__STATIC_ONLY__TEST_AUTHORIZATION_PENDING__FIXED_BACKTEST_BLOCKED"
+}
