@@ -5292,3 +5292,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Fixed Rolling Backtest remains BLOCKED/NOT RUN; raw archive 198/200 with two UNKNOWN; PIT membership/ISIN 0 accepted/BLOCKED; NSE downstream simulation-use permission UNRESOLVED/HARD GATE. No performance claim or candidate release.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged; UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART50_PRODUCTION_WALK_FORWARD_HAS_NO_CANDIDATE_DISPOSITION_LEDGER__HORIZON_LABELS_ARE_INTEGERIZED_BEFORE_MATURITY_FILTER__RAW_DATE_AND_ELIGIBLE_POPULATIONS_NOT_RECONCILED__STATIC_ONLY__TEST_AUTHORIZATION_PENDING__FIXED_BACKTEST_BLOCKED`.
+
+
+## Research Verification 107 — Part-51 metric denominator integrity static audit (21-Dec-2026)
+- Mandatory preflight PASS: re-read Part-50 branch Master Ledger blob `d2ef47b2e810b0ad56baf8e01c37cb4a0cdc1599`, Part-50 report/QA, and reused Library Mother File Continuation 1–53 and Master Research Archive 1–81. No accepted PASS, Engine A–E, CORE-672 or raw archive work rebuilt.
+- Created isolated branch `research-only/part51-metric-denominator-integrity-audit` from Part-50 commit `9ba983d95e6987a661e2993bf098332e31b21875`.
+- Static review of production `pipeline/walk_forward_backtest.py`, blob `d085f7a2d35a88b4c4eaba65144a429a06961b09`: precision uses pooled Top-30 prediction rows without a matured-label denominator; recall/base rate use all raw-date rows, broader than the scored/history-qualified candidate set; missing/immature comparisons can be counted as non-hits or integerized zero in calibration.
+- No per-horizon matured/censored/UNKNOWN denominator counters or exact same-population reconciliation are emitted in the inspected metrics path. This is a static finding; no runtime counts or recalculated performance claims.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART51_METRIC_DENOMINATOR_INTEGRITY_STATIC_AUDIT_20261221.md`; blob `a36c77e7bddb6a3446f494a31a40505c768ea836` (read-back pending).
+- QA: `qa/results/part51_metric_denominator_integrity_static_audit_qa_20261221.json`; blob `8db5a9bef061d0b055e7b1c26543eca56b06a907` (read-back pending).
+- Part-14/26 explicit test-only authorization remains pending. Part-51 read-only: code/test edits 0; tests executed 0; workflow dispatches 0; backtests 0; NSE requests/processing 0; external contact 0; spend ₹0.
+- Fixed Rolling Backtest remains BLOCKED/NOT RUN; raw archive 198/200 with two UNKNOWN; PIT membership/ISIN 0 accepted/BLOCKED; NSE downstream use permission UNRESOLVED/HARD GATE. No performance claim or candidate release.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged; UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART51_METRIC_DENOMINATORS_MIX_TOP30_ELIGIBLE_AND_RAW_DATE_POPULATIONS__IMMATURE_LABELS_CAN_COUNT_AS_NONWINNERS__METRICS_NOT_ACCEPTABLE_FOR_FIXED_ROLLING_BACKTEST__STATIC_ONLY`.
