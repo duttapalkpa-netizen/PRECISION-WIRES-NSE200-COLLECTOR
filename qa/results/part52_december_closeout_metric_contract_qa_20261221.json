@@ -1,0 +1,65 @@
+{
+  "part": 52,
+  "date": "2026-12-21",
+  "timezone": "Asia/Kolkata",
+  "priority": 100,
+  "branch": "research-only/part52-december-closeout-metric-contract",
+  "base_commit": "578405f549437143bdbb2f1746b4239c6f9d2f38",
+  "scope": "read-only closeout plan and same-population matured metric contract specification",
+  "preflight": {
+    "part51_ledger_blob": "3cbcb8be4aa2a53b8c6327f75e61f094dfbe3a41",
+    "part51_report_blob": "a36c77e7bddb6a3446f494a31a40505c768ea836",
+    "part51_qa_blob": "8db5a9bef061d0b055e7b1c26543eca56b06a907",
+    "production_source_blob": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "library_reused": [
+      "PRECISION_WIRES_V11_3_MOTHER_FILE_CONTINUATION_1_53_20261122.md",
+      "PRECISION_WIRES_V11_3_MASTER_RESEARCH_ARCHIVE_1_81_20261205.md"
+    ]
+  },
+  "findings": {
+    "full_per_cutoff_target_horizon_disposition_counters_present": false,
+    "same_population_precision_recall_base_rate_lift_contract_present": false,
+    "unknown_censored_terminal_dispositions_explicit": false,
+    "row_level_to_aggregate_integer_parity_proven": false,
+    "metric_contract": "SPECIFIED_NOT_IMPLEMENTED",
+    "runtime_rows_measured": false,
+    "performance_recalculated": false
+  },
+  "required_grain": "frozen_cutoff x target x horizon x population",
+  "required_populations": ["RAW_DATE_ONLY", "ELIGIBLE_UNIVERSE"],
+  "required_horizons": [1, 3, 5],
+  "target_thresholds_pct": [2, 5, 10, 15, 20],
+  "required_counter_groups": [
+    "raw_date_rows", "eligible_universe_rows", "scored_candidate_rows",
+    "selected_top_n_rows", "matured_label_rows", "immature_or_censored_rows",
+    "availability_unknown_rows", "source_unknown_rows", "invalid_identity_rows",
+    "invalid_action_rows", "duplicate_or_conflict_rows", "matured_winner_rows",
+    "matured_nonwinner_rows", "selected_matured_rows",
+    "selected_matured_winner_rows"
+  ],
+  "acceptance_invariants_specified": 10,
+  "authorization": {
+    "part14_26_test_only_authorization": "PENDING",
+    "production_change_authorized": false,
+    "workflow_dispatch_authorized": false,
+    "backtest_authorized": false
+  },
+  "hard_gates": {
+    "raw_archive": "198/200; two raw files UNKNOWN",
+    "session_spine": "BLOCKED",
+    "pit_membership_and_isin_continuity": "0 accepted / BLOCKED",
+    "nse_downstream_use_permission": "UNRESOLVED / HARD GATE",
+    "fixed_rolling_backtest": "BLOCKED / NOT RUN"
+  },
+  "non_actions": {
+    "research_code_edits": 0,
+    "test_edits": 0,
+    "tests_executed": 0,
+    "workflow_dispatches": 0,
+    "backtests": 0,
+    "nse_requests_or_downloads": 0,
+    "external_contact": 0,
+    "spend_inr": 0
+  },
+  "decision": "PART52_CLOSEOUT_PLAN_AND_MATURED_METRIC_CONTRACT_SPECIFIED__IMPLEMENTATION_AND_ACCEPTANCE_GATES_PENDING__FIXED_ROLLING_BACKTEST_BLOCKED"
+}
