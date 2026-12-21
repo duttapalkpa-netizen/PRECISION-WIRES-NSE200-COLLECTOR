@@ -1,0 +1,54 @@
+{
+  "part": 51,
+  "date": "2026-12-21",
+  "timezone": "Asia/Kolkata",
+  "priority": 100,
+  "branch": "research-only/part51-metric-denominator-integrity-audit",
+  "base_commit": "9ba983d95e6987a661e2993bf098332e31b21875",
+  "scope": "read-only static audit of walk-forward metric denominator and population alignment",
+  "inspected": {
+    "part50_ledger_blob": "d2ef47b2e810b0ad56baf8e01c37cb4a0cdc1599",
+    "part50_report_blob": "b09e5ead37438466fcb9dee687dad7d63975d3e4",
+    "part50_qa_blob": "1134e1f50636f9d73b45f591addbe52eb3c5da07",
+    "production_source_blob": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "library_reused": [
+      "PRECISION_WIRES_V11_3_MOTHER_FILE_CONTINUATION_1_53_20261122.md",
+      "PRECISION_WIRES_V11_3_MASTER_RESEARCH_ARCHIVE_1_81_20261205.md"
+    ]
+  },
+  "findings": {
+    "precision_denominator_is_top30_pool": true,
+    "precision_denominator_maturity_filtered": false,
+    "recall_universe_is_raw_date_rows": true,
+    "recall_population_matches_prediction_population": false,
+    "missing_outcomes_can_be_counted_as_nonhits": true,
+    "calibration_missing_outcomes_can_be_integerized_zero": true,
+    "per_horizon_matured_denominators_emitted": false,
+    "unknown_censored_counts_emitted": false,
+    "metric_claims_accepted": false
+  },
+  "tests": {
+    "implemented": 0,
+    "executed": 0,
+    "authorization_pending": true
+  },
+  "non_actions": {
+    "production_edits": 0,
+    "research_code_edits": 0,
+    "workflow_dispatches": 0,
+    "backtests": 0,
+    "nse_requests": 0,
+    "external_contact": 0,
+    "spend_inr": 0
+  },
+  "hard_gates": {
+    "raw_sessions_verified": 198,
+    "raw_sessions_required": 200,
+    "raw_sessions_unknown": 2,
+    "pit_membership_isin": "BLOCKED_0_ACCEPTED",
+    "nse_downstream_use_permission": "UNRESOLVED_HARD_GATE",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "candidate_release_allowed": false
+  },
+  "decision": "PART51_METRIC_DENOMINATORS_MIX_TOP30_ELIGIBLE_AND_RAW_DATE_POPULATIONS__IMMATURE_LABELS_CAN_COUNT_AS_NONWINNERS__METRICS_NOT_ACCEPTABLE_FOR_FIXED_ROLLING_BACKTEST__STATIC_ONLY"
+}
