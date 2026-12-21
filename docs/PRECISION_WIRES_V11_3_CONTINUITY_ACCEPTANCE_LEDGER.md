@@ -5364,3 +5364,18 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - No synthetic rows, substitutions, relabelling, guessed mappings, fresh NSE acquisition, external contact, workflow dispatch, fresh backtest, Engine A–E/CORE-672 rebuild or production change. ₹0.
 - Report: docs/RESEARCH_VERIFICATION_107_PART65_RAW_SESSION_SOURCE_RECOVERY_INVENTORY_20261221.md; QA: qa/results/part65_raw_session_source_recovery_qa_20261221.json.
 - Decision: PART65_SOURCE_RECOVERY_INVENTORY_COMPLETE__198_OF_200_RAW_FILES_VERIFIED__2_ORIGINAL_PAYLOADS_NOT_FOUND__GATE_REMAINS_BLOCKED.
+
+
+## Research Verification 107 — Nightly Rotation Review (21-Dec-2026)
+- Re-read Master Continuity Ledger through Part-65, Parts 62–64, immutable Run #553, morning alert run 62afc1c0-b868-8333-8f3b-5149636967a1 and prior nightly result. Reused accepted work; no duplicate 200-session rebuild.
+- Part-64 full-artifact Part-59 execution: Run #553 / ID 50098090645 / job 154462049784 / artifact 17138800063; ZIP 63,733,200 bytes, SHA-256 b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd. Raw 265,522; eligible 259,326; selected 3,000 unique CUT_OFF+SYMBOL rows; raw outside eligible 6,196; subset/shared-outcome checks PASS; precision parity 3/3; regressions 5/5 PASS.
+- Exact-decimal eligible-primary shadow metrics (NOT VALIDATED V11.4): T5_H1 valid 259,174, positives 23,307, TP 693, FP 2,307, FN 22,614, precision 23.10%, recall 2.9734%, F1 5.2686%; 152 censored/UNKNOWN. T10_H3 valid 259,326, positives 10,209, TP 1,265, FP 1,735, FN 8,944, precision 42.1667%, recall 12.3910%, F1 19.1536%. T20_H5 valid 259,326, positives 2,083, TP 563, FP 2,437, FN 1,520, precision 18.7667%, recall 27.0283%, F1 22.1523%. These are CUT_OFF+SYMBOL rows; unique symbols across cutoffs unavailable. +2 and +15 UNKNOWN. No metric promoted.
+- Part-62/63 parser sweep: 104 eligible and 5 selected T20 rows at exact decimal 19.999999999999996; exact positives 2,083 and TP 563. T5/T10 unchanged.
+- Part-65: canonical raw integrity remains 198/200; original 2026-02-01 and 2026-11-08 payloads not found. PIT membership/ISIN and source-permission gates remain open.
+- Morning alert run 62afc1c0-b868-8333-8f3b-5149636967a1 had 0 qualified / 5 provisional (PATELRMART, SAMHI, JAYKAY, KOLTEPATIL, TARC). NSE All Reports showed no 21-Dec EOD package at review time; 18-Dec remained latest full EOD set. Today's outcomes and full-universe mover/missed-winner audit PENDING/BLOCKED. Next session 22-Dec; 25-Dec listed holiday.
+- Tracks: V11.4 NOT_VALIDATED; V11.3 replay UNKNOWN/NOT_AUTHORIZED; GCR PAUSED/BLOCKED. H+3 State UNKNOWN unless >=50 matured observations.
+- Best-3 per target UNKNOWN/BLOCKED. False positives PENDING; missed winners UNKNOWN because 21-Dec EOD universe and PIT decision trace unavailable.
+- Dated report: docs/NIGHTLY_ROTATION_BACKTEST_RESEARCH_REVIEW_20261221.md; commit 9187028c5adadd4fc84eb702bba90ec18a44cf04; blob undefined. Report SHA-256 not computed in this runtime; do not treat as full integrity PASS.
+- Lessons: no new immutable lesson; carry-forward linkage for Part-59 denominator separation, Part-62/63 decimal precision and Part-33/65 raw fail-closed status. No duplicate IDs.
+- Next actions: recover exact two original raw payloads; resolve dated PIT membership/per-session ISIN continuity; after permitted 21-Dec EOD package appears, verify provenance and reconcile full-universe movers.
+- No 120-minute workflow, fresh NSE acquisition, external contact or spend. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and IPO-PLX V2.0 unchanged. ₹0; Observation-only; UNKNOWN is neither PASS nor FAIL.
