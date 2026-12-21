@@ -5236,3 +5236,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part47_pf01_pf12_production_test_readiness_qa_20261220.json`; blob `43410b18ce71333e514e0676c0cd8e4a2742dd0c`.
 - Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged. ₹0; UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART47_ZERO_DIRECT_PRODUCTION_PF_TESTS__FOUR_PARTIAL_HELPER_OVERLAPS__TWO_ADJACENT_REUSABLE_CASES__SIX_UNCOVERED_CUTOFF_PUBLICATION_AND_MUTATION_CASES__NO_SEPARATE_AUTHORIZATION__NO_CODE_OR_TEST_EXECUTION`.
+
+
+## Research Verification 107 — Part-48 two canonical raw-session retrieval audit (21-Dec-2026)
+- Mandatory continuity preflight PASS: Master Continuity Ledger re-read through Part-47 (prior latest commit 00774d54ca1ff1a0724c47c3b4e4324ce39b6f3a; prior ledger blob 72c9fe1bc9f74ad935a028995cf51c797f595a73). Part-94's 198/200 exact raw-file acceptance and two UNKNOWN filenames/hashes reused; no 200-session rebuild or rehash of accepted files.
+- Target files: sec_bhavdata_full_01022026.csv (2026-02-01; expected 349,303 bytes; expected manifest SHA-256 18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247) and sec_bhavdata_full_08112026.csv (2026-11-08; expected 387,893 bytes; expected manifest SHA-256 0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8).
+- Official full-bhavdata URL pattern identified as https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_{DDMMYYYY}.csv. Exact URL attempts: browser open inaccessible/internal error for both; direct downloads failed; direct HTTPS request to first target failed DNS resolution. No NSE HTTP response or source bytes received. Expected manifest hashes/sizes are reference values only, not recomputed evidence.
+- Result: 198/200 remain accepted; 2/200 UNKNOWN; full raw integrity NOT PASS. No alternate source substitution, synthetic rows, fabricated DATE1, external contact, spend, workflow dispatch, code/test execution or backtest.
+- Fixed Rolling Backtest remains BLOCKED/NOT RUN pending the two raw files and existing PIT/session-spine gates. PIT membership/ISIN continuity and NSE downstream simulation-use permission remain unresolved hard gates. Engine A–E, CORE-672, Production Selector, RANKING_SCORE and +1 PRESSURE_FADE unchanged; UNKNOWN is neither PASS nor FAIL; ₹0.
+- Report: docs/RESEARCH_VERIFICATION_107_PART48_TWO_RAW_SESSION_RETRIEVAL_AUDIT_20261221.md; commit 395d273199f269587f107067a4e2a8e9bdda3fb6.
+- QA: qa/results/part48_two_raw_session_retrieval_qa_20261221.json; commit 58779ea717c11d047983eff7160967d6b592cdab.
+- Decision: PART48_TWO_CANONICAL_RAW_FILES_STILL_UNAVAILABLE__OFFICIAL_ENDPOINT_PATTERN_CONFIRMED_BUT_LIVE_RETRIEVAL_BLOCKED__NO_SUBSTITUTION.
