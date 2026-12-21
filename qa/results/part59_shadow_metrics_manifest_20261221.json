@@ -1,0 +1,11 @@
+{
+  "part":"Part-59 Shadow Metrics Pipeline",
+  "date":"2026-12-21",
+  "files":[
+    {"path":"research/part59_shadow_metrics.py","bytes":3162,"sha256":"b908123ddb882282ad12f461470836c3afac5c23c851023515a279b0c8eb8541"},
+    {"path":"qa/test_part59_shadow_metrics.py","bytes":2095,"sha256":"abb4530bc3edf0fbc55586c1de2cb9ce12fca20efd6182c63f42cbaf94a04744"},
+    {"path":"docs/RESEARCH_VERIFICATION_106_PART59_SHADOW_METRICS_20261221.md","bytes":3372,"sha256":"810276923e405652116ef903204b38f647e32ab76acdd3a2606ad24be836025f"},
+    {"path":"qa/results/part59_shadow_metrics_qa_20261221.json","bytes":1438,"sha256":"b4e0c808559095e1d1147b1d2c3fb73a8af8e7771a1ee61d5afb0d988aa5e6cf"}
+  ],
+  "hash_basis":"Exact UTF-8 bytes returned by GitHub read-back."
+}
