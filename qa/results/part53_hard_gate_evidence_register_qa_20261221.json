@@ -1,0 +1,57 @@
+{
+  "part": 53,
+  "date": "2026-12-21",
+  "timezone": "Asia/Kolkata",
+  "priority": 100,
+  "branch": "research-only/part53-hard-gate-evidence-register",
+  "base_commit": "3038e6e209f8e9b1a9deccbaec15f1901ffbeb7c",
+  "scope": "read-only hard-gate evidence and authorization register",
+  "preflight": {
+    "part52_ledger_blob": "e5d20b69f730c5f7a6435e370d02990cf78da618",
+    "part52_report_blob": "73beb41443e813f3ddddd4b392d4fe530d8696d4",
+    "part52_qa_blob": "011f75ffb4f8aaa4dc92f9179d172060608be8dc",
+    "library_sources_reused": [
+      "RESEARCH_VERIFICATION_106_PART34_SYMBOL_SERIES_ISIN_RECONCILIATION_20261216.md",
+      "RESEARCH_VERIFICATION_106_PART35_SYMBOL_RENAME_CANDIDATE_AUDIT_20261217.md",
+      "RESEARCH_VERIFICATION_106_PART36_OFFICIAL_SYMBOL_CHANGE_EVIDENCE_20261217.md",
+      "RESEARCH_VERIFICATION_106_PART37_SYMBOL_HISTORY_CROSSCHECK_20261217.md",
+      "RESEARCH_VERIFICATION_106_PART40_OFFICIAL_NCL_AND_MII_EVIDENCE_20261217.md"
+    ]
+  },
+  "gates": {
+    "raw_archive": "198/200; two exact raw files UNKNOWN",
+    "session_spine": "BLOCKED; only 188 distinct observed DATE1 in prior claimed 200-label set",
+    "pit_active_eligible_membership": "0 accepted / BLOCKED",
+    "historical_isin_continuity": "NOT ESTABLISHED",
+    "nse_retention_and_downstream_use_permission": "UNRESOLVED / HARD GATE",
+    "matured_labels_and_row_disposition": "NOT ACCEPTED",
+    "same_population_metrics": "NOT ACCEPTED; contract specified only",
+    "fixed_rolling_backtest": "BLOCKED / NOT RUN"
+  },
+  "identity_crosswalk": {
+    "symbol_series_pairs": 3001,
+    "exact_20nov_master_matches": 2958,
+    "unmatched": 43,
+    "match_rate_pct": 98.57,
+    "historical_session_isin_continuity": "NOT ESTABLISHED"
+  },
+  "authorization": {
+    "read_only_audit": "performed",
+    "part14_26_test_only_authorization": "PENDING",
+    "nse_data_retention_and_backtest_use": "UNRESOLVED",
+    "workflow_dispatch": "NOT AUTHORIZED",
+    "production_change_or_merge": "NOT AUTHORIZED",
+    "fixed_rolling_backtest": "NOT AUTHORIZED"
+  },
+  "non_actions": {
+    "code_edits": 0,
+    "test_edits": 0,
+    "tests_executed": 0,
+    "workflow_dispatches": 0,
+    "backtests": 0,
+    "nse_requests_downloads_processing": 0,
+    "external_contact": 0,
+    "spend_inr": 0
+  },
+  "decision": "PART53_HARD_GATE_EVIDENCE_REGISTER_RECONCILED__THREE_EXTERNAL_ACCEPTANCE_DEPENDENCIES_REMAIN_BLOCKING__READ_ONLY"
+}
