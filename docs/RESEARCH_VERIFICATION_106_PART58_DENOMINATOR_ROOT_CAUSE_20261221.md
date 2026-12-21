@@ -51,6 +51,7 @@ Raw date-only population metrics may be retained as a separately named descripti
 - Added research/part58_metric_population_contract.py. It enforces unique CUT_OFF+SYMBOL keys, selected-subset membership, exact selected-vs-universe outcome equality, selected-label maturity, UNKNOWN censor preservation, and Decimal-safe thresholds.
 - Added qa/test_part58_metric_population_contract.py. Six isolated unit tests PASS: eligible denominator/UNKNOWN handling, decimal threshold boundary, out-of-universe selected key rejection, duplicate key rejection, selected UNKNOWN rejection, and selected outcome drift rejection.
 - Existing Production Selector, ranking, pipeline/walk_forward_backtest.py, RANKING_SCORE, +1 PRESSURE_FADE and Engine A–E are not edited or imported by this research-only helper.
+- Executed the new helper against all 259,326 eligible universe CSV rows and all 3,000 selected prediction rows from the original artifact ZIP: REAL_ARTIFACT_CONTRACT PASS; all three eligible metrics exactly reproduce the accepted Part-57 shadow table, and selected precision matches original JSON for all targets.
 - No GitHub Actions workflow dispatched; no fresh backtest, no market-data rebuild, no NSE acquisition, no external contact, and ₹0 spend.
 
 ## 6. Corrected eligible metrics (reused from Part-57 exact artifact audit)
