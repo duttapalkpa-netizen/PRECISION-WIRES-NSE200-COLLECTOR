@@ -5278,3 +5278,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Fixed Rolling Backtest remains BLOCKED/NOT RUN; PIT membership/ISIN remains 0 accepted/BLOCKED; NSE downstream simulation-use permission UNRESOLVED/HARD GATE; Part-94 raw archive 198/200 with two original raw files UNKNOWN. No 2%–20% performance claim or candidate release.
 - No workflow dispatch, backtest, NSE requests/downloads/processing, external contact, main merge, production integration or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART49_RESEARCH_HELPER_DUPLICATE_AND_UNKNOWN_REVISION_BEHAVIOUR_STATICALLY_REVIEWED__ROW_CONSERVATION_NOT_IMPLEMENTED__DIRECT_TESTS_PENDING_SEPARATE_AUTHORIZATION__FIXED_BACKTEST_BLOCKED`.
+
+
+## Research Verification 107 — Part-50 candidate row-conservation and label-disposition static audit (21-Dec-2026)
+- Mandatory preflight PASS: re-read Part-49 branch Master Ledger blob `9fcf4967904350c7db13b23975b2a3d4f8d2357d`, Part-49 report/QA, Part-48 research helper/test and Library Mother File, Part-94 raw-session recovery and Part-34 identity reconciliation. No prior PASS, Engine A–E, CORE-672 or raw archive work repeated.
+- Created isolated branch `research-only/part50-candidate-row-conservation-static-audit` from Part-49 commit `4c350805f451579026900b372d926b2060343f37`.
+- Static source reviewed: production `pipeline/walk_forward_backtest.py`, blob `d085f7a2d35a88b4c4eaba65144a429a06961b09`. Candidate rows are filtered by cutoff date, non-null tomorrow score and history depth; prior training rows are filtered by date/history and abnormal-return flag. No stable candidate-row disposition ledger or input-to-exclusion integer conservation is emitted.
+- `future_outcomes()` uses `shift(-1).rolling(h, min_periods=1)`; target comparisons are cast to integer before `dropna`. Missing/partial outcomes can therefore become false/zero before the later null filter. This is a static risk; no affected-row count or runtime reproduction is claimed.
+- No explicit separate `RAW_DATE_ONLY` / `ELIGIBLE_UNIVERSE` reconciliation, per-horizon matured denominator ledger, or stable candidate/security/session/source-vintage key was found in the inspected path. No row-loss count is inferred.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART50_CANDIDATE_ROW_CONSERVATION_AND_LABEL_DISPOSITION_STATIC_AUDIT_20261221.md`; blob `b09e5ead37438466fcb9dee687dad7d63975d3e4` (GitHub read-back PASS).
+- QA: `qa/results/part50_candidate_row_conservation_static_audit_qa_20261221.json`; blob `1134e1f50636f9d73b45f591addbe52eb3c5da07` (GitHub read-back PASS).
+- Test-only authorization under Parts 14/26 remains pending. Part-50 is read-only: code/test edits 0; tests executed 0; workflow dispatches 0; backtests 0; NSE requests/processing 0; external contact 0; spend ₹0.
+- Fixed Rolling Backtest remains BLOCKED/NOT RUN; raw archive 198/200 with two UNKNOWN; PIT membership/ISIN 0 accepted/BLOCKED; NSE downstream simulation-use permission UNRESOLVED/HARD GATE. No performance claim or candidate release.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged; UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART50_PRODUCTION_WALK_FORWARD_HAS_NO_CANDIDATE_DISPOSITION_LEDGER__HORIZON_LABELS_ARE_INTEGERIZED_BEFORE_MATURITY_FILTER__RAW_DATE_AND_ELIGIBLE_POPULATIONS_NOT_RECONCILED__STATIC_ONLY__TEST_AUTHORIZATION_PENDING__FIXED_BACKTEST_BLOCKED`.
