@@ -5325,3 +5325,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Row evidence SHA-256: eligible 104 rows `2dd31734be4765577f64ae78631ed70a0e40726ce28b146ce9f378b03d54440e`; selected 5 rows `708ef8f4fe0ccd0ebd23ba7da2918b2d566648f869c01aa327632bab27bbaf6e`.
 - No production code/test change, workflow dispatch, NSE acquisition, external contact or spend. V11.4 remains NOT VALIDATED; PIT/session-spine/source-permission gates remain open. ₹0; UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART62_T20_H5_FLOAT_PARSER_PRECISION_ROOT_CAUSE_CONFIRMED__104_UNIVERSE_AND_5_SELECTED_FALSE_POSITIVE_PARSE_CLASSIFICATIONS__JSON_2083_563_RECONCILES_TO_EXACT_CSV_DECIMAL_TEXT__NO_PRODUCTION_CHANGE`.
+
+
+## Research Verification 107 — Part-63 all-target numeric parser precision sweep (21-Dec-2026)
+- Reused immutable Run #553 / artifact #17138800063 and Part-62 exact-decimal/round-trip parsing method. No new workflow, NSE acquisition, dataset rebuild, production edit, Engine A–E/CORE-672 rebuild or spend.
+- Swept all three target horizons across both eligible universe (259,326 rows) and selected predictions (3,000 rows). Eligible T5_H1 default/round-trip/exact counts: 23,307 / 23,307 / 23,307; T10_H3: 10,209 / 10,209 / 10,209; T20_H5: 2,187 / 2,083 / 2,083. Selected T5_H1: 693 / 693 / 693; T10_H3: 1,265 / 1,265 / 1,265; T20_H5: 568 / 563 / 563.
+- Parser classification changes are isolated to T20_H5: 104 eligible rows and 5 selected rows. T5_H1 and T10_H3 have zero flips under default vs round-trip parsing. All T20_H5 false positives were established in Part-62 as exact CSV text 19.999999999999996, below the 20% threshold.
+- Part-58 exact-decimal eligible positive counts 23,307 / 10,209 / 2,083 and selected TP 693 / 1,265 / 563 are confirmed across all three horizons for this immutable artifact. No metrics promoted; V11.4 remains NOT VALIDATED.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART63_ALL_TARGET_NUMERIC_PARSER_SWEEP_20261221.md`; SHA-256 `275145feaf9b1acba39149ca304c458d85aca0f219f36a52a607b01440afe644`; commit `d74969a1fe77d75d36d9e6082d69f4dde1a5b701`.
+- QA: `qa/results/part63_all_target_parser_precision_qa_20261221.json`; SHA-256 `a44cd2894588eabec47a783157229caa13e37980ff07209ec5ba5df67a52858b`; commit `629ac64ff16efc915cb4f189e333e932121d173e`.
+- Manifest: `qa/results/part63_all_target_parser_precision_manifest_20261221.json`; commit `2c371865c4d388d9e490467798ad09ed5a2a8df7`.
+- Independent PIT membership/ISIN, session-spine and NSE source-permission gates remain open. No production or research code/test changes, workflow dispatch, NSE acquisition, external contact or spend. ₹0; UNKNOWN is neither PASS nor FAIL.
+- Decision: `PART63_ALL_TARGET_PARSER_SWEEP_PASS__T5_H1_AND_T10_H3_UNCHANGED__T20_H5_ONLY_104_AND_5_FLOAT_PARSER_FALSE_POSITIVES__NO_METRIC_PROMOTION`.
