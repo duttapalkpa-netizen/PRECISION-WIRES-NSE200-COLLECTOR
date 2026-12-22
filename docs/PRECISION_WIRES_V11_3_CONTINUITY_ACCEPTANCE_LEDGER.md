@@ -5519,3 +5519,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part75_targeted_library_source_recovery_qa_20261222.json`; commit `9622cc5360ffc928d6eda5ddd406ffa0be96b1ad`.
 - Decision: `PART75_EXACT_SOURCE_ZIPS_NOT_FOUND_IN_RETRIEVED_LIBRARY_PAGES__CATALOG_INCOMPLETE__198_OF_200_BLOCKED`.
 - Next: user supplies exact ZIP(s) or original exact CSV member(s); verify archive SHA/CRC, member byte count, SHA-256 and DATE1. Stop broad listing and repeat endpoint calls; preserve UNKNOWN until evidence arrives.
+
+
+## Research Verification 107 — Part-76 manifest / raw recovery QA reconciliation (22-Dec-2026)
+- Preflight: re-read ledger through Part-75 (pre-Part-76 blob SHA `ca6d5d68f7b1f53692614e47f17fae05c839020d`), Part-75 report, Part-94 report/manifest/QA, canonical 200-session manifest/QA. Reused all prior PASS; no 198-file rehash, no Engine A–E / CORE-672 / selector rebuild, no repeated NSE API calls.
+- Library exact-name search for both ZIPs and both CSVs surfaced canonical manifest/QA and index evidence, but no raw binary/ZIP bytes. No binary materialized and no actual hash recomputed.
+- Important reconciliation: canonical manifest's historical per-file status for both 01-Feb-2026 and 08-Nov-2026 is `PART31_INDIVIDUAL_QA_PASS`; canonical QA says their provenance class is `USER_SUPPLIED_ARCHIVE_PROVENANCE_ONLY` and original NSE receipt/URL/publication timestamp UNKNOWN. Part-94 consolidated raw recovery manifest still says `UNKNOWN_RAW_BYTES_NOT_RETRIEVED`. These statuses have different scopes: historical individual QA label does not prove current binary availability or resolve original NSE provenance. Do not upgrade the consolidated gate.
+- Exact expected bytes/hash/archive SHA remain unchanged: 01-Feb 349,303 bytes, member SHA `18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247`, ZIP `Reports-Archives-Multiple-01022026.zip`, ZIP SHA `f2c56354374feb02ee1c0d4244f4eae46f05da377e485d0511aa140e36b515ac`; 08-Nov 387,893 bytes, member SHA `0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8`, ZIP `Reports-Archives-Multiple-08112026.zip`, ZIP SHA `d42e556338b128885046a2fec04558e4520e936fb59a9f8e46ecee1207584d2e`.
+- New raw payloads recovered 0; archive SHA/CRC and actual member bytes/DATE1 not verified. Consolidated gate remains 198/200, 2 UNKNOWN, 0 accepted mismatches; NOT PASS/BLOCKED. No claim that the whole Library lacks the files.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART76_MANIFEST_QA_RECONCILIATION_20261222.md`; commit `da51245477e3c848c00319c62f49e3fb00d1403d`.
+- QA: `qa/results/part76_manifest_qa_reconciliation_20261222.json`; commit `958328e0c40f9250d24dd62f942a176a4923d54f`.
+- Decision: `PART76_MANIFEST_QA_RECONCILED__PART31_INDIVIDUAL_PASS_IS_NOT_RAW_BYTES_RECOVERY__198_OF_200_GATE_REMAINS_BLOCKED`.
+- Next: acquire only exact original ZIP(s) or exact raw CSV member bytes; verify SHA-256, CRC, byte count and DATE1. Any parallel historical-selector research must independently confirm canonical panel and matured outcome availability before validation claims.
