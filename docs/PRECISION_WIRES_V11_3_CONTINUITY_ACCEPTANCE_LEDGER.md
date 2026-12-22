@@ -5573,3 +5573,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: `PART79_LABEL_DEFECT_RECONFIRMED__EXACT_SESSION_ACCEPTANCE_CONTRACT_PINNED__IMPLEMENTATION_NOT_AUTHORIZED`.
 - No Engine A–E / CORE-672 rebuild, production/selector/ranking/threshold change, workflow dispatch, backtest, data acquisition, paid API, external contact or spend. ₹0. No synthetic rows, fabricated timestamps, guessed mapping, forward-fill or look-ahead. UNKNOWN is neither PASS nor FAIL.
 - Next: prepare only a bounded offline test-harness proposal/fixture inventory from retained artifacts. Implementation and test execution require explicit user authorization. Recover only the two exact missing raw source members if supplied/located; keep all V11.4 admission gates closed until proven.
+
+
+## Research Verification 107 — Part-80 existing test reuse and forward-label gap crosswalk (22-Dec-2026)
+- Preflight re-fetched Master Ledger (pre-Part-80 blob SHA `add49acdcf50ace663b824a0175292bac973b1cd`), Part-79 report/QA and Library prior artifacts. Reused the eight V2 helper tests, six offline calendar maturity tests and nine DATE1 guard tests; no PASS rerun or fixture recreation.
+- Part-47's inventory remains controlling: zero direct production-path PF01–PF12 assertions; PF01–PF04 partial helper overlap; PF05–PF06 adjacent reusable helper cases; PF07–PF12 no direct production-fold assertions. Part-43's 16 strict training-cutoff/publication-vintage boundary cases are reused, not duplicated.
+- Part-80 crosswalk distinguishes helper-level PASS from production-path proof. Existing calendar regression is 6/6 PASS only for offline contract tests; it replayed no retained market rows and did not re-ingest an official NSE calendar.
+- Highest-impact remaining gaps: production target conversion/calibrator eligibility, independent H+1/H+3/H+5 masks, strict label_end_session < training_cutoff, label_available_at <= training_cutoff, future-mutation invariance, full-universe per-cutoff identity/session/provenance ledger.
+- Current gates reused: 198/200 raw sessions verified; 2 UNKNOWN (2026-02-01, 2026-11-08); H+3 contaminated 24/50; V11.4 BLOCKED/NOT_ADMISSIBLE; V2 implementation/test execution NOT_AUTHORIZED; Run #416 H+5 remains RESOLVED at 613/3,000.
+- No code changed, tests executed, workflow dispatched, NSE download attempted, Engine A–E/CORE-672 rebuilt, production selector/ranking changed, paid API or spend; ₹0. UNKNOWN is neither PASS nor FAIL.
+- Report: docs/RESEARCH_VERIFICATION_107_PART80_EXISTING_TEST_GAP_CROSSWALK_20261222.md; commit `bc8308e48289aaab95c908b0f0de6405078f0218`.
+- QA: qa/results/part80_existing_test_gap_crosswalk_qa_20261222.json; commit `98b2030ccfb27f6b2a30763da2f1f0536dd98378`.
+- Decision: PART80_EXISTING_HELPER_AND_CALENDAR_TESTS_REUSED__PRODUCTION_FOLD_GAPS_REMAIN__NO_TEST_AUTHORIZATION.
+- Next: only after explicit test-only authorization, implement/run isolated fold-cutoff, publication-vintage and PF07–PF12 tests; reuse existing eight helper and six calendar tests rather than repeating them.
