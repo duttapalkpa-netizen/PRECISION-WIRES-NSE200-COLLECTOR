@@ -1,0 +1,17 @@
+{
+ "part":"Research Verification 107 Part-76",
+ "date":"2026-12-22",
+ "priority":100,
+ "decision":"PART76_MANIFEST_QA_RECONCILED__PART31_INDIVIDUAL_PASS_IS_NOT_RAW_BYTES_RECOVERY__198_OF_200_GATE_REMAINS_BLOCKED",
+ "preflight":{"ledger_pre_update_blob_sha":"ca6d5d68f7b1f53692614e47f17fae05c839020d","reused":["Part-75","Part-94 report","Part-94 raw recovery manifest/QA","canonical 200-session manifest/QA"],"no_engine_rebuild":true,"no_api_retry":true},
+ "reconciliation":{"canonical_manifest_historical_label":"PART31_INDIVIDUAL_QA_PASS","canonical_qa_special_source_authenticity":"USER_SUPPLIED_ARCHIVE_PROVENANCE_ONLY","original_nse_receipt_url_timestamp":"UNKNOWN","part94_current_consolidated_status":"UNKNOWN_RAW_BYTES_NOT_RETRIEVED","interpretation":"Historical per-file QA label does not prove current raw binary availability or resolve provenance; retain consolidated UNKNOWN."},
+ "targets":[
+  {"date":"2026-02-01","file":"sec_bhavdata_full_01022026.csv","expected_bytes":349303,"expected_sha256":"18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247","archive":"Reports-Archives-Multiple-01022026.zip","archive_sha256":"f2c56354374feb02ee1c0d4244f4eae46f05da377e485d0511aa140e36b515ac"},
+  {"date":"2026-11-08","file":"sec_bhavdata_full_08112026.csv","expected_bytes":387893,"expected_sha256":"0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8","archive":"Reports-Archives-Multiple-08112026.zip","archive_sha256":"d42e556338b128885046a2fec04558e4520e936fb59a9f8e46ecee1207584d2e"}
+ ],
+ "binary_retrieved":false,
+ "actual_hash_recomputed":false,
+ "counts":{"verified":198,"unknown":2,"mismatches":0,"new_recoveries":0,"integrity":"NOT_PASS"},
+ "invariants":{"synthetic":false,"substitution":false,"date_relabel":false,"forward_fill":false,"engine_A_E_changed":false,"CORE_672_changed":false,"selector_changed":false,"production_changed":false,"paid_source":false,"external_contact":false,"spend_inr":0},
+ "next_action":"Acquire only exact original ZIP or exact CSV bytes and verify; otherwise keep 198/200 blocked. Any parallel selector research requires its own data/outcome gate."
+}
