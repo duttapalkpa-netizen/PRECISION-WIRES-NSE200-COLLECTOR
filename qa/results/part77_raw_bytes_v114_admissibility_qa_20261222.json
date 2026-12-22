@@ -1,0 +1,82 @@
+{
+  "part": "Research Verification 107 Part-77",
+  "date": "2026-12-22",
+  "status": "BLOCKED",
+  "decision": "PART77_RAW_ARCHIVES_STILL_UNAVAILABLE__CANONICAL_PANEL_RESEARCH_ONLY__V11_4_VALIDATION_BLOCKED",
+  "priority": 100,
+  "original_raw_recovery": {
+    "expected_archives": 2,
+    "actual_archives_materialized": 0,
+    "new_member_recoveries": 0,
+    "new_byte_hash_date1_checks": 0,
+    "accepted_sessions": 198,
+    "canonical_sessions": 200,
+    "remaining_unknown": 2,
+    "accepted_mismatches": 0,
+    "full_raw_gate": "NOT_PASS_BLOCKED"
+  },
+  "unresolved_members": [
+    {
+      "date": "2026-02-01",
+      "zip": "Reports-Archives-Multiple-01022026.zip",
+      "zip_expected_sha256": "f2c56354374feb02ee1c0d4244f4eae46f05da377e485d0511aa140e36b515ac",
+      "csv": "sec_bhavdata_full_01022026.csv",
+      "expected_bytes": 349303,
+      "expected_sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "status": "UNKNOWN_RAW_BYTES_NOT_RETRIEVED"
+    },
+    {
+      "date": "2026-11-08",
+      "zip": "Reports-Archives-Multiple-08112026.zip",
+      "zip_expected_sha256": "d42e556338b128885046a2fec04558e4520e936fb59a9f8e46ecee1207584d2e",
+      "csv": "sec_bhavdata_full_08112026.csv",
+      "expected_bytes": 387893,
+      "expected_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "status": "UNKNOWN_RAW_BYTES_NOT_RETRIEVED"
+    }
+  ],
+  "canonical_panel": {
+    "exists": true,
+    "classification": "RESEARCH_ONLY",
+    "rows": 502866,
+    "symbols": 3001,
+    "sessions": 200,
+    "bytes": 51130989,
+    "sha256": "3346bda8a9cd8c937a6ebc94c16419a018fa4615fc1dfdbde411c0d04bfa641d",
+    "pit_eligible_universe": "NOT_ACCEPTED",
+    "historical_isin_continuity": "OPEN",
+    "source_vintage_provenance": "OPEN"
+  },
+  "v11_4": {
+    "validation": "BLOCKED_NOT_ADMISSIBLE",
+    "run_performed": false,
+    "known_defects": [
+      "forward-label shift(-1) plus trailing rolling/partial windows",
+      "H+5 JSON/CSV hits mismatch 613 vs 616",
+      "H+3 DATA_CONTAMINATED State matured observations 24, below minimum 50"
+    ],
+    "legacy_diagnostics_not_validated": {
+      "plus5_h1": "653/2991",
+      "plus10_h3": "458/2975",
+      "plus20_h5": "164/2966"
+    },
+    "accepted_metrics": false
+  },
+  "invariants": {
+    "synthetic_rows": false,
+    "fabricated_timestamps": false,
+    "substitution": false,
+    "guessed_mapping": false,
+    "forward_fill": false,
+    "production_changed": false,
+    "selector_changed": false,
+    "ranking_score_changed": false,
+    "threshold_changed": false,
+    "engines_A_E_rebuilt_or_changed": false,
+    "core_672_rebuilt_or_changed": false,
+    "workflow_dispatched": false,
+    "paid_api": false,
+    "external_contact": false,
+    "spend_inr": 0
+  }
+}
