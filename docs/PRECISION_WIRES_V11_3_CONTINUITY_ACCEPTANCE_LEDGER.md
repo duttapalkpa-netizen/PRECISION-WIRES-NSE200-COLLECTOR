@@ -5739,3 +5739,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART92_RAW_STATUS_DISTRIBUTIONS_REPRODUCED__OFFICIAL_MII_SEMANTICS_UNRESOLVED__PIT_MEMBERSHIP_GATE_SPECIFIED_NOT_PROMOTED.
 - Next: locate an official NSE MII-specific field dictionary/member-interface spec explicitly defining PrtdToTrad and DelFlg; if none is public, preserve UNKNOWN and record exact gap. Do not promote PIT or V11.4.
 - Invariants: INR 0; no paid APIs, external contact, synthetic rows, guessed mapping, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-93 official MII codebook gap audit (23-Dec-2026)
+- Mandatory preflight: re-fetched Master Continuity Acceptance Ledger (pre-Part-93 blob SHA 0838f7138b494bb4acd0da01cb3690ffcd8ab4b9) and re-read Part-92 report/QA. Reused all earlier PASS evidence; no duplicate payload parsing, hashing, identity QA or raw distributions.
+- Official NSE Data & Analytics Master Data Specification v1.5 (01-Jul-2024), pages 8–11, defines legacy pipe-delimited `security.txt` fields: `Delete Flag` N=Active/Y=Deleted; legacy `Permitted To Trade` 0=listed but not permitted/1=permitted. This is a different legacy schema/product, not the MII CSV; mappings are explicitly NOT transferred to MII `DelFlg` or `PrtdToTrad`.
+- Reviewed official NSE MII format/dissemination circulars MSD/54422 (14-Nov-2022), MSD/57416 (04-Jul-2023), MSD/60315 (19-Jan-2024), MSD/67344 (19-Jan-2025) and consolidated circular NSE/CMTR/73927 (28-Apr-2026, p.92). They establish MII file format/dissemination and preserve the prior boundary: MII field 17 `PrtdToTrad` has blank value/description cells in the BSE-exclusive circular table. No explicit MII-specific `DelFlg` value codebook found in reviewed public official materials.
+- Third-party search commentary was not accepted as authority. Raw MII values remain unchanged; no status recoding.
+- MII `PrtdToTrad`: UNKNOWN. MII `DelFlg`: UNKNOWN. Exact official report-label provenance: UNKNOWN. Full-universe PIT accepted rows: 0; full PIT Decision Ledger BLOCKED_NOT_BUILT; V11.4 BLOCKED_NOT_ADMISSIBLE.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART93_OFFICIAL_MII_CODEBOOK_GAP_AUDIT_20261223.md`.
+- QA: `qa/results/part93_official_mii_codebook_gap_audit_qa_20261223.json`.
+- Decision: `PART93_OFFICIAL_LEGACY_DELETEFLAG_DEFINITION_FOUND_BUT_NOT_TRANSFERABLE__MII_PRDTTOTRAD_AND_DELFLG_REMAIN_UNKNOWN__PIT_V11_4_BLOCKED`.
+- Next: obtain official MII-specific data dictionary/ISO-tag schema attachment or member-interface spec explicitly defining MII `DelFlg` and `PrtdToTrad`; no external contact without permission. If unavailable, preserve UNKNOWN and keep PIT/V11.4 blocked.
+- Invariants: ₹0; no paid APIs, external contact, synthetic rows, guessed mappings, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
