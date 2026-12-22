@@ -5427,3 +5427,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Dated lessons delta: docs/FAILURE_LESSONS_LEARNED_20261222.md; commit 7c3628eac428ec356c5ef110493716a144900648.
 - These commits are recorded as repository writes only; independent content SHA-256 read-back not yet performed, so no PASS is claimed.
 - Next: inspect Part-68 portal terms and exact missing-date availability; keep all candidate outcomes PENDING until mature; run full-universe reconciliation only after accepted EOD and PIT rows exist.
+
+
+## Research Verification 107 — Part-69 NSE research-data eligibility and EOD basket audit (22-Dec-2026)
+- Mandatory preflight: re-read ledger through Part-68 and the 22-Dec Daily Unified Top-5 Alert entry (pre-task blob SHA a05b4971cca0f6746ac35811a61cbedecec86e25); Library search reused Part-68 portal audit, Part-94 raw recovery and prior official source audits. No duplicate archive inventory.
+- New official evidence: NSE Data List Under the NSE Data Sharing Policy for Research and Analysis (official PDF, 28-Jul-2025) lists securities available for trading, daily OHLC/turnover and ordinary daily/monthly Bhavcopy/Market Activity/Mode-of-Trading archives in the freely available research-data basket.
+- The same official PDF separately classifies bulk Historical End of Day data (Bhavcopy security/trade details for CM/WDM/F&O) exceeding 2GB and historical securities/contracts master in the chargeable voluminous basket. Do not conflate public daily archive reports with bulk historical EOD packages.
+- NSE Raw Data For Research portal offers EOD CSV preparation by segment/year. NSE Market Lens disclaimer says research-oriented data under 2GB may be free but is restricted to qualifying accredited academic institutions, recognised research organisations and think tanks; applicable terms/NDA and periodic reports may apply. User's institutional eligibility is UNKNOWN; no blanket free entitlement assumed.
+- The exact missing canonical files `sec_bhavdata_full_01022026.csv` and `sec_bhavdata_full_08112026.csv` were not downloaded or verified. The public daily All Reports route is supported as an official research-data discovery route, but exact historical availability and byte equivalence remain unverified. No size/hash/DATE1/receipt assertion for missing files.
+- No automated scraping, login, application, contact, payment, external request or spend. ₹0. No synthetic data, substitution, workflow dispatch, backtest, 200-session rebuild, production/selector/ranking/threshold change or Engine A–E / CORE-672 rebuild.
+- Raw integrity remains NOT PASS at 198/200; PIT membership, MII semantics, per-session ISIN and 43 unmatched remain BLOCKED/UNKNOWN; V11.4 NOT_VALIDATED.
+- Report: docs/RESEARCH_VERIFICATION_107_PART69_NSE_RESEARCH_DATA_ELIGIBILITY_AND_EOD_BASKET_AUDIT_20261222.md; QA: qa/results/part69_nse_research_data_eligibility_eod_basket_qa_20261222.json.
+- Report commit 1da7ffbe53bccb2fa88e49e59664bdbe5eca011d; QA commit c086d4fd8c523e32e393c5c9a62f274039ba9f4e.
+- Decision: PART69_NSE_OFFICIAL_FREE_RESEARCH_BASKET_AND_CHARGEABLE_BULK_EOD_DISTINGUISHED__PUBLIC_DAILY_ARCHIVE_ROUTE_RETAINED__NO_MISSING_PAYLOAD_RECOVERED__198_OF_200_GATE_BLOCKED.
