@@ -5507,3 +5507,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part74_source_archive_dependency_qa_20261222.json`; commit `54e8613cca91a10af3eb56abe35da7206ac5619a`.
 - Decision: `PART74_SOURCE_ARCHIVE_DEPENDENCY_PINNED__ORIGINAL_BUNDLE_BYTES_NOT_AVAILABLE_IN_SEARCHED_LIBRARY_RESULTS__198_OF_200_BLOCKED`.
 - Next: recover the two exact original source ZIPs using the pinned archive digests, then verify exact members. If unavailable, request only the missing ZIP(s); keep 198/200 BLOCKED.
+
+
+## Research Verification 107 — Part-75 targeted Library source recovery (22-Dec-2026)
+- Mandatory preflight: re-read Master Continuity Ledger through Part-74 (pre-Part-75 blob SHA `1bc4dbf18c21b0f89922b813b83ad1a882b8257a`), Part-74 report/QA, Part-94 recovery report/QA and canonical 200-session manifest. Reused 198 PASS sessions; no rebuild/re-hash and no Engine A–E / CORE-672 / selector repeat.
+- Targeted semantic Library search for exact two ZIP names, exact CSV member names and Part-94 dependency. Also paged Library listing through 8 pages / 800 entries; neither ZIP appeared in those retrieved entries. A continuation cursor remained, so catalogue was incomplete and whole-Library absence is NOT claimed. No matching current-turn attachment.
+- Exact dependencies remain: 01-Feb-2026 ZIP `Reports-Archives-Multiple-01022026.zip`, expected archive SHA-256 `f2c56354374feb02ee1c0d4244f4eae46f05da377e485d0511aa140e36b515ac`; member `sec_bhavdata_full_01022026.csv`, 349,303 bytes, SHA-256 `18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247`. 08-Nov-2026 ZIP `Reports-Archives-Multiple-08112026.zip`, expected archive SHA-256 `d42e556338b128885046a2fec04558e4520e936fb59a9f8e46ecee1207584d2e`; member `sec_bhavdata_full_08112026.csv`, 387,893 bytes, SHA-256 `0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8`.
+- No archive bytes, ZIP SHA/CRC, member bytes/hash or DATE1 were newly verified. New recoveries 0. Integrity remains 198/200, 2 UNKNOWN, 0 accepted mismatches; full gate NOT PASS/BLOCKED.
+- No synthetic rows, substitution, date relabelling, guessed mapping, forward-fill, backtest, workflow dispatch, production/selector/ranking/threshold change, Engine A–E / CORE-672 rebuild, paid source, external contact or spend. ₹0.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART75_TARGETED_LIBRARY_SOURCE_RECOVERY_20261222.md`; commit `acfbaa0bcc75d82362e1cc3fbaa067ce56531354`.
+- QA: `qa/results/part75_targeted_library_source_recovery_qa_20261222.json`; commit `9622cc5360ffc928d6eda5ddd406ffa0be96b1ad`.
+- Decision: `PART75_EXACT_SOURCE_ZIPS_NOT_FOUND_IN_RETRIEVED_LIBRARY_PAGES__CATALOG_INCOMPLETE__198_OF_200_BLOCKED`.
+- Next: user supplies exact ZIP(s) or original exact CSV member(s); verify archive SHA/CRC, member byte count, SHA-256 and DATE1. Stop broad listing and repeat endpoint calls; preserve UNKNOWN until evidence arrives.
