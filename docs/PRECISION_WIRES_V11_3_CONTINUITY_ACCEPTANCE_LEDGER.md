@@ -5724,3 +5724,18 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part91_mii_four_payload_recovery_identity_qa_20261222.json; commit 5909ebc653b34aa38ed8ecd5aacf1117b0dd281a.
 - Decision: PART91_FOUR_DATE_VARIANT_MII_PAYLOADS_FOUND_AND_GZIP_SCHEMA_QA_PASS__DATED_IDENTITY_ROWS_PRESENT__MII_STATUS_SEMANTICS_AND_PIT_MEMBERSHIP_STILL_BLOCKED.
 - Next: bounded raw-field/status crosswalk and PIT decision specification using only official MII-specific semantics; keep unresolved values UNKNOWN and do not promote PIT or V11.4.
+
+
+
+## Research Verification 107 — Part-92 MII raw status crosswalk and PIT gate specification (22-Dec-2026)
+- Mandatory preflight: re-fetched Master Continuity Acceptance Ledger and re-read Part-91 report/QA. Reused Part-91 four-payload gzip/schema/composite-key and two-symbol dated identity PASS; no repeated work.
+- Raw status distributions reproduced from the four Part-91 payloads. 19-Nov smaller: 38,487 rows, PrtdToTrad 0/1/2 = 34,936/3,551/0; DelFlg N/Y = 28,768/9,719. 19-Nov larger: 48,144 rows, 34,936/3,551/9,657; N/Y = 38,425/9,719. 20-Nov smaller: 38,495 rows, 34,944/3,551/0; N/Y = 28,773/9,722. 20-Nov larger: 48,153 rows, 34,944/3,551/9,658; N/Y = 38,431/9,722.
+- In both larger payloads all PrtdToTrad=2 rows co-occur with DelFlg=N; correlation only, not field semantics. PrtdToTrad=0 and =1 each occur with both DelFlg N and Y. No active/deleted inference.
+- Official source boundary: NSE/CMTR/73927 page 92 explicitly maps legacy security.txt/nnf_security.dat field 6 value 2 to BSE listed, but MII CSV field 17 PrtdToTrad has blank new-value and description cells. The circular's BSE-exclusive narrative says eligible but tradable only upon alternative-venue invocation; it is not a complete MII value codebook. Do not transfer legacy value 2 to MII. NSE/MSD/67344 page 3 confirms two MII populations with same basename pattern; exact uploaded file-to-label provenance remains UNKNOWN. No official MII-specific DelFlg Y/N semantics established.
+- PIT gate spec requires original raw receipt/hash, exact population label, MII-specific status codebook, date+symbol+series+ISIN identity, separate eligibility/tradability, unknown retention, full-universe reconciliation. No promotion until all conditions pass.
+- Current gates: MII PrtdToTrad UNKNOWN; MII DelFlg UNKNOWN; exact report-label provenance UNKNOWN; full-universe PIT accepted 0; full PIT ledger BLOCKED_NOT_BUILT; V11.4 BLOCKED_NOT_ADMISSIBLE.
+- Report: docs/RESEARCH_VERIFICATION_107_PART92_MII_RAW_STATUS_CROSSWALK_AND_PIT_GATE_SPEC_20261222.md.
+- QA: qa/results/part92_mii_raw_status_crosswalk_pit_gate_qa_20261222.json.
+- Decision: PART92_RAW_STATUS_DISTRIBUTIONS_REPRODUCED__OFFICIAL_MII_SEMANTICS_UNRESOLVED__PIT_MEMBERSHIP_GATE_SPECIFIED_NOT_PROMOTED.
+- Next: locate an official NSE MII-specific field dictionary/member-interface spec explicitly defining PrtdToTrad and DelFlg; if none is public, preserve UNKNOWN and record exact gap. Do not promote PIT or V11.4.
+- Invariants: INR 0; no paid APIs, external contact, synthetic rows, guessed mapping, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
