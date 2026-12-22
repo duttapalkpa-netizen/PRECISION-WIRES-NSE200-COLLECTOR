@@ -5440,3 +5440,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: docs/RESEARCH_VERIFICATION_107_PART69_NSE_RESEARCH_DATA_ELIGIBILITY_AND_EOD_BASKET_AUDIT_20261222.md; QA: qa/results/part69_nse_research_data_eligibility_eod_basket_qa_20261222.json.
 - Report commit 1da7ffbe53bccb2fa88e49e59664bdbe5eca011d; QA commit c086d4fd8c523e32e393c5c9a62f274039ba9f4e.
 - Decision: PART69_NSE_OFFICIAL_FREE_RESEARCH_BASKET_AND_CHARGEABLE_BULK_EOD_DISTINGUISHED__PUBLIC_DAILY_ARCHIVE_ROUTE_RETAINED__NO_MISSING_PAYLOAD_RECOVERED__198_OF_200_GATE_BLOCKED.
+
+## Research Verification 107 — Part-70 exact NSE original payload recovery (22-Dec-2026)
+- Mandatory continuity preflight: re-read the current ledger through Part-69; reused Parts 65, 66, 68, 69 and canonical Part-94 manifest/QA. The 198 accepted sessions were not rebuilt. Pre-update ledger blob SHA: 3c28080610ef73cf3585a6231ee6612f0d07680e.
+- Recovered exact canonical manifest references for the only two unresolved files: `sec_bhavdata_full_01022026.csv` (349,303 bytes; expected SHA-256 `18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247`) and `sec_bhavdata_full_08112026.csv` (387,893 bytes; expected SHA-256 `0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8`). Both are confirmed special sessions by Part-66 (Budget-day and Muhurat respectively).
+- Retested exact official archive URLs under `https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_{DDMMYYYY}.csv`, plus alternate `archives.nseindia.com` host and the NSE All Reports / date-filtered report route. No exact payload bytes or readable successful response were returned; no receipt, actual byte count, raw SHA-256 or DATE1 is claimed.
+- A secondary public GitHub mirror copy for 08-Nov was rejected: 376,251 bytes, SHA-256 `33cfb2a99ae5a822fc752ed15a3a75d1d3e894e32c015355e86ee51b919328b8`, vs canonical 387,893 bytes and expected SHA-256. The mirror's source describes selected-series filtering; it is not the original raw payload. The mirror did not contain 01-Feb. No substitute accepted.
+- Raw integrity remains 198/200; 2 originals UNKNOWN; full 200/200 gate NOT PASS; PIT membership/ISIN gates remain open. No mismatches in accepted canonical set.
+- No synthetic rows, substitutions, date relabelling, guessed mapping, forward-fill, workflow dispatch, fresh backtest, 200-session rebuild, production change, Engine A–E/CORE-672 rebuild, external contact or paid source. ₹0.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART70_NSE_ORIGINAL_PAYLOAD_RECOVERY_20261222.md`; report commit `dac2aecb0ffc5091baec682c29d45032a2478295`.
+- QA: `qa/results/part70_nse_original_payload_recovery_qa_20261222.json`; QA commit `d333d370c666d9793cb276acbd562d0c88246993`.
+- Decision: `PART70_OFFICIAL_DATE_SPECIFIC_ARCHIVE_ROUTE_RETESTED__NO_ORIGINAL_PAYLOAD_BYTES_RECOVERED__198_OF_200_GATE_REMAINS_BLOCKED`.
+- Next admissible action: recover only the two exact original NSE payloads under the ₹0/free official-source constraint; otherwise preserve UNKNOWN and BLOCKED. No mirror or alternate-format substitution.
