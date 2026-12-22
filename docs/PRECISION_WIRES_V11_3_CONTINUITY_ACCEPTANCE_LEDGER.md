@@ -5415,3 +5415,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: docs/RESEARCH_VERIFICATION_107_PART68_OFFICIAL_RAW_RESEARCH_PORTAL_ROUTE_AUDIT_20261221.md; QA: qa/results/part68_official_raw_research_portal_route_qa_20261221.json.
 - Report commit 3e5e8fa511fc1d894fd54745285c8242991edcdc; QA commit 092eb27dac582f973e610ebc2136dd2749b01ddf.
 - Decision: PART68_OFFICIAL_RAW_RESEARCH_PORTAL_ROUTE_DISCOVERED__DIRECT_ACCESS_AND_TERMS_UNVERIFIED__NO_EXACT_PAYLOAD_RECOVERED__198_OF_200_RAW_GATE_STILL_BLOCKED.
+
+## Daily Unified Top-5 Alert — 22-Dec-2026 (08:49:12 IST)
+- Preflight re-read ledger (prior blob SHA fa198ca4adbd176290812f7ce8bcada4c4d861ad), 21-Dec nightly report (blob ca37c2942f57979da01b765afeca9d94921c27d1) and Part-68 report (blob 337e1a80dcd9028c0e7e2e97134a9b5d56c3c44f). Reused accepted Part-64 Run #553 diagnostics; no PASS work repeated.
+- Market/source cutoff: NSE All Reports showed no 22-Dec report and no 21-Dec full EOD Bhavcopy/Security Deliverable package; 18-Dec remains latest complete EOD package. No pre-open/live quote accepted. 21-Dec H+1 outcomes PENDING.
+- Research-only prospective list: HCLTECH, BEML, LUPIN, BLS, TRAVELPLUS; all PROVISIONAL, 0 QUALIFIED. Prices in dated report are secondary 21-Dec close references, not accepted official EOD prices. No target price/probability issued.
+- Engine A remains NOT VALIDATED: reused Part-64 exact-decimal signal-row diagnostics (+5 H+1 TP 693/259174 valid, precision 23.10%, recall 2.9734%; +10 H+3 TP 1265/259326, precision 42.1667%, recall 12.3910%; +20 H+5 TP 563/259326, precision 18.7667%, recall 27.0283%; +2/+15 UNKNOWN). B UNKNOWN/NOT_AUTHORIZED. C GCR PAUSED/BLOCKED.
+- Full-universe 21-Dec mover/missed-winner audit BLOCKED: no accepted 21-Dec full EOD payload and no PIT eligible-universe decision ledger. Existing raw source integrity remains 198/200; missing originals 2026-02-01 and 2026-11-08; 43 identity rows unresolved; 0 historical per-session ISIN continuity accepted; official MII semantics and dated PIT membership blocked.
+- No new immutable lesson ID justified. Existing lessons PW-LSN-20261121-001, PW-LSN-20261123-001, PW-LSN-20261125-001, PW-LSN-20261202-001 and PW-LSN-20261207-001 applied/carry-forward. No production or selector changes.
+- Dated report: docs/DAILY_UNIFIED_TOP5_SWING_WATCHLIST_20261222.md; commit e83456437285b347edfd6573d6752dc850591fc3.
+- Dated lessons delta: docs/FAILURE_LESSONS_LEARNED_20261222.md; commit 7c3628eac428ec356c5ef110493716a144900648.
+- These commits are recorded as repository writes only; independent content SHA-256 read-back not yet performed, so no PASS is claimed.
+- Next: inspect Part-68 portal terms and exact missing-date availability; keep all candidate outcomes PENDING until mature; run full-universe reconciliation only after accepted EOD and PIT rows exist.
