@@ -1,0 +1,88 @@
+{
+  "schema": "PRECISION-WIRES-PART82-RAW-SESSION-RECOVERY-QA-v1",
+  "part": "Research Verification 107 Part-82",
+  "date": "2026-12-22",
+  "preflight": {
+    "ledger_blob_sha": "8cb9968ee1d7052e5a8c3bf97bb45d19b2222832",
+    "parts_reused": [
+      78,
+      79,
+      80,
+      94
+    ],
+    "duplicate_work": false
+  },
+  "files": [
+    {
+      "date": "2026-02-01",
+      "file": "NSE_Security_Bhavcopy_Full_2026-02-01.csv",
+      "bytes": 349303,
+      "expected_bytes": 349303,
+      "byte_match": true,
+      "sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "expected_sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "sha_match": true,
+      "rows": 3079,
+      "columns": 15,
+      "date1": [
+        "01-Feb-2026"
+      ],
+      "date1_match": true,
+      "status": "PASS"
+    },
+    {
+      "date": "2026-11-08",
+      "file": "NSE_Security_Bhavcopy_Full_2026-11-08.csv",
+      "bytes": 387893,
+      "expected_bytes": 387893,
+      "byte_match": true,
+      "sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "expected_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "sha_match": true,
+      "rows": 3474,
+      "columns": 15,
+      "date1": [
+        "08-Nov-2026"
+      ],
+      "date1_match": true,
+      "status": "PASS"
+    }
+  ],
+  "counts": {
+    "prior_accepted_members_reused": 198,
+    "new_members_verified": 2,
+    "total_expected_members": 200,
+    "total_verified": 200,
+    "accepted_mismatches": 0
+  },
+  "provenance": {
+    "original_nse_receipt": "UNKNOWN",
+    "original_nse_url": "UNKNOWN",
+    "publication_timestamp": "UNKNOWN"
+  },
+  "downstream": {
+    "pit_membership": "OPEN",
+    "isin_continuity": "OPEN",
+    "mii_semantics": "OPEN",
+    "canonical_panel_reconciliation": "OPEN",
+    "exact_session_forward_labels": "BLOCKED",
+    "v114": "BLOCKED_NOT_ADMISSIBLE",
+    "v113_replay": "UNKNOWN_NOT_AUTHORIZED_NOT_RUN"
+  },
+  "authorization": {
+    "new_tests": "NOT_AUTHORIZED"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "synthetic_rows": false,
+    "forward_fill": false,
+    "guessed_mapping": false,
+    "date_relabeling": false,
+    "production_changed": false,
+    "engines_A_E_changed": false,
+    "core_672_changed": false,
+    "selector_changed": false,
+    "workflow_dispatched": false
+  },
+  "decision": "PART82_TWO_RAW_MEMBERS_BYTE_SHA_DATE1_PASS__CANONICAL_RAW_MEMBER_GATE_200_OF_200__SOURCE_PROVENANCE_AND_V114_ADMISSION_STILL_BLOCKED"
+}

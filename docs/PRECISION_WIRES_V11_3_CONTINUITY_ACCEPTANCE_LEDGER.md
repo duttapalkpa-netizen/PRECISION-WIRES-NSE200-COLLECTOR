@@ -5586,3 +5586,19 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part80_existing_test_gap_crosswalk_qa_20261222.json; commit `98b2030ccfb27f6b2a30763da2f1f0536dd98378`.
 - Decision: PART80_EXISTING_HELPER_AND_CALENDAR_TESTS_REUSED__PRODUCTION_FOLD_GAPS_REMAIN__NO_TEST_AUTHORIZATION.
 - Next: only after explicit test-only authorization, implement/run isolated fold-cutoff, publication-vintage and PF07–PF12 tests; reuse existing eight helper and six calendar tests rather than repeating them.
+
+
+## Research Verification 107 — Part-82 exact raw-session recovery (22-Dec-2026)
+- Mandatory preflight: re-read the default-branch Master Continuity Ledger (pre-Part-82 blob SHA `8cb9968ee1d7052e5a8c3bf97bb45d19b2222832`), Parts 78–80 reports/QA, Part-94 recovery report/manifest/QA, and canonical 200-session manifest/QA. Reused all prior PASS work; no Engine A–E / CORE-672 rebuild, no repeat of accepted 198-file hashing, no NSE endpoint retry, no workflow dispatch.
+- New user-supplied Library originals were located as exact CSVs and materialized read-only: `NSE_Security_Bhavcopy_Full_2026-02-01.csv` and `NSE_Security_Bhavcopy_Full_2026-11-08.csv`.
+- Independently computed raw-byte evidence:
+  - 2026-02-01: 349,303 bytes; SHA-256 `18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247`; 3,079 data rows; 15 columns; exactly one normalized DATE1, `01-Feb-2026`.
+  - 2026-11-08: 387,893 bytes; SHA-256 `0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8`; 3,474 data rows; 15 columns; exactly one normalized DATE1, `08-Nov-2026`.
+- Both exact byte counts and SHA-256 values match the canonical manifest; both embedded DATE1 values match their expected session dates. This closes the two remaining raw-member byte gaps. Consolidated canonical raw-member integrity is now 200/200 expected filenames verified, zero accepted hash mismatches, subject to reusing the previously accepted 198-member evidence and the two new exact checks.
+- Provenance limitation remains: these two files are user-supplied Library CSVs. Their original NSE retrieval receipt, source URL, and publication timestamp were not present/independently verified. Therefore raw-byte/member integrity PASS does not imply full original-NSE acquisition-provenance PASS.
+- Important scope distinction: this does not by itself certify PIT membership, ISIN continuity, MII semantics, the rebuilt exchange-session panel, corrected exact-session forward labels, matured outcome masks, or V11.4 performance. Existing label implementation defect and 24/50 H+3 DATA_CONTAMINATED sample remain blockers. V11.4 remains BLOCKED / NOT_ADMISSIBLE; V11.3 cost-aware replay remains UNKNOWN / NOT_AUTHORIZED / NOT_RUN.
+- Next highest-impact work: reconcile the two new exact raw members into the canonical research-only session panel and validate the full exchange-session spine/identity/vintage gates; then obtain explicit test-only authorization before any new production-fold/PF07–PF12 or exact-session label tests. Do not change production selector, RANKING_SCORE, +1 PRESSURE_FADE, Engine A–E or CORE-672.
+- No synthetic rows, substitutions, date relabeling, guessed mappings, forward-fill, paid API, external contact, production integration, workflow dispatch, or spend. ₹0. UNKNOWN remains neither PASS nor FAIL.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART82_EXACT_RAW_SESSION_RECOVERY_20261222.md`.
+- QA: `qa/results/part82_exact_raw_session_recovery_qa_20261222.json`.
+- Decision: `PART82_TWO_RAW_MEMBERS_BYTE_SHA_DATE1_PASS__CANONICAL_RAW_MEMBER_GATE_200_OF_200__SOURCE_PROVENANCE_AND_V114_ADMISSION_STILL_BLOCKED`.
