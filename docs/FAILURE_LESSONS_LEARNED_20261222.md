@@ -24,3 +24,12 @@ No new immutable lesson is created in this run: no new verified failure/root-cau
 4. No selector/filter/threshold/ranking/production change absent repeated leakage-safe OOS evidence and separate user approval.
 
 Acceptance: no new lesson PASS; all above tests NOT_RUN/BLOCKED until prerequisites are satisfied.
+
+
+## Addendum — Nightly artifact #621 review (22-Dec-2026)
+- Reused scheduled Run #621 / ID 51051604098, job 157624869357, artifact #17544614270; artifact ZIP SHA-256 independently matched: 0dbe768cea19d2656e43ddbedc031c9c72b0439fef30d6d5c5dbc5a86a130db0.
+- Artifact live 1m status: BLOCKED_SOURCE_ACCESS_403; 0 rows / 0 symbols; one NSE quote request returned HTTP 403. This is a repeated source-access failure, not a market no-signal result. Carried forward under the existing source-access failure family; no duplicate immutable lesson ID created because the prior exact lesson ID could not be verified in this register.
+- Final selection remained PROVISIONAL_ONLY_FINAL_SELECTION_BLOCKED; blockers RISK_GEO_NOT_AVAILABLE and LIVE_INTRADAY_1M_FEED_MISSING.
+- Panel diagnostics: 200 distinct DATE values, 3,033 coverage symbols; 434 coverage rows have no ISIN and all 3,033 use FIRST_OBSERVED_SESSION_PROXY for LISTING_DATE_SOURCE. Security master has 2,657 symbols. These are unresolved PIT/identity limitations, not accepted membership.
+- Walk-forward artifact metrics remain NOT_VALIDATED; no new lesson acceptance PASS. No code, test, selector, ranking, production or GCR change.
+- Linkage: docs/NIGHTLY_ROTATION_BACKTEST_RESEARCH_REVIEW_20261222.md; report commit ea731eb7e70f0625336014c6411c29c5128ef351; report blob SHA-1 019287f7896d1c67c11790d88ec812003783d625; report SHA-256 not computed in this runtime. Run 51051604098; job 157624869357; artifact 17544614270; artifact SHA-256 above. Acceptance: PARTIAL / NOT_VALIDATED.
