@@ -1,0 +1,86 @@
+{
+  "part": "Research Verification 107 Part-70",
+  "date": "2026-12-22",
+  "priority": 100,
+  "status": "BLOCKED",
+  "decision": "PART70_OFFICIAL_DATE_SPECIFIC_ARCHIVE_ROUTE_RETESTED__NO_ORIGINAL_PAYLOAD_BYTES_RECOVERED__198_OF_200_GATE_REMAINS_BLOCKED",
+  "continuity": {
+    "ledger_pre_update_blob_sha": "3c28080610ef73cf3585a6231ee6612f0d07680e",
+    "repo_head_pre_part70": "ebebc262d8455c3a71dab1922c503539ed4228eb",
+    "reused_parts": [65, 66, 68, 69, 94],
+    "duplicate_198_session_rebuild": false
+  },
+  "canonical_manifest_targets": [
+    {
+      "date": "2026-02-01",
+      "filename": "sec_bhavdata_full_01022026.csv",
+      "expected_bytes": 349303,
+      "expected_sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "special_session": "Budget-day CM session; NSE/CMTR/72349; Circular 11/2026",
+      "official_archive_url_tested": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_01022026.csv",
+      "payload_retrieved": false,
+      "actual_bytes": null,
+      "actual_sha256": null,
+      "embedded_DATE1": null,
+      "status": "UNKNOWN_RAW_BYTES_NOT_RETRIEVED"
+    },
+    {
+      "date": "2026-11-08",
+      "filename": "sec_bhavdata_full_08112026.csv",
+      "expected_bytes": 387893,
+      "expected_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "special_session": "Muhurat session; NSE/CMTR/76941; Circular 149/2026",
+      "official_archive_url_tested": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_08112026.csv",
+      "payload_retrieved": false,
+      "actual_bytes": null,
+      "actual_sha256": null,
+      "embedded_DATE1": null,
+      "status": "UNKNOWN_RAW_BYTES_NOT_RETRIEVED"
+    }
+  ],
+  "official_route_tests": {
+    "primary_host": "nsearchives.nseindia.com/products/content/sec_bhavdata_full_{DDMMYYYY}.csv",
+    "alternate_host": "archives.nseindia.com/products/content/sec_bhavdata_full_{DDMMYYYY}.csv",
+    "nse_all_reports": "Full Bhavcopy and Security Deliverable data listing verified; date-specific payload response unavailable in this environment",
+    "date_filtered_reports_api": "attempted as a route concept; no readable response or payload returned",
+    "original_payloads_recovered": 0
+  },
+  "rejected_secondary_mirror": {
+    "filename": "sec_bhavdata_full_08112026.csv",
+    "source": "public GitHub mirror; selected-series filtered copy, not full raw source",
+    "actual_bytes": 376251,
+    "actual_sha256": "33cfb2a99ae5a822fc752ed15a3a75d1d3e894e32c015355e86ee51b919328b8",
+    "embedded_DATE1_unique": ["08-Nov-2026"],
+    "expected_bytes": 387893,
+    "expected_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+    "size_match": false,
+    "sha256_match": false,
+    "accepted_as_raw": false,
+    "reason": "filtered selected-series mirror; fails both canonical byte size and SHA-256"
+  },
+  "counts": {
+    "canonical_sessions": 200,
+    "verified_sessions_before_part70": 198,
+    "new_original_payloads_recovered": 0,
+    "verified_sessions_after_part70": 198,
+    "remaining_unknown": 2,
+    "accepted_mismatches": 0,
+    "full_integrity_gate": "NOT_PASS"
+  },
+  "invariants": {
+    "synthetic_rows": false,
+    "substitute_payloads": false,
+    "date_relabeling": false,
+    "guessed_mapping": false,
+    "forward_fill": false,
+    "engine_A_E_changed": false,
+    "CORE_672_changed": false,
+    "production_selector_changed": false,
+    "ranking_or_threshold_changed": false,
+    "workflow_dispatched": false,
+    "external_contact": false,
+    "paid_source_or_spend": false,
+    "spend_inr": 0
+  },
+  "next_action": "Recover only the exact original official NSE daily archive payloads for 2026-02-01 and 2026-11-08; otherwise retain UNKNOWN and 198/200 BLOCKED."
+}
