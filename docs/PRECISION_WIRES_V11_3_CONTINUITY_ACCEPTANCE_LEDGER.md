@@ -5465,3 +5465,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part71_exact_nse_all_reports_api_route_qa_20261222.json`; commit `b836a00412e3de05f8ddd707e2c27823be564fe8`.
 - Decision: `PART71_EXACT_ALL_REPORTS_API_CONTRACT_IDENTIFIED__DATE_SPECIFIC_PAYLOADS_STILL_UNAVAILABLE__198_OF_200_BLOCKED`.
 - Next: execute exact date-specific All Reports API requests in a normal NSE-enabled browser/network session; preserve original bytes and receipt; verify byte size, SHA-256 and DATE1. If inaccessible, keep UNKNOWN and 198/200 BLOCKED.
+
+
+## Research Verification 107 — Part-72 NSE exact API execution retry (22-Dec-2026)
+- Mandatory preflight: re-read Master Continuity Ledger through Part-71 (pre-Part-72 blob SHA `9696c06abf39091c3fe147fb3a160b60b670389e`), Part-71 API route report, Part-70 payload recovery report, and Library Parts 93/94 canonical manifest/reconciliation/recovery records. Confirmed Part-94 retained archive-5 recovered 10 additional files and only 01-Feb-2026 / 08-Nov-2026 remain UNKNOWN. No duplicate rebuild/re-hash of the 198 accepted sessions; no Engine A–E / CORE-672 / selector rebuild.
+- Executed both exact Part-71 NSE All Reports requests: `date=01-Feb-2026` and `date=08-Nov-2026`, using the pinned Full Bhavcopy and Security Deliverable data archive object and `type=equities&mode=single`.
+- Both endpoint requests were inaccessible through the available retrieval/browser execution path and returned no readable response body. No response status, headers, redirect/download URL, receipt, raw bytes, byte count, SHA-256 or embedded DATE1 is claimed. This is an environment access limitation, not evidence the NSE files do not exist.
+- Targets remain: 01-Feb expected 349,303 bytes / SHA-256 `18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247`; 08-Nov expected 387,893 bytes / SHA-256 `0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8`. Actual bytes/hash/DATE1 UNKNOWN for both. No third-party mirror or substitute accepted.
+- Integrity remains 198/200 verified, 2 UNKNOWN, zero accepted mismatches; full gate NOT PASS/BLOCKED. PIT membership, ISIN continuity and MII semantics remain separate open gates; V11.4 NOT_VALIDATED.
+- No synthetic rows, substitution, date relabelling, guessed mapping, forward-fill, backtest, workflow dispatch, production/selector/ranking/threshold change, Engine A–E / CORE-672 rebuild, external contact, paid source or spend. ₹0.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART72_NSE_API_EXECUTION_RETRY_20261222.md`; commit `4973812e1f15fd56398dc26a81f49b7ba27036cd`.
+- QA: `qa/results/part72_nse_api_execution_retry_qa_20261222.json`; commit `9f64ddc1e42ce0e9404b2fd130a8a77d902de031`.
+- Decision: `PART72_BOTH_EXACT_NSE_DATE_REQUESTS_RETRIED__ACCESS_UNAVAILABLE__NO_ORIGINAL_PAYLOAD_RECOVERED__198_OF_200_BLOCKED`.
+- Next: stop repeating inaccessible API calls from this environment. Obtain the two exact original responses through a user-accessible NSE browser/network session or user-supplied original downloads; preserve original bytes and receipt; verify size, SHA-256 and DATE1. Otherwise retain UNKNOWN and BLOCKED.
