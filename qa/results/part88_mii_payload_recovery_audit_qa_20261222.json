@@ -1,0 +1,60 @@
+{
+  "part": "107-Part-88",
+  "date": "2026-12-22",
+  "priority_score": 100,
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "preflight": {
+    "master_continuity_ledger_path": "docs/PRECISION_WIRES_V11_3_CONTINUITY_ACCEPTANCE_LEDGER.md",
+    "master_continuity_ledger_blob_sha": "48a7ccf14ea6aa651b5a0fdfbcc6b89871313b42",
+    "parts_reused": [
+      49,
+      85,
+      86,
+      87
+    ],
+    "prior_20nov_archive_sha256": "941f5c46fc6d6c9c505a152a747bb025134f789265893cfa86e52ef332f32d59",
+    "prior_20nov_gzip_sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+    "prior_20nov_csv_sha256": "63ec4c552e1332aebe3792b8c438185dc645c226aaf7bf2191a0acdabd4de0ad",
+    "prior_20nov_dimensions": "48153x120",
+    "reused_not_rehashed": true
+  },
+  "source_retrieval": {
+    "official_daily_mii_source_contract": "PASS",
+    "two_population_variant_labels": "PASS",
+    "nov19_raw_payload": "NOT_LOCATED",
+    "nov19_nse_only_variant": "UNKNOWN",
+    "nov19_nse_bse_exclusive_variant": "UNKNOWN",
+    "nov20_paired_variants": "NOT_REACQUIRED",
+    "guessed_url_used": false,
+    "raw_nov19_bytes_or_hash_claimed": false
+  },
+  "identity": {
+    "SHUKRAMED_current_isin": "INE551C01044",
+    "SHUKRAMED_nov20_EQ_ISIN_row": "NOT_VERIFIED_IN_PART88",
+    "BRAHMVIRAT_current_isin": "INE467D01017",
+    "BRAHMVIRAT_current_series": "BE",
+    "BRAHMVIRAT_nov19_nov20_dated_row": "NOT_VERIFIED",
+    "BE_EQ_coercion": false
+  },
+  "acceptance": {
+    "historical_per_session_isin_accepted": 0,
+    "pit_active_eligible_membership_accepted": 0,
+    "full_universe_pit_decision_ledger": "NOT_BUILT_BLOCKED",
+    "mii_delflg_semantics": "UNKNOWN",
+    "v11_4": "BLOCKED_NOT_ADMISSIBLE"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "synthetic_rows": false,
+    "guessed_mappings": false,
+    "forward_fill": false,
+    "fabricated_timestamps": false,
+    "workflow_dispatch": false,
+    "tests": false,
+    "production_changes": false,
+    "engine_A_E_rebuild": false,
+    "core_672_rebuild": false,
+    "unknown_is_pass_or_fail": false
+  },
+  "decision": "PART88_OFFICIAL_MII_SOURCE_CONTRACT_AND_20NOV_PRIOR_ANCHOR_RECONFIRMED__19NOV_RAW_PAYLOAD_NOT_LOCATED__DATED_ROWS_AND_PIT_LEDGER_BLOCKED"
+}
