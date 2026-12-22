@@ -5493,3 +5493,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part73_official_nse_host_extranet_route_qa_20261222.json`; commit `71dc27cac85eff8d9233da41f51f79b54b7fb059`.
 - Decision: `PART73_OFFICIAL_NSE_DOMAIN_ALIAS_AND_EXTRANET_ROUTE_CLARIFIED__DATE_SPECIFIC_PAYLOADS_UNAVAILABLE__198_OF_200_BLOCKED`.
 - Next: obtain exact Full Bhavcopy CSV via a user-accessible NSE website or authorized member Extranet session, or user-supplied original downloads. Verify raw bytes, SHA-256 and DATE1. Do not accept DAT/UDiFF/PR/mirror alternatives.
+
+
+## Research Verification 107 — Part-74 source archive dependency audit (22-Dec-2026)
+- Mandatory preflight: re-read Master Continuity Ledger through Part-73 (pre-Part-74 blob SHA `5e6fce49456d919748d9e3640c893a6c7e00e3dd`), Part-73/72 reports, Library canonical 200-session manifest and Part-94 recovery manifest/QA. Reused prior PASS; no rebuild/re-hash of 198 accepted sessions and no Engine A–E / CORE-672 / selector replay.
+- New high-impact dependency: the only two unresolved canonical CSV members were originally recorded as members of two exact user-supplied Library ZIP bundles. 01-Feb-2026 member `sec_bhavdata_full_01022026.csv` belongs to `Reports-Archives-Multiple-01022026.zip` (expected ZIP SHA-256 `f2c56354374feb02ee1c0d4244f4eae46f05da377e485d0511aa140e36b515ac`); member expected 349,303 bytes / SHA-256 `18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247`.
+- 08-Nov-2026 member `sec_bhavdata_full_08112026.csv` belongs to `Reports-Archives-Multiple-08112026.zip` (expected ZIP SHA-256 `d42e556338b128885046a2fec04558e4520e936fb59a9f8e46ecee1207584d2e`); member expected 387,893 bytes / SHA-256 `0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8`.
+- Library semantic search did not surface either exact ZIP as a retrievable archive result; it surfaced manifest/QA and Library index evidence. A recursive listing attempt timed out; therefore Part-74 does NOT assert the ZIPs are absent from the entire Library. No archive bytes materialized and no member bytes/DATE1 newly verified.
+- Since Parts 70–73 already tested the blocked official routes, Part-74 did not repeat those requests. Next acceptance sequence is: recover exact ZIP by name + pinned ZIP SHA-256; verify whole ZIP digest and CRC; extract exact member only; verify member byte count, SHA-256 and DATE1. Filename alone is insufficient. If ZIP digest differs, quarantine / do not accept.
+- Integrity remains 198/200, 2 UNKNOWN, zero accepted mismatches; full raw gate NOT PASS/BLOCKED. PIT membership, ISIN continuity, MII semantics and V11.4 selector remain open.
+- No synthetic rows, substitution, date relabelling, guessed mapping, forward-fill, filtered mirror, alternate format, backtest, workflow dispatch, production/selector/ranking/threshold change, Engine A–E / CORE-672 rebuild, external contact, paid source or spend. ₹0.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART74_SOURCE_ARCHIVE_DEPENDENCY_AUDIT_20261222.md`; commit `b809eccc6a4e8c7fc788049221da611a3bf814a6`.
+- QA: `qa/results/part74_source_archive_dependency_qa_20261222.json`; commit `54e8613cca91a10af3eb56abe35da7206ac5619a`.
+- Decision: `PART74_SOURCE_ARCHIVE_DEPENDENCY_PINNED__ORIGINAL_BUNDLE_BYTES_NOT_AVAILABLE_IN_SEARCHED_LIBRARY_RESULTS__198_OF_200_BLOCKED`.
+- Next: recover the two exact original source ZIPs using the pinned archive digests, then verify exact members. If unavailable, request only the missing ZIP(s); keep 198/200 BLOCKED.
