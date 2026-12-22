@@ -5547,3 +5547,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part77_raw_bytes_v114_admissibility_qa_20261222.json`; commit `409913d597fef8a112ff2b862e847033191d5560`.
 - Decision: `PART77_RAW_ARCHIVES_STILL_UNAVAILABLE__CANONICAL_PANEL_RESEARCH_ONLY__V11_4_VALIDATION_BLOCKED`.
 - Next: obtain only the exact original ZIP(s) or exact CSV member bytes; verify ZIP digest/CRC and member size/SHA-256/DATE1. Keep V11.4 blocked until forward-label, H+5 parity, PIT-universe/ISIN and matured-sample gates pass; do not repeat PASS work.
+
+ 
+## Research Verification 107 — Part-78 Run #416 H+5 scope reconciliation (22-Dec-2026)
+- Preflight: re-read ledger through Part-77 (pre-Part-78 blob SHA `247ff2f98ef6410a9802e77f8679a05e7651c1c4`), Part-77 report/QA, Part-11 Run #416 forensic reconciliation, V11.4 V2 specification independent review, Run #416 nightly forensic review and Library recovered-work index. Reused PASS work; no Engine A–E / CORE-672 rebuild, no 198-session rehash, no NSE retry or workflow dispatch.
+- High-impact correction: Run #416's H+5 613-vs-616 discrepancy was already resolved by Part-11. Default pandas float parsing counted 616; round-trip parsing preserved three raw values `19.999999999999996` (REPRO 2026-09-25; AVANCE and ANNAPURNA 2026-10-29) as strictly below 20. Correct count is 613/3,000 and matches JSON precision 0.20433333333333334; all 12 metrics were reconciled within <1e-14. Part-77's generic unresolved wording was stale for Run #416. Do not repeat this audit.
+- Scope guard: other runs (including Run #421's separate 629-vs-632 discrepancy) are independent artifacts and are not resolved by Part-11. Resolve only from each run's own exact files and parser provenance.
+- Still blocked: Run #416 label function uses per-symbol shift(-1)+trailing rolling with partial windows, not exact exchange-wide T+1..T+h fully matured joins; PIT membership, ISIN continuity, source-vintage and session-spine remain open. H+3 DATA_CONTAMINATED has 24 matured observations vs minimum 50. V11.4 performance remains BLOCKED/NOT_ADMISSIBLE. V2 specification review PASS 12/12 is document coverage only; implementation remains NOT_AUTHORIZED pending explicit approval.
+- Raw 200-session integrity remains 198/200, 2 UNKNOWN, 0 mismatches; 2026-02-01 and 2026-11-08 exact raw members remain unretrieved.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART78_RUN416_H5_SCOPE_RECONCILIATION_20261222.md`; commit `a5fb4bc79a263609ca6ab7a60c5ed244d4f29873`.
+- QA: `qa/results/part78_run416_h5_scope_reconciliation_qa_20261222.json`; commit `20ba8b1d26b4c0782e7dd8a10b88ecca3d87b6fc`.
+- Decision: `PART78_RUN416_H5_613_VS_616_RESOLVED_BY_ROUND_TRIP_FLOAT_PARSING__LABEL_AND_ADMISSION_GATES_REMAIN_BLOCKED`.
+- Invariants: no Engine A–E / CORE-672 rebuild, no production/selector/ranking/threshold change, no workflow dispatch, no synthetic rows, guessed mapping, forward-fill, paid API, external contact or spend; ₹0.
+- Next: preserve Run #416 H+5=613 as RESOLVED; do not implement V2 absent explicit approval. Prioritize exact-session label correctness gates, PIT/ISIN/source-vintage and the two raw-session gaps.
