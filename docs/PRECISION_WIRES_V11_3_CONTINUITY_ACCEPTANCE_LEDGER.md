@@ -5615,3 +5615,12 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: `docs/RESEARCH_VERIFICATION_107_PART83_PANEL_LINEAGE_PIT_IDENTITY_20261222.md`.
 - QA: `qa/results/part83_panel_lineage_pit_identity_qa_20261222.json`.
 - Decision: `PART83_PART82_RAW_MEMBERS_MATCH_EXISTING_PANEL_MANIFEST__NO_REBUILD_NEEDED__PIT_ISIN_IDENTITY_BLOCKED`.
+
+
+## Part-84 — Dated identity evidence audit (22-Dec-2026)
+- Re-read current ledger and Part-83 report/QA; reused Part-34 43-pair gap inventory and Part-35 37-candidate rename audit. No duplicate discovery or panel rebuild.
+- Library surfaced NSE_Symbol_Change_History.csv with old/new/effective-date columns, but original NSE provenance, exact source vintage and per-pair ISIN+series evidence were not verified. Treat as a lead only.
+- Exact dated official identity acceptances 0/43; historical old-to-new mappings accepted 0/43. Active/eligible membership and per-session ISIN continuity remain UNKNOWN/BLOCKED.
+- V11.4 exact-session labels remain NOT_ADMISSIBLE. No tests, workflow dispatch, production integration, Engine A–E or CORE-672 changes. ₹0; no synthetic data or guessed mappings.
+- Part-84 report: docs/RESEARCH_VERIFICATION_107_PART84_DATED_IDENTITY_EVIDENCE_AUDIT_20261222.md; QA: qa/results/part84_dated_identity_evidence_audit_qa_20261222.json.
+- Next: obtain auditable official dated NSE raw source/vintage and exact SYMBOL+SERIES+ISIN/effective-date evidence; retain UNKNOWN until verified.
