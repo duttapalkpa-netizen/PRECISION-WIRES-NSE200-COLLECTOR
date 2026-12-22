@@ -5647,3 +5647,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part86_mii_date_aligned_source_audit_qa_20261222.json`; create-file commit `51173653f4e464ac55309827a762ff06aad74075`.
 - Decision: `PART86_20NOV_MII_PRIOR_PASS_REUSED__19NOV_MII_RAW_NOT_LOCATED_IN_BOUNDED_LIBRARY_SEARCH__NO_NEW_IDENTITY_OR_PIT_MEMBERSHIP_ACCEPTANCE`.
 - Next: retrieve the exact official 19-Nov NSE-listed CM MII payload (and preserve the separate BSE-exclusive variant); row-check dated SYMBOL+SERIES+ISIN for BRAHMVIRAT and SHUKRAMED; only then progress PIT ledger. No synthetic rows, guessed mapping, forward-fill, tests/workflow/code/production changes, spend or engine rebuild; ₹0; UNKNOWN neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-87 official current-symbol ISIN anchor audit (22-Dec-2026)
+- Mandatory preflight: re-fetched Master Continuity Ledger (pre-Part-87 blob SHA `fee89234c540c31976b3f2d333dd2af3685758b6`) and re-read Part-86 report/QA. Reused Parts 34–39 and 83–86; no duplicate crosswalk, candidate audit, circular collection, panel build or 20-Nov MII archive QA.
+- New official NSE evidence: ASM report dated 21-Dec-2026 lists SHUKRAMED / Shukra Medtech Limited / ISIN INE551C01044; current-symbol ISIN anchor confirmed, but ASM is not dated historical MII membership evidence.
+- Official NSE quote page as of 11-Dec-2026 lists BRAHMVIRAT / BRAHM VIRAT INDUSTRIES CORPORATION LIMITED / ISIN INE467D01017, Series BE, Class of Shares Equity, Status “Permitted to trade”, Trading Status Active. Current-symbol ISIN anchor confirmed. Series BE must not be coerced into the historical EQ-only panel; current quote does not establish 19-Nov/20-Nov MII membership or historical continuity.
+- NSE/MSD/60315 confirms daily MII naming and NSE All Reports route. All Reports distinguishes NSE-listed and NSE-listed+BSE-exclusive variants. Exact raw 19-Nov MII payload and receipt/hash remain not located; no direct URL guessed. Exact dated MII rows for SHUKRAMED and BRAHMVIRAT not verified.
+- New current-symbol ISIN anchors: 2. Historical per-session ISIN accepted 0; PIT active/eligible membership accepted 0; full-universe PIT ledger NOT_BUILT/BLOCKED; MII DelFlg UNKNOWN; V11.4 BLOCKED/NOT_ADMISSIBLE.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART87_OFFICIAL_CURRENT_ISIN_ANCHOR_AUDIT_20261222.md`; create-file commit `49de0aa46b15db4fe46863b0bd37378a0f3fed23`.
+- QA: `qa/results/part87_official_current_isin_anchor_audit_qa_20261222.json`; create-file commit `5c644fa09d78fa8158311a548129fe94ff49975a`.
+- Decision: `PART87_TWO_OFFICIAL_NSE_CURRENT_ISIN_ANCHORS_FOUND__BRAHMVIRAT_BE_SERIES_CAUTION__HISTORICAL_MII_AND_PIT_GATES_STILL_BLOCKED`.
+- Next: retrieve exact 19-Nov/20-Nov NSE MII payloads with report-label-specific variant selection; verify dated symbol+series+ISIN rows and preserve BE-vs-EQ. No synthetic rows, guessed mapping, forward-fill, code/test/workflow/production changes, engine rebuild or spend. ₹0; UNKNOWN neither PASS nor FAIL.
