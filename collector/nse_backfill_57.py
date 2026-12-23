@@ -6,7 +6,6 @@ from __future__ import annotations
 import argparse, csv, hashlib, io, json, time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-import requests
 from permission_gate import enforce_permission
 
 BASES = [
@@ -78,6 +77,8 @@ def main():
     enforce_permission(operation="historical_backfill", datasets=["nse_cm_bhavcopy_security_delivery"],
         purpose="historical_backfill", retrieval_mode="automated",
         entrypoint="collector/nse_backfill_57.py")
+    # Import network dependency only after the fail-closed permission decision.
+    import requests
     ap=argparse.ArgumentParser()
     ap.add_argument("--before", required=True, help="exclusive first cached session YYYY-MM-DD")
     ap.add_argument("--sessions", type=int, default=57)
