@@ -5852,7 +5852,7 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Library search across Library and conversation did not surface the original attachments, separate Annexure 10 table, or four original Part-91 download receipts/response metadata.
 - Field gate carried forward: MII PrtdToTrad=2 VERIFIED as BSE-exclusive with alternative-venue invocation condition; PrtdToTrad=0/1 UNKNOWN; MII DelFlg N/Y UNKNOWN. Legacy security.txt mapping is not transferred.
 - Accepted full-universe PIT rows 0; Full PIT Decision Ledger BLOCKED_NOT_BUILT; V11.4 BLOCKED_NOT_ADMISSIBLE. No row acceptance promoted.
-- Report: docs/RESEARCH_VERIFICATION_108_PART1_ANNEXURE10_MII_ATTACHMENT_RECOVERY_20261223.md (blob SHA to be verified after commit).
+- Report: docs/RESEARCH_VERIFICATION_108_PART1_ANNEXURE10_MII_ATTACHMENT_RECOVERY_20261223.md (blob SHA `bf6ea1caba8e9e206b24d0da2506133f34c2bba8`).
 - QA: qa/results/part1_annexure10_mii_attachment_recovery_qa_20261223.json.
 - Decision: PART1_ANNEXURE10_AND_MSD55276_MSD56654_ORIGINAL_BYTES_NOT_RECOVERED__PART91_RECEIPTS_NOT_FOUND__MII_PIT_GATE_REMAINS_BLOCKED.
 - Next: recover original member-side Annexure-10/MII ISO-tag specification and four Part-91 original download receipts/response records. Verify source bytes, SHA-256, version/date, field definitions and per-file population binding before constructing and independently reconciling Full PIT Decision Ledger.
