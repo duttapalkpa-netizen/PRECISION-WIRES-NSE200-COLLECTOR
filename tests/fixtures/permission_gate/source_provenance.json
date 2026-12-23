@@ -1,0 +1,42 @@
+{
+  "purpose": "Offline-only fixture copies for six-enforcement-point permission-gate validation; not active workflows or collectors.",
+  "sources": [
+    {
+      "source_ref": "research/part19-offline-qa-review-20261223",
+      "source_path": ".github/workflows/nse_collector.yml",
+      "source_git_blob_sha": "9dc0adfc160752eda8e1e896c72d25bd885428f7",
+      "fixture_path": "tests/fixtures/permission_gate/workflows/main_nse_collector.yml"
+    },
+    {
+      "source_ref": "research/part19-offline-qa-review-20261223",
+      "source_path": ".github/workflows/prospective_watchlist_tracking.yml",
+      "source_git_blob_sha": "01c738873881e49a2701e5c2d0417cb37cf44d40",
+      "fixture_path": "tests/fixtures/permission_gate/workflows/main_prospective_watchlist_tracking.yml"
+    },
+    {
+      "source_ref": "audit/prospective-selector-tracking",
+      "source_path": ".github/workflows/prospective_watchlist_tracking.yml",
+      "source_git_blob_sha": "2b841ac3939503ae726de5b694d956ee4f0e0f06",
+      "fixture_path": "tests/fixtures/permission_gate/workflows/audit_prospective_watchlist_tracking.yml"
+    },
+    {
+      "source_ref": "research/part18-backfill-permission-gate-20261223",
+      "source_path": ".github/workflows/nse_57_backfill.yml",
+      "source_git_blob_sha": "0f627b2d67cd9d20fa7446923b3807dc708c8e95",
+      "fixture_path": "tests/fixtures/permission_gate/workflows/backfill_nse_57.yml"
+    },
+    {
+      "source_ref": "research/part18-backfill-permission-gate-20261223",
+      "source_path": "collector/nse_backfill_57.py",
+      "source_git_blob_sha": "4de22858cdff24e8d5a3a4c870911d017944c98f",
+      "fixture_path": "tests/fixtures/permission_gate/collectors/nse_backfill_57.py"
+    }
+  ],
+  "restrictions": [
+    "No NSE endpoint requests",
+    "No external market-data retrieval",
+    "No raw market-data processing",
+    "No workflow_dispatch",
+    "No production integration"
+  ]
+}
