@@ -4,12 +4,16 @@ on:
     branches:
       - "research/part18-main-permission-gate-20261223"
       - "research/part19-offline-qa-review-20261223"
+      - "research/part20-six-point-offline-validation-20261223"
     paths:
       - "collector/nse_download.py"
       - "collector/permission_gate.py"
       - "config/permissions/nse_research_permission.json"
       - "tests/test_permission_gate.py"
       - "qa/part18_static_gate_check.py"
+      - "qa/part20_six_point_static_gate_check.py"
+      - "tests/test_part20_six_point_gate.py"
+      - "tests/fixtures/permission_gate/**"
       - ".github/workflows/part18_offline_permission_gate_tests.yml"
 permissions:
   contents: read
@@ -26,3 +30,7 @@ jobs:
         run: python -m unittest discover -s tests -p "test_permission_gate.py" -v
       - name: Run static gate-ordering checks
         run: python qa/part18_static_gate_check.py
+      - name: Run six-point permission-gate tests
+        run: python -m unittest discover -s tests -p "test_part20_six_point_gate.py" -v
+      - name: Run six-point static bypass-order checks
+        run: python qa/part20_six_point_static_gate_check.py
