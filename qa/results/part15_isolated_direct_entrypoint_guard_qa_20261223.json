@@ -1,0 +1,104 @@
+{
+  "project": "PRECISION-WIRES V11.3",
+  "continuation": "Research Verification 108 Part-15",
+  "date": "2026-12-23",
+  "priority_impact": 100,
+  "status": "BLOCKED_TEST_FAILURE_MAIN_ISOLATED_BRANCH",
+  "authorization_scope": {
+    "direct_main_or_audit_branch_changes": 0,
+    "isolated_research_branches_only": true,
+    "production_selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "engines_A_to_E_changed": false,
+    "core_672_changed": false,
+    "nse_permission": "BLOCKED"
+  },
+  "isolated_branches": {
+    "main_copy": {
+      "branch": "research/part15-main-direct-guard-20261223",
+      "base_branch": "main",
+      "base_commit_sha": "0567d7cceb08189d6da31f99bf187fad274e53b9",
+      "collector_before_blob_sha": "21f826f4ee5ff401112b3c58f5f5a9216bf7d82f",
+      "collector_after_blob_sha": "b94df9747027106ea1102d17ac6d16397b87c915",
+      "collector_change_commit": "87e76a8a6edb988b96f5d00e936eb5804c04d262",
+      "test_blob_sha": "bfbe45f2af04f63c3568554aa0e65b576907bdb0",
+      "test_commit": "b129b977e2e3e99ed896a7d0328eb668c20e6dbf",
+      "workflow_blob_sha": "8f8c751950525b15489747dbccc456036bbad8fb",
+      "workflow_commit": "56a0dfb8ce76c1cdd3c8375a83aaf89642ee45b5",
+      "workflow_run_id": 51374811344,
+      "workflow_job_id": 158728847023,
+      "result": "FAIL",
+      "tests": {
+        "preexisting_permission_suite_total": 22,
+        "passed": 20,
+        "failed": 2,
+        "part15_regression_suite": "SKIPPED_AFTER_PRECEDING_FAILURE",
+        "failures": [
+          {
+            "test": "test_09_future_permission_denies",
+            "expected": "NOT_YET_EFFECTIVE",
+            "actual": "SCHEMA_UNSUPPORTED",
+            "classification": "PREEXISTING_TEST_OR_FIXTURE_DEFECT_NOT_CHANGED_IN_PART15"
+          },
+          {
+            "test": "test_21_direct_collector_denies_before_output_or_network",
+            "failure": "collector/nse_backfill_57.py missing from this branch; subprocess exited 2 instead of expected 77",
+            "classification": "PREEXISTING_TEST_SCOPE_MISMATCH_NOT_CHANGED_IN_PART15"
+          }
+        ]
+      }
+    },
+    "audit_copy": {
+      "branch": "research/part15-audit-direct-guard-20261223",
+      "base_branch": "audit/prospective-selector-tracking",
+      "base_commit_sha": "d063905d27fa186135d45320723b5713499ae401",
+      "collector_before_blob_sha": "1f5ffe8a06eb7797f5e453fa15723ab63ba9828e",
+      "collector_after_blob_sha": "63aafe51f65218b47ef74024a1f2a4fecfdf2622",
+      "collector_change_commit": "e63afa06c1ab1dbda275d71f723e8bc48f9ee665",
+      "test_blob_sha": "bfbe45f2af04f63c3568554aa0e65b576907bdb0",
+      "test_commit": "668545c9b235bae1d6bd4f893836f43546c68620",
+      "workflow_blob_sha": "d687819ed42abbeaf7c1f95904e54bc3b3ae7cb4",
+      "workflow_commit": "3430e077444cea235b5060642c03b3528ebd371c",
+      "workflow_run_id": 51374708377,
+      "workflow_job_id": 158728490286,
+      "result": "PASS",
+      "tests": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0
+      }
+    }
+  },
+  "implementation_summary": [
+    "Main-copy collector retains its existing permission call and now defers the requests import until after the permission gate returns ALLOW.",
+    "Audit-copy collector now imports the shared fail-closed permission evaluator and checks permission before argument parsing, HTTP-client import, output-directory creation, or session/bootstrap setup.",
+    "Added isolated offline regression tests that assert DENY exits with code 77, the HTTP client is not imported, no HTTP call occurs, and no output directory is created.",
+    "Added branch-scoped offline GitHub Actions workflows; no NSE workflow was dispatched."
+  ],
+  "safety_and_integrity": {
+    "main_collector_original_blob_unchanged": true,
+    "audit_collector_original_blob_unchanged": true,
+    "main_branch_base_commit_unchanged": true,
+    "audit_branch_base_commit_unchanged": true,
+    "merge_performed": false,
+    "pull_request_created": false,
+    "production_integration": false,
+    "deployment": false,
+    "rollback_applied": false,
+    "rollback_evidence": "All modifications remain confined to two isolated research branches. The original Main and Audit branch collector blob SHAs were re-fetched and match their pre-change SHAs. No merge or direct branch update occurred. Isolated branches are retained to preserve failure evidence; no destructive rollback was attempted."
+  },
+  "prohibited_operations": {
+    "nse_network_requests": 0,
+    "nse_downloads": 0,
+    "scraping": 0,
+    "raw_data_processing": 0,
+    "backtests": 0,
+    "external_contact": 0,
+    "spend_inr": 0
+  },
+  "stop_rule": "Main-based workflow returned FAIL. Per user authorization, implementation and further test execution stopped immediately. No remediation or rerun was attempted after the failure.",
+  "independent_review": "NOT_RUN",
+  "decision": "PART15_PARTIAL__AUDIT_COPY_OFFLINE_TESTS_PASS__MAIN_COPY_BLOCKED_BY_TWO_PREEXISTING_SUITE_FAILURES__NO_MERGE_OR_PRODUCTION_CHANGE"
+}
