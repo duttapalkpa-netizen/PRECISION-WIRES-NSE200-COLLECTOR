@@ -1,0 +1,20 @@
+name: Part-17 Main offline permission-gate tests
+on:
+  push:
+    branches: ["research/part17-main-offline-test-repair-20261223"]
+    paths:
+      - "tests/test_permission_gate.py"
+      - ".github/workflows/part17_main_offline_tests.yml"
+permissions:
+  contents: read
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run permission-gate offline suite only
+        run: python -m unittest discover -s tests -p "test_permission_gate.py" -v
