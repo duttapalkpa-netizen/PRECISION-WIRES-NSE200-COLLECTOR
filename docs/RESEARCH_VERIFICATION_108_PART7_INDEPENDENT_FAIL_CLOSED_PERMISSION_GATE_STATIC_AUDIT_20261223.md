@@ -76,7 +76,7 @@ A gate on only the main workflow or only the main-branch backfill stub cannot sa
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56 × 12), Engines A–E and IPO-PLX V2.0 remain unchanged.
 
 ## 8. Next admissible task
-Prepare a narrowly scoped, reviewable remediation specification mapping one authoritative permission decision to all five enforcement layers above (four workflows plus two direct entrypoints, with the main prospective workflow's checkout relationship explicitly covered). Do not implement, test, dispatch, acquire NSE data or backtest until separate authorization and applicable written permission are both established.
+Prepare a narrowly scoped, reviewable remediation specification mapping one authoritative permission decision to all six enforcement points above (four workflow surfaces plus two direct collector entrypoints, with the main prospective workflow's checkout relationship explicitly covered). Do not implement, test, dispatch, acquire NSE data or backtest until separate authorization and applicable written permission are both established.
 
 ## 9. Invariants
 INR 0; official/free sources only; no paid APIs/licences; no external contact/application; no NSE download, scraping, endpoint probe or raw processing; no synthetic data, guessed mappings, fabricated receipts/timestamps, forward-fill or look-ahead; no workflow dispatch/cancellation; no code/branch/workflow/production/ranking change; no Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
