@@ -62,3 +62,16 @@ Current gate state:
 
 ## Next highest-impact task
 Locate an official NSE MII-specific field dictionary / member-interface specification that explicitly defines PrtdToTrad and DelFlg. If none is publicly documented, retain UNKNOWN and record the exact evidence gap; do not promote PIT membership or V11.4.
+
+
+## Part-97 addendum — PIT gate correction from official MII field-17 evidence (23-Dec-2026)
+- Pre-Part-97 ledger blob SHA: 63b3e77ae60d98af9da7acc7374ea783e472401f; Part-92 gate blob SHA: 5598c1c70f4db5609207358e5c5e4c1fc0d36f41; Part-96 report/QA read and PASS evidence reused.
+- Direct visual inspection of NSE/MSD/67344 (28-Mar-2025), page 2, Sections C.2/C.3 confirms MII CSV field 17 PrtdToTrad value 2 = BSE listed / BSE-exclusive. These securities are eligible but tradeable only upon invocation of the alternative trading venue mechanism.
+- This is a direct MII-specific mapping. It supersedes the historical Part-92 sentence saying MII PrtdToTrad=2 is uninterpreted. Historical text remains for audit traceability; this addendum is controlling.
+- Corrected PIT handling: PrtdToTrad=2 is BSE-exclusive with venue condition; PrtdToTrad=0/1 remain UNKNOWN; MII DelFlg N/Y remain UNKNOWN. Keep status, eligibility, permission and tradability separate.
+- Exact Part-91 empirical payload-to-official All Reports label provenance remains UNKNOWN. Accepted full-universe PIT rows 0; full PIT Decision Ledger BLOCKED_NOT_BUILT; V11.4 BLOCKED_NOT_ADMISSIBLE. No row acceptance promoted.
+- Report: docs/RESEARCH_VERIFICATION_107_PART97_PIT_GATE_CORRECTION_MII_PRTDTOTRAD2_20261223.md.
+- QA: qa/results/part97_pit_gate_correction_mii_prdttotrad2_qa_20261223.json.
+- Decision: PART97_PIT_GATE_CORRECTED_FOR_MII_PRTDTOTRAD_2_BSE_EXCLUSIVE__ZERO_AND_ONE_AND_DELFLG_REMAIN_UNKNOWN__PIT_BLOCKED.
+- Next: recover MSD/55276 and MSD/56654, exact official All Reports receipts, and MII-specific definitions for remaining values. No guessed mappings, production changes, Engine A–E or CORE-672 rebuild.
+- Invariants: INR 0; no paid APIs, external contact, synthetic rows, fabricated receipts, workflow dispatch, tests, production/ranking changes. UNKNOWN is neither PASS nor FAIL.
