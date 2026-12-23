@@ -1,0 +1,47 @@
+{
+  "part": "Research Verification 108 Part-18",
+  "date": "2026-12-23",
+  "decision": "PART18_PARTIAL__IMPLEMENTATION_STAGED_ON_ISOLATED_BRANCHES__OFFLINE_TESTS_NOT_RUN__INDEPENDENT_BYPASS_REVIEW_NOT_RUN__G0_NSE_PERMISSION_BLOCKED",
+  "authorization": "explicit user authorization for limited offline implementation only",
+  "branches": [
+    "research/part18-main-permission-gate-20261223",
+    "research/part18-audit-permission-gate-20261223",
+    "research/part18-backfill-permission-gate-20261223"
+  ],
+  "checks": {
+    "four_workflow_gate_order_static_source_review": "PASS",
+    "two_direct_collector_gate_before_requests_import": "PASS_SOURCE_REVIEW",
+    "default_permission_register_blocked": "PASS_SOURCE_REVIEW",
+    "production_approval_verifier_absent_fail_closed": "PASS_SOURCE_REVIEW",
+    "offline_test_suite": "NOT_RUN",
+    "static_checker_execution": "NOT_RUN",
+    "independent_bypass_review": "NOT_RUN",
+    "NSE_data_permission_G0": "BLOCKED_NOT_ESTABLISHED"
+  },
+  "commits": {
+    "main_collector_lazy_import": "5a5e03bd95c685774bd2852427c3634b0018d515",
+    "backfill_collector_lazy_import": "0a771ed8a6e9eb04f4cfdddb5c64fce1a4d86e29",
+    "test_suite_copy": "54c42962e73aef9cc6dd4ea8f2e1384d319b36f5",
+    "static_checker": "9da8a0a392054304be3e108b09d329e2a0f9dd04",
+    "offline_workflow": "d0aa0431f4b6066fff19d8992f30eec1fb257f99"
+  },
+  "content_blob_shas": {
+    "collector/nse_download.py": "834b7dbdd744ffaf8f94bb0f21066058c0f7fed7",
+    "tests/test_permission_gate.py": "750910a9a8e671409a6625edacd910adc1ae2161",
+    "qa/part18_static_gate_check.py": "fc8769a863e514b75c16547a2ff4dadc47fdd78b",
+    ".github/workflows/part18_offline_permission_gate_tests.yml": "0fe082e22a05d15d3ca0e3dcdea506ff5d62e90d",
+    "collector/nse_backfill_57.py": "4de22858cdff24e8d5a3a4c870911d017944c98f"
+  },
+  "sha256_file_digests": "NOT_COMPUTED; git blob SHA values above are not represented as SHA-256",
+  "nse_requests": 0,
+  "nse_downloads": 0,
+  "raw_processing": 0,
+  "backtests": 0,
+  "workflow_dispatches": 0,
+  "production_changes": 0,
+  "merges": 0,
+  "cost_inr": 0,
+  "core_invariants_changed": false,
+  "stop_condition_triggered": false,
+  "next": "Obtain safe execution of offline tests without dispatching any acquisition workflow, then independent bypass review; keep G0 blocked until applicable written NSE permission is independently established."
+}
