@@ -3,7 +3,6 @@ from __future__ import annotations
 import argparse, csv, io, json, time, zipfile
 from datetime import date, timedelta
 from pathlib import Path
-import requests
 from permission_gate import enforce_permission
 
 # NSE discontinued the old CM bhavcopy/common-bhavcopy formats from 08-Jul-2024.
@@ -226,6 +225,9 @@ def main():
     enforce_permission(operation="historical_collection", datasets=["nse_cm_bhavcopy"],
         purpose="trading_oriented_research", retrieval_mode="automated",
         entrypoint="collector/nse_download.py")
+    # Defer third-party HTTP client import until permission has returned ALLOW.
+    global requests
+    import requests
     ap = argparse.ArgumentParser()
     ap.add_argument("--sessions", type=int, default=200)
     ap.add_argument("--lookback-days", type=int, default=500)
