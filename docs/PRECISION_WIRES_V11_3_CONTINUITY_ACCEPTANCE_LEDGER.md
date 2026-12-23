@@ -5766,3 +5766,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: `PART94_MII_ISO_CIRCULAR_CHAIN_CONFIRMED__PUBLIC_OFFICIAL_FIELD_VALUE_CODEBOOK_NOT_LOCATED__MII_STATUS_FIELDS_UNKNOWN__PIT_BLOCKED`.
 - Next: acquire original NSE/MSD/55276 and NSE/MSD/56654 attachments or NSE-issued MII Security Master ISO-tag catalogue. If member-extranet-only, request user-provided original documents; no external contact. Keep PIT/V11.4 blocked until semantics and exact population receipts are established.
 - Invariants: ₹0; no paid APIs, external contact, synthetic rows, guessed mappings, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
+
+## Research Verification 107 — Part-95 exact MII ISO attachment retrieval audit (23-Dec-2026)
+- Mandatory preflight: re-fetched Master Continuity Ledger (pre-Part-95 blob SHA 2d40cb7c1c8223384c55abba94fef009a671eb31) and re-read Part-94 report/QA. Reused all prior PASS evidence; no repeated payload parsing, hashes, identity joins, raw status distributions, Engine A–E or CORE-672 work.
+- Bounded exact search for official NSE/MSD/55276 (17-Jan-2023) and NSE/MSD/56654 (09-May-2023) did not retrieve either original NSE attachment. Official NSE/MSD/57416 references both circulars and confirms CM MII compressed filename/path but not field values. Official NSE/MSD/56202 independently references MSD/55276 but contains no status codebook. Official NSE/MSD/60315 confirms daily All Reports dissemination but no status semantics.
+- No MII-specific field-value catalogue defining PrtdToTrad or DelFlg was located. Legacy security.txt field-6 semantics are not transferred. Third-party metadata is not accepted as authority.
+- MII PrtdToTrad UNKNOWN; MII DelFlg UNKNOWN; exact Part-91 payload-to-report-label provenance UNKNOWN; accepted full-universe PIT rows 0; full PIT Decision Ledger BLOCKED_NOT_BUILT; V11.4 BLOCKED_NOT_ADMISSIBLE. Raw values unchanged.
+- Report: docs/RESEARCH_VERIFICATION_107_PART95_EXACT_MII_ISO_ATTACHMENT_RETRIEVAL_AUDIT_20261223.md.
+- QA: qa/results/part95_exact_mii_iso_attachment_retrieval_qa_20261223.json.
+- Decision: PART95_OFFICIAL_REFERENCE_CHAIN_RECONFIRMED__MSD55276_AND_MSD56654_ORIGINAL_ATTACHMENTS_NOT_RECOVERED__MII_STATUS_SEMANTICS_UNKNOWN__PIT_BLOCKED.
+- Next: obtain original NSE/MSD/55276 and NSE/MSD/56654 attachments or NSE-issued MII Security Master ISO-tag catalogue; if member-extranet-only, request user-supplied originals. Obtain exact per-file report-label receipts. No external contact, guessed mapping, or PIT/V11.4 promotion.
+- Invariants: INR 0; no paid APIs, synthetic data, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
