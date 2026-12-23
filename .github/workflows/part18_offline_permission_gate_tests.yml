@@ -1,7 +1,9 @@
 name: Part-18 offline permission-gate validation
 on:
   push:
-    branches: ["research/part18-main-permission-gate-20261223"]
+    branches:
+      - "research/part18-main-permission-gate-20261223"
+      - "research/part19-offline-qa-review-20261223"
     paths:
       - "collector/nse_download.py"
       - "collector/permission_gate.py"
