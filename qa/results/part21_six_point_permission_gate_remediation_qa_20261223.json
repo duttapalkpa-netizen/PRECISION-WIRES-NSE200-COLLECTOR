@@ -1,0 +1,60 @@
+{
+  "part": "Research Verification 108 Part-21",
+  "date": "2026-12-23",
+  "priority_score": 100,
+  "decision": "PART21_SIX_POINT_STATIC_REVIEW_PASS__BACKFILL_DIRECT_IMPORT_ORDER_REMEDIATED_AND_OFFLINE_DENY_TEST_PASS__NSE_DATA_PERMISSION_REMAINS_BLOCKED",
+  "six_point_review": {
+    "EP1_main_collector_workflow": "PASS",
+    "EP2_main_prospective_workflow": "PASS",
+    "EP3_audit_prospective_workflow": "PASS",
+    "EP4_research_57_session_backfill_workflow": "PASS",
+    "EP5_direct_main_collector": "PASS",
+    "EP6_direct_backfill_collector": "PASS_AFTER_IMPORT_ORDER_REMEDIATION"
+  },
+  "remediation": {
+    "commit": "55c710bd365e7af9a6454ada8cbbe1bf6773f9eb",
+    "branch": "research/nse-57-session-backfill",
+    "file": "collector/nse_backfill_57.py",
+    "change": "requests import moved into main immediately after enforce_permission"
+  },
+  "offline_test": {
+    "workflow_commit": "e7852373df2a7346ac5e1b36458ceb754a483d8f",
+    "run_id": 51414401864,
+    "job_id": 158866590239,
+    "conclusion": "success",
+    "marker": "NSE_BACKFILL_DIRECT_DENY_BEFORE_NETWORK_AND_OUTPUT=PASS",
+    "assertions": [
+      "default permission DENY exits 77",
+      "requests import blocked before denial without error",
+      "raw output directory not created",
+      "gate precedes requests import, output setup and session setup"
+    ]
+  },
+  "reused_part20_test_evidence": {
+    "run_id": 51405885052,
+    "job_id": 158837053392,
+    "conclusion": "success",
+    "permission_gate_unit_tests": 22,
+    "six_point_fixture_tests": 6,
+    "static_checks": [
+      "PART18_MAIN_STATIC_GATE_ORDERING=PASS",
+      "PART20_SIX_POINT_STATIC_GATE_CHECK=PASS"
+    ]
+  },
+  "permission_boundary": {
+    "written_nse_permission": "BLOCKED_NOT_ESTABLISHED",
+    "nse_download": "NOT_RUN",
+    "nse_endpoint_probe": "NOT_RUN",
+    "raw_processing": "NOT_RUN",
+    "backtest": "BLOCKED_NOT_RUN",
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED"
+  }
+}
