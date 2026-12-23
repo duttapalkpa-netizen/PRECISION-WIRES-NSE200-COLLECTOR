@@ -1,0 +1,26 @@
+name: Part-15 Main collector permission guard — offline tests only
+on:
+  workflow_dispatch:
+  push:
+    branches: ["research/**"]
+    paths:
+      - "collector/nse_download.py"
+      - "collector/permission_gate.py"
+      - "config/permissions/nse_research_permission.json"
+      - "tests/test_part15_direct_entrypoint_guard.py"
+      - ".github/workflows/part15_main_permission_guard_offline.yml"
+permissions:
+  contents: read
+jobs:
+  offline-main-guard-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run existing permission-gate regression suite
+        run: python -m unittest discover -s tests -p "test_permission_gate.py" -v
+      - name: Run Part-15 direct-entrypoint regression tests
+        run: python -m unittest discover -s tests -p "test_part15_direct_entrypoint_guard.py" -v
