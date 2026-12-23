@@ -5830,3 +5830,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART99_OFFICIAL_MSD57416_CONFIRMS_ISO_TAG_CHAIN_AND_MEMBER_EXTRANET_PATH__NO_PUBLIC_FIELD_VALUE_CODEBOOK_RECOVERED__PIT_BLOCKED.
 - Next: obtain original MSD/55276, MSD/56654 or official member-interface specification, plus exact Part-91 per-file All Reports receipts. Do not infer access or provenance.
 - Invariants: INR 0; no paid APIs, external contact, synthetic data, guessed mappings, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
+
+## Research Verification 107 — Part-100 current NSE CMTR/73927 MII Annexure-10 audit (23-Dec-2026)
+- Mandatory preflight: re-fetched Master Ledger (pre-Part-100 blob SHA f6342d0cc01735643e29dfc1756efc291c6ff166); re-read Part-99 report/QA and searched Library for MII source attachments, Part-91 receipts and previous MII evidence. Reused PASS; no raw payload parsing, hashes, joins, distributions, Engine A–E or CORE-672 work repeated.
+- Retrieved current NSE Capital Market Consolidated Circular NSE/CMTR/73927 dated 28-Apr-2026 (101-page official NSE-issued PDF copy). It replaces NSE/CMTR/67774 dated 30-Apr-2025 and compiles instructions through 31-Mar-2026.
+- Part C Item 5.7, pages 91–93, reconfirms MSD/67344: BSE-exclusive dollar-sign suffix; MII field 17 PrtdToTrad value 2 BSE-listed/BSE-exclusive with alternative-venue invocation condition; separate NSE-only and NSE+BSE-exclusive MII population labels and member paths; daily upload of appropriate security master advised.
+- NSE-only MII file is for members exclusively registered/enabled on NSE. NSE+BSE interop MII extranet path is /cmftp/common/ntneat/interop. Both All Reports rows use same date-based MII basename pattern; basename alone is not population provenance.
+- Annexure index lists Structure of security master file (MII - Security File) as Annexure 10, but retrieved 101-page PDF ends at page 101 with annexure index and does not include Annexure 10 field-level table. Text find for DelFlg returns no match. This is retrieval boundary only; separate attachment may exist.
+- Field semantics unchanged: PrtdToTrad=2 VERIFIED; 0/1 UNKNOWN; MII DelFlg N/Y UNKNOWN; legacy security.txt Delete Flag mapping not transferred. Exact Part-91 per-file population receipts UNKNOWN.
+- Accepted PIT rows 0; Full PIT Decision Ledger BLOCKED_NOT_BUILT; V11.4 BLOCKED_NOT_ADMISSIBLE.
+- Report: docs/RESEARCH_VERIFICATION_107_PART100_CURRENT_NSE_CMTR73927_MII_ANNEXURE10_AUDIT_20261223.md.
+- QA: qa/results/part100_current_cmtr73927_mii_annexure10_audit_qa_20261223.json.
+- Decision: PART100_CURRENT_NSE_CMTR73927_RECONFIRMS_MII_DUAL_POPULATION_AND_MEMBER_PATHS__NO_MII_DELFLG_CODEBOOK_IN_CONSOLIDATED_PDF__PIT_BLOCKED.
+- Next: obtain Annexure 10/original MII schema attachment and per-file Part-91 All Reports receipts; no guessed mapping or provenance. Keep V11.4 blocked until full PIT gates pass.
+- Invariants: INR 0; no paid APIs, external contact, synthetic data, guessed mappings, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
