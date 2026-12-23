@@ -5,7 +5,7 @@
   "decision": "PART96_OFFICIAL_MSD67344_TABLE_CONFIRMS_MII_PRTDTOTRAD_VALUE_2_AS_BSE_LISTED__VALUES_0_1_AND_DELFLG_REMAIN_UNKNOWN__PIT_STILL_BLOCKED",
   "preflight": {
     "master_ledger_read": true,
-    "pre_part96_ledger_blob_sha": "887643ddbff75b5f54393e73a3a4fd3eb8fde14f",
+    "pre_part96_ledger_blob_sha": "887643ddbff75b5f54317ee858e8096111204184",
     "part95_report_and_qa_read": true,
     "part95_report_blob_sha": "aabaaa4e1d18df20d8dfc4a349d7491ff82d95ef",
     "part95_qa_blob_sha": "027814fbbd3712f0af67723bb6fc674f73217f58",
