@@ -5844,3 +5844,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART100_CURRENT_NSE_CMTR73927_RECONFIRMS_MII_DUAL_POPULATION_AND_MEMBER_PATHS__NO_MII_DELFLG_CODEBOOK_IN_CONSOLIDATED_PDF__PIT_BLOCKED.
 - Next: obtain Annexure 10/original MII schema attachment and per-file Part-91 All Reports receipts; no guessed mapping or provenance. Keep V11.4 blocked until full PIT gates pass.
 - Invariants: INR 0; no paid APIs, external contact, synthetic data, guessed mappings, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
+
+## Research Verification 108 — Part-1 Annexure 10 / original MII attachment recovery delta audit (23-Dec-2026)
+- Mandatory preflight: current Ledger blob SHA b09b8f49dbd06dcea357cf41de5984b1ae85274f; Part-100, Part-95 and Part-93 reused. Part-91 schema/composite-key PASS and Part-98 dual-label boundary reused; no duplicate payload parsing, hashing, joins, or status distributions.
+- Bounded official-source delta search repeated for original NSE/MSD/55276 (17-Jan-2023), NSE/MSD/56654 (09-May-2023), and Annexure 10 field-level MII schema. Neither original attachment nor separate Annexure 10 table was recovered. Candidate direct archive URLs could not be opened by the research browser; this is not an HTTP 404 claim.
+- Official NSE/MSD/57416 independently confirms that MSD/55276 and MSD/56654 belong to the MII ISO-tag standardisation chain and confirms compressed CM MII filename/member path; it does not publish field semantics. Official NSE/MSD/60315 confirms daily All Reports MII publication; it does not provide the four Part-91 per-file receipt/population binding. NSE/MSD/54422 was also reviewed as the earlier standardisation notice.
+- Library search across Library and conversation did not surface the original attachments, separate Annexure 10 table, or four original Part-91 download receipts/response metadata.
+- Field gate carried forward: MII PrtdToTrad=2 VERIFIED as BSE-exclusive with alternative-venue invocation condition; PrtdToTrad=0/1 UNKNOWN; MII DelFlg N/Y UNKNOWN. Legacy security.txt mapping is not transferred.
+- Accepted full-universe PIT rows 0; Full PIT Decision Ledger BLOCKED_NOT_BUILT; V11.4 BLOCKED_NOT_ADMISSIBLE. No row acceptance promoted.
+- Report: docs/RESEARCH_VERIFICATION_108_PART1_ANNEXURE10_MII_ATTACHMENT_RECOVERY_20261223.md (blob SHA to be verified after commit).
+- QA: qa/results/part1_annexure10_mii_attachment_recovery_qa_20261223.json.
+- Decision: PART1_ANNEXURE10_AND_MSD55276_MSD56654_ORIGINAL_BYTES_NOT_RECOVERED__PART91_RECEIPTS_NOT_FOUND__MII_PIT_GATE_REMAINS_BLOCKED.
+- Next: recover original member-side Annexure-10/MII ISO-tag specification and four Part-91 original download receipts/response records. Verify source bytes, SHA-256, version/date, field definitions and per-file population binding before constructing and independently reconciling Full PIT Decision Ledger.
+- Invariants: INR 0; no paid APIs, external contact, synthetic data, guessed mappings, fabricated receipts/timestamps, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
