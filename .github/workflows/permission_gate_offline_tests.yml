@@ -2,9 +2,10 @@ name: NSE permission gate — offline tests only
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, "research/**"]
     paths:
       - "collector/permission_gate.py"
+      - "collector/nse_download.py"
       - "config/permissions/nse_research_permission.json"
       - "tests/test_permission_gate.py"
       - ".github/workflows/permission_gate_offline_tests.yml"
