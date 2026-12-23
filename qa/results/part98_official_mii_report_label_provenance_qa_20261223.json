@@ -1,0 +1,78 @@
+{
+  "part": "107-Part-98",
+  "audit_date": "2026-12-23",
+  "priority_score": 100,
+  "decision": "PART98_OFFICIAL_DUAL_MII_REPORT_LABELS_CONFIRMED__SHARED_BASENAME_NOT_UNIQUE_PROVENANCE__PART91_PAYLOAD_BINDING_UNKNOWN__PIT_BLOCKED",
+  "preflight": {
+    "master_ledger_read": true,
+    "pre_part98_ledger_blob_sha": "612f3a353b9214271a9bebaceb29590ed6b56896",
+    "part97_report_read": true,
+    "part97_report_blob_sha": "3b187151dfba03f6e519ff4cb50cd8310f141fb4",
+    "part92_gate_read": true,
+    "part92_gate_blob_sha": "0a5880bf947ef1cbfeaba2cad57e9c16f1c5b9f2",
+    "library_searched": true,
+    "prior_pass_reused": true,
+    "raw_payload_reprocessed": false,
+    "hashes_recomputed": false,
+    "identity_joins_recomputed": false,
+    "raw_status_distributions_recomputed": false
+  },
+  "official_report_labels": {
+    "source": "NSE/MSD/67344",
+    "page": 3,
+    "labels": [
+      "CM- MII- Security File (.gz) - (NSE Listed securities)",
+      "CM- MII- Security File (.gz) - (NSE Listed and BSE Exclusive securities)"
+    ],
+    "shared_basename_pattern": "NSE_CM_security_ddmmyyyy.csv.gz",
+    "dual_labels_verified": true,
+    "basename_unique": false,
+    "MSD60315_generic_daily_dissemination_verified": true
+  },
+  "library_evidence": {
+    "source_discovery_checkpoint_found": true,
+    "MSD60315_pdf_found": true,
+    "part23_25_26_audits_found": true,
+    "DelFlg_boundary_found": true,
+    "original_MSD55276_pdf_found": false,
+    "original_MSD56654_pdf_found": false,
+    "part91_exact_download_receipts_found": false,
+    "MII_field_codebook_found": false
+  },
+  "provenance": {
+    "official_label_vocabulary": "VERIFIED",
+    "date_filename_convention": "VERIFIED",
+    "same_basename_ambiguity": "VERIFIED",
+    "part91_file_to_population_binding": "UNKNOWN",
+    "heuristic_assignment_allowed": false
+  },
+  "field_semantics": {
+    "PrtdToTrad_2": "VERIFIED_BSE_EXCLUSIVE_ALTERNATIVE_VENUE_REQUIRED",
+    "PrtdToTrad_0": "UNKNOWN",
+    "PrtdToTrad_1": "UNKNOWN",
+    "DelFlg_N": "UNKNOWN",
+    "DelFlg_Y": "UNKNOWN"
+  },
+  "pit": {
+    "accepted_full_universe_rows": 0,
+    "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "v11_4": "BLOCKED_NOT_ADMISSIBLE",
+    "row_acceptance_promoted": false
+  },
+  "invariants": {
+    "research_spend_inr": 0,
+    "paid_apis": false,
+    "external_contact": false,
+    "synthetic_rows": false,
+    "guessed_mapping": false,
+    "fabricated_receipts": false,
+    "workflow_dispatch": false,
+    "tests_run": false,
+    "production_selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "core672_changed": false,
+    "engines_a_to_e_rebuilt": false,
+    "unknown_is_neither_pass_nor_fail": true
+  }
+}
