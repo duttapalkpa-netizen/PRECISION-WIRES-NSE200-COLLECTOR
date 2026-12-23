@@ -7,6 +7,7 @@ import argparse, csv, hashlib, io, json, time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import requests
+from permission_gate import enforce_permission
 
 BASES = [
     "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_{stamp}.csv",
@@ -73,6 +74,10 @@ def valid_csv(raw: bytes, expected: date):
         return None, "parse_error:" + type(e).__name__
 
 def main():
+    # Fail closed before output-directory creation, session setup or any NSE request.
+    enforce_permission(operation="historical_backfill", datasets=["nse_cm_bhavcopy_security_delivery"],
+        purpose="historical_backfill", retrieval_mode="automated",
+        entrypoint="collector/nse_backfill_57.py")
     ap=argparse.ArgumentParser()
     ap.add_argument("--before", required=True, help="exclusive first cached session YYYY-MM-DD")
     ap.add_argument("--sessions", type=int, default=57)
