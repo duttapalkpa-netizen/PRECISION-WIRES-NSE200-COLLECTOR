@@ -23,3 +23,5 @@ jobs:
           python-version: "3.12"
       - name: Run standard-library offline permission tests
         run: python -m unittest discover -s tests -p "test_permission_gate.py" -v
+      - name: Run Part-15 direct-entrypoint offline regression tests
+        run: python -m unittest discover -s tests -p "test_part15_direct_entrypoint_guard.py" -v
