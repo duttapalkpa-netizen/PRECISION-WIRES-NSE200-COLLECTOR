@@ -5977,3 +5977,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Part-11 QA: qa/results/part11_continuity_preflight_qa_20261223.json; commit f5dbf4cea0003a60547a0856af66aabbc565db64; verified read-back blob SHA 7c59757cd30515786343e8d2f1ae947b3810d4c8.
 - Decision: PART11_CONTINUITY_PREFLIGHT_COMPLETED__MASTER_PERMISSION_GATE_REMAINS_UNIMPLEMENTED_PENDING_EXPLICIT_CODE_AND_OFFLINE_TEST_AUTHORIZATION__NSE_PERMISSION_BLOCKED.
 - Next: obtain explicit authorization for named six enforcement-point files, proposed register/evaluator/tests and offline-only workflow before implementation; independently require applicable written NSE permission before acquisition/backtest. ₹0; no code changes, tests, NSE requests, raw processing, backtest or external contact. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 108 — Part-21 Six-Point Permission-Gate Remediation & Offline Review (23-Dec-2026)
+
+- Mandatory continuity preflight: re-read current Master Continuity Ledger (pre-Part-21 blob SHA 784ad952c8d3bdfde15d6cd28012e8993a126a26) and Parts 7–11; reused Part-20 design/test evidence. No prior PASS work was repeated.
+- Independently reviewed all six live enforcement points: main NSE collector workflow; main prospective workflow; audit-branch prospective workflow; research 57-session backfill workflow; direct main collector; direct backfill collector. EP-1 through EP-5 PASS on read-back. EP-6 revealed top-level requests import before permission decision; corrected by moving the import into main immediately after enforce_permission.
+- EP-6 remediation commit: 55c710bd365e7af9a6454ada8cbbe1bf6773f9eb on research/nse-57-session-backfill; collector blob SHA after read-back 4de22858cdff24e8d5a3a4c870911d017944c98.
+- Added isolated offline-only regression workflow: commit e7852373df2a7346ac5e1b36458ceb754a483d8f; read-back workflow blob SHA 03a8c6f7c3f320e04a1fecc9ef6373efec0aaade. Run #1 / ID 51414401864 / job 158866590239 SUCCESS; log marker NSE_BACKFILL_DIRECT_DENY_BEFORE_NETWORK_AND_OUTPUT=PASS. Default DENY exit 77; requests import blocker not triggered before denial; no raw output directory created.
+- Reused Part-20 CI evidence: run ID 51405885052 / job 158837053392 SUCCESS; 22 permission-gate unit tests, six six-point fixture tests, Part-18 and Part-20 static checks PASS. Fixture coverage is not substituted for live-branch inspection.
+- Part-21 report: docs/RESEARCH_VERIFICATION_108_PART21_SIX_POINT_PERMISSION_GATE_REMEDIATION_AND_OFFLINE_REVIEW_20261223.md; commit 560b438828f45cbcdc001f661931ed0aeee947fc.
+- Part-21 QA: qa/results/part21_six_point_permission_gate_remediation_qa_20261223.json; commit cd0b749522beeca0c63b05d2d9ba71f87125867b.
+- Decision: PART21_SIX_POINT_STATIC_REVIEW_PASS__BACKFILL_DIRECT_IMPORT_ORDER_REMEDIATED_AND_OFFLINE_DENY_TEST_PASS__NSE_DATA_PERMISSION_REMAINS_BLOCKED.
+- Permission boundary: project-specific written NSE permission remains BLOCKED/NOT ESTABLISHED. No NSE download, endpoint probe, raw processing, simulation or backtest. No production selector, ranking, Engine A–E, CORE-672 or IPO-PLX change; no PR merge; spend INR 0.
+- Next admissible action: obtain and independently verify applicable written NSE data-use permission. Until G0 passes, keep all NSE collection and NSE-dependent backtesting blocked.
