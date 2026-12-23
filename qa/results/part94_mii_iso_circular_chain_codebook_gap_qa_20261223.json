@@ -1,0 +1,57 @@
+{
+  "part": "107-Part-94",
+  "audit_date": "2026-12-23",
+  "priority_score": 100,
+  "decision": "PART94_MII_ISO_CIRCULAR_CHAIN_CONFIRMED__PUBLIC_OFFICIAL_FIELD_VALUE_CODEBOOK_NOT_LOCATED__MII_STATUS_FIELDS_UNKNOWN__PIT_BLOCKED",
+  "preflight": {
+    "master_ledger_read": true,
+    "master_ledger_pre_part94_blob_sha": "85eee42132d37893c0228756314ce61e659ff80f",
+    "part93_report_and_qa_read": true,
+    "prior_pass_reused": true,
+    "duplicate_raw_payload_qa": false
+  },
+  "official_circular_chain": {
+    "MSD54422_iso_tags_to_be_published_separately": true,
+    "MSD57416_references_MSD55276_and_MSD56654": true,
+    "MSD57416_confirms_cm_mii_security_filename": true,
+    "MSD60315_confirms_daily_all_reports_dissemination": true,
+    "MSD67344_two_population_labels_confirmed": true,
+    "actual_MSD55276_original_attachment_retrieved": false,
+    "actual_MSD56654_original_attachment_retrieved": false,
+    "MII_security_master_field_value_catalogue_located": false
+  },
+  "field_semantics": {
+    "MII_PrtdToTrad": "UNKNOWN",
+    "MII_DelFlg": "UNKNOWN",
+    "legacy_mapping_transferred": false,
+    "third_party_semantics_accepted_as_authority": false
+  },
+  "pit_gate": {
+    "exact_empirical_payload_to_report_label_provenance": "UNKNOWN",
+    "accepted_full_universe_rows": 0,
+    "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "v11_4": "BLOCKED_NOT_ADMISSIBLE"
+  },
+  "invariants": {
+    "research_spend_inr": 0,
+    "paid_apis": false,
+    "external_contact": false,
+    "synthetic_rows": false,
+    "guessed_mapping": false,
+    "fabricated_receipts": false,
+    "workflow_dispatch": false,
+    "production_selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "core672_changed": false,
+    "engines_a_to_e_rebuilt": false,
+    "unknown_is_neither_pass_nor_fail": true
+  },
+  "sources": [
+    "NSE/MSD/54422, 14-Nov-2022: https://nsearchives.nseindia.com/content/circulars/MSD54422.pdf",
+    "NSE/MSD/57416, 04-Jul-2023: https://nsearchives.nseindia.com/content/circulars/MSD57416.pdf",
+    "NSE/MSD/60315, 19-Jan-2024: https://nsearchives.nseindia.com/content/circulars/MSD60315.pdf",
+    "NSE/MSD/67344, 19-Jan-2025: https://nsearchives.nseindia.com/content/circulars/MSD67344.pdf",
+    "NSE/CMTR/73927, 28-Apr-2026, page 92: https://avantiscdnprodstorage.blob.core.windows.net/legalupdatedocs/55296/NSE-issued-a-circular-regarding-the-Capital-Market-Consolidated-Circular-April282026.pdf"
+  ]
+}
