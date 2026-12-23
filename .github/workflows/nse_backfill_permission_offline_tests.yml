@@ -1,0 +1,72 @@
+name: NSE Backfill Permission Gate — Offline Tests
+
+on:
+  push:
+    branches:
+      - research/nse-57-session-backfill
+    paths:
+      - "collector/nse_backfill_57.py"
+      - "collector/permission_gate.py"
+      - "config/permissions/nse_research_permission.json"
+      - ".github/workflows/nse_backfill_permission_offline_tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  offline-permission-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify gate precedes all network and output setup
+        run: |
+          python - <<'PY'
+          import os, shutil, subprocess, sys, tempfile
+          from pathlib import Path
+
+          root = Path.cwd()
+          source = root / "collector/nse_backfill_57.py"
+          text = source.read_text(encoding="utf-8")
+          main = text.index("def main():")
+          gate = text.index("enforce_permission(", main)
+          network_import = text.index("import requests", main)
+          output_setup = text.index("out.mkdir", main)
+          session_setup = text.index("requests.Session", main)
+          assert gate < network_import < output_setup < session_setup
+          assert "import requests" not in text[:main]
+          assert "decision" in (root / "config/permissions/nse_research_permission.json").read_text(encoding="utf-8")
+
+          with tempfile.TemporaryDirectory() as td:
+              base = Path(td)
+              work = base / "collector"
+              config = base / "config/permissions"
+              work.mkdir()
+              config.mkdir(parents=True)
+              shutil.copy2(source, work / "nse_backfill_57.py")
+              shutil.copy2(root / "collector/permission_gate.py", work / "permission_gate.py")
+              shutil.copy2(root / "config/permissions/nse_research_permission.json",
+                           config / "nse_research_permission.json")
+              (base / "sitecustomize.py").write_text(
+                  "import sys\\n"
+                  "class BlockRequests:\\n"
+                  " def find_spec(self, fullname, path=None, target=None):\\n"
+                  "  if fullname == 'requests' or fullname.startswith('requests.'):\\n"
+                  "   raise RuntimeError('requests imported before permission denial')\\n"
+                  "sys.meta_path.insert(0, BlockRequests())\\n",
+                  encoding="utf-8")
+              env = dict(os.environ)
+              env["PYTHONPATH"] = str(base)
+              out = base / "raw-output"
+              result = subprocess.run(
+                  [sys.executable, str(work / "nse_backfill_57.py"),
+                   "--before", "2026-01-28", "--sessions", "1", "--out", str(out)],
+                  cwd=base, env=env, capture_output=True, text=True, timeout=10)
+              assert result.returncode == 77, (result.returncode, result.stdout, result.stderr)
+              assert '"decision": "DENY"' in result.stdout + result.stderr
+              assert not out.exists(), "DENY created a raw output directory"
+          print("NSE_BACKFILL_DIRECT_DENY_BEFORE_NETWORK_AND_OUTPUT=PASS")
+          PY
