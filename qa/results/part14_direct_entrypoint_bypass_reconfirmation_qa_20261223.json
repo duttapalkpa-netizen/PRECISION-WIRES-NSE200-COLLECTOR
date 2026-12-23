@@ -1,0 +1,79 @@
+{
+  "project": "PRECISION-WIRES V11.3",
+  "continuation": "Research Verification 108 Part-14",
+  "date": "2026-12-23",
+  "priority_impact": 100,
+  "artifact_type": "read_only_direct_entrypoint_bypass_reconfirmation_and_authorization_boundary",
+  "review_mode": "READ_ONLY_GITHUB_LIBRARY_AND_STATIC_SOURCE_REVIEW",
+  "preflight": {
+    "master_ledger_path": "docs/PRECISION_WIRES_V11_3_CONTINUITY_ACCEPTANCE_LEDGER.md",
+    "master_ledger_blob_sha": "784ad952c8d3bdfde15d6cd28012e8993a126a26",
+    "ledger_header_last_reconciled": "2026-12-20",
+    "part35_report_blob_sha": "7b1eb316d7707545ce1d89db492195ebbc3b3213",
+    "part12_qa_blob_sha": "d5e538ce1255e89f79d0580cd5af3edf288990ef",
+    "part13_qa_blob_sha": "587d3e4610e06baa3be9fd8dc654b2e8e963ea82",
+    "library_targeted_search": "No exact Part-12/Part-13 QA artifact was surfaced in the returned Library search results; the exact authoritative QA files were read back from the GitHub research branch."
+  },
+  "reused_prior_pass": {
+    "part12_offline_workflow_run_id": 51364922281,
+    "part12_job_id": 158694525830,
+    "tests_run": 22,
+    "tests_passed": 22,
+    "tests_failed": 0,
+    "tests_skipped": 0,
+    "rerun_in_part14": false
+  },
+  "direct_entrypoint_review": [
+    {
+      "ref": "main",
+      "path": "collector/nse_download.py",
+      "blob_sha": "21f826f4ee5ff401112b3c58f5f5a9216bf7d82f",
+      "status": "BLOCKED_DIRECT_ENTRYPOINT_BYPASS",
+      "finding": "Module-scope requests import; no enforce_permission call before output/session/bootstrap path."
+    },
+    {
+      "ref": "audit/prospective-selector-tracking",
+      "path": "collector/nse_download.py",
+      "blob_sha": "1f5ffe8a06eb7797f5e453fa15723ab63ba9828e",
+      "status": "BLOCKED_DIRECT_ENTRYPOINT_BYPASS",
+      "finding": "Module-scope requests import; no enforce_permission call; direct main path creates output/session and bootstraps without internal gate."
+    },
+    {
+      "ref": "research/part12-permission-gate-offline-remediation-20261223",
+      "path": "collector/nse_download.py",
+      "blob_sha": "53e0d7a2a613fe819f8ac9dafd10fee36fa3d857",
+      "status": "PASS_GUARDED_RESEARCH_COPY",
+      "finding": "enforce_permission precedes argument/output setup; requests import is deferred until ALLOW."
+    }
+  ],
+  "permission_gate": {
+    "path": "collector/permission_gate.py",
+    "blob_sha": "bda0de29fe6f2b7f46179b107ce29ac2a41d8e92",
+    "static_status": "FAIL_CLOSED",
+    "permission_register_blob_sha": "ef9df10bd657a27adca5735e6e30a6572a2a5881",
+    "permission_register_decision": "BLOCKED"
+  },
+  "branch_integrity": {
+    "base": "main",
+    "head": "research/part12-permission-gate-offline-remediation-20261223",
+    "base_sha": "0567d7cceb08189d6da31f99bf187fad274e53b9",
+    "prior_head_sha": "5fcc4ad54371235933bb492474171e71ae08d1ac",
+    "ahead_by": 5,
+    "behind_by": 0,
+    "main_modified": false,
+    "merge_performed": false
+  },
+  "part14_scope": {
+    "code_or_workflow_mutations": 0,
+    "tests_run": 0,
+    "workflow_dispatches": 0,
+    "nse_network_requests": 0,
+    "nse_downloads": 0,
+    "raw_data_processing": 0,
+    "backtests": 0,
+    "spend_inr": 0,
+    "reason": "Part-13 explicitly records that propagation to main and audit branch copies requires further explicit authorization. The prior authorization was confined to the named research-branch files; it does not authorize mutation of main or audit/prospective-selector-tracking."
+  },
+  "decision": "PART14_DIRECT_ENTRYPOINT_BYPASS_RECONFIRMED__IMPLEMENTATION_BLOCKED_PENDING_EXPLICIT_AUTHORIZATION__NO_NSE_ACQUISITION",
+  "next_action": "Obtain explicit authorization to modify collector/nse_download.py on main and audit/prospective-selector-tracking and to add offline regression tests for both copies proving DENY causes zero HTTP calls and zero output creation. Keep permission register BLOCKED; do not merge, acquire NSE data, or run a backtest."
+}
