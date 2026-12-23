@@ -30,6 +30,15 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      - name: Master NSE permission gate (fail closed)
+        run: >-
+          python collector/permission_gate.py
+          --operation historical_collection
+          --dataset nse_cm_bhavcopy
+          --purpose trading_oriented_research
+          --retrieval-mode automated
+          --checkout-ref refs/heads/audit/prospective-selector-tracking
+          --entrypoint workflow:prospective_watchlist_tracking.yml@audit
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
       - name: Test corrected forward labels and prospective ledger
