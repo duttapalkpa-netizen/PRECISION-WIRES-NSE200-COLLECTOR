@@ -5789,3 +5789,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART96_OFFICIAL_MSD67344_TABLE_CONFIRMS_MII_PRTDTOTRAD_VALUE_2_AS_BSE_LISTED__VALUES_0_1_AND_DELFLG_REMAIN_UNKNOWN__PIT_STILL_BLOCKED.
 - Next: correct research-only PIT crosswalk for PrtdToTrad=2 venue restriction; keep 0/1 and DelFlg unknown; recover original MSD/55276 and MSD/56654 and exact report-label receipts. No guessed URL, external contact or PIT/V11.4 promotion.
 - Invariants: INR 0; no paid APIs, synthetic rows, guessed mappings, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
+
+## Research Verification 107 — Part-97 PIT gate correction for MII PrtdToTrad value 2 (23-Dec-2026)
+- Mandatory preflight: re-fetched Master Continuity Ledger (pre-Part-97 blob SHA 63b3e77ae60d98af9da7acc7374ea783e472401f); re-read Part-96 report/QA and Part-92 PIT gate specification (pre-correction blob SHA 5598c1c70f4db5609207358e5c5e4c1fc0d36f41). Reused prior PASS; no raw payload parsing, hashes, identity joins or status distributions repeated.
+- Applied direct visual evidence from official NSE/MSD/67344 (28-Mar-2025), page 2, Sections C.2/C.3: MII CSV field 17 PrtdToTrad value 2 = BSE listed / BSE-exclusive; tradeable only upon invocation of alternative trading venue mechanism.
+- Appended controlling correction to Part-92 PIT gate specification. Historical Part-92 text retained for audit traceability; new addendum supersedes its former “PrtdToTrad=2 uninterpreted” statement.
+- PIT treatment: PrtdToTrad=2 VERIFIED BSE-exclusive with venue condition; values 0/1 UNKNOWN; MII DelFlg N/Y UNKNOWN. Exact Part-91 payload-to-All Reports population provenance UNKNOWN.
+- Accepted full-universe PIT rows 0; full PIT Decision Ledger BLOCKED_NOT_BUILT; V11.4 BLOCKED_NOT_ADMISSIBLE. No row acceptance promoted.
+- Report: docs/RESEARCH_VERIFICATION_107_PART97_PIT_GATE_CORRECTION_MII_PRTDTOTRAD2_20261223.md.
+- QA: qa/results/part97_pit_gate_correction_mii_prdttotrad2_qa_20261223.json.
+- Updated historical gate: docs/RESEARCH_VERIFICATION_107_PART92_MII_RAW_STATUS_CROSSWALK_AND_PIT_GATE_SPEC_20261222.md (Part-97 addendum appended).
+- Decision: PART97_PIT_GATE_CORRECTED_FOR_MII_PRTDTOTRAD_2_BSE_EXCLUSIVE__ZERO_AND_ONE_AND_DELFLG_REMAIN_UNKNOWN__PIT_BLOCKED.
+- Next: recover original MSD/55276 and MSD/56654, per-file All Reports receipts, and official MII definitions for remaining status values.
+- Invariants: INR 0; no paid APIs, external contact, synthetic rows, guessed mappings, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
