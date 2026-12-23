@@ -5802,3 +5802,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART97_PIT_GATE_CORRECTED_FOR_MII_PRTDTOTRAD_2_BSE_EXCLUSIVE__ZERO_AND_ONE_AND_DELFLG_REMAIN_UNKNOWN__PIT_BLOCKED.
 - Next: recover original MSD/55276 and MSD/56654, per-file All Reports receipts, and official MII definitions for remaining status values.
 - Invariants: INR 0; no paid APIs, external contact, synthetic rows, guessed mappings, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-98 official MII report-label provenance audit (23-Dec-2026)
+- Mandatory preflight: re-fetched Master Continuity Ledger (pre-Part-98 blob SHA 612f3a353b9214271a9bebaceb29590ed6b56896); re-read Part-97 report and Part-92 gate addendum; Library searched for source discovery, original circulars, MII codebook and Part-91 download receipts. Reused all PASS evidence; no raw parsing, hashing, identity joins or status distributions repeated.
+- Official NSE/MSD/67344 page 3, Section D explicitly lists two distinct CM MII display labels: CM- MII- Security File (.gz) - (NSE Listed securities) and CM- MII- Security File (.gz) - (NSE Listed and BSE Exclusive securities). Both use the same date-based basename pattern NSE_CM_security_ddmmyyyy.csv.gz; basename alone is not unique population provenance.
+- Official NSE/MSD/60315 page 1 confirms daily All Reports dissemination and generic compressed MII filename. Library source-discovery checkpoint independently recorded the two labels on indexed 2026-10-30 snapshot, but displayed sizes are not accepted as payload provenance.
+- Exact Part-91 per-file population receipt/response metadata not found. No assigning four payloads by size, row count, status distribution, filename or guessed URL.
+- Field boundary carried forward: PrtdToTrad=2 VERIFIED BSE-exclusive with alternative venue invocation; 0/1 UNKNOWN; MII DelFlg N/Y UNKNOWN.
+- Accepted full-universe PIT rows 0; full PIT Decision Ledger BLOCKED_NOT_BUILT; V11.4 BLOCKED_NOT_ADMISSIBLE. No row acceptance promoted.
+- Report: docs/RESEARCH_VERIFICATION_107_PART98_OFFICIAL_MII_REPORT_LABEL_PROVENANCE_AUDIT_20261223.md.
+- QA: qa/results/part98_official_mii_report_label_provenance_qa_20261223.json.
+- Decision: PART98_OFFICIAL_DUAL_MII_REPORT_LABELS_CONFIRMED__SHARED_BASENAME_NOT_UNIQUE_PROVENANCE__PART91_PAYLOAD_BINDING_UNKNOWN__PIT_BLOCKED.
+- Next: obtain original per-file All Reports receipts/response metadata and original MSD/55276, MSD/56654 or official MII codebook. No guessed mapping or provenance reconstruction.
+- Invariants: INR 0; no paid APIs, external contact, synthetic rows, guessed mappings, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
