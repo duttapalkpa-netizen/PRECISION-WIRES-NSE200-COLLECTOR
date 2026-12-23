@@ -1,0 +1,131 @@
+{
+  "project": "PRECISION-WIRES V11.3",
+  "continuation": "Research Verification 108 Part-13",
+  "date": "2026-12-23",
+  "priority_impact": 100,
+  "artifact_type": "read_only_six_point_permission_gate_independent_static_audit",
+  "branch_reviewed": "research/part12-permission-gate-offline-remediation-20261223",
+  "base_branch": "main",
+  "review_mode": "READ_ONLY_STATIC_SOURCE_AND_WORKFLOW_ORDERING_REVIEW",
+  "no_workflow_dispatch": true,
+  "no_nse_network_request": true,
+  "no_nse_download": true,
+  "no_raw_file_processing": true,
+  "no_backtest": true,
+  "no_code_or_workflow_mutation_in_part13": true,
+  "reviewed_enforcement_points": [
+    {
+      "id": "EP-1",
+      "ref": "main",
+      "path": ".github/workflows/nse_collector.yml",
+      "blob_sha": "9dc0adfc160752eda8e1e896c72d25bd885428f7",
+      "finding": "PASS_WORKFLOW_ORDER",
+      "evidence": "Checkout then Master NSE permission gate at line 165; first collector acquisition at line 175. No continue-on-error on gate. A DENY stops later steps in this job.",
+      "limitation": "Main branch collector source itself remains unguarded for direct invocation; workflow ordering alone does not protect direct Python invocation."
+    },
+    {
+      "id": "EP-2",
+      "ref": "main",
+      "path": ".github/workflows/prospective_watchlist_tracking.yml",
+      "blob_sha": "01c738873881e49a2701e5c2d0417cb37cf44d40",
+      "finding": "PASS_WORKFLOW_ORDER_WITH_REF_BINDING",
+      "evidence": "Workflow checks out main gate source, invokes gate with explicit audit checkout ref and workflow entrypoint, then checks out audit branch; acquisition follows the gate.",
+      "limitation": "The audit-branch collector called after checkout is not itself guarded."
+    },
+    {
+      "id": "EP-3",
+      "ref": "audit/prospective-selector-tracking",
+      "path": ".github/workflows/prospective_watchlist_tracking.yml",
+      "blob_sha": "2b841ac3939503ae726de5b694d956ee4f0e0f06",
+      "finding": "PASS_WORKFLOW_ORDER",
+      "evidence": "Branch workflow checks out its branch, runs permission gate before pip install and before first NSE acquisition step.",
+      "limitation": "Its branch-local collector/nse_download.py has no enforce_permission call and remains directly invocable without the gate."
+    },
+    {
+      "id": "EP-4",
+      "ref": "research/nse-57-session-backfill",
+      "path": ".github/workflows/nse_57_backfill.yml",
+      "blob_sha": "0f627b2d67cd9d20fa7446923b3807dc708c8e95",
+      "finding": "PASS_WORKFLOW_ORDER_WITH_EXPLICIT_REF",
+      "evidence": "Permission gate follows checkout/setup-python and precedes requests installation and collector execution; checkout ref and workflow entrypoint are explicit.",
+      "limitation": "No runtime dispatch was performed; workflow execution state is not assessed."
+    },
+    {
+      "id": "EP-5",
+      "ref": "research/nse-57-session-backfill",
+      "path": "collector/nse_backfill_57.py",
+      "blob_sha": "6c15fc0c3dd5879a2ca03722d51992dea4f4b954",
+      "finding": "PASS_DIRECT_GUARD_ORDER",
+      "evidence": "enforce_permission is called in main before output directory creation, requests.Session creation, bootstrap requests, and downloads.",
+      "limitation": "requests is imported at module load, but import itself makes no network request; no request/session occurs before the gate."
+    },
+    {
+      "id": "EP-6",
+      "ref": "research/part12-permission-gate-offline-remediation-20261223",
+      "path": "collector/nse_download.py",
+      "blob_sha": "53e0d7a2a613fe819f8ac9dafd10fee36fa3d857",
+      "finding": "PASS_DIRECT_GUARD_ORDER_ON_RESEARCH_BRANCH",
+      "evidence": "enforce_permission precedes argument/output setup; requests is imported only after the gate returns ALLOW; output directory and session are created after gate.",
+      "limitation": "This remediation is isolated to the authorized Part-12 research branch; it has not been merged and does not alter main or audit branch copies."
+    }
+  ],
+  "additional_branch_copy_findings": [
+    {
+      "ref": "main",
+      "path": "collector/nse_download.py",
+      "blob_sha": "21f826f4ee5ff401112b3c58f5f5a9216bf7d82f",
+      "status": "BLOCKED_DIRECT_ENTRYPOINT_BYPASS",
+      "evidence": "requests is imported at module scope; main() has no enforce_permission call before output-directory creation, session setup and NSE bootstrap."
+    },
+    {
+      "ref": "audit/prospective-selector-tracking",
+      "path": "collector/nse_download.py",
+      "blob_sha": "1f5ffe8a06eb7797f5e453fa15723ab63ba9828e",
+      "status": "BLOCKED_DIRECT_ENTRYPOINT_BYPASS",
+      "evidence": "requests is imported at module scope; the file has no enforce_permission call; main() creates output directory and requests session and performs NSE bootstrap without an internal permission check."
+    }
+  ],
+  "permission_gate": {
+    "path": "collector/permission_gate.py",
+    "blob_sha": "bda0de29fe6f2b7f46179b107ce29ac2a41d8e92",
+    "static_result": "FAIL_CLOSED",
+    "evidence": "Production enforce_permission calls evaluate_permission without a trust verifier; missing/unverified source instrument and default BLOCKED register deny. Receipt-write failure exits before acquisition."
+  },
+  "permission_register": {
+    "path": "config/permissions/nse_research_permission.json",
+    "blob_sha": "ef9df10bd657a27adca5735e6e30a6572a2a5881",
+    "decision": "BLOCKED",
+    "evidence": "No original applicable written permission instrument, issuer, authorized entity, verified provenance, datasets or effective scope is recorded."
+  },
+  "previous_offline_test_evidence": {
+    "workflow_run_id": 51364922281,
+    "job_id": 158694525830,
+    "result": "SUCCESS",
+    "tests_run": 22,
+    "tests_passed": 22,
+    "tests_failed": 0,
+    "commit_sha": "b07815a955cab1041c133dbbde11dd6b2cfec233"
+  },
+  "overall_assessment": {
+    "workflow_gate_ordering": "PASS_FOR_FOUR_REVIEWED_WORKFLOW_SURFACES",
+    "direct_entrypoint_coverage": "PARTIAL",
+    "permission_register": "BLOCKED",
+    "independent_runtime_test": "NOT_RUN_IN_PART13",
+    "six_point_audit": "COMPLETED_WITH_BLOCKERS",
+    "release_decision": "DO_NOT_MERGE",
+    "reason": "Main and audit-branch copies of collector/nse_download.py remain directly invocable without an internal gate. The Part-12 guarded copy exists only on the isolated research branch. No production merge is allowed until all applicable direct entrypoints are guarded, offline tests pass, and an independent bypass review confirms coverage. NSE acquisition remains blocked pending applicable written permission."
+  },
+  "invariants": {
+    "main_branch_modified": false,
+    "production_selector_modified": false,
+    "engines_a_to_e_modified": false,
+    "core_672_diagnostics_modified": false,
+    "core_672_count": 672,
+    "nse_network_calls": 0,
+    "nse_downloads": 0,
+    "backtests": 0,
+    "merge_performed": false,
+    "spend_inr": 0
+  },
+  "next_action": "A further explicitly authorized change is required to propagate the direct-entrypoint guard to the main and audit branch copies of collector/nse_download.py and add offline tests that prove zero HTTP calls and zero output creation for both copies. Do not merge or acquire NSE data."
+}
