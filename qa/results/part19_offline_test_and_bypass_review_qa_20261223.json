@@ -1,0 +1,53 @@
+{
+  "part": "Research Verification 108 Part-19",
+  "date": "2026-12-23",
+  "branch": "research/part19-offline-qa-review-20261223",
+  "decision": "PART19_BLOCKED__OFFLINE_TESTS_NOT_EXECUTED__NO_PASS_EVIDENCE__INDEPENDENT_BYPASS_REVIEW_NOT_PASSED__NO_NSE_ACTIVITY",
+  "preflight": "Master Continuity Ledger, Part-18 report and Part-18 QA read",
+  "offline_tests": {
+    "status": "NOT_RUN",
+    "expected_suite": "22-case unittest suite plus static gate-order checker",
+    "part18_commit_run_lookup": "ZERO_WORKFLOW_RUNS",
+    "part19_commit_run_lookup": "ZERO_WORKFLOW_RUNS",
+    "local_checkout": "BLOCKED_DNS_COULD_NOT_RESOLVE_GITHUB_COM",
+    "pass_evidence": false,
+    "fail_evidence": false,
+    "workflow_dispatch": 0,
+    "reruns": 0
+  },
+  "preliminary_bypass_review": {
+    "status": "PRELIMINARY_SOURCE_REVIEW_ONLY",
+    "independent_review": "NOT_OBTAINED",
+    "acceptance": "NOT_PASS",
+    "findings": [
+      "EP1 and EP2 are covered by existing static checker; EP3 and EP4 are not asserted by that checker.",
+      "Main-derived Part-19 checkout lacks collector/nse_backfill_57.py; the 22-case suite cannot exercise that direct entrypoint on this branch."
+    ]
+  },
+  "commits": {
+    "part18_workflow_scope_update": "492293626eadd68a7719865c685b29cc1b020682",
+    "part19_workflow_scope_update": "58ecd9026d6754765b2660216c50031891a205e9"
+  },
+  "workflow_blob_shas": {
+    "before": "0fe082e22a05d15d3ca0e3dcdea506ff5d62e90d",
+    "after": "9fa43290fda1ca3626bfcdb52b24867968bf4f23"
+  },
+  "part19_diff_vs_part18": {
+    "files_changed": [".github/workflows/part18_offline_permission_gate_tests.yml"],
+    "additions": 3,
+    "deletions": 1,
+    "collector_or_evaluator_changed": false,
+    "core_engine_changed": false
+  },
+  "nse_requests": 0,
+  "nse_downloads": 0,
+  "raw_processing": 0,
+  "backtests": 0,
+  "workflow_dispatches": 0,
+  "workflow_reruns": 0,
+  "merges": 0,
+  "deployments": 0,
+  "cost_inr": 0,
+  "nse_permission_G0": "BLOCKED_NOT_ESTABLISHED",
+  "next": "Run offline tests in a safe execution environment covering both direct collectors and all four workflow gates; then obtain a genuinely independent bypass review."
+}
