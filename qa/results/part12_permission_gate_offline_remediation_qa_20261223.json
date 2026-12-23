@@ -1,0 +1,118 @@
+{
+  "project": "PRECISION-WIRES V11.3",
+  "continuation": "Research Verification 108 Part-12",
+  "date": "2026-12-23",
+  "priority_impact": 100,
+  "artifact_type": "isolated_research_branch_permission_gate_offline_remediation_qa",
+  "branch": "research/part12-permission-gate-offline-remediation-20261223",
+  "base_branch": "main",
+  "base_commit_sha": "0567d7cceb08189d6da31f99bf187fad274e53b9",
+  "implementation_commit_shas": [
+    "5427d1426542bf99c5e98f7ad91c4d99ab12949f",
+    "fe248a620c034c45ebab382d5fdb746368c57266",
+    "b07815a955cab1041c133dbbde11dd6b2cfec233"
+  ],
+  "changes": {
+    "collector/nse_download.py": {
+      "baseline_blob_sha": "21f826f4ee5ff401112b3c58f5f5a9216bf7d82f",
+      "final_blob_sha": "53e0d7a2a613fe819f8ac9dafd10fee36fa3d857",
+      "change": "Move requests import into main after enforce_permission returns ALLOW; direct DENY now occurs before network dependency import, output setup, or HTTP bootstrap."
+    },
+    "tests/test_permission_gate.py": {
+      "baseline_blob_sha": "d0b032afb2c009ff49367d95fbe95d7feeb07bb1",
+      "final_blob_sha": "e859f3320a1e5e52517547f6d310f5f59223f700",
+      "changes": [
+        "Correct future-effective fixture so expires_at is later than effective_at; expected NOT_YET_EFFECTIVE is now tested with a valid permission window.",
+        "Limit direct-entrypoint test to the main-branch collector, which is the only backfill-independent collector path in this branch."
+      ]
+    },
+    ".github/workflows/permission_gate_offline_tests.yml": {
+      "baseline_blob_sha": "015010193c983344deeb984d97ba9bed2c21c069",
+      "final_blob_sha": "624a178e7e3928d296b12e3b17d87c48ddc5bc67",
+      "changes": [
+        "Allow push-triggered offline tests on isolated research/** branches.",
+        "Include collector/nse_download.py in path filters."
+      ]
+    },
+    "collector/permission_gate.py": {
+      "baseline_blob_sha": "bda0de29fe6f2b7f46179b107ce29ac2a41d8e92",
+      "final_blob_sha": "bda0de29fe6f2b7f46179b107ce29ac2a41d8e92",
+      "status": "UNCHANGED; evaluator semantics already fail closed and were exercised by the offline tests."
+    },
+    "config/permissions/nse_research_permission.json": {
+      "baseline_blob_sha": "ef9df10bd657a27adca5735e6e30a6572a2a5881",
+      "status": "UNCHANGED; decision remains BLOCKED."
+    }
+  },
+  "diff_verification": {
+    "base": "main",
+    "head": "research/part12-permission-gate-offline-remediation-20261223",
+    "status": "ahead",
+    "ahead_by": 3,
+    "behind_by": 0,
+    "changed_files": [
+      ".github/workflows/permission_gate_offline_tests.yml",
+      "collector/nse_download.py",
+      "tests/test_permission_gate.py"
+    ],
+    "production_selector_engine_a_to_e_core_672_changes": 0,
+    "main_branch_changed": false,
+    "merge_performed": false
+  },
+  "offline_test": {
+    "workflow_run_id": 51364922281,
+    "workflow_name": "NSE permission gate — offline tests only",
+    "job_id": 158694525830,
+    "event": "push",
+    "head_sha": "b07815a955cab1041c133dbbde11dd6b2cfec233",
+    "status": "completed",
+    "conclusion": "success",
+    "test_command": "python -m unittest discover -s tests -p \"test_permission_gate.py\" -v",
+    "tests_run": 22,
+    "tests_passed": 22,
+    "tests_failed": 0,
+    "tests_skipped": 0,
+    "elapsed_seconds": 0.085,
+    "evidence": "GitHub Actions job log; test_01 through test_22 each reported ok; final output Ran 22 tests; OK."
+  },
+  "safety": {
+    "nse_network_requests": 0,
+    "nse_downloads": 0,
+    "raw_data_processing": 0,
+    "backtests": 0,
+    "production_selector_or_ranking_changes": 0,
+    "engine_a_to_e_rebuilds": 0,
+    "core_672_rebuilds": 0,
+    "spend_inr": 0,
+    "permission_register_promoted": false,
+    "permission_gate_default_decision": "BLOCKED"
+  },
+  "scope_limitations": {
+    "permission_gate_module_modified": false,
+    "backfill_branch_collector_tested": false,
+    "four_nse_workflow_enforcement_surfaces_modified": false,
+    "independent_six_point_bypass_review": "NOT_DONE",
+    "reason": "User authorization covered the named main collector, permission evaluator, test file, and related offline workflow/QA only. The research-branch backfill collector and the four NSE acquisition workflow surfaces were not modified or claimed as covered."
+  },
+  "unrelated_push_runs": {
+    "workflow": "persist_imf_emde_panel.yml",
+    "run_ids": [
+      51364822872,
+      51364832612,
+      51364918645
+    ],
+    "status": "completed_failure",
+    "jobs_present": 0,
+    "interpretation": "Unrelated workflow records created by branch pushes; zero jobs were returned. They are not permission-gate test runs and no execution steps are evidenced."
+  },
+  "gates": {
+    "G0_project_specific_written_NSE_permission": "BLOCKED_NOT_ESTABLISHED",
+    "G1_user_authorization_for_scoped_implementation": "PASS",
+    "G2_scoped_implementation": "PASS",
+    "G3_scoped_offline_tests": "PASS",
+    "G4_independent_six_point_bypass_review": "NOT_DONE",
+    "G5_workflow_runtime_state_outside_offline_test": "UNKNOWN",
+    "G6_NSE_acquisition_raw_processing_simulation_backtest": "BLOCKED"
+  },
+  "decision": "PART12_SCOPED_MAIN_COLLECTOR_PERMISSION_GUARD_REMEDIATION_AND_22_OFFLINE_TESTS_PASS__MAIN_UNCHANGED__NSE_PERMISSION_AND_UNCOVERED_ENFORCEMENT_SURFACES_REMAIN_BLOCKED"
+}
