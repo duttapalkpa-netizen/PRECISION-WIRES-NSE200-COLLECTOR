@@ -5816,3 +5816,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART98_OFFICIAL_DUAL_MII_REPORT_LABELS_CONFIRMED__SHARED_BASENAME_NOT_UNIQUE_PROVENANCE__PART91_PAYLOAD_BINDING_UNKNOWN__PIT_BLOCKED.
 - Next: obtain original per-file All Reports receipts/response metadata and original MSD/55276, MSD/56654 or official MII codebook. No guessed mapping or provenance reconstruction.
 - Invariants: INR 0; no paid APIs, external contact, synthetic rows, guessed mappings, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 107 — Part-99 MII ISO source-chain and field-evidence boundary (23-Dec-2026)
+- Mandatory preflight: re-fetched Master Continuity Ledger (pre-Part-99 blob SHA f0046a76dab40aac69fead754a38529cd6200413); re-read Part-98 report/QA and searched Library for original circulars, receipts, codebook and prior MII audits. Reused PASS; no raw parsing, hashing, identity joins or distributions repeated.
+- Official NSE/MSD/57416 (04-Jul-2023) explicitly references MSD/54422 (14-Nov-2022), MSD/55276 (17-Jan-2023), and MSD/56654 (09-May-2023) as MII-Member Interface ISO-tag standardisation circulars. It confirms CM MII current CSV nomenclature NSE_CM_security_ddmmyyyy.csv, compressed nomenclature NSE_CM_security_ddmmyyyy.csv.gz and member extranet path /common/ntneat.
+- Official NSE/MSD/60315 confirms daily website dissemination via All Reports. Neither public official circular provides missing value semantics for MII PrtdToTrad 0/1 or MII DelFlg N/Y.
+- Original MSD/55276 and MSD/56654 attachments and exact Part-91 per-file All Reports receipts remain NOT_FOUND in Library and bounded official-source search. Member-extranet access is not assumed. Third-party mirrors/summaries not accepted as semantic authority.
+- Field treatment: PrtdToTrad=2 VERIFIED BSE-exclusive with alternative venue condition; 0/1 UNKNOWN; DelFlg N/Y UNKNOWN; legacy security.txt Delete Flag mapping not transferred.
+- Part-91 schema/composite-key PASS and Part-98 dual-label findings reused. Exact Part-91 file-to-population receipt UNKNOWN; accepted PIT rows 0; full PIT Decision Ledger BLOCKED_NOT_BUILT; V11.4 BLOCKED_NOT_ADMISSIBLE.
+- Report: docs/RESEARCH_VERIFICATION_107_PART99_MII_ISO_SOURCE_CHAIN_AND_FIELD_EVIDENCE_BOUNDARY_20261223.md.
+- QA: qa/results/part99_mii_iso_source_chain_evidence_boundary_qa_20261223.json.
+- Decision: PART99_OFFICIAL_MSD57416_CONFIRMS_ISO_TAG_CHAIN_AND_MEMBER_EXTRANET_PATH__NO_PUBLIC_FIELD_VALUE_CODEBOOK_RECOVERED__PIT_BLOCKED.
+- Next: obtain original MSD/55276, MSD/56654 or official member-interface specification, plus exact Part-91 per-file All Reports receipts. Do not infer access or provenance.
+- Invariants: INR 0; no paid APIs, external contact, synthetic data, guessed mappings, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
