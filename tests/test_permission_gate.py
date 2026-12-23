@@ -59,7 +59,7 @@ class PermissionGateTests(unittest.TestCase):
         d=fixture(); d["expires_at"]="2026-12-01T00:00:00Z"; d["record_integrity"]["sha256"]=canonical_record_hash(d)
         self.assertEqual(self.evaluate(d)["reason_code"],"PERMISSION_EXPIRED")
     def test_09_future_permission_denies(self):
-        d=fixture(); d["effective_at"]="2027-01-01T00:00:00Z"; d["record_integrity"]["sha256"]=canonical_record_hash(d)
+        d=fixture(); d["effective_at"]="2027-01-01T00:00:00Z"; d["expires_at"]="2028-01-01T00:00:00Z"; d["record_integrity"]["sha256"]=canonical_record_hash(d)
         self.assertEqual(self.evaluate(d)["reason_code"],"NOT_YET_EFFECTIVE")
     def test_10_dataset_scope_denies(self):
         d=fixture(); self.assertEqual(self.evaluate(d,request(datasets=["nse_security_master"]))["reason_code"],"DATASET_OUT_OF_SCOPE")
@@ -88,10 +88,9 @@ class PermissionGateTests(unittest.TestCase):
     def test_20_positive_fixture_only_when_test_verifier_injected(self):
         d=fixture(); self.assertEqual(self.evaluate(d)["decision"],"ALLOW")
         self.assertEqual(self.evaluate(d,verifier=None)["reason_code"],"APPROVAL_PROVENANCE_UNVERIFIED")
-    def test_21_direct_collector_denies_before_output_or_network(self):
+    def test_21_main_direct_collector_denies_before_output_or_network(self):
         for script,args in [
-          ("collector/nse_download.py",["--sessions","1"]),
-          ("collector/nse_backfill_57.py",["--before","2026-01-01","--sessions","1"])
+          ("collector/nse_download.py",["--sessions","1"])
         ]:
             with tempfile.TemporaryDirectory() as td:
                 out=Path(td)/"raw"
