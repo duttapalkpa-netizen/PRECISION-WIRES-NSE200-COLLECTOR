@@ -5777,3 +5777,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART95_OFFICIAL_REFERENCE_CHAIN_RECONFIRMED__MSD55276_AND_MSD56654_ORIGINAL_ATTACHMENTS_NOT_RECOVERED__MII_STATUS_SEMANTICS_UNKNOWN__PIT_BLOCKED.
 - Next: obtain original NSE/MSD/55276 and NSE/MSD/56654 attachments or NSE-issued MII Security Master ISO-tag catalogue; if member-extranet-only, request user-supplied originals. Obtain exact per-file report-label receipts. No external contact, guessed mapping, or PIT/V11.4 promotion.
 - Invariants: INR 0; no paid APIs, synthetic data, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
+
+## Research Verification 107 — Part-96 official MII PrtdToTrad value-2 evidence correction (23-Dec-2026)
+- Mandatory preflight: re-read Master Continuity Ledger (pre-Part-96 blob SHA 887643ddbff75b5f54317ee858e8096111204184) and Part-95 report/QA; reused prior PASS evidence. No raw payload reprocessing, hashes, identity joins, raw distributions, Engine A–E or CORE-672 rebuild.
+- Directly retrieved and visually inspected official NSE/MSD/67344 PDF (28-Mar-2025), page 2, Section C.2. The rendered table shows a merged “New value provided” cell with value 2 and “New value description” BSE listed spanning both rows: legacy security.txt field 6 PermittedToTrade and MII NSE_CM_security_ddmmyyyy.csv.gz field 17 PrtdToTrad.
+- Corrected earlier Parts 93–95 text-extraction interpretation: MII PrtdToTrad=2 is VERIFIED as BSE listed / BSE-exclusive. Section C.3 says these securities are eligible but tradeable only upon invocation of the alternative trading venue mechanism. This is direct MII-specific evidence, not a legacy-schema transfer.
+- PrtdToTrad=0/1 remain UNKNOWN. MII DelFlg Y/N remains UNKNOWN; no legacy Delete Flag mapping transferred. Exact Part-91 payload-to-All Reports population-label provenance remains UNKNOWN.
+- Accepted full-universe PIT rows remain 0; full PIT Decision Ledger BLOCKED_NOT_BUILT; V11.4 BLOCKED_NOT_ADMISSIBLE. No production selector, RANKING_SCORE, +1 PRESSURE_FADE, Engine A–E or CORE-672 changes.
+- Report: docs/RESEARCH_VERIFICATION_107_PART96_OFFICIAL_MII_PRTDTOTRAD_VALUE2_CORRECTION_20261223.md.
+- QA: qa/results/part96_official_mii_prdttotrad_value2_correction_qa_20261223.json.
+- Decision: PART96_OFFICIAL_MSD67344_TABLE_CONFIRMS_MII_PRTDTOTRAD_VALUE_2_AS_BSE_LISTED__VALUES_0_1_AND_DELFLG_REMAIN_UNKNOWN__PIT_STILL_BLOCKED.
+- Next: correct research-only PIT crosswalk for PrtdToTrad=2 venue restriction; keep 0/1 and DelFlg unknown; recover original MSD/55276 and MSD/56654 and exact report-label receipts. No guessed URL, external contact or PIT/V11.4 promotion.
+- Invariants: INR 0; no paid APIs, synthetic rows, guessed mappings, fabricated receipts, workflow dispatch, tests, production/ranking changes, Engine A–E or CORE-672 rebuild. UNKNOWN is neither PASS nor FAIL.
