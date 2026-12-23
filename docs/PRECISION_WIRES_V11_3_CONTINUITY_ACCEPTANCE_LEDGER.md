@@ -5977,3 +5977,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Part-11 QA: qa/results/part11_continuity_preflight_qa_20261223.json; commit f5dbf4cea0003a60547a0856af66aabbc565db64; verified read-back blob SHA 7c59757cd30515786343e8d2f1ae947b3810d4c8.
 - Decision: PART11_CONTINUITY_PREFLIGHT_COMPLETED__MASTER_PERMISSION_GATE_REMAINS_UNIMPLEMENTED_PENDING_EXPLICIT_CODE_AND_OFFLINE_TEST_AUTHORIZATION__NSE_PERMISSION_BLOCKED.
 - Next: obtain explicit authorization for named six enforcement-point files, proposed register/evaluator/tests and offline-only workflow before implementation; independently require applicable written NSE permission before acquisition/backtest. ₹0; no code changes, tests, NSE requests, raw processing, backtest or external contact. UNKNOWN is neither PASS nor FAIL.
+
+
+## Nightly Rotation Review — 23-Dec-2026 (22:02 IST)
+- Preflight re-read the Master Continuity Ledger (main blob SHA 784ad952c8d3bdfde15d6cd28012e8993a126a26), 22-Dec nightly report and 22-Dec lessons register; 23-Dec morning alert was read from the saved Daily Unified Top-5 automation result.
+- Reused Run #621 / ID 51051604098, job 157624869357, artifact #17544614270 (retained, not expired). Prior independently recorded artifact ZIP SHA-256: 0dbe768cea19d2656e43ddbedc031c9c72b0439fef30d6d5c5dbc5a86a130db0; not recomputed this review. Run duration 11m54s (>10m target); no rerun.
+- V11.4 row diagnostics remain NOT VALIDATED; no independently reconciled TP/FP/FN, unique-symbol denominator or CI. V11.3 replay UNKNOWN/NOT_AUTHORIZED. GCR PAUSED/BLOCKED and untouched.
+- 23-Dec NSE All Reports Equities section showed price-band and SME-band files but no full 23-Dec CM UDiFF Bhavcopy Final/Security-wise Delivery/MII EOD package at review cutoff. Full NSE EQ mover register and missed-winner audit BLOCKED.
+- 23-Dec morning alert H+1 matures only after 24-Dec; outcome PENDING. Secondary quote observations are not promoted to labels.
+- Next-session provisional watchlist for 24-Dec: NBCC, POLYMED, CIPLA, SHALPAINTS, TATACONSUM; all non-qualified, probabilities UNKNOWN, reference prices are secondary snapshots. NSE calendar lists 25-Dec as Christmas holiday.
+- Two offline permission-gate test runs failed: #51374811344 and #51374749321; each had 22 tests, 20 passed and 2 failed. PW-LSN-20261223-001 (future-effective fixture/schema mismatch) and PW-LSN-20261223-002 (collector test path absent in checkout) added to dated register; no code changed.
+- Report: docs/NIGHTLY_ROTATION_BACKTEST_RESEARCH_REVIEW_20261223.md; commit 63888a9645b763e94b348c24be197b643815c663; report SHA-256 NOT_COMPUTED.
+- Lessons: docs/FAILURE_LESSONS_LEARNED_20261223.md; commit 14930679bc9a4b6f0b6632776e1b051c3ad771a6; SHA-256 NOT_COMPUTED.
+- This append is on isolated branch research/nightly-review-20261223; main and audit/prospective-selector-tracking were not modified. No selector/ranking/CORE-672/Engine A–E/IPO-PLX or production change.
+- Acceptance: PARTIAL / NOT_VALIDATED. GitHub branch writes completed; read-back verification pending.
