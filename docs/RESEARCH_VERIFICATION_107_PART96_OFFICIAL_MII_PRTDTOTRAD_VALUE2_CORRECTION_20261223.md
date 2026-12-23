@@ -5,7 +5,7 @@ Priority: 100/100 — Official MII PrtdToTrad semantic correction and evidence r
 Decision: PART96_OFFICIAL_MSD67344_TABLE_CONFIRMS_MII_PRTDTOTRAD_VALUE_2_AS_BSE_LISTED__VALUES_0_1_AND_DELFLG_REMAIN_UNKNOWN__PIT_STILL_BLOCKED
 
 ## 1. Mandatory continuity preflight and duplicate-work prevention
-- Re-fetched current Master Continuity Acceptance Ledger; pre-Part-96 blob SHA: 887643ddbff75b5f54393e73a3a4fd3eb8fde14f (verified prior-turn current blob SHA: 887643ddbff75b5f54393e73a3a4fd3eb8fde14f).
+- Re-fetched current Master Continuity Acceptance Ledger; pre-Part-96 blob SHA: 887643ddbff75b5f54317ee858e8096111204184 (verified prior-turn current blob SHA: 887643ddbff75b5f54317ee858e8096111204184).
 - Re-read Part-95 report and QA; report blob SHA aabaaa4e1d18df20d8dfc4a349d7491ff82d95ef; QA blob SHA 027814fbbd3712f0af67723bb6fc674f73217f58.
 - Library search reused existing MII evidence boundary pages 23–26 and older source discovery checkpoint. No repeated raw MII payload parsing, hashing, row counts, identity joins, status distributions, Engine A–E or CORE-672 work.
 
