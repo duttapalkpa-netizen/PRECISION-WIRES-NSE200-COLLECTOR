@@ -1,0 +1,69 @@
+{
+  "part": "108-Part-4",
+  "date": "2026-12-23",
+  "priority_impact": 100,
+  "preflight": {
+    "master_ledger_blob": "735d7a54bf357fbcc5eb81a29bbc8b6062b05d78",
+    "part3_report_blob": "ab08cb542909466bcc17baab1c94ab0e9bbb919b",
+    "part3_qa_blob": "6d0e445a94fff59299a2040086e6e839978bea83",
+    "library_targeted_search_completed": true,
+    "duplicate_payload_mii_engine_ae_core672_or_part81_replay_work": false
+  },
+  "static_files": {
+    "nse_collector_workflow": {
+      "blob": "f1b87584fd2b859c7b0e57f60804f0ab0b47a423",
+      "workflow_dispatch": true,
+      "push_main": true,
+      "weekday_cron_utc": "30 4 * * 1-5",
+      "job_level_false_guard": false,
+      "explicit_permission_gate": false
+    },
+    "nse_downloader": {
+      "blob": "1450b0ad5f577187c426f4be42cf9e65fce1d816",
+      "direct_nse_archive_requests": true,
+      "writes_local_files": true
+    },
+    "nse_backfill_main_stub": {
+      "blob": "e8356ecd1fe43e858e1968a13443085c25d04d40",
+      "if_false": true
+    },
+    "cancel_workflows": {
+      "cancel_accidental_blob": "68e685d9e89f983fab1894f04dc4c798eacd6210",
+      "cancel_probe_blob": "98b7ab6ba4243dbbba07289042186c9f53274d3f",
+      "fixed_run_id_allowlists_only": true
+    },
+    "cost_aware_test_workflow": {
+      "blob": "9d0cbac5f7fa7373437cbdd6adc5f3c38832b6aa",
+      "path_triggered_push_pr": true,
+      "tests_run": false
+    }
+  },
+  "gates": {
+    "collector_trigger_configuration": "VERIFIED_CONFIGURED",
+    "collector_runtime_enabled_state": "UNKNOWN_METADATA_ENDPOINT_UNAVAILABLE",
+    "default_branch_backfill_stub": "PASS_DISABLED",
+    "future_run_prevention": "NOT_ESTABLISHED",
+    "part3_permission_gate": "BLOCKED",
+    "pit_accepted_rows": 0,
+    "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "v11_4": "BLOCKED_NOT_ADMISSIBLE",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "prospective_accuracy": "UNKNOWN_NOT_ACCEPTED"
+  },
+  "actions": {
+    "workflow_dispatch": false,
+    "run_cancellation": false,
+    "tests": false,
+    "code_changes": false,
+    "workflow_changes": false,
+    "nse_download": false,
+    "endpoint_probe": false,
+    "raw_processing": false,
+    "backtest": false,
+    "production_changes": false,
+    "engine_a_e_rebuilt": false,
+    "core672_changed": false,
+    "spend_inr": 0
+  },
+  "decision": "PART4_DEFAULT_BRANCH_NSE_COLLECTOR_HAS_CONFIGURED_AUTOMATIC_AND_MANUAL_EXECUTION_PATHS_CONFLICTING_WITH_PART3_PERMISSION_HOLD__NO_EXECUTION_OR_MUTATION_PERFORMED"
+}
