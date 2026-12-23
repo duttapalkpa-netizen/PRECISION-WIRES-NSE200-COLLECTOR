@@ -1,0 +1,107 @@
+{
+  "project": "PRECISION-WIRES V11.3",
+  "continuation": "Research Verification 108 Part-16",
+  "date": "2026-12-23",
+  "priority_impact": 100,
+  "review_mode": "READ_ONLY_STATIC_SOURCE_DIFF_QA_AND_BRANCH_INTEGRITY_RECONCILIATION",
+  "status": "PART16_READ_ONLY_AUDIT_COMPLETE_PART15_REMAINS_PARTIAL_BLOCKED",
+  "preflight": {
+    "master_ledger_blob_sha": "784ad952c8d3bdfde15d6cd28012e8993a126a26",
+    "ledger_last_reconciled": "2026-12-20",
+    "part14_qa_blob_sha": "7262b060f37d2c8b54f7012c092d2e9bece41ee8",
+    "part15_qa_blob_sha": "7d6f95487c12b0ed64b03a10dc9ac3c5acb42946",
+    "part15_existing_test_file_blob_sha": "d0b032afb2c009ff49367d95fbe95d7feeb07bb1"
+  },
+  "main_workflow_failure": {
+    "run_id": 51374811344,
+    "job_id": 158728847023,
+    "existing_suite_tests": 22,
+    "passed": 20,
+    "failed": 2,
+    "part15_new_regression_suite": "SKIPPED",
+    "failures": [
+      {
+        "test": "test_09_future_permission_denies",
+        "evidence": {
+          "fixture_expiry": "2027-01-01T00:00:00Z",
+          "test_effective_at": "2027-01-01T00:00:00Z",
+          "evaluator_rule": "expires <= effective => invalid_window => SCHEMA_UNSUPPORTED"
+        },
+        "root_cause": "PREEXISTING_FIXTURE_INVALID_WINDOW",
+        "classification": "STATICALLY_VERIFIED"
+      },
+      {
+        "test": "test_21_direct_collector_denies_before_output_or_network",
+        "evidence": {
+          "referenced_path": "collector/nse_backfill_57.py",
+          "main_branch_lookup": "NOT_FOUND",
+          "separate_research_branch": "research/nse-57-session-backfill",
+          "separate_branch_file_blob_sha": "6c15fc0c3dd5879a2ca03722d51992dea4f4b954",
+          "observed_exit_code": 2,
+          "expected_exit_code": 77
+        },
+        "root_cause": "PREEXISTING_BRANCH_SCOPE_MISMATCH",
+        "classification": "STATICALLY_VERIFIED"
+      }
+    ],
+    "baseline_test_file_unchanged_by_part15": true
+  },
+  "part15_reconciliation": {
+    "main_collector_change_commit": "87e76a8a6edb988b96f5d00e936eb5804c04d262",
+    "audit_collector_change_commit": "e63afa06c1ab1dbda275d71f723e8bc48f9ee665",
+    "regression_test_blob_sha": "bfbe45f2af04f63c3568554aa0e65b576907bdb0",
+    "audit_copy_workflow_run_id": 51374708377,
+    "audit_copy_job_id": 158728490286,
+    "audit_copy_tests": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0
+    },
+    "main_copy_regression_tests": "NOT_RUN_SKIPPED_AFTER_PREEXISTING_SUITE_FAILURES",
+    "independent_human_review": "NOT_RUN",
+    "overall": "PARTIAL_BLOCKED"
+  },
+  "branch_integrity": {
+    "main_base_sha": "0567d7cceb08189d6da31f99bf187fad274e53b9",
+    "audit_base_sha": "d063905d27fa186135d45320723b5713499ae401",
+    "main_collector_original_blob_sha": "21f826f4ee5ff401112b3c58f5f5a9216bf7d82f",
+    "audit_collector_original_blob_sha": "1f5ffe8a06eb7797f5e453fa15723ab63ba9828e",
+    "original_main_and_audit_collectors_unchanged": true,
+    "merge": false,
+    "pull_request_merge": false,
+    "production_integration": false,
+    "deployment": false,
+    "destructive_rollback": false
+  },
+  "permission_and_safety": {
+    "permission_register_blob_sha": "ef9df10bd657a27adca5735e6e30a6572a2a5881",
+    "permission_decision": "BLOCKED",
+    "nse_network_requests": 0,
+    "nse_downloads": 0,
+    "scraping": 0,
+    "raw_data_processing": 0,
+    "backtests": 0,
+    "workflow_dispatches_part16": 0,
+    "tests_run_part16": 0,
+    "external_contact": 0,
+    "spend_inr": 0,
+    "production_selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "engines_A_to_E_changed": false,
+    "core_672_changed": false
+  },
+  "acceptance": {
+    "static_root_cause_classification": "PASS",
+    "source_diff_and_qa_reconciliation": "PASS",
+    "original_main_audit_branch_integrity": "PASS",
+    "audit_copy_regression_evidence": "PASS_REUSED_2_OF_2",
+    "main_copy_regression": "NOT_RUN",
+    "independent_human_review": "NOT_RUN",
+    "part15_overall": "PARTIAL_BLOCKED",
+    "part16_scope": "READ_ONLY_AUDIT_COMPLETE"
+  },
+  "decision": "PART16_READ_ONLY_FAILURE_ROOT_CAUSE_AND_BRANCH_INTEGRITY_AUDIT_COMPLETE__PART15_REMAINS_PARTIAL_BLOCKED__NO_REMEDIATION_OR_TEST_RERUN",
+  "next_action": "Obtain explicit authorization for a narrowly scoped offline-only correction to the two pre-existing Main suite defects, then run affected tests in an isolated branch. No NSE acquisition/backtest without applicable written permission; no merge/deployment until all tests and separate review pass."
+}
