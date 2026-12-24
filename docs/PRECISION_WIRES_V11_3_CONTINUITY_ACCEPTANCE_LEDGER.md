@@ -6015,3 +6015,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Next: user must confirm actual institutional status/contact details and separately approve any external contact. A response from NSE must explicitly cover purpose, datasets, manual/automated access, storage/retention, simulation/backtest, public sharing, fees/waiver and expiry before G0 can change.
 - Critical path to 31-Dec recorded; if permission, raw integrity (198/200), PIT identity/status or maturity gates remain open, preserve BLOCKED/UNKNOWN and do not claim full validation.
 - Invariants: INR 0; no paid APIs/licences, synthetic data, guessed mappings, fabricated timestamps, forward-fill, look-ahead, public raw-data redistribution, production selector/ranking/Engine A–E/CORE-672/IPO-PLX/GCR changes. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 108 — Part-24 Official MII Dissemination & PIT Field-Semantics Boundary Audit (24-Dec-2026)
+- Mandatory preflight: re-fetched Master Continuity Ledger pre-Part-24 blob SHA 4eb51f168dfd68ca101790cbde73f69c7f658d5a; re-read Part-23 report and QA; reused permission status, 198/200 raw-session count, zero accepted PIT rows, and existing UDiFF test evidence.
+- Official NSE Circular NSE/MSD/60315 (19-Jan-2024) confirms daily website dissemination of CM MII Security File `NSE_CM_security_ddmmyyyy.csv.gz` through All Reports, effective 05-Feb-2024.
+- Official NSE Circular NSE/MSD/67344 (28-Mar-2025) documents `PrtdToTrad=2` specifically for BSE-exclusive securities that are tradeable only upon invocation of the alternative trading venue mechanism. This narrow value meaning is confirmed; generic `PrtdToTrad` semantics and `DelFlg` semantics are not established by these sources.
+- Public All Reports listing is not project-specific permission. No download, endpoint probe, raw processing, external contact, simulation or backtest.
+- PIT accepted rows remain 0; ISIN continuity and PIT membership remain BLOCKED/UNKNOWN. No guessed mapping.
+- Part-24 report: docs/RESEARCH_VERIFICATION_108_PART24_OFFICIAL_MII_DISSEMINATION_AND_PIT_FIELD_SEMANTICS_20261224.md; commit 99785e15724244d1872346ea6e5dbf77d715b207.
+- Part-24 QA: qa/results/part24_official_mii_pit_field_semantics_qa_20261224.json; commit 4f0188da6c0c522551bd72a4550a0521b6d8b4ec.
+- Decision: PART24_OFFICIAL_MII_DAILY_DISSEMINATION_CONFIRMED__BSE_EXCLUSIVE_VALUE_2_SCOPE_CLARIFIED__GENERIC_PIT_STATUS_SEMANTICS_UNRESOLVED.
+- ₹0; Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
