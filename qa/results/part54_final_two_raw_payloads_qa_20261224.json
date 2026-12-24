@@ -1,0 +1,65 @@
+{
+  "part": "Research Verification 107 Part-54 Addendum",
+  "date": "2026-12-24",
+  "priority_impact": 100,
+  "inputs": [
+    {
+      "file": "sec_bhavdata_full_01022026.csv",
+      "library_file_id": "file_0000000005bc921191568f367b3b0001",
+      "actual_bytes": 349303,
+      "expected_bytes": 349303,
+      "byte_size_match": true,
+      "actual_sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "expected_sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "sha256_match": true,
+      "date1": "01-Feb-2026",
+      "date1_rows": 3079,
+      "total_rows": 3079,
+      "date1_exact": true,
+      "duplicate_symbol_series_keys": 0
+    },
+    {
+      "file": "sec_bhavdata_full_08112026.csv",
+      "library_file_id": "file_00000000a594921198760cc034d20814",
+      "actual_bytes": 387893,
+      "expected_bytes": 387893,
+      "byte_size_match": true,
+      "actual_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "expected_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "sha256_match": true,
+      "date1": "08-Nov-2026",
+      "date1_rows": 3474,
+      "total_rows": 3474,
+      "date1_exact": true,
+      "duplicate_symbol_series_keys": 0
+    }
+  ],
+  "aggregate": {
+    "canonical_raw_file_byte_sha256_date1_coverage": "200/200",
+    "raw_payload_integrity": "PASS",
+    "full_exchange_session_spine_completeness": "NOT_CERTIFIED",
+    "source_provenance": "PARTIAL_UNKNOWN",
+    "pit_membership": "BLOCKED_ZERO_ACCEPTED",
+    "historical_isin_continuity": "NOT_ESTABLISHED",
+    "nse_downstream_use_permission": "UNRESOLVED",
+    "matured_h1_h3_h5": "NOT_ACCEPTED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "stock_capture_2_to_20_percent": "NOT_VALIDATED"
+  },
+  "invariants": {
+    "synthetic_rows": false,
+    "date_relabeling": false,
+    "guessed_mapping": false,
+    "forward_fill": false,
+    "look_ahead": false,
+    "production_changed": false,
+    "engines_a_to_e_changed": false,
+    "core_672_changed": false,
+    "selector_or_ranking_changed": false,
+    "workflow_dispatched": false,
+    "nse_requests_or_downloads": 0,
+    "external_contact": 0,
+    "spend_inr": 0
+  },
+  "decision": "PART54_FINAL_TWO_RAW_PAYLOADS_BYTE_SHA256_DATE1_VERIFIED__RAW_FILE_COVERAGE_200_OF_200__PROVENANCE_PIT_ISIN_PERMISSION_AND_BACKTEST_GATES_REMAIN_OPEN"
+}
