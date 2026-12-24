@@ -6184,3 +6184,12 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Actual cost-aware OHLC replay, GitHub Actions CI, external alert client inventory and production patch NOT_DONE/UNKNOWN. No production pipeline/workflow change, dispatch, PR, merge, deployment, NSE contact/new data, raw MII processing or spend. ₹0.
 - G0 permission BLOCKED_NOT_ESTABLISHED; MII annexures NOT_RETRIEVED; PIT accepted rows 0; historical ISIN continuity 0; canonical sessions 198/200; January 2026 Week-2 evidence 0/30; matured outcomes and fixed rolling backtest BLOCKED/NOT_RUN; core 2%–20% prospective stock-capture objective NOT_VALIDATED.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and GCR unchanged. UNKNOWN is not PASS.
+
+
+## Continuation 108 — Part-44: Run #553 downstream consumer execution (24-Dec-2026)
+- Reused exact Run #553 artifact #17138800063 / Run ID 50098090645; ZIP SHA-256 b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd; ZIP integrity PASS. No new workflow or data acquisition.
+- Executed offline Part-57, Part-58 and Part-63 implementations. Part-57 artifact audit PASS; eligible metric parity FAIL_OPEN because legacy JSON Recall/Base Rate use raw date-only denominator. Part-58 structural/key/label checks PASS; original JSON metric parity FAIL_OPEN. Part-63 canonical Decimal sidecar and exact CSV/JSON parity PASS.
+- Canonical eligible-population metrics: T5_H1 P 23.10%, R 2.9733556442%, base 8.9928002037% (152 censored UNKNOWN); T10_H3 P 42.16666667%, R 12.39102752%, base 3.9367437125%; T20_H5 P 18.76666667%, R 27.02832453%, base 0.8032360812%. Counts conserved for all targets.
+- Reader interoperability BLOCKED/NOT_PASS: Part-63 JSON is a three-row array while Part-58 expects nested metric maps. Adapter contract not implemented or claimed. Next: isolated adapter and nine metric-target parity checks, then external consumer inventory.
+- V11.3 OHLC replay NOT_RUN; no verified OHLC bars. No production change, CI dispatch, PR/merge/deployment, NSE contact/acquisition, or spend. ₹0.
+- Report: docs/RESEARCH_VERIFICATION_108_PART44_RUN553_DOWNSTREAM_CONSUMER_EXECUTION_20261224.md; QA: qa/results/part44_run553_downstream_consumer_qa_20261224.json.
