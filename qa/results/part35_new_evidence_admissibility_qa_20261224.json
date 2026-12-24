@@ -1,0 +1,61 @@
+{
+  "part": 35,
+  "date": "2026-12-24",
+  "branch": "research/part35-evidence-admissibility-audit",
+  "decision": "PART35_NEW_EVIDENCE_ADMISSIBILITY_AUDIT_PASS__PART34_LEDGER_AND_QA_PREFLIGHT_PASS__NO_NEW_RAW_CSV_OR_PERMISSION_BASIS_IN_INSPECTED_SCOPE__PIT_AND_MATURITY_GATES_BLOCKED__NO_BACKTEST__CORE_OBJECTIVE_NOT_VALIDATED",
+  "preflight": {
+    "ledger_blob_sha1": "c4533da490d642df13bab935ea5ba0ed769a1163",
+    "ledger_lines": 6140,
+    "part34_report_blob_sha1": "5d12f7ffc1ec74e9eff49b095b949dac7df28962",
+    "part34_qa_blob_sha1": "cc40f8e4cf4c5ad7a58578a91d56c2ca786631c3",
+    "part34_tests": "REUSED_PASS_16_OF_16_NOT_RERUN",
+    "part33_run553": "REUSED_PASS_NOT_RERUN"
+  },
+  "artifact_discovery": {
+    "conversation_files": [
+      "Screenshot_20261224_120810_ChatGPT.jpg",
+      "Screenshot_20261224_120716_ChatGPT.jpg",
+      "run553-row-level-export.zip"
+    ],
+    "library_folder": "/Full Bhavcopy and Security Deliverable data",
+    "existing_archives": [
+      {
+        "name": "Reports-Archives-Multiple-01022026.zip",
+        "size_bytes": 11843268,
+        "status": "PRIOR_RETAINED_ARCHIVE_NO_REPLAY"
+      },
+      {
+        "name": "Reports-Archives-Multiple-08112026.zip",
+        "size_bytes": 8567501,
+        "status": "PRIOR_RETAINED_ARCHIVE_NO_REPLAY"
+      }
+    ],
+    "exact_csv_search": {
+      "sec_bhavdata_full_01022026": "NOT_RETURNED_IN_INSPECTED_LIBRARY_SEARCH",
+      "sec_bhavdata_full_08112026": "NOT_RETURNED_IN_INSPECTED_LIBRARY_SEARCH"
+    },
+    "permission_basis": "NO_NEW_BASIS_SURFACED"
+  },
+  "gates": {
+    "G0_permission": "BLOCKED_NOT_ESTABLISHED",
+    "raw_csv_new_evidence": "NO_NEW_EVIDENCE_IN_INSPECTED_SCOPE",
+    "jan2026_week2_30_files": "BLOCKED_PRIOR_0_OF_30_RETAINED",
+    "PIT_membership": "BLOCKED_0_ACCEPTED_RETAINED",
+    "historical_ISIN_continuity": "BLOCKED",
+    "session_spine_and_maturity": "BLOCKED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "stock_capture_objective": "NOT_VALIDATED"
+  },
+  "actions": {
+    "nse_access": false,
+    "download": false,
+    "external_contact": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "production_change": false,
+    "merge": false,
+    "synthetic_data": false,
+    "spend_inr": 0
+  },
+  "notes": "Bounded discovery only; does not assert global non-existence of files. No previously accepted artifact or test was repeated."
+}
