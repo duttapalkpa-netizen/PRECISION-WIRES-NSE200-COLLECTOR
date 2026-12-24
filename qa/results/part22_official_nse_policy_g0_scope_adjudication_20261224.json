@@ -1,0 +1,48 @@
+{
+  "part": "Research Verification 108 Part-22",
+  "date": "2026-12-24",
+  "priority_score": 100,
+  "decision": "PART22_OFFICIAL_POLICY_REVIEW_COMPLETE__PROJECT_SPECIFIC_PERMISSION_NOT_ESTABLISHED__NSE_ACQUISITION_AND_SIMULATION_REMAIN_BLOCKED",
+  "preflight": {
+    "ledger_pre_part22_blob_sha1": "afa5fd1b5f49fa2a46f8bf2643074640dc3b7a4c",
+    "part21_reused": true,
+    "library_targeted_permission_search": "NO_ORIGINAL_INSTRUMENT_SURFACED_IN_SEARCHED_SCOPE"
+  },
+  "official_sources": {
+    "data_for_research": {
+      "url": "https://www.nse.in/static/research/initiatives-data-for-research",
+      "reviewed": "2026-12-24",
+      "finding": "academic_and_non_commercial_only; EPR application route"
+    },
+    "terms_of_use": {
+      "url": "https://www.nseindia.in/static/nse-terms-of-use",
+      "reviewed": "2026-12-24",
+      "finding": "prior_written_permission rule; downloadable-content wording; simulation restriction; automated_collection_prohibition"
+    },
+    "data_sharing_policy": {
+      "url": "https://www.nseindia.in/static/market-data/nse-data-policy",
+      "reviewed": "2026-12-24",
+      "finding": "historical_and_EOD_market_data_scope; EPR research route; agreement/confidentiality; possible noncommercial fee waiver not guaranteed"
+    }
+  },
+  "gates": {
+    "official_policy_review": "PASS",
+    "original_project_specific_written_permission": "BLOCKED_NOT_FOUND_IN_SEARCHED_LIBRARY_SCOPE",
+    "academic_research_route_eligibility": "UNKNOWN_MATERIAL_SCOPE_MISMATCH",
+    "automated_collection": "BLOCKED",
+    "simulation_backtest_use": "BLOCKED_PENDING_SPECIFIC_WRITTEN_CLARIFICATION",
+    "manual_use_of_specific_downloadable_reports": "UNKNOWN",
+    "acquisition_raw_processing_backtest": "BLOCKED_NOT_RUN"
+  },
+  "external_contact": "NOT_PERFORMED",
+  "code_or_workflow_changes": "NONE",
+  "spend_inr": 0,
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED"
+  }
+}
