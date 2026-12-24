@@ -16,6 +16,7 @@ outputs/backtest/diagnostic_separation_672.csv
 """
 from pathlib import Path
 import json
+from decimal import Decimal, InvalidOperation
 import numpy as np
 import pandas as pd
 
@@ -28,6 +29,63 @@ STEP_NAMES=[
 "EARNINGS_SHOCK","PRICE_ENERGY","PRICE_VOLUME","RVOL_PARTICIPATION","SUPPLY_ABSORPTION","DEMAND_SUPPLY_IMBALANCE","RELATIVE_STRENGTH","ENERGY_COMPRESSION","COMPRESSION_EXPANSION","WHY_NOW_CATALYST","CATALYST_REPRICING","EXTERNAL_THEME","CORPORATE_EVENT","HIDDEN_REPRICING","HISTORICAL_20DNA","LEAD_TIME","LATE_MOVE","PATH_RR","MULTI_ENGINE_FUSION","PREMARKET_RANK","LIVE_1PCT","PROGRESSION","REVERSAL_TIME_DECAY","EVENT_SHOCK_LIVE",
 "CHINA_MACRO","CNY_SHOCK","CHINA_STIMULUS","US_CREDIT","USD_REAL_YIELD","GLOBAL_VIX","GLOBAL_BANKING","ECB_POLICY","EU_UK_BONDS","US_FISCAL_TREASURY","CENTRAL_BANK_DIVERGENCE","OIL_SHIPPING","COPPER_METALS","FOOD_COMMODITIES","FREIGHT_LOGISTICS","US_AI_VALUATION","GLOBAL_PASSIVE_FLOW","TAIWAN_SEMI","DOLLAR_FUNDING","GEOPOLITICAL_TRADE_WAR"]
 FILTERS=["FRESHNESS","MATERIALITY","SURPRISE","INFORMATION_GAP","PRICE_REACTION","VOLUME_REACTION","DELIVERY_REACTION","EARNINGS_IMPACT","INSTITUTIONAL_REACTION","REMAINING_REPRICING","RISK","PATH"]
+
+def _metric_decimal(value):
+    """Parse an already-computed outcome without binary-float threshold rounding."""
+    if value is None or pd.isna(value):
+        return None
+    try:
+        result = Decimal(str(value))
+    except (InvalidOperation, TypeError, ValueError):
+        raise AssertionError(f"invalid outcome label: {value!r}")
+    if not result.is_finite():
+        raise AssertionError(f"non-finite outcome label: {value!r}")
+    return result
+
+
+def _canonical_population_metric_rows(eligible, selected):
+    """Compute all target metrics from one eligible population and its subset."""
+    keys = ["CUT_OFF", "SYMBOL"]
+    if eligible.duplicated(keys).any():
+        raise AssertionError("duplicate eligible CUT_OFF+SYMBOL keys")
+    if selected.duplicated(keys).any():
+        raise AssertionError("duplicate selected CUT_OFF+SYMBOL keys")
+    indexed = eligible.set_index(keys, drop=False)
+    selected_keys = pd.MultiIndex.from_frame(selected[keys])
+    if not selected_keys.isin(indexed.index).all():
+        raise AssertionError("selected rows outside eligible population")
+    output = []
+    for horizon, threshold in ((1, Decimal("5")), (3, Decimal("10")), (5, Decimal("20"))):
+        column = f"FUT{horizon}_HIGH_PCT"
+        eligible_values = {(str(row["CUT_OFF"]), str(row["SYMBOL"])): _metric_decimal(row[column])
+                           for _, row in eligible.iterrows()}
+        selected_values = {(str(row["CUT_OFF"]), str(row["SYMBOL"])): _metric_decimal(row[column])
+                           for _, row in selected.iterrows()}
+        for key, value in selected_values.items():
+            if value is None or eligible_values[key] is None:
+                raise AssertionError(f"selected label UNKNOWN for {key} {column}")
+            if value != eligible_values[key]:
+                raise AssertionError(f"selected label mismatch for {key} {column}")
+        valid_values = [v for v in eligible_values.values() if v is not None]
+        positives = sum(v >= threshold for v in valid_values)
+        tp = sum(v is not None and v >= threshold for v in selected_values.values())
+        n_selected = len(selected_values)
+        fp = n_selected - tp
+        fn = positives - tp
+        if fn < 0:
+            raise AssertionError("selected TP exceeds eligible positives")
+        precision = tp / n_selected if n_selected else None
+        recall = tp / positives if positives else None
+        base_rate = positives / len(valid_values) if valid_values else None
+        lift = precision / base_rate if precision is not None and base_rate else None
+        output.append({"target": f"T{int(threshold)}_H{horizon}",
+            "horizon_sessions": horizon, "threshold_pct": int(threshold),
+            "universe_rows": len(eligible_values), "valid_label_rows": len(valid_values),
+            "censored_unknown_rows": len(eligible_values) - len(valid_values),
+            "universe_positives": positives, "selected_rows": n_selected,
+            "tp": tp, "fp": fp, "fn": fn, "precision": precision,
+            "recall": recall, "base_rate": base_rate, "lift": lift})
+    return output
 
 def safe_div(a,b):
     return a/b.replace(0,np.nan)
@@ -694,15 +752,17 @@ def main():
              "ranking":"WINNER_PROBABILITY_PCTL with penalty-state adjustment",
              "probability_targets":["P5_H1","P10_H3","P20_H5"],
              "precision":{},"recall":{},"base_rate":{},"lift":{},"state_performance":{}}
-    all_by_date=df[df["DATE"].isin(pd.to_datetime(cutoffs))].copy()
-    for h,t in [(1,5),(3,10),(5,20)]:
-        key=f"T{t}_H{h}"
-        hits=int((pred[f"FUT{h}_HIGH_PCT"]>=t).sum())
-        universe=int((all_by_date[f"FUT{h}_HIGH_PCT"]>=t).sum())
-        metrics["precision"][key]=float(hits/len(pred)) if len(pred) else None
-        metrics["recall"][key]=float(hits/universe) if universe else None
-        metrics["base_rate"][key]=float(universe/len(all_by_date)) if len(all_by_date) else None
-        metrics["lift"][key]=float((hits/len(pred))/(universe/len(all_by_date))) if universe and len(all_by_date) else None
+    # Use the full eligible scored population from which Top-30 rows were selected.
+    # Raw all_by_date rows are not a valid denominator for these metrics.
+    metric_rows=_canonical_population_metric_rows(universe_pred, pred)
+    metrics["target_metrics"]=metric_rows
+    for row in metric_rows:
+        key=row["target"]
+        metrics["precision"][key]=row["precision"]
+        metrics["recall"][key]=row["recall"]
+        metrics["base_rate"][key]=row["base_rate"]
+        metrics["lift"][key]=row["lift"]
+    pd.DataFrame(metric_rows).to_csv(OUT/"walk_forward_target_metrics.csv",index=False)
     if not pred.empty:
         for state,g in pred.groupby("STATE"):
             metrics["state_performance"][state]={
