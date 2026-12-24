@@ -18,7 +18,7 @@ class EligibleUniverseAdapterTests(unittest.TestCase):
             row("C", "", "8", "25"),
             row("D", "5.0000000000000001", "9", "20"),
         ]
-        self.selected = [self.universe[0], self.universe[2]]
+        self.selected = [self.universe[0], self.universe[1]]
 
     def test_same_population_counts_and_same_table_serialization(self):
         rows = build_from_rows(self.universe, self.selected)
