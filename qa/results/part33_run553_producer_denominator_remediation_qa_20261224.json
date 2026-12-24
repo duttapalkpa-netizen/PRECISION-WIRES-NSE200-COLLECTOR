@@ -1,0 +1,108 @@
+{
+  "part": 33,
+  "date": "2026-12-24",
+  "branch": "research/part33-producer-denominator-fix",
+  "decision": "PART33_RESEARCH_BRANCH_PRODUCER_DENOMINATOR_REMEDIATION_PASS__8_OF_8_TESTS_PASS__RUN553_ELIGIBLE_REPLAY_3_OF_3__CSV_JSON_PARITY_PASS__NO_MERGE_OR_PRODUCTION_CHANGE__FULL_PIPELINE_RERUN_NOT_RUN",
+  "preflight": {
+    "ledger_blob_sha1": "03e3c905e1f950e9e97e9aaaa4e8d0d25d0c7c34",
+    "part32_report_blob_sha1": "ba9e7d5b2e198ddea081b4697e75958d0adaa94d",
+    "part32_qa_blob_sha1": "0906ac45a1b46f1ff3dbc5f90e15fc6f78ed6442"
+  },
+  "source": {
+    "original_blob_sha1": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "remediated_blob_sha1": "25beb51dfde0e9427fcec5dc5cb3334f90596d0c",
+    "tests_blob_sha1": "e06052bee9222fbacc7a7eb7e682e7ccc778e5d7",
+    "final_source_commit": "ba632ddce5d7daa59dc0136cfc6d825903b7c091",
+    "tests_commit": "b4dccd3110f93dd023ef9ca5a8def68279807e4b"
+  },
+  "run553": {
+    "workflow_run_id": 50098090645,
+    "artifact_id": 17138800063,
+    "zip_bytes": 63733200,
+    "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+    "eligible_rows": 259326,
+    "eligible_sha256": "4b7938401e0c0fc53276525f1dcc8e8e862f9dabc33f1131b05d21695d2fc0af",
+    "selected_rows": 3000,
+    "selected_sha256": "5866d5ab9357e2b3deb845138b5d3d4fdc725846d681b31469cc8637834e6227"
+  },
+  "tests": {
+    "authored": 8,
+    "passed": 8,
+    "failed": 0,
+    "status": "PASS",
+    "scope": "isolated focused regression tests"
+  },
+  "replay": {
+    "targets": [
+      {
+        "target": "T5_H1",
+        "eligible_rows": 259326,
+        "valid": 259174,
+        "unknown": 152,
+        "positives": 23307,
+        "selected": 3000,
+        "tp": 693,
+        "fp": 2307,
+        "fn": 22614,
+        "precision": 0.231,
+        "recall": 0.02973355644227056,
+        "base_rate": 0.08992800203724138,
+        "lift": 2.5687215857896772
+      },
+      {
+        "target": "T10_H3",
+        "eligible_rows": 259326,
+        "valid": 259326,
+        "unknown": 0,
+        "positives": 10209,
+        "selected": 3000,
+        "tp": 1265,
+        "fp": 1735,
+        "fn": 8944,
+        "precision": 0.4216666666666667,
+        "recall": 0.12391027524733078,
+        "base_rate": 0.039367437125471416,
+        "lift": 10.711052012929768
+      },
+      {
+        "target": "T20_H5",
+        "eligible_rows": 259326,
+        "valid": 259326,
+        "unknown": 0,
+        "positives": 2083,
+        "selected": 3000,
+        "tp": 563,
+        "fp": 2437,
+        "fn": 1520,
+        "precision": 0.18766666666666668,
+        "recall": 0.2702832453192511,
+        "base_rate": 0.008032360812259472,
+        "lift": 23.363824291886704
+      }
+    ],
+    "part58_integer_count_match": "3/3 PASS",
+    "csv_json_full_field_parity": "3/3 PASS",
+    "csv_sha256": "2a80af9d6006dc242551faf7c94f51fb1e73dad5b3b8b85a8936e38a6b1abdb1",
+    "json_sha256": "fe2d2dec98aeb7206f7f9012c6c2a3c3a8d1d4a3fb7d90d6be450382d7493621"
+  },
+  "unresolved": {
+    "full_pipeline_rerun": "NOT_RUN",
+    "historical_run553_artifact": "UNCHANGED_ORIGINAL_OUTPUT",
+    "G0_permission": "BLOCKED_NOT_ESTABLISHED",
+    "PIT_membership": "BLOCKED",
+    "historical_ISIN_continuity": "BLOCKED",
+    "session_spine_and_maturity": "BLOCKED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "stock_capture_objective": "NOT_VALIDATED",
+    "merge_or_production_integration": "NOT_AUTHORIZED"
+  },
+  "safety": {
+    "workflow_dispatch": false,
+    "nse_access": false,
+    "external_contact": false,
+    "merge": false,
+    "production_change": false,
+    "selector_or_engine_change": false,
+    "spend_inr": 0
+  }
+}
