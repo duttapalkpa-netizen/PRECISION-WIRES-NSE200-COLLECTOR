@@ -6082,3 +6082,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART29_PUBLIC_REFERENCE_CHAIN_RECONFIRMED__ORIGINAL_55276_56654_ANNEXURES_STILL_UNAVAILABLE__CORE_VALIDATION_BLOCKED_BY_G0_PIT_AND_RAW_SESSION_GAPS.
 - Next: no broad Library search or repeated URL probing. Continue only if a new exact public document identifier or permission instrument is surfaced; otherwise prioritize permission-independent static audits of existing research code and arithmetic. External NSE contact still requires separate user approval.
 - Invariants unchanged: ₹0; no paid API, synthetic data, guessed mapping, fabricated timestamp, forward-fill, date substitution, look-ahead, Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 or GCR modifications. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 108 — Part-30 Run #553 Metric-Producer Static Audit (24-Dec-2026)
+- Mandatory preflight: re-fetched current main ledger (pre-Part-30 blob SHA 8a5cf1605e81b2d1fef87d29d5013a53fbeb8c18); reused Parts 57, 58, 63, 82 and 83 and did not repeat artifact downloads, exact-decimal parsing, or data rebuilds.
+- Static source audit of pipeline/walk_forward_backtest.py blob SHA-1 d085f7a2d35a88b4c4eaba65144a429a06961b09 (Run #553 head bb9ff16e40ad2d2df855bad48f2e0d8d2567c5dd) confirms original JSON producer still calculates selected hits from pred but universe positives/base_rate from raw date-only all_by_date. The denominator-population defect remains present in this audited source blob.
+- Reused integer conservation: raw date-only rows 265,522 = eligible rows 259,326 + exclusions 6,196. Target counts: +5 H+1 valid 259,174, censored UNKNOWN 152, positives 23,307, TP/FP/FN 693/2,307/22,614; +10 H+3 valid 259,326, positives 10,209, TP/FP/FN 1,265/1,735/8,944; +20 H+5 valid 259,326, positives 2,083, TP/FP/FN 563/2,437/1,520.
+- Part-82 exact Decimal H+5 correction 563 (not superseded 568) reused. Original JSON recall/base-rate parity remains FAIL/OPEN because it uses raw cohort positives 24,428 / 10,916 / 2,227 rather than eligible positives 23,307 / 10,209 / 2,083.
+- Part-57 metric contract exists but accepts aggregate counts and is not integrated into the actual producer; Part-58 is an offline validator, not the producer. Existing Part-57 tests 4/4 PASS reused, not rerun. No source code edit or end-to-end integration performed.
+- Report: docs/RESEARCH_VERIFICATION_108_PART30_RUN553_METRIC_PRODUCER_STATIC_AUDIT_20261224.md; commit 555613d5f19b5de77890a2787d55118fbfdae5e9.
+- QA: qa/results/part30_run553_metric_producer_static_qa_20261224.json; commit 13a4ac8688d9ccf1009a90b4b722e14b0f5def4b.
+- Decision: PART30_ORIGINAL_PRODUCER_DENOMINATOR_DEFECT_STILL_PRESENT__EXACT_ELIGIBLE_COUNTS_RECONCILED__NONPRODUCTION_REMEDIATION_SPECIFIED__NO_PIPELINE_OR_PRODUCTION_CHANGE.
+- G0 permission, PIT membership/ISIN continuity, exchange-wide session spine/maturity and fixed rolling backtest remain BLOCKED/NOT_RUN; prospective 2%–20% stock-capture performance remains NOT_VALIDATED.
+- No NSE contact/download/raw processing, endpoint probing, workflow dispatch, simulation/backtest, production modification or spend. ₹0.
+- Invariants unchanged: Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2.0 and GCR.
