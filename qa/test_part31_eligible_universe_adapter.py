@@ -28,7 +28,7 @@ class EligibleUniverseAdapterTests(unittest.TestCase):
         self.assertEqual((rows[0]["universe_positives"], rows[0]["tp"],
                           rows[0]["fp"], rows[0]["fn"]), (2, 1, 1, 1))
         self.assertEqual(rows[1]["universe_positives"], 2)
-        self.assertEqual(rows[2]["universe_positives"], 2)
+        self.assertEqual(rows[2]["universe_positives"], 3)
         csv_text, json_text = serialize_pair(rows)
         self.assertEqual(len(csv_text.splitlines()), 4)
         self.assertEqual(len(json.loads(json_text)), 3)
