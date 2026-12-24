@@ -32,7 +32,7 @@ FILTERS=["FRESHNESS","MATERIALITY","SURPRISE","INFORMATION_GAP","PRICE_REACTION"
 
 def _metric_decimal(value):
     """Parse an already-computed outcome without binary-float threshold rounding."""
-    if value is None or pd.isna(value):
+    if value is None or value == "" or pd.isna(value):
         return None
     try:
         result = Decimal(str(value))
