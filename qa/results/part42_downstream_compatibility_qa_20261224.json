@@ -1,0 +1,126 @@
+{
+  "part": "Research Verification 108 Part-42",
+  "date": "2026-12-24",
+  "priority_impact": 100,
+  "branch": "research/part42-downstream-compatibility-audit-20261224",
+  "decision": "PART42_RESEARCH_ONLY_DOWNSTREAM_JSON_CSV_COMPATIBILITY_CONTRACT_PASS__17_OF_17_ISOLATED_FIXTURE_TESTS_PASS__PART31_DEPENDENCY_PRESENT_IN_PART42_BRANCH__PRODUCTION_NOT_INTEGRATED",
+  "continuity": {
+    "part41_reused": true,
+    "part40_and_run553_counts_reused": true,
+    "no_artifact_redownload": true,
+    "no_raw_session_rehash": true,
+    "no_new_market_data": true
+  },
+  "dependency": {
+    "module": "research/part31_eligible_universe_adapter.py",
+    "git_blob_sha1": "7d11f4a833cc6507aa0591706c63e16b26470c91",
+    "present_in_part42_branch": true
+  },
+  "consumers": [
+    {
+      "path": "pipeline/walk_forward_backtest.py",
+      "interface": "writes walk_forward_metrics.json and row-level CSV outputs",
+      "status": "STATIC_REVIEWED"
+    },
+    {
+      "path": "research/part57_run553_artifact_audit.py",
+      "interface": "precision/recall/base_rate target maps",
+      "status": "STATIC_REVIEWED"
+    },
+    {
+      "path": "research/part58_run553_artifact_validator.py",
+      "interface": "precision/recall/base_rate target maps",
+      "status": "STATIC_REVIEWED"
+    },
+    {
+      "path": "research/part63_run553_metric_sidecar.py",
+      "interface": "precision/recall/base_rate target maps",
+      "status": "STATIC_REVIEWED"
+    },
+    {
+      "path": "research/part69_run553_horizon_grid.py",
+      "interface": "predictions and universe CSV",
+      "status": "STATIC_REVIEWED"
+    },
+    {
+      "path": "pipeline/v11_3_cost_aware_backtest.py",
+      "interface": "walk_forward_predictions.csv",
+      "status": "STATIC_REVIEWED"
+    }
+  ],
+  "contract": {
+    "legacy_top_level_keys_preserved": true,
+    "target_map_shape_preserved": [
+      "T5_H1",
+      "T10_H3",
+      "T20_H5"
+    ],
+    "state_performance_preserved": true,
+    "unrelated_metadata_preserved": true,
+    "eligible_universe_metric_audit_additive": true,
+    "sidecars_additive": true,
+    "predictions_csv_unchanged": true,
+    "universe_csv_unchanged": true,
+    "diagnostic_and_behavioral_outputs_unchanged_by_patch_design": true
+  },
+  "tests": {
+    "part31": 8,
+    "part41": 4,
+    "part42": 5,
+    "total": 17,
+    "passed": 17,
+    "failed": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "execution": "isolated Python harness",
+    "fixture_type": "synthetic contract fixtures only",
+    "github_actions_ci": "NOT_RUN",
+    "market_data_used": false,
+    "backtest_run": false
+  },
+  "acceptance": {
+    "inspected_in_repo_interface_contract": "PASS",
+    "dependency_packaging": "PASS",
+    "real_consumer_e2e": "NOT_RUN",
+    "external_alert_consumer_inventory": "UNKNOWN_NOT_COMPLETE",
+    "production_patch_applied": false,
+    "workflow_dispatch": false,
+    "pr_or_merge": false
+  },
+  "open_gates": {
+    "G0_permission": "BLOCKED_NOT_ESTABLISHED",
+    "MII_annexures": "NOT_RETRIEVED",
+    "PIT_accepted_rows": 0,
+    "historical_ISIN_continuity": 0,
+    "canonical_raw_sessions": "198/200",
+    "January_2026_week2": "0/30_EVIDENCED",
+    "maturity": "BLOCKED_NOT_RUN",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "core_2_to_20pct_objective": "NOT_VALIDATED"
+  },
+  "safety": {
+    "NSE_contact": false,
+    "new_NSE_data": false,
+    "endpoint_or_extranet": false,
+    "raw_MII_processing": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0,
+    "synthetic_market_data": false,
+    "guessed_mapping": false,
+    "fabricated_timestamps": false,
+    "forward_fill": false,
+    "lookahead": false
+  },
+  "invariants": {
+    "Production_Selector": "UNCHANGED",
+    "RANKING_SCORE": "UNCHANGED",
+    "plus1_PRESSURE_FADE": "UNCHANGED",
+    "CORE_672": "UNCHANGED",
+    "Engines_A_to_E": "UNCHANGED",
+    "IPO_PLX_V2": "UNCHANGED",
+    "GCR": "UNCHANGED"
+  }
+}
