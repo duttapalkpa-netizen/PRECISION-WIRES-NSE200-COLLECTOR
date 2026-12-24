@@ -6121,3 +6121,19 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Run #553 original denominator defect remains OPEN; adapter integration NOT_DONE; row-level replay NOT_RUN; fixed rolling backtest BLOCKED_NOT_RUN; stock-capture objective NOT_VALIDATED.
 - No NSE contact/download, endpoint/extranet access, raw MII processing, workflow dispatch, backtest, merge, production change or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and GCR unchanged.
 - Decision: `PART39_EXACT_PART31_ADAPTER_UNIT_TESTS_8_OF_8_PASS_OFFLINE__G0_PIT_ISIN_AND_MISSING_SESSION_PROVENANCE_REMAIN_BLOCKED__NO_BACKTEST`.
+
+
+## Research Verification 108 — Part-40 (24-Dec-2026)
+- Preflight reused Part-39 branch ledger/report, Part-31 exact adapter/tests, Part-30 producer defect, and Parts 57/58/63/64/69 Run #553 evidence. No repeated raw-session rehash, Engine A–E or CORE-672 rebuild.
+- Re-downloaded only the already-retained original Run #553 workflow artifact ID `17138800063` (run `50098090645`) for the previously unexecuted row-level adapter replay. ZIP size 63,733,200 bytes; SHA-256 `b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd` exact match.
+- Exact Part-31 adapter/test Git blob SHA-1s and SHA-256s verified; exact tests 8/8 PASS. Adapter SHA-256 `bf7b1912b0ab4e141b50781cd3218cf50bf898d2a4ea317351b51988bcbc523e`; tests SHA-256 `8e8af7034020c698fe04167f13abbcedb3221169d3dede3e7a92d13cb29f66ab`.
+- Run #553 row-level replay: eligible universe 259,326 unique CUT_OFF+SYMBOL rows across 100 cutoffs; selected predictions 3,000 unique rows; selected subset and selected-label parity PASS.
+- Reconciled +5 H+1: valid 259,174, censored UNKNOWN 152, positives 23,307, TP/FP/FN 693/2,307/22,614, precision 23.10%, recall 2.97%, base rate 8.99%.
+- Reconciled +10 H+3: valid 259,326, positives 10,209, TP/FP/FN 1,265/1,735/8,944, precision 42.17%, recall 12.39%, base rate 3.94%.
+- Reconciled +20 H+5: valid 259,326, positives 2,083, TP/FP/FN 563/2,437/1,520, precision 18.77%, recall 27.03%, base rate 0.80%. Independent integer-count implementation reproduced all counts. TP+FP=3,000 and TP+FN=eligible positives for each target.
+- Corrected sidecar CSV SHA-256 `560df1dde6c803d704e507b6c36caf1396357c0935c724177ad1673b3387abdc`; JSON SHA-256 `993ae482491bb80323ac5127db7aa4205b255c09075f48b3da661716204d4f61`.
+- Original Run #553 producer denominator defect remains CONFIRMED_OPEN; sidecar is research-only and not a production fix. No production source, workflow, Engine A–E or CORE-672 modified.
+- G0 permission BLOCKED_NOT_ESTABLISHED; MII original annexures NOT_RETRIEVED; PIT rows 0; historical ISIN continuity 0; canonical sessions 198/200; January Week-2 raw evidence 0/30; maturity and fixed rolling backtest BLOCKED/NOT_RUN; core prospective stock-capture objective NOT_VALIDATED.
+- Part-40 report commit `09071579a759c371bec06c2583b8f8cf378b17cd`; QA commit `b1c046f75726d6f87c1077de95e19e8e09486ffa`; corrected CSV commit `742cbe12835a87fae734c794a886d7bbd562e58c`; corrected JSON commit `29d8ed44e99f8cc6f7aac68c44160769a108b950`.
+- Decision: `PART40_RUN553_ORIGINAL_ARTIFACT_REPLAYED_WITH_EXACT_PART31_ADAPTER__ROW_LEVEL_METRICS_INDEPENDENTLY_RECONCILED__ORIGINAL_PRODUCER_DEFECT_CONFIRMED__NO_PRODUCTION_CHANGE`.
+- No NSE contact/new NSE data acquisition, endpoint/extranet access, raw MII processing, simulation/backtest, workflow dispatch, merge, production change or spend. ₹0. All invariants unchanged. UNKNOWN is neither PASS nor FAIL.
