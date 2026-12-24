@@ -47,6 +47,9 @@
   "commits": {
     "adapter": "840aa34a5c70fdafaf189d69718cbb0716770eeb",
     "tests_initial": "b9facf3f5cc7d2ef9688cd69fbf3b085f926a6c2",
-    "tests_corrected": "765312ca49a2e18aa53983ea5a3eac46666368e4"
+    "tests_corrected": "765312ca49a2e18aa53983ea5a3eac46666368e4",
+    "adapter_blob_sha1": "7d11f4a833cc6507aa0591706c63e16b26470c91",
+    "tests_final_blob_sha1": "49bbcfd25d29b2240d4b807bc3e83ef079f0ffc7",
+    "tests_fixture_correction": "f455b01f041916a6ce8f9452b46f839389220a48"
   }
 }
