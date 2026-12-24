@@ -6096,3 +6096,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - G0 permission, PIT membership/ISIN continuity, exchange-wide session spine/maturity and fixed rolling backtest remain BLOCKED/NOT_RUN; prospective 2%–20% stock-capture performance remains NOT_VALIDATED.
 - No NSE contact/download/raw processing, endpoint probing, workflow dispatch, simulation/backtest, production modification or spend. ₹0.
 - Invariants unchanged: Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2.0 and GCR.
+
+
+## Research Verification 108 — Part-32 Isolated Adapter Tests & Run #553 Row-Level Replay (24-Dec-2026)
+- Mandatory preflight: re-read current branch Master Continuity Ledger (pre-Part-32 blob SHA-1 23b3d8c62618f604679a0c6ee2a1bb69cb318dd9), Part-31 QA, exact adapter/test source, Part-58/Part-64 accepted metrics, and immutable Run #553 artifact.
+- Reused Run #553 / workflow run ID 50098090645 / artifact #17138800063; ZIP SHA-256 b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd. Eligible universe CSV 259,326 rows; selected predictions 3,000 rows. Input CSV hashes and replay output hashes are in the Part-32 report and QA.
+- Executed all eight Part-31 isolated tests in a temporary research-only environment: 8/8 PASS. Executed row-level adapter on the Run #553 eligible universe and selected predictions using exact Decimal parsing of stored label text. Integer counts matched Part-58/Part-64 exact-decimal accepted values for all targets (3/3); same metric rows serialized to CSV/JSON with parity assertions PASS.
+- T5_H1: valid 259,174, UNKNOWN 152, positives 23,307, TP/FP/FN 693/2,307/22,614. T10_H3: valid 259,326, UNKNOWN 0, positives 10,209, TP/FP/FN 1,265/1,735/8,944. T20_H5: valid 259,326, UNKNOWN 0, positives 2,083, TP/FP/FN 563/2,437/1,520.
+- Report: docs/RESEARCH_VERIFICATION_108_PART32_ISOLATED_ADAPTER_AND_RUN553_ROW_REPLAY_20261224.md. QA: qa/results/part32_isolated_adapter_run553_replay_qa_20261224.json.
+- Part-32 decision: PART32_ISOLATED_TESTS_8_OF_8_PASS__RUN553_ELIGIBLE_ROW_REPLAY_3_OF_3_EXACT_COUNT_MATCH__CSV_JSON_PARITY_PASS__PRODUCER_DEFECT_OPEN__NO_INTEGRATION.
+- Important boundary: original Run #553 producer denominator defect remains OPEN; this research-only adapter replay does not change or certify the producer. Producer integration NOT_DONE / NOT_AUTHORIZED. G0 permission, PIT membership, historical ISIN continuity, session-spine/maturity and Fixed Rolling Backtest remain BLOCKED/NOT_RUN; stock-capture objective NOT_VALIDATED.
+- No workflow dispatch, NSE access/download, external contact, production change, merge, selector/ranking/threshold change or spend. INR 0; all core invariants unchanged.
