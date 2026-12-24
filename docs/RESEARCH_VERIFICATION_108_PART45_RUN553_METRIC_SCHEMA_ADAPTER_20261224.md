@@ -29,7 +29,7 @@ Resolve the Part-44 interoperability blocker without changing checked-in Part-58
 - Part-58 acceptance: raw_csv_structure_and_unique_keys=PASS; selected_key_and_label_join=PASS; h1_censoring_preserved=PASS; original_json_csv_metric_parity=PASS.
 
 ## SHA-256
-- Adapter source: bba2310953bc9c6e9a15c9afe476335405ef8a1cdb95504953b66318a94bbd62
+- Adapter exact Git blob SHA-1 (read-back): 94db3ebaa22541661b44c5e37ded5107c670891a
 - Adapted nested metrics JSON: d868476119196f80c2a7270c154b5834c87827793b1d05d185af593d4a5d63b6
 - Part-58 output JSON: 1c940516569c3aa2fe4db10aeea23deeaa16123405ab6845856a5769e7d71ba5
 - Part-58 output CSV: d194d374d735423f3a074190ba45b667e1f22d1feb3ca9f08de2fb8a1936ed7b
