@@ -6137,3 +6137,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Part-33 full Run #553 replay remains REUSED PASS, not rerun. Full end-to-end feature/ranking/backtest pipeline and GitHub Actions workflow dispatch NOT_RUN. No merge, production integration, NSE access, external contact or spend; ₹0.
 - G0 permission BLOCKED_NOT_ESTABLISHED; PIT membership/ISIN continuity BLOCKED; session spine/maturity BLOCKED; Fixed Rolling Backtest BLOCKED/NOT_RUN; stock-capture objective NOT_VALIDATED.
 - Decision: `PART34_METRIC_CONTRACT_HARDENING_PASS__PANDAS_NA_NULL_GUARD_FIXED__16_OF_16_TESTS_PASS__CSV_JSON_PARITY_PASS__RANKING_AND_ENGINE_INVARIANTS_UNCHANGED__FULL_PIPELINE_NOT_RUN__CORE_OBJECTIVE_NOT_VALIDATED`.
+
+
+## Research Verification 108 — Part-35 New Evidence Admissibility & Gate Audit (24-Dec-2026)
+- Mandatory preflight: re-fetched Part-34 Master Continuity Ledger blob `c4533da490d642df13bab935ea5ba0ed769a1163` (6,140 lines), Part-34 report and QA. Reused Part-34 16/16 isolated tests and Part-33 Run #553 eligible replay/parity; neither was rerun.
+- Created research-only branch `research/part35-evidence-admissibility-audit` from Part-34. No merge or production integration.
+- Bounded current-conversation inventory: two screenshots and the prior Run #553 row-level ZIP; no new raw-session CSV or permission document in that inventory.
+- Listed Library folder `/Full Bhavcopy and Security Deliverable data`: prior retained `Reports-Archives-Multiple-01022026.zip` (11,843,268 bytes) and `Reports-Archives-Multiple-08112026.zip` (8,567,501 bytes). No new CSV was present in this folder listing. Exact-name Library searches for `sec_bhavdata_full_01022026 (1).csv` and `sec_bhavdata_full_08112026 (1).csv` returned neither file. This is bounded to inspected scopes and does not claim global non-existence.
+- No new authorized downstream NSE permission basis, PIT MII vintage, cutoff-level SYMBOL+SERIES+ISIN continuity evidence, January-2026 30-file set, or exchange-wide session-spine/maturity evidence surfaced. Prior 198/200 session archive and January 0/30 states remain unchanged.
+- Gate status: G0 permission BLOCKED_NOT_ESTABLISHED; raw CSV new evidence NO_NEW_EVIDENCE_IN_INSPECTED_SCOPE; January-2026 Week-2 0/30 BLOCKED; PIT membership 0 accepted BLOCKED; historical ISIN continuity BLOCKED; session spine/maturity BLOCKED; Fixed Rolling Backtest BLOCKED/NOT_RUN; stock-capture objective NOT_VALIDATED.
+- No NSE access/download, endpoint probing, scraping, external contact, workflow dispatch, backtest, synthetic/proxy data, guessed mapping, forward-fill, production change, merge or spend. INR 0.
+- Report `docs/RESEARCH_VERIFICATION_108_PART35_NEW_EVIDENCE_ADMISSIBILITY_AUDIT_20261224.md`, commit `97ce4461210bcabc87be1b8cf467ef5d01081b4a`; QA `qa/results/part35_new_evidence_admissibility_qa_20261224.json`, commit `bdd74733795d999a528accefcb198cfcf29d84f6`.
+- Decision: `PART35_NEW_EVIDENCE_ADMISSIBILITY_AUDIT_PASS__PART34_LEDGER_AND_QA_PREFLIGHT_PASS__NO_NEW_RAW_CSV_OR_PERMISSION_BASIS_IN_INSPECTED_SCOPE__PIT_AND_MATURITY_GATES_BLOCKED__NO_BACKTEST__CORE_OBJECTIVE_NOT_VALIDATED`.
