@@ -1,0 +1,50 @@
+{
+  "part": "108,Part-52",
+  "date": "2026-12-24",
+  "branch": "research/part52-csv-json-parity",
+  "base_branch": "research/part48-offline-schema-regression",
+  "archive": {
+    "library_name": "Friend.zip",
+    "size_bytes": 19913521,
+    "sha256": "efcf335edd01ed17a6106a435c57c517f73a9b44f2bbba44ef87f42240e7708f",
+    "zip_integrity": "PASS"
+  },
+  "implementation": {
+    "adapter": "qa/part48_csv_json_parity.py",
+    "adapter_git_blob_sha1": "2fe20ef7554659851e120a0c7dfdf27cee30f1e4",
+    "adapter_sha256": "dd41f6617a019e5b59aaf883359f133efe1750332c0f17026ef78a8bb17b5f96",
+    "tests": "qa/test_part48_csv_json_parity.py",
+    "tests_git_blob_sha1": "0dc24f54fafa371c3c4a9e397934dc4091f53c5f",
+    "tests_sha256": "31e5771ced5bdeba26f1199f982569df531f3b489925bfe4258abcced8aa4a7c"
+  },
+  "execution": {
+    "command": "python -m unittest qa.test_part48_schema_contracts qa.test_part48_csv_json_parity -v",
+    "existing_part48_tests": "14/14 PASS",
+    "new_parity_tests": "4/4 PASS",
+    "total": "18/18 PASS",
+    "failures": 0,
+    "exit_code": 0,
+    "runtime_seconds": 0.318,
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "nonfatal_warning": "pandas FutureWarning in existing tracker test fixture"
+  },
+  "acceptance": {
+    "offline_adapter_unit_tests": "PASS",
+    "real_csv_json_pair_parity": "NOT_RUN",
+    "end_to_end_consumer_integration": "NOT_RUN",
+    "github_actions": "NOT_RUN",
+    "production_changes": "NOT_PERFORMED",
+    "nse_collection_or_external_send": "NOT_PERFORMED",
+    "merge_or_deployment": "NOT_PERFORMED"
+  },
+  "invariants": {
+    "production_selector_unchanged": true,
+    "ranking_score_unchanged": true,
+    "pressure_fade_unchanged": true,
+    "engines_a_to_e_unchanged": true,
+    "core_672_unchanged": true,
+    "no_market_data_fixtures": true
+  },
+  "status": "BOUNDED_OFFLINE_STEP_PASS_END_TO_END_OPEN"
+}
