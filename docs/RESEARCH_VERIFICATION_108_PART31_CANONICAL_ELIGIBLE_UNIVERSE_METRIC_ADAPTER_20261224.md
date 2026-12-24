@@ -18,7 +18,7 @@ PART31_RESEARCH_ONLY_ROW_LEVEL_METRIC_ADAPTER_CREATED__STATIC_CONTRACT_REVIEWED_
 
 ## Validation boundary
 - Static implementation review: PASS.
-- Test cases authored: 8.
+- Test cases authored: 8. Test fixture corrected so selected rows have complete forward labels; final test blob SHA-1 49bbcfd25d29b2240d4b807bc3e83ef079f0ffc7.
 - Unit-test execution: NOT_RUN in this task; no GitHub Actions workflow was dispatched. Therefore runtime test result is UNKNOWN, not PASS.
 - Integration into pipeline/walk_forward_backtest.py: NOT_DONE. The original producer's denominator defect remains open until a separately authorized integration and end-to-end validation.
 - Run #553 historical aggregate counts are not re-computed or represented as new test output. Previously reconciled counts remain as recorded in Part-30.
@@ -33,9 +33,9 @@ PART31_RESEARCH_ONLY_ROW_LEVEL_METRIC_ADAPTER_CREATED__STATIC_CONTRACT_REVIEWED_
 
 ## Git evidence
 - Branch: research/part31-canonical-metrics (created from main).
-- Adapter file commit: 840aa34a5c70fdafaf189d69718cbb0716770eeb.
+- Adapter file commit: 840aa34a5c70fdafaf189d69718cbb0716770eeb (final adapter blob SHA-1 7d11f4a833cc6507aa0591706c63e16b26470c91).
 - Initial test file commit: b9facf3f5cc7d2ef9688cd69fbf3b085f926a6c2.
-- Test expectation correction commit: 765312ca49a2e18aa53983ea5a3eac46666368e4.
+- Test expectation correction commit: 765312ca49a2e18aa53983ea5a3eac46666368e4; final fixture correction commit f455b01f041916a6ce8f9452b46f839389220a48.
 - Adapter path: research/part31_eligible_universe_adapter.py
 - Test path: qa/test_part31_eligible_universe_adapter.py
 - No branch merge or production integration.
