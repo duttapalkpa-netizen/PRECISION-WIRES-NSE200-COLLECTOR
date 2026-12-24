@@ -6040,3 +6040,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part26_date_aligned_mii_pit_isin_qa_20261224.json; commit b0ebec68dcb34b4ec73bac1cfcc261965b1d3f46.
 - Decision: PART26_DATE_ALIGNED_MII_SOURCE_SCOPE_CONFIRMED__EXISTING_SNAPSHOT_EVIDENCE_REUSED__PIT_AND_HISTORICAL_ISIN_CONTINUITY_REMAIN_BLOCKED.
 - Next: continue official-document-only MII ISO-tag field dictionary research. Any NSE acquisition requires independently established project-specific written permission and separate user authorization. Do not start Fixed Rolling Backtest until PIT/session-spine, permission and matured-label gates independently pass.
+
+
+## Research Verification 108 — Part-27 MII ISO-Tag Field-Semantics Evidence Audit (24-Dec-2026)
+- Mandatory preflight: re-fetched main ledger before Part-27 (blob SHA-1 965b2718971b00a75ca80a278d809eecb833a071; latest commit 43d9ffbf1e2c1d5b61178a22db0541f7cd4b6fd1). Reused Part-24 and Part-26; did not rerun prior symbol reconciliation or identity join.
+- Official NSE/MSD/57416 (04-Jul-2023) confirms the circular reference chain to MSD/54422, MSD/55276 (17-Jan-2023) and MSD/56654 (09-May-2023), plus compressed CM MII filename NSE_CM_security_ddmmyyyy.csv.gz and member extranet path. It does not reproduce the full ISO-tag field dictionary.
+- Official NSE/MSD/60315 confirms daily website dissemination effective 05-Feb-2024. Official NSE/MSD/67344 confirms separate NSE-only and NSE+BSE-exclusive variants and only the narrow PrtdToTrad=2 BSE-exclusive alternative-venue meaning.
+- Original primary PDF bodies/annexures for MSD/55276 and MSD/56654 were not retrieved. Secondary summaries support ISO-tag headers and proposed format enhancements, but are not accepted as replacements for NSE primary annexures. Complete 120-column header/tag mapping, datatypes, nullability, allowed values and effective dates remain UNKNOWN / NOT BUILT.
+- Generic PrtdToTrad semantics and MII DelFlg semantics remain UNKNOWN. PIT accepted rows remain 0; historical per-session ISIN continuity accepted 0; Full PIT Decision Ledger BLOCKED_NOT_BUILT; G0 project-specific NSE data-use permission BLOCKED_NOT_ESTABLISHED.
+- No NSE email/application, download, endpoint probe, member-extranet access, raw MII processing, simulation/backtest, workflow dispatch or production modification. ₹0; all invariants unchanged.
+- Report: docs/RESEARCH_VERIFICATION_108_PART27_MII_ISO_TAG_FIELD_SEMANTICS_AUDIT_20261224.md; commit 88512a4802e9d029ff379e81c8d7e6b94ee922eb.
+- QA: qa/results/part27_mii_iso_tag_field_semantics_qa_20261224.json; commit 36e72cc411d85de5a3817e98226de4dba4b63c4c.
+- Decision: PART27_ISO_TAG_STANDARDISATION_CHAIN_PARTIALLY_CORROBORATED__FULL_FIELD_DICTIONARY_NOT_VERIFIED__PIT_GATE_REMAINS_BLOCKED.
+- Next: seek original NSE-hosted 55276/56654 annexures via official public indexes only; only then construct a source-page-cited field dictionary. Do not start PIT admission or Fixed Rolling Backtest until field semantics, date-aligned source coverage, identity continuity, permission and matured-label gates independently pass.
