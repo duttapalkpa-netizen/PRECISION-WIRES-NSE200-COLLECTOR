@@ -1,0 +1,40 @@
+{
+  "part": "44",
+  "date": "2026-12-24",
+  "priority_impact": 100,
+  "run_id": 50098090645,
+  "artifact_id": 17138800063,
+  "artifact_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "zip_integrity": "PASS",
+  "source_blobs": {
+    "part57": "ada85e952c40e3a4bbc19bf7fcb7de22eb68f4ba",
+    "part58": "a5eece05649c5c8268ad2de80ce0f65ff2da9706",
+    "part63": "214fda2c3d564e925fd7e49dcd6e755469a8cf01"
+  },
+  "part57": {
+    "execution": "PASS",
+    "eligible_metric_parity": "FAIL_OPEN",
+    "output_sha256": "8e791bd96f6de4e0dfbf510b37434f3909339f2bde2e3a7fb759ee784b8883be"
+  },
+  "part58": {
+    "execution": "PASS",
+    "eligible_metric_parity": "FAIL_OPEN",
+    "output_json_sha256": "96a40072683b4b9425a36487005d8e69846647ab30ef90a7aae78fa88062c0fb",
+    "output_csv_sha256": "465c1826794dcadab99e28c832483e6e6c5364352fd0c98f0466e87067461602",
+    "reader_schema": "nested_metric_maps"
+  },
+  "part63": {
+    "execution": "PASS",
+    "canonical_csv_json_parity": "PASS",
+    "output_csv_sha256": "560df1dde6c803d704e507b6c36caf1396357c0935c724177ad1673b3387abdc",
+    "output_json_sha256": "993ae482491bb80323ac5127db7aa4205b255c09075f48b3da661716204d4f61",
+    "manifest_sha256": "e4355eeeb920ae97569a31e5865762435d2b9d13474d85e902df6d0177f6c471",
+    "reader_schema": "three_row_array"
+  },
+  "cross_reader_interoperability": "BLOCKED_NOT_PASS",
+  "production_modified": false,
+  "workflow_dispatch": false,
+  "merge": false,
+  "spend_inr": 0,
+  "next_action": "offline adapter contract Part-63 row-array to Part-58 nested metric maps; rerun all 9 metric-target parity checks"
+}
