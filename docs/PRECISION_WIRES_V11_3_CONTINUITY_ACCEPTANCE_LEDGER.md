@@ -5383,3 +5383,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part56_authorization_boundary_qa_20261224.json; commit 28debaf2ae1475cbb786b5c643d890b5b4b50c44.
 - Documentation-only: code edits 0; test edits 0; tests 0; workflows 0; backtests 0; NSE requests/downloads/processing 0; external contact 0; spend ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged.
 - Decision: PART56_AUTHORIZATION_BOUNDARY_RECORDED__TEST_EXECUTION_NOT_AUTHORIZED__NSE_USE_PIT_ISIN_AND_MATURED_METRIC_GATES_REMAIN_BLOCKED.
+
+
+### Research Verification 107 — Part-57 official NSE MII public-route audit (24-Dec-2026)
+- Mandatory preflight: re-read Part-56 updated ledger; reused Part-55 raw byte/SHA-256/DATE1 200/200 and retained-calendar 200/200 PASS without rerunning.
+- Official NSE/MSD/60315 (19-Jan-2024) confirms daily website dissemination of CM MII security file NSE_CM_security_ddmmyyyy.csv.gz through All Reports, effective 05-Feb-2024. The current NSE All Reports page lists CM - MII - Security File (.gz) (NSE Listed securities). NSE/MSD/67344 distinguishes public website display from member extranet files and NSE-only versus NSE+BSE-exclusive variants.
+- Official public route existence is PASS only. Historical date-aligned MII payload bytes/receipts/publication timestamps/SHA-256 for 09-Feb, 27-Feb, 15-Apr and 02-Nov 2026 remain NOT_ESTABLISHED/BLOCKED; MII DelFlg semantics UNKNOWN; downstream retention/simulation-use permission UNRESOLVED.
+- PIT active/eligible membership accepted 0; historical session-level ISIN continuity accepted 0; matured H+1/H+3 same-population metrics NOT_ACCEPTED; Fixed Rolling Backtest BLOCKED/NOT RUN; validated 2%–20% candidates 0.
+- Report: docs/RESEARCH_VERIFICATION_107_PART57_OFFICIAL_MII_PUBLIC_ROUTE_AUDIT_20261224.md; commit 65a465ab8887721ab718d0b238e044aa08d3666e.
+- QA: qa/results/part57_official_mii_public_route_qa_20261224.json; commit b4cc1b7d88cc7fc272ac8a00def2bedeb72fa19e.
+- No download/API request/data processing/external contact/code or test edit/workflow/backtest; spend ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged.
+- Decision: PART57_OFFICIAL_PUBLIC_MII_ROUTE_CONFIRMED__HISTORICAL_PAYLOAD_PROVENANCE_AND_DOWNSTREAM_USE_PERMISSION_REMAIN_UNRESOLVED__PIT_ISIN_AND_BACKTEST_BLOCKED.
