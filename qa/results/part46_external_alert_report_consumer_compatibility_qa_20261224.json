@@ -1,0 +1,42 @@
+{
+  "part": "108/46",
+  "date": "2026-12-24",
+  "priority_impact": 100,
+  "decision": "PART46_STATIC_PRODUCER_CONTRACT_FINDINGS_RECORDED__DOWNSTREAM_CONSUMER_INVENTORY_INCOMPLETE__RUNTIME_COMPATIBILITY_AND_OUTPUT_PARITY_BLOCKED",
+  "continuity_preflight": {
+    "ledger_path": "docs/PRECISION_WIRES_V11_3_CONTINUITY_ACCEPTANCE_LEDGER.md",
+    "ledger_blob_sha1": "2e97705ade56d8f0ba1cba3c86c46711b7291153",
+    "ledger_header_last_reconciled": "2026-12-20",
+    "part45_report_located_on_default_branch": false
+  },
+  "source_audit": {
+    "path": "pipeline/walk_forward_backtest.py",
+    "blob_sha1": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "denominator_population_mismatch": "FAIL_OPEN",
+    "metrics_ci_fields": "NOT_PRESENT_IN_INSPECTED_METRICS_OBJECT"
+  },
+  "acceptance": {
+    "consumer_inventory": "BLOCKED_INCOMPLETE",
+    "per_consumer_schema_matrix": "NOT_DONE",
+    "unknown_and_denominator_contract": "BLOCKED",
+    "json_csv_markdown_parity": "NOT_RUN_UNKNOWN",
+    "render_compatibility": "NOT_RUN_UNKNOWN",
+    "offline_contract_tests": "NOT_RUN"
+  },
+  "safety": {
+    "workflow_dispatch": false,
+    "external_send": false,
+    "main_branch_write": false,
+    "production_change": false,
+    "deployment": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  }
+}
