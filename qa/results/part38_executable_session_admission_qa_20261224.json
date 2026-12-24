@@ -1,0 +1,90 @@
+{
+  "part": 38,
+  "date": "2026-12-24",
+  "priority": 100,
+  "branch": "research/part38-executable-session-admission-validator",
+  "decision": "PART38_EXECUTABLE_FAIL_CLOSED_VALIDATOR_ADDED__13_OF_13_ISOLATED_TESTS_PASS__PART36_SUNDAY_ONLY_REJECTION_CORRECTED_TO_BLOCKED_UNKNOWN__8_OF_8_PRODUCTION_INVARIANT_FILES_UNCHANGED__NO_BACKTEST__CORE_OBJECTIVE_NOT_VALIDATED",
+  "preflight": {
+    "part37_ledger_blob_sha1": "de1ed469873288fdcd8cd9ff88ecb859051e6931",
+    "part37_report_blob_sha1": "a5020bdb03de262c868345107bbdc2266f5bbe96",
+    "part37_qa_blob_sha1": "3cb6c3885e56422d27dd25820cc32eac932a37d6",
+    "part36_member_hash_and_structural_qa": "REUSED_NOT_RERUN"
+  },
+  "special_session_correction": {
+    "source_evidence": "qa/results/part29_special_session_source_evidence_20261216.json",
+    "sessions": [
+      {
+        "date": "2026-02-01",
+        "circular": "NSE/CMTR/72349",
+        "circular_date": "2026-01-16",
+        "official_session": "PASS"
+      },
+      {
+        "date": "2026-11-08",
+        "circular": "NSE/CMTR/76941",
+        "circular_date": "2026-10-19",
+        "official_session": "PASS"
+      }
+    ],
+    "prior_part29_raw_archive_status": "0_OF_2_IN_OLD_200_FILE_ARCHIVE",
+    "later_part31_part36_supplied_archive_members": "2_OF_2_HASHED_AND_STRUCTURALLY_QA_PASS",
+    "current_provenance": "UNKNOWN",
+    "current_admission": "BLOCKED_UNKNOWN_NOT_ELIGIBLE",
+    "correction": "Sunday alone is not a rejection condition where exact-date official NSE CM special-live-session circular is verified."
+  },
+  "validator": {
+    "path": "research/part38_session_admission.py",
+    "test_path": "tests/research/test_part38_session_admission.py",
+    "decision_logic": "FAIL=REJECT_QUARANTINE; MISSING=BLOCKED_UNKNOWN; ALL_PASS=ELIGIBLE",
+    "strict_iso_date": true,
+    "weekend_special_session_circular_required": true
+  },
+  "tests": {
+    "cases": 13,
+    "pass": 13,
+    "fail": 0,
+    "execution": "ISOLATED_PYTHON_HARNESS",
+    "github_actions_ci": false,
+    "full_repo_suite": false
+  },
+  "invariant_audit": {
+    "compared_to": "research/part37-fail-closed-session-admission-contract",
+    "files": [
+      "pipeline/final_selection.py",
+      "pipeline/v11_3_abcd_e.py",
+      "pipeline/diagnostics_672.py",
+      "pipeline/risk_modifier.py",
+      "pipeline/forward_label_v2.py",
+      "pipeline/ipo_plx_v2.py",
+      "pipeline/walk_forward_backtest.py",
+      "pipeline/v11_3_cost_aware_backtest.py"
+    ],
+    "unchanged": 8,
+    "changed": 0
+  },
+  "gates": {
+    "official_special_sessions": "PASS_2_OF_2",
+    "raw_member_integrity_and_structure": "PASS_REUSED",
+    "source_provenance": "UNKNOWN",
+    "PIT_membership": "BLOCKED_0_ACCEPTED",
+    "ISIN_continuity": "BLOCKED",
+    "G0_permission": "BLOCKED_NOT_ESTABLISHED",
+    "session_spine_maturity": "BLOCKED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "core_objective": "NOT_VALIDATED"
+  },
+  "actions": {
+    "NSE_access": false,
+    "download": false,
+    "external_contact": false,
+    "date_relabel": false,
+    "synthetic_data": false,
+    "forward_fill": false,
+    "label_generation": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0
+  }
+}
