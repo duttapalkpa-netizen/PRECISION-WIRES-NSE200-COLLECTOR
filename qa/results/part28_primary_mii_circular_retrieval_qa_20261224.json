@@ -1,0 +1,60 @@
+{
+  "part": "Research Verification 108 Part-28",
+  "date": "2026-12-24",
+  "priority_score": 100,
+  "decision": "PART28_PRIMARY_55276_56654_ANNEXURES_NOT_RETRIEVED__OFFICIAL_CHAIN_AND_SCOPE_RECONFIRMED__SCHEMA_AND_PIT_GATES_REMAIN_BLOCKED",
+  "preflight": {
+    "master_ledger_blob_sha1_before_part28": "be384b2240159d141345d1b1894ca8ee98ab6f4e",
+    "latest_main_commit_before_part28": "2434d2f417d7a195a5be6029a088354dfb19a4fa",
+    "part27_report_and_qa_reused": true,
+    "prior_identity_joins_repeated": false
+  },
+  "sources": {
+    "nse_msd_54422_primary": "CONFIRMED",
+    "nse_msd_57416_primary": "CONFIRMED",
+    "nse_msd_60315_primary": "CONFIRMED",
+    "nse_public_forms_formats_page": "CONFIRMED",
+    "nse_public_circular_index_inspected": true,
+    "nse_msd_55276_original_annexure": "NOT_RETRIEVED",
+    "nse_msd_56654_original_annexure": "NOT_RETRIEVED",
+    "later_udiff_used_as_mii_schema_substitute": false,
+    "secondary_summaries_used_as_primary_evidence": false
+  },
+  "gates": {
+    "full_120_column_mii_schema": "UNKNOWN_NOT_BUILT",
+    "ordinal_iso_tag_mapping": "UNKNOWN",
+    "datatype_width_nullability_allowed_values": "UNKNOWN",
+    "effective_date_version_matrix": "UNKNOWN",
+    "generic_prtdtotrad_semantics": "UNKNOWN",
+    "mii_delflg_semantics": "UNKNOWN",
+    "pit_accepted_rows": 0,
+    "historical_isin_continuity_accepted": 0,
+    "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "project_specific_nse_permission": "BLOCKED_NOT_ESTABLISHED",
+    "nse_dependent_backtest": "BLOCKED"
+  },
+  "prohibited_actions_not_performed": [
+    "NSE_email_or_application",
+    "NSE_download",
+    "endpoint_probe_or_enumeration",
+    "member_extranet_access",
+    "raw_mii_processing",
+    "simulation_or_backtest",
+    "workflow_dispatch",
+    "production_change"
+  ],
+  "spend_inr": 0,
+  "invariants": {
+    "synthetic_data": false,
+    "guessed_mapping": false,
+    "fabricated_timestamps": false,
+    "forward_fill": false,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  }
+}
