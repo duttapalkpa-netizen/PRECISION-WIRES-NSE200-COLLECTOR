@@ -1,0 +1,95 @@
+{
+  "part": "Research Verification 108 Part-30",
+  "date": "2026-12-24",
+  "priority_score": 100,
+  "decision": "PART30_ORIGINAL_PRODUCER_DENOMINATOR_DEFECT_STILL_PRESENT__EXACT_ELIGIBLE_COUNTS_RECONCILED__NONPRODUCTION_REMEDIATION_SPECIFIED__NO_PIPELINE_OR_PRODUCTION_CHANGE",
+  "preflight": {
+    "master_ledger_blob_sha1_before_part30": "8a5cf1605e81b2d1fef87d29d5013a53fbeb8c18",
+    "part57_58_63_82_83_reused": true,
+    "duplicate_artifact_download_or_data_reprocessing": false
+  },
+  "source_audit": {
+    "path": "pipeline/walk_forward_backtest.py",
+    "blob_sha1": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "run553_head": "bb9ff16e40ad2d2df855bad48f2e0d8d2567c5dd",
+    "defect": "selected_hits_from_pred_but_universe_positives_and_base_rate_from_raw_date_only_all_by_date",
+    "defect_status": "CONFIRMED_STILL_PRESENT_IN_AUDITED_SOURCE_BLOB"
+  },
+  "population": {
+    "raw_date_only_rows": 265522,
+    "eligible_universe_rows": 259326,
+    "excluded_rows": 6196,
+    "conservation": "265522=259326+6196"
+  },
+  "targets": [
+    {
+      "target": "T5_H1",
+      "valid_rows": 259174,
+      "censored_unknown": 152,
+      "eligible_positives": 23307,
+      "selected": 3000,
+      "tp": 693,
+      "fp": 2307,
+      "fn": 22614
+    },
+    {
+      "target": "T10_H3",
+      "valid_rows": 259326,
+      "censored_unknown": 0,
+      "eligible_positives": 10209,
+      "selected": 3000,
+      "tp": 1265,
+      "fp": 1735,
+      "fn": 8944
+    },
+    {
+      "target": "T20_H5",
+      "valid_rows": 259326,
+      "censored_unknown": 0,
+      "eligible_positives": 2083,
+      "selected": 3000,
+      "tp": 563,
+      "fp": 2437,
+      "fn": 1520
+    }
+  ],
+  "existing_utilities": {
+    "part57_metric_contract": "EXISTS_NOT_INTEGRATED",
+    "part58_offline_validator": "EXISTS_NOT_PRODUCER",
+    "part57_focused_tests": "4_OF_4_PASS_REUSED_NOT_RERUN"
+  },
+  "gates": {
+    "original_json_recall_base_rate_parity": "FAIL_OPEN",
+    "producer_integration": "NOT_DONE",
+    "pit_isin_continuity": "BLOCKED",
+    "permission_g0": "BLOCKED_NOT_ESTABLISHED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "prospective_2_to_20_stock_capture": "NOT_VALIDATED"
+  },
+  "actions_not_performed": [
+    "raw_market_data_download_or_processing",
+    "artifact_zip_redownload",
+    "nse_contact_or_application",
+    "endpoint_probe_or_member_extranet",
+    "source_pipeline_code_edit",
+    "workflow_dispatch",
+    "simulation_or_backtest",
+    "production_change"
+  ],
+  "spend_inr": 0,
+  "invariants": {
+    "synthetic_data": false,
+    "guessed_mapping": false,
+    "fabricated_timestamps": false,
+    "forward_fill": false,
+    "date_substitution": false,
+    "lookahead": false,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  }
+}
