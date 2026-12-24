@@ -1,0 +1,31 @@
+{
+  "part": 56,
+  "date_ist": "2026-12-24",
+  "branch": "research-only/part56-authorization-boundary-audit",
+  "base_commit": "357cccfc06d8a7b2c6f26f5f469efd2e20ff0f3a",
+  "scope": "authorization-boundary inventory only",
+  "checks": {
+    "part14_part26_test_only_authorization": "NOT_ESTABLISHED_NOT_AUTHORIZED",
+    "nse_downstream_use_permission": "UNRESOLVED_BLOCKED",
+    "raw_file_integrity_200_of_200": "REUSED_PASS_NOT_RERUN",
+    "retained_calendar_match_200_of_200": "REUSED_PASS_NOT_RERUN",
+    "pit_active_eligible_membership_accepted": 0,
+    "historical_session_isin_continuity_accepted": 0,
+    "mii_delflg_semantics": "UNKNOWN",
+    "matured_h1_h3_h5_same_population_metrics": "NOT_ACCEPTED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "qualified_2_to_20_percent_candidates": 0
+  },
+  "execution": {
+    "code_edits": 0,
+    "test_edits": 0,
+    "tests_executed": 0,
+    "workflow_dispatches": 0,
+    "backtests": 0,
+    "nse_requests_downloads_processing": 0,
+    "external_contact": 0,
+    "spend_inr": 0
+  },
+  "invariants_unchanged": true,
+  "decision": "PART56_AUTHORIZATION_BOUNDARY_RECORDED__TEST_EXECUTION_NOT_AUTHORIZED__NSE_USE_PIT_ISIN_AND_MATURED_METRIC_GATES_REMAIN_BLOCKED"
+}
