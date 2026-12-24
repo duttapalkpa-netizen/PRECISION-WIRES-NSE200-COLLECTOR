@@ -46,21 +46,20 @@ def _metric_decimal(value):
 def _canonical_population_metric_rows(eligible, selected):
     """Compute all target metrics from one eligible population and its subset."""
     keys = ["CUT_OFF", "SYMBOL"]
-    if eligible.duplicated(keys).any():
+    eligible_keys = list(zip(eligible["CUT_OFF"].astype(str), eligible["SYMBOL"].astype(str)))
+    selected_keys = list(zip(selected["CUT_OFF"].astype(str), selected["SYMBOL"].astype(str)))
+    if len(set(eligible_keys)) != len(eligible_keys):
         raise AssertionError("duplicate eligible CUT_OFF+SYMBOL keys")
-    if selected.duplicated(keys).any():
+    if len(set(selected_keys)) != len(selected_keys):
         raise AssertionError("duplicate selected CUT_OFF+SYMBOL keys")
-    indexed = eligible.set_index(keys, drop=False)
-    selected_keys = pd.MultiIndex.from_frame(selected[keys])
-    if not selected_keys.isin(indexed.index).all():
+    eligible_key_set = set(eligible_keys)
+    if any(key not in eligible_key_set for key in selected_keys):
         raise AssertionError("selected rows outside eligible population")
     output = []
     for horizon, threshold in ((1, Decimal("5")), (3, Decimal("10")), (5, Decimal("20"))):
         column = f"FUT{horizon}_HIGH_PCT"
-        eligible_values = {(str(row["CUT_OFF"]), str(row["SYMBOL"])): _metric_decimal(row[column])
-                           for _, row in eligible.iterrows()}
-        selected_values = {(str(row["CUT_OFF"]), str(row["SYMBOL"])): _metric_decimal(row[column])
-                           for _, row in selected.iterrows()}
+        eligible_values = dict(zip(eligible_keys, map(_metric_decimal, eligible[column].tolist())))
+        selected_values = dict(zip(selected_keys, map(_metric_decimal, selected[column].tolist())))
         for key, value in selected_values.items():
             if value is None or eligible_values[key] is None:
                 raise AssertionError(f"selected label UNKNOWN for {key} {column}")
