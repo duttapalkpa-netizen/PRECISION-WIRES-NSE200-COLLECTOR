@@ -1,0 +1,90 @@
+{
+  "part": 32,
+  "date": "2026-12-24",
+  "branch": "research/part31-canonical-metrics",
+  "decision": "PART32_ISOLATED_TESTS_8_OF_8_PASS__RUN553_ELIGIBLE_ROW_REPLAY_3_OF_3_EXACT_COUNT_MATCH__CSV_JSON_PARITY_PASS__PRODUCER_DEFECT_OPEN__NO_INTEGRATION",
+  "preflight": {
+    "ledger_blob_sha1": "23b3d8c62618f604679a0c6ee2a1bb69cb318dd9",
+    "part31_qa_blob_sha1": "376edf421208ca7c9511feebfe9cc0bc9d33ca86",
+    "adapter_blob_sha1": "7d11f4a833cc6507aa0591706c63e16b26470c91",
+    "tests_blob_sha1": "49bbcfd25d29b2240d4b807bc3e83ef079f0ffc7"
+  },
+  "run553": {
+    "workflow_run_id": 50098090645,
+    "head_sha": "bb9ff16e40ad2d2df855bad48f2e0d8d2567c5dd",
+    "artifact_id": 17138800063,
+    "artifact_name": "precision-wires-adaptive-553",
+    "zip_bytes": 63733200,
+    "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd"
+  },
+  "tests": {
+    "environment": "isolated temporary Python environment",
+    "authored": 8,
+    "passed": 8,
+    "failed": 0,
+    "status": "PASS"
+  },
+  "replay": {
+    "universe_rows": 259326,
+    "selected_rows": 3000,
+    "targets": [
+      {
+        "target": "T5_H1",
+        "valid": 259174,
+        "unknown": 152,
+        "positives": 23307,
+        "tp": 693,
+        "fp": 2307,
+        "fn": 22614
+      },
+      {
+        "target": "T10_H3",
+        "valid": 259326,
+        "unknown": 0,
+        "positives": 10209,
+        "tp": 1265,
+        "fp": 1735,
+        "fn": 8944
+      },
+      {
+        "target": "T20_H5",
+        "valid": 259326,
+        "unknown": 0,
+        "positives": 2083,
+        "tp": 563,
+        "fp": 2437,
+        "fn": 1520
+      }
+    ],
+    "exact_decimal_label_parse": true,
+    "selected_subset_and_label_parity": "PASS",
+    "part58_integer_count_match": "3/3 PASS",
+    "csv_json_rows": "3/3 PASS",
+    "input_hashes": {
+      "eligible_csv": "4b7938401e0c0fc53276525f1dcc8e8e862f9dabc33f1131b05d21695d2fc0af",
+      "selected_csv": "5866d5ab9357e2b3deb845138b5d3d4fdc725846d681b31469cc8637834e6227"
+    },
+    "output_hashes": {
+      "csv": "560df1dde6c803d704e507b6c36caf1396357c0935c724177ad1673b3387abdc",
+      "json": "bb1e31e2ce38fb581df20206e004178aa5c0c5403bbd9e0408eb8dfb4d03d9c2"
+    }
+  },
+  "unresolved": {
+    "original_producer_denominator_defect": "OPEN",
+    "producer_integration": "NOT_DONE_NOT_AUTHORIZED",
+    "G0_permission": "BLOCKED_NOT_ESTABLISHED",
+    "PIT_membership": "BLOCKED",
+    "historical_ISIN_continuity": "BLOCKED",
+    "session_spine_and_maturity": "BLOCKED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "stock_capture_objective": "NOT_VALIDATED"
+  },
+  "safety": {
+    "workflow_dispatch": false,
+    "nse_access": false,
+    "external_contact": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0
+  }
+}
