@@ -6096,3 +6096,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - G0 permission, PIT membership/ISIN continuity, exchange-wide session spine/maturity and fixed rolling backtest remain BLOCKED/NOT_RUN; prospective 2%–20% stock-capture performance remains NOT_VALIDATED.
 - No NSE contact/download/raw processing, endpoint probing, workflow dispatch, simulation/backtest, production modification or spend. ₹0.
 - Invariants unchanged: Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2.0 and GCR.
+
+
+## Research Verification 108 — Part-31 Canonical Eligible-Universe Metric Adapter (24-Dec-2026)
+- Mandatory preflight: fetched current main ledger (pre-Part-31 blob SHA-1 23b3d8c62618f604679a0c6ee2a1bb69cb318dd9); reused Part-30 producer defect audit and Parts 57/58/82/83 artifacts. No repeated ZIP download, data rebuild or aggregate recount.
+- Created isolated branch `research/part31-canonical-metrics`; no main-branch pipeline or production code modification.
+- Added `research/part31_eligible_universe_adapter.py`: row-level CUT_OFF+SYMBOL unique-key validation, selected-subset and selected-label parity, Decimal >= threshold semantics for T5_H1/T10_H3/T20_H5, censored UNKNOWN preservation, same eligible-population denominators, TP/FP/FN conservation, and same canonical rows serialized to CSV/JSON.
+- Added eight unit tests in `qa/test_part31_eligible_universe_adapter.py`; fixtures are tiny unit tests, not market observations. Static contract review PASS; unit-test execution NOT_RUN; runtime result UNKNOWN. No workflow dispatch.
+- Adapter final blob SHA-1 7d11f4a833cc6507aa0591706c63e16b26470c91; test final blob SHA-1 49bbcfd25d29b2240d4b807bc3e83ef079f0ffc7. Final fixture correction commit f455b01f041916a6ce8f9452b46f839389220a48.
+- Part-31 report: `docs/RESEARCH_VERIFICATION_108_PART31_CANONICAL_ELIGIBLE_UNIVERSE_METRIC_ADAPTER_20261224.md`; commit 0453fa55bd732f9f49e8fcd1b0d8bcad411615a6; final read-back blob SHA-1 8c317eed1e7900869347b7a2f8c31dcb9817f59f.
+- Part-31 QA: `qa/results/part31_canonical_eligible_universe_metric_qa_20261224.json`; commit 8936899bcd3be1a30b0e85c26b460a1dd886064c; final read-back blob SHA-1 376edf421208ca7c9511feebfe9cc0bc9d33ca86.
+- Decision: PART31_RESEARCH_ONLY_ROW_LEVEL_METRIC_ADAPTER_CREATED__STATIC_CONTRACT_REVIEWED__UNIT_TEST_EXECUTION_NOT_RUN__PRODUCER_INTEGRATION_NOT_AUTHORIZED.
+- Original Run #553 producer denominator defect remains OPEN; adapter is not integrated and no Run #553 row-level replay was run. G0 permission, PIT membership, historical ISIN continuity, session spine/maturity, fixed rolling backtest remain BLOCKED/NOT_RUN; stock-capture objective NOT_VALIDATED.
+- No NSE contact/application/download, endpoint probe, member-extranet access, raw MII processing, simulation/backtest, workflow dispatch, production modification, branch merge or spend. ₹0. All production/engine invariants unchanged.
