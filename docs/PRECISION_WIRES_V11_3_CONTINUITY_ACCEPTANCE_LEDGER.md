@@ -6027,3 +6027,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Part-24 QA: qa/results/part24_official_mii_pit_field_semantics_qa_20261224.json; commit 4f0188da6c0c522551bd72a4550a0521b6d8b4ec.
 - Decision: PART24_OFFICIAL_MII_DAILY_DISSEMINATION_CONFIRMED__BSE_EXCLUSIVE_VALUE_2_SCOPE_CLARIFIED__GENERIC_PIT_STATUS_SEMANTICS_UNRESOLVED.
 - ₹0; Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 108 — Part-26 Date-Aligned MII Security Master / PIT / ISIN Evidence Audit (24-Dec-2026)
+- Mandatory preflight: fetched current main ledger before Part-26 (blob SHA-1 eb660d72ec75b24723f54ef58a98969766a3ba68; main HEAD 7fe9bbd96f982b26e7f5fa180a9ab2a4b61a902c); reused Part-24 report/QA, legacy Page-26 three-snapshot audit, and Part-34 20-Nov identity-anchor results. PASS work was not rerun.
+- Official public source scope confirmed: NSE/MSD/60315 documents daily website dissemination of NSE_CM_security_ddmmyyyy.csv.gz via All Reports; NSE/MSD/67344 distinguishes NSE-only and NSE+BSE-exclusive MII report variants sharing the dated basename. PrtdToTrad=2 is confirmed only for BSE-exclusive alternative-venue scope. Generic PrtdToTrad and MII DelFlg semantics remain UNKNOWN.
+- Reused legacy Page-26 evidence: 08-Nov NSE-only 38,397×120; 08-Nov NSE+BSE-exclusive 48,038×120; 09-Nov NSE-only 38,415×120; 14/18 consistent identities, four UNKNOWN (SETFGOLD, SETFNIF50, SETFNIFBK, SETFNN50). No rerun.
+- Reused Part-34 20-Nov anchor: 48,153×120, 48,153 unique symbol+series keys; historical panel 3,001 EQ symbols; exact symbol+series join 2,958 with nonblank ISIN; 43 unmatched. This is a single-date identity anchor, not a 200-session PIT membership series or proof of historical ISIN continuity.
+- All 200 date-aligned MII variants are not evidenced in Library/repository; PIT accepted rows remain 0; historical per-session ISIN continuity accepted 0; Full PIT Decision Ledger BLOCKED_NOT_BUILT. MII DelFlg semantics UNKNOWN. G0 project-specific NSE data-use permission BLOCKED_NOT_ESTABLISHED.
+- No NSE email/application, download, endpoint probe, raw MII processing, workflow dispatch, simulation/backtest, or production change. ₹0; all invariants unchanged.
+- Report: docs/RESEARCH_VERIFICATION_108_PART26_DATE_ALIGNED_MII_PIT_ISIN_AUDIT_20261224.md; commit 0c281afee79952dfe0c2b6c97415a775cae756af.
+- QA: qa/results/part26_date_aligned_mii_pit_isin_qa_20261224.json; commit b0ebec68dcb34b4ec73bac1cfcc261965b1d3f46.
+- Decision: PART26_DATE_ALIGNED_MII_SOURCE_SCOPE_CONFIRMED__EXISTING_SNAPSHOT_EVIDENCE_REUSED__PIT_AND_HISTORICAL_ISIN_CONTINUITY_REMAIN_BLOCKED.
+- Next: continue official-document-only MII ISO-tag field dictionary research. Any NSE acquisition requires independently established project-specific written permission and separate user authorization. Do not start Fixed Rolling Backtest until PIT/session-spine, permission and matured-label gates independently pass.
