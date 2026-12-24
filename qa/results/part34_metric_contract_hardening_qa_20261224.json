@@ -1,0 +1,68 @@
+{
+  "part": 34,
+  "date": "2026-12-24",
+  "branch": "research/part34-metric-contract-hardening",
+  "decision": "PART34_METRIC_CONTRACT_HARDENING_PASS__PANDAS_NA_NULL_GUARD_FIXED__16_OF_16_TESTS_PASS__CSV_JSON_PARITY_PASS__RANKING_AND_ENGINE_INVARIANTS_UNCHANGED__FULL_PIPELINE_NOT_RUN__CORE_OBJECTIVE_NOT_VALIDATED",
+  "preflight": {
+    "part33_ledger_blob_sha1": "32bd5ac47d277a72ea8e901f8641abf3262f18a5",
+    "part33_report_blob_sha1": "ddf480f8fb35d3551faf0202f169e15f232ce7ec",
+    "part33_source_blob_sha1": "25beb51dfde0e9427fcec5dc5cb3334f90596d0c"
+  },
+  "source": {
+    "part34_source_blob_sha1": "c2e4a5033ce6f4f29624ca3d40ad205b82833fae",
+    "part34_test_blob_sha1": "da71a5bfb11cbbf7798bb1b05620f6369d388554",
+    "source_commit": "b332aede2fb1b52297a9feb58cfa0c52bd8076cb",
+    "test_commit": "ed01f856aac8d55523d6f14e1a50f954beb16d17"
+  },
+  "tests": {
+    "authored": 16,
+    "passed": 16,
+    "failed": 0,
+    "errors": 0,
+    "status": "PASS",
+    "execution": "isolated Python; exact fetched helper and test source"
+  },
+  "invariant_audit": {
+    "part33_to_part34_commits_ahead": 3,
+    "behind": 0,
+    "changed_files": 2,
+    "pipeline_source_insertions": 1,
+    "pipeline_source_deletions": 1,
+    "ranking_score_block_identical": true,
+    "step_names_identical": true,
+    "filters_identical": true,
+    "feature_ablation_identical": true,
+    "state_transition_identical": true,
+    "transition_features_identical": true,
+    "engine_A_to_E_files_changed": false,
+    "production_selector_files_changed": false,
+    "core672_changed": false,
+    "pressure_fade_changed": false,
+    "ipo_plx_changed": false,
+    "gcr_files_changed": false,
+    "raw_date_only_denominator_present": false
+  },
+  "reused": {
+    "part33_run553_full_replay": "PASS_REUSED_NOT_RERUN",
+    "part33_csv_json_full_replay_parity": "PASS_REUSED_NOT_RERUN"
+  },
+  "unresolved": {
+    "full_pipeline_rerun": "NOT_RUN",
+    "workflow_dispatch": "NOT_RUN",
+    "G0_permission": "BLOCKED_NOT_ESTABLISHED",
+    "PIT_membership": "BLOCKED",
+    "historical_ISIN_continuity": "BLOCKED",
+    "session_spine_and_maturity": "BLOCKED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "stock_capture_objective": "NOT_VALIDATED",
+    "merge_or_production_integration": "NOT_AUTHORIZED"
+  },
+  "safety": {
+    "nse_access": false,
+    "external_contact": false,
+    "workflow_dispatch": false,
+    "merge": false,
+    "production_change": false,
+    "spend_inr": 0
+  }
+}
