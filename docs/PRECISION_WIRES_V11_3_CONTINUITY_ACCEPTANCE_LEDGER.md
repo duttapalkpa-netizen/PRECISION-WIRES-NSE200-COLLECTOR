@@ -6176,3 +6176,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - No NSE access/download, external contact, date relabel, synthetic data, forward-fill, label generation, backtest, workflow dispatch, production change, merge or spend. INR 0.
 - Report `docs/RESEARCH_VERIFICATION_108_PART37_FAIL_CLOSED_SESSION_ADMISSION_CONTRACT_20261224.md`; QA `qa/results/part37_fail_closed_session_admission_qa_20261224.json`.
 - Decision: `PART37_FAIL_CLOSED_SESSION_ADMISSION_CONTRACT_DOCUMENTED__12_OF_12_DECISION_CASES_PASS__PART36_SUNDAY_FILES_QUARANTINED__NO_PRODUCTION_CODE_CHANGE__NO_BACKTEST__CORE_OBJECTIVE_NOT_VALIDATED`.
+
+
+## Research Verification 108 — Part-38 Executable Session Admission Validator & Special-Session Correction (24-Dec-2026)
+- Mandatory preflight: re-fetched Part-37 ledger blob `de1ed469873288fdcd8cd9ff88ecb859051e6931`, report blob `a5020bdb03de262c868345107bbdc2266f5bbe96`, and QA blob `3cb6c3885e56422d27dd25820cc32eac932a37d6`. Part-36 raw archive/member structural checks reused, not rerun.
+- Created isolated research branch `research/part38-executable-session-admission-validator`; added `research/part38_session_admission.py` and `tests/research/test_part38_session_admission.py`.
+- Critical correction: Part-29 official NSE circular registry confirms 01-Feb-2026 (NSE/CMTR/72349, 16-Jan-2026) and 08-Nov-2026 (NSE/CMTR/76941, 19-Oct-2026) were Capital Market special live sessions. Part-36's Sunday-only SESSION_DATE_FAIL and Part-37's weekday-only coarse rejection are superseded. Sunday alone is not a rejection reason.
+- Part-29 initially recorded 0/2 raw files in its earlier 200-file archive; Part-31/36 later recovered user-supplied archive members with SHA-256 and structural QA PASS. Provenance/publication vintage remains UNKNOWN. Current classification of both files: official session PASS; byte/structure PASS (reused); provenance UNKNOWN; PIT/ISIN/G0/maturity BLOCKED; therefore BLOCKED_UNKNOWN / NOT ELIGIBLE, not rejected solely due Sunday.
+- Validator enforces strict ISO DATE1, filename/date parity, recomputed SHA-256, archive integrity, provenance, exact-date official NSE HTTPS Capital Market circular, session identity, schema, duplicate keys, OHLC, PIT, ISIN, permission and matured horizons. FAIL => REJECT_QUARANTINE; missing => BLOCKED_UNKNOWN; only all PASS => ELIGIBLE.
+- Isolated Python adversarial harness: 13/13 PASS. Not a GitHub Actions run or full repository suite.
+- Part-37→Part-38 Git tree comparison: 8/8 production/invariant pipeline files have identical blob SHAs (final selector, Engine A–E module, CORE-672 diagnostics, risk modifier, forward labels, IPO-PLX V2, walk-forward and cost-aware backtest). No production changes.
+- G0 permission BLOCKED_NOT_ESTABLISHED; PIT 0 accepted BLOCKED; ISIN continuity BLOCKED; session spine/maturity BLOCKED; Fixed Rolling Backtest BLOCKED/NOT_RUN; core objective NOT_VALIDATED.
+- No NSE access/download, external contact, date relabel, synthetic data, forward-fill, label generation, backtest, workflow dispatch, production change, merge or spend. INR 0.
+- Report `docs/RESEARCH_VERIFICATION_108_PART38_EXECUTABLE_SESSION_ADMISSION_VALIDATOR_20261224.md`; QA `qa/results/part38_executable_session_admission_qa_20261224.json`.
+- Decision: `PART38_EXECUTABLE_FAIL_CLOSED_VALIDATOR_ADDED__13_OF_13_ISOLATED_TESTS_PASS__PART36_SUNDAY_ONLY_REJECTION_CORRECTED_TO_BLOCKED_UNKNOWN__8_OF_8_PRODUCTION_INVARIANT_FILES_UNCHANGED__NO_BACKTEST__CORE_OBJECTIVE_NOT_VALIDATED`.
