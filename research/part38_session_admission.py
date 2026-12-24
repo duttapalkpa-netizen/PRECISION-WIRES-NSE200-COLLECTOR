@@ -31,7 +31,7 @@ def evaluate_admission(raw: bytes, evidence: dict) -> dict:
 
     date_value = evidence.get("date1")
     try:
-        parsed = date.fromisoformat(date_value) if isinstance(date_value, str) and re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", date_value) else None
+        parsed = date.fromisoformat(date_value) if isinstance(date_value, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", date_value) else None
     except ValueError:
         parsed = None
     gates["date1"] = "PASS" if parsed else ("FAIL" if date_value else "BLOCKED")
