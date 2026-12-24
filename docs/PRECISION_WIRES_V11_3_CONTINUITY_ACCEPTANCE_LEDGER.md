@@ -6053,3 +6053,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part27_mii_iso_tag_field_semantics_qa_20261224.json; commit 36e72cc411d85de5a3817e98226de4dba4b63c4c.
 - Decision: PART27_ISO_TAG_STANDARDISATION_CHAIN_PARTIALLY_CORROBORATED__FULL_FIELD_DICTIONARY_NOT_VERIFIED__PIT_GATE_REMAINS_BLOCKED.
 - Next: seek original NSE-hosted 55276/56654 annexures via official public indexes only; only then construct a source-page-cited field dictionary. Do not start PIT admission or Fixed Rolling Backtest until field semantics, date-aligned source coverage, identity continuity, permission and matured-label gates independently pass.
+
+
+## Research Verification 108 — Part-28 Primary MII Circular Retrieval & Schema Evidence Boundary (24-Dec-2026)
+- Mandatory preflight: re-fetched current main ledger (pre-Part-28 blob SHA be384b2240159d141345d1b1894ca8ee98ab6f4e) and re-read Part-27 report/QA. Reused Parts 24, 26 and 27; did not repeat prior symbol reconciliation or identity joins.
+- Bounded official-public-source audit inspected NSE/MSD/54422 (14-Nov-2022), NSE/MSD/57416 (04-Jul-2023), NSE/MSD/60315 (19-Jan-2024), NSE public Forms & Formats and circular-index pages. NSE/MSD/54422 establishes predecessor context; 57416 cites 55276 and 56654; 60315 confirms later daily website dissemination.
+- Original NSE/MSD/55276 (17-Jan-2023) and NSE/MSD/56654 (09-May-2023) primary PDFs/annexures were not retrieved in inspectable form. Direct archive document locations returned inaccessible browser retrieval responses; this is not proof that the documents do not exist. Later UDiFF files and secondary legal summaries were not substituted for the legacy MII Security Master annexures.
+- Complete 120-column MII schema, ordinal-to-ISO-tag mapping, datatypes/width/nullability/allowed values/effective-date matrix remain UNKNOWN / NOT_BUILT. Generic PrtdToTrad and MII DelFlg semantics remain UNKNOWN.
+- PIT accepted rows 0; historical per-session ISIN continuity accepted 0; Full PIT Decision Ledger BLOCKED_NOT_BUILT; project-specific NSE permission G0 BLOCKED_NOT_ESTABLISHED; NSE-dependent simulation/backtest BLOCKED.
+- No NSE email/application, external contact, market-data download, raw MII processing, endpoint probing/enumeration, member-extranet access, scraping, simulation/backtest, workflow dispatch or production change. Spend ₹0.
+- Report: docs/RESEARCH_VERIFICATION_108_PART28_PRIMARY_MII_CIRCULAR_RETRIEVAL_AUDIT_20261224.md; commit 5cd50594e41e8a86c2bc915d7796aca4c70453ee.
+- QA: qa/results/part28_primary_mii_circular_retrieval_qa_20261224.json; commit b75b7fcffaa8a56563788b22454f1b5dfebe4066.
+- Decision: PART28_PRIMARY_55276_56654_ANNEXURES_NOT_RETRIEVED__OFFICIAL_CHAIN_AND_SCOPE_RECONFIRMED__SCHEMA_AND_PIT_GATES_REMAIN_BLOCKED.
+- Next: continue official-public-index retrieval only if a directly inspectable primary annexure becomes available; then build page-cited field dictionary. No PIT admission or Fixed Rolling Backtest until permission, date-aligned coverage, field semantics, identity continuity and matured-label gates independently pass.
+- Invariants unchanged: INR 0; no synthetic data, guessed mapping, fabricated timestamps, forward-fill, look-ahead, Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 or GCR modifications. UNKNOWN is neither PASS nor FAIL.
