@@ -1,0 +1,52 @@
+{
+  "part": 31,
+  "date": "2026-12-24",
+  "branch": "research/part31-canonical-metrics",
+  "decision": "PART31_RESEARCH_ONLY_ROW_LEVEL_METRIC_ADAPTER_CREATED__STATIC_CONTRACT_REVIEWED__UNIT_TEST_EXECUTION_NOT_RUN__PRODUCER_INTEGRATION_NOT_AUTHORIZED",
+  "preflight": {
+    "master_ledger_blob_sha1": "23b3d8c62618f604679a0c6ee2a1bb69cb318dd9",
+    "part30_reused": true,
+    "part57_part58_part82_part83_reused": true,
+    "duplicate_artifact_download": false
+  },
+  "implementation": {
+    "adapter_path": "research/part31_eligible_universe_adapter.py",
+    "test_path": "qa/test_part31_eligible_universe_adapter.py",
+    "test_cases_authored": 8,
+    "decimal_thresholds": "PASS_STATIC_REVIEW",
+    "duplicate_composite_keys": "FAIL_CLOSED",
+    "selected_subset_and_label_parity": "FAIL_CLOSED",
+    "censored_labels": "UNKNOWN_NOT_NEGATIVE",
+    "same_population_denominators": "PASS_STATIC_REVIEW",
+    "same_table_csv_json_serialization": "PASS_STATIC_REVIEW"
+  },
+  "validation": {
+    "static_review": "PASS",
+    "unit_tests": "NOT_RUN",
+    "runtime_test_result": "UNKNOWN",
+    "producer_integration": "NOT_DONE",
+    "run553_row_level_replay": "NOT_RUN",
+    "original_producer_denominator_defect": "OPEN"
+  },
+  "project_gates": {
+    "G0_permission": "BLOCKED_NOT_ESTABLISHED",
+    "PIT_membership": "BLOCKED",
+    "historical_ISIN_continuity": "BLOCKED",
+    "session_spine_and_maturity": "BLOCKED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "stock_capture_objective": "NOT_VALIDATED"
+  },
+  "safety": {
+    "nse_contact_or_download": false,
+    "endpoint_or_extranet_access": false,
+    "raw_mii_processing": false,
+    "workflow_dispatch": false,
+    "production_change_or_merge": false,
+    "spend_inr": 0
+  },
+  "commits": {
+    "adapter": "840aa34a5c70fdafaf189d69718cbb0716770eeb",
+    "tests_initial": "b9facf3f5cc7d2ef9688cd69fbf3b085f926a6c2",
+    "tests_corrected": "765312ca49a2e18aa53983ea5a3eac46666368e4"
+  }
+}
