@@ -6109,3 +6109,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART31_RESEARCH_ONLY_ROW_LEVEL_METRIC_ADAPTER_CREATED__STATIC_CONTRACT_REVIEWED__UNIT_TEST_EXECUTION_NOT_RUN__PRODUCER_INTEGRATION_NOT_AUTHORIZED.
 - Original Run #553 producer denominator defect remains OPEN; adapter is not integrated and no Run #553 row-level replay was run. G0 permission, PIT membership, historical ISIN continuity, session spine/maturity, fixed rolling backtest remain BLOCKED/NOT_RUN; stock-capture objective NOT_VALIDATED.
 - No NSE contact/application/download, endpoint probe, member-extranet access, raw MII processing, simulation/backtest, workflow dispatch, production modification, branch merge or spend. ₹0. All production/engine invariants unchanged.
+
+
+## Nightly Rotation Review — 24-Dec-2026 (22:00 IST)
+- Read current main ledger through Research Verification 108 Part-31. Reused Part-30 exact eligible-universe denominator audit and Part-31 isolated canonical metric adapter; no repeated data rebuild or workflow dispatch.
+- Current public search: 24-Dec market summary is secondary-only; full official NSE EQ final CM UDiFF Bhavcopy/MII/delivery package and 24-Dec morning point-in-time decision ledger were not verified in this run. Full-universe winner/missed-winner audit BLOCKED; all capture denominators/rates UNKNOWN.
+- V11.4 remains NOT_VALIDATED: Part-30 confirms original Run #553 producer denominator-population defect; Part-31 adapter static contract only, unit tests NOT_RUN and producer integration NOT_AUTHORIZED. V11.3 UNKNOWN/NOT_AUTHORIZED. GCR PAUSED/BLOCKED and untouched.
+- 23-Dec alert H+1 is due 24-Dec, but original alert row artifact and accepted raw EOD reconciliation were unavailable; prior five candidates remain outcome UNKNOWN/PENDING. H+3/H+5 immature.
+- Public secondary market summary reports Nifty 50 -0.96%, 983 advances/1,621 declines/35 unchanged; movers include JUBLINGREA, GMDCLTD, TVSELECT, JBMA, RIR, OLECTRA and FINEORG. Discovery leads only; no official source chronology, ISIN/PIT, delivery, circuit or cause attribution accepted.
+- Next regular session assessed as 28-Dec after 25-Dec Christmas and weekend; official calendar file not retained in this review, so calendar evidence is secondary.
+- PW-LSN-20261223-001/-002 remain OPEN, NOT_RUN; Part-30 denominator defect remains OPEN; no duplicate lesson and no new lesson from secondary movers. Part-31 adapter acceptance test is next bounded task, pending authorization.
+- Report: docs/NIGHTLY_ROTATION_BACKTEST_RESEARCH_REVIEW_20261224.md; isolated branch research/nightly-review-20261224; report commit 583a5fda06a0581482b3818eb44fa727b8a141ae. SHA-256 NOT_COMPUTED; no hash-integrity PASS claimed.
+- Acceptance: PARTIAL/BLOCKED; no validation PASS, no performance metrics admitted, no production/selector/engine changes.
