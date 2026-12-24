@@ -1,0 +1,48 @@
+{
+  "part": "108/49",
+  "date": "2026-12-24",
+  "branch": "research/part49-regression-execution-readiness",
+  "status": "SOURCE_AND_ENVIRONMENT_RECHECK_COMPLETE_RUNTIME_NOT_RUN",
+  "source_blobs": {
+    "main_ledger": "2e97705ade56d8f0ba1cba3c86c46711b7291153",
+    "part48_report": "1c029327f239402c908708f588412ec6206b1eb2",
+    "part48_tests": "5850c57db64c1ec7153c9bb0b98b00fa49dfa92d",
+    "part48_qa": "664114bd61cdfbfec1a269184b58a07b66e82ee9",
+    "tracker": "d211c32d2781c3523a78d5c8b53faa1993c5a0a8"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "repository_checkout": "UNAVAILABLE"
+  },
+  "checks": {
+    "continuity_preflight": "PASS",
+    "source_hash_retrieval": "PASS",
+    "static_re_review_of_14_tests": "STATIC_PASS",
+    "runtime_unittest": "NOT_RUN",
+    "runtime_exit_code": "NOT_AVAILABLE",
+    "stdout_stderr": "NOT_AVAILABLE",
+    "csv_json_parity": "NOT_IMPLEMENTED_NOT_RUN"
+  },
+  "prior_checkout_error": "Could not resolve host github.com",
+  "exact_command": "python -m unittest qa.test_part48_schema_contracts -v",
+  "next_action": "Part-50 obtain authorized local/offline checkout, verify exact blobs, execute unittest and capture evidence; then implement and run CSV/JSON parity test.",
+  "safety": {
+    "spend_inr": 0,
+    "nse_download": false,
+    "workflow_dispatch": false,
+    "external_send": false,
+    "main_write": false,
+    "merge": false,
+    "deployment": false
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  }
+}
