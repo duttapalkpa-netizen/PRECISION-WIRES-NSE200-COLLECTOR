@@ -1,0 +1,45 @@
+{
+  "part": "108/51",
+  "date": "2026-12-24",
+  "branch": "research/part51-offline-checkout-blocker",
+  "status": "BLOCKER_REPRODUCED_OFFLINE_SOURCE_REQUIRED_RUNTIME_NOT_RUN",
+  "prior_evidence": {
+    "main_ledger_sha1": "2e97705ade56d8f0ba1cba3c86c46711b7291153",
+    "part50_report_sha1": "5b9ccbfe10cd0911d2ae4e9517a0e8d6db1addf8",
+    "part50_qa_sha1": "a9bed44c78ecbbe19aea836f1ef4bd0f70e82dd6"
+  },
+  "pinned_source_blob_sha1": {
+    "test": "5850c57db64c1ec7153c9bb0b98b00fa49dfa92d",
+    "tracker": "d211c32d2781c3523a78d5c8b53faa1993c5a0a8",
+    "hidden_winner": "13b2e3df3630602fc47828fcdee61c675c382cde",
+    "selector_experiment": "6711e7fe6bac90c6e9865ad3cff6d64138256c1d"
+  },
+  "checks": {
+    "continuity": "PASS",
+    "github_text_reads": "PASS",
+    "local_checkout": "BLOCKED_DNS",
+    "offline_archive_attached": false,
+    "unittest": "NOT_RUN",
+    "runtime_output": "NOT_AVAILABLE",
+    "csv_json_parity": "NOT_IMPLEMENTED_NOT_RUN"
+  },
+  "required_user_handoff": "Attach ZIP/full offline checkout of research/part48-offline-schema-regression. Then verify hashes, execute unittest offline, capture output/exit code, and implement/run CSV-JSON parity.",
+  "safety": {
+    "spend_inr": 0,
+    "nse_download": false,
+    "workflow_dispatch": false,
+    "external_send": false,
+    "main_write": false,
+    "merge": false,
+    "deployment": false
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  }
+}
