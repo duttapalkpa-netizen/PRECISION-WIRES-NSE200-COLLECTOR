@@ -6193,3 +6193,12 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Reader interoperability BLOCKED/NOT_PASS: Part-63 JSON is a three-row array while Part-58 expects nested metric maps. Adapter contract not implemented or claimed. Next: isolated adapter and nine metric-target parity checks, then external consumer inventory.
 - V11.3 OHLC replay NOT_RUN; no verified OHLC bars. No production change, CI dispatch, PR/merge/deployment, NSE contact/acquisition, or spend. ₹0.
 - Report: docs/RESEARCH_VERIFICATION_108_PART44_RUN553_DOWNSTREAM_CONSUMER_EXECUTION_20261224.md; QA: qa/results/part44_run553_downstream_consumer_qa_20261224.json.
+
+
+## Continuation 108 — Part-45: Part-63 to Part-58 schema adapter (24-Dec-2026)
+- Resolved Part-44's specific JSON contract mismatch using a research-only fail-closed adapter; exact Part-63 row-array JSON is transformed to Part-58 nested metric maps. No consumer/production script modified.
+- Re-ran exact Part-58 against immutable Run #553 universe/prediction CSVs and adapted corrected metrics. Structural/key/label checks PASS; selected join 3,000/3,000; H+1 152 censored UNKNOWN preserved; Precision/Recall/Base Rate × 3 targets = 9/9 parity PASS.
+- Negative tests reject missing target and count-conservation corruption; deterministic serialization PASS.
+- Adapter source SHA-256 bba2310953bc9c6e9a15c9afe476335405ef8a1cdb95504953b66318a94bbd62; adapted JSON d868476119196f80c2a7270c154b5834c87827793b1d05d185af593d4a5d63b6; Part-58 output JSON 1c940516569c3aa2fe4db10aeea23deeaa16123405ab6845856a5769e7d71ba5; CSV d194d374d735423f3a074190ba45b667e1f22d1feb3ca9f08de2fb8a1936ed7b.
+- This closes only the specific Part-63→Part-58 schema gap; external alert/report consumer inventory remains incomplete/UNKNOWN. V11.3 OHLC replay NOT_RUN pending independently verified OHLC bars. No production patch, workflow dispatch, PR/merge/deployment, NSE acquisition/contact, or spend; ₹0.
+- Report: docs/RESEARCH_VERIFICATION_108_PART45_RUN553_METRIC_SCHEMA_ADAPTER_20261224.md; QA: qa/results/part45_run553_schema_adapter_qa_20261224.json; adapter: research/part45_part63_to_part58_schema_adapter.py.
