@@ -6109,3 +6109,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART31_RESEARCH_ONLY_ROW_LEVEL_METRIC_ADAPTER_CREATED__STATIC_CONTRACT_REVIEWED__UNIT_TEST_EXECUTION_NOT_RUN__PRODUCER_INTEGRATION_NOT_AUTHORIZED.
 - Original Run #553 producer denominator defect remains OPEN; adapter is not integrated and no Run #553 row-level replay was run. G0 permission, PIT membership, historical ISIN continuity, session spine/maturity, fixed rolling backtest remain BLOCKED/NOT_RUN; stock-capture objective NOT_VALIDATED.
 - No NSE contact/application/download, endpoint probe, member-extranet access, raw MII processing, simulation/backtest, workflow dispatch, production modification, branch merge or spend. ₹0. All production/engine invariants unchanged.
+
+
+## Research Verification 108 — Part-39 (24-Dec-2026)
+- Isolated branch: `research/part39-offline-metric-validation-20261224`; based on main HEAD `e39e5026f4ace578cac128bef335536722b5ae1a`.
+- Re-read Part-23, Part-29, Part-31 report/QA. Reused prior evidence; no duplicate raw rehash, identity join, or Run #553 aggregate recount.
+- Exact Part-31 adapter and test Git blob SHA-1s independently matched: adapter `7d11f4a833cc6507aa0591706c63e16b26470c91`; tests `49bbcfd25d29b2240d4b807bc3e83ef079f0ffc7`.
+- Offline isolated unittest: 8/8 PASS, 0 FAIL, process exit 0. SHA-256 adapter `bf7b1912b0ab4e141b50781cd3218cf50bf898d2a4ea317351b51988bcbc523e`; tests `8e8af7034020c698fe04167f13abbcedb3221169d3dede3e7a92d13cb29f66ab`. Tiny unit fixtures only; no market data.
+- Part-39 report commit `612ad87ad0878853841f735d3dedd95fc5a54431`; QA commit `131d65879913fb232265d3a1d1a4fa4ae417d0a3`.
+- Four gates unchanged: G0 `BLOCKED_NOT_ESTABLISHED`; original MSD/55276 and MSD/56654 annexures `NOT_RETRIEVED`; PIT accepted rows 0; historical per-session ISIN continuity accepted 0; canonical Feb–Nov raw sessions 198/200 (missing 2026-02-01 and 2026-11-08); January Week-2 2026 raw sessions 0/30 evidenced.
+- Run #553 original denominator defect remains OPEN; adapter integration NOT_DONE; row-level replay NOT_RUN; fixed rolling backtest BLOCKED_NOT_RUN; stock-capture objective NOT_VALIDATED.
+- No NSE contact/download, endpoint/extranet access, raw MII processing, workflow dispatch, backtest, merge, production change or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and GCR unchanged.
+- Decision: `PART39_EXACT_PART31_ADAPTER_UNIT_TESTS_8_OF_8_PASS_OFFLINE__G0_PIT_ISIN_AND_MISSING_SESSION_PROVENANCE_REMAIN_BLOCKED__NO_BACKTEST`.
