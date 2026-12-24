@@ -1,0 +1,48 @@
+{
+  "part": "45",
+  "date": "2026-12-24",
+  "priority_impact": 100,
+  "decision": "PART45_OFFLINE_PART63_TO_PART58_SCHEMA_ADAPTER_PASS__NINE_OF_NINE_METRIC_PARITY_CHECKS_PASS__FAIL_CLOSED_NEGATIVE_TESTS_PASS__NO_PRODUCTION_CHANGE",
+  "run_id": 50098090645,
+  "artifact_id": 17138800063,
+  "artifact_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "source_blobs": {
+    "part58": "a5eece05649c5c8268ad2de80ce0f65ff2da9706",
+    "part63": "214fda2c3d564e925fd7e49dcd6e755469a8cf01"
+  },
+  "adapter_sha256": "bba2310953bc9c6e9a15c9afe476335405ef8a1cdb95504953b66318a94bbd62",
+  "adapted_json_sha256": "d868476119196f80c2a7270c154b5834c87827793b1d05d185af593d4a5d63b6",
+  "part58_output_json_sha256": "1c940516569c3aa2fe4db10aeea23deeaa16123405ab6845856a5769e7d71ba5",
+  "part58_output_csv_sha256": "d194d374d735423f3a074190ba45b667e1f22d1feb3ca9f08de2fb8a1936ed7b",
+  "parity": {
+    "precision": {
+      "T5_H1": true,
+      "T10_H3": true,
+      "T20_H5": true
+    },
+    "recall": {
+      "T5_H1": true,
+      "T10_H3": true,
+      "T20_H5": true
+    },
+    "base_rate": {
+      "T5_H1": true,
+      "T10_H3": true,
+      "T20_H5": true
+    }
+  },
+  "parity_checks_passed": 9,
+  "parity_checks_total": 9,
+  "selected_join": "3000/3000",
+  "h1_censored_unknown": 152,
+  "negative_tests": {
+    "missing_target_rejected": "PASS",
+    "count_conservation_corruption_rejected": "PASS",
+    "deterministic_serialization": "PASS"
+  },
+  "production_modified": false,
+  "workflow_dispatch": false,
+  "merge": false,
+  "spend_inr": 0,
+  "remaining": "External consumer inventory and V11.3 verified OHLC replay remain open."
+}
