@@ -6152,3 +6152,9 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: `PART41_RESEARCH_ONLY_PRODUCER_BOUNDARY_IMPLEMENTED__4_OF_4_UNIT_TESTS_PASS__RUN553_ORIGINAL_ARTIFACT_INTEGRATION_PASS__PRODUCTION_PATCH_NOT_APPLIED`.
 - G0 permission BLOCKED_NOT_ESTABLISHED; MII annexures NOT_RETRIEVED; PIT accepted rows 0; historical ISIN continuity 0; canonical raw sessions 198/200; Jan-2026 Week-2 raw evidence 0/30; maturity/fixed rolling backtest BLOCKED/NOT_RUN; prospective 2%–20% stock-capture objective NOT_VALIDATED.
 - No NSE contact/new data acquisition, endpoint/extranet access, raw MII processing, production change, workflow dispatch, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2.0 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+### Part-41 final artifact read-back / exact-byte commit addendum
+- Exact Part-31 adapter newline-terminated bytes restored and verified: blob SHA-1 `7d11f4a833cc6507aa0591706c63e16b26470c91`.
+- Final artifact commits after byte-preserving read-back: adapter `0386d9ca61e6899dc6ca8ac35ebd6be6178becae`; Part-41 helper `94d34879429adce46dc2ee25696392a83b835de3`; tests `f9884a8399477556d783cabe7f5ebc665440ff88`; integration runner `757565c4dc9163c7a27a308eb0c713b57e685c48`; patch proposal `c515442a63464c6b84cbe67a98d2189e6c199a4e`; report `763aaf2ffc8aed3680bb9adf6e238a2560997c97`; QA `3e3c0f089247e989fc94b5acc0cf8a960ef4e60a`; integration result `696e4d834d7dc09f17bc623f0b742527f9eac156`; unit log `795f8ec1e9615267a065cef0b7478816f27b1b9b`; SHA-256 manifest `eb211ebe194bc16a5538f138875b5ee864d644da`.
+- Final continuity ledger Part-41 update supersedes the earlier Part-41 ledger append; current ledger commit is recorded by the latest branch tip after this addendum.
