@@ -42,6 +42,9 @@ class Part38AdmissionTests(unittest.TestCase):
  def test_missing_provenance_blocks(self):
   x={**BASE,"provenance_verified":None}
   self.assertEqual(evaluate_admission(RAW,x)["status"],"BLOCKED_UNKNOWN")
+ def test_non_iso_date_format_rejects(self):
+  x={**BASE,"date1":"20260201"}
+  self.assertEqual(evaluate_admission(RAW,x)["status"],"REJECT_QUARANTINE")
  def test_filename_date_mismatch_rejects(self):
   x={**BASE,"filename_date":"2026-02-02"}
   self.assertEqual(evaluate_admission(RAW,x)["status"],"REJECT_QUARANTINE")
