@@ -1,0 +1,105 @@
+{
+  "part": 36,
+  "date": "2026-12-24",
+  "branch": "research/part36-sunday-session-raw-csv-audit",
+  "decision": "PART36_ARCHIVE_MEMBER_EXTRACTION_AND_STRUCTURAL_QA_PASS__BOTH_CSV_SESSION_DATES_FAIL_SUNDAY_ADMISSIBILITY__FILES_SAVED_TO_LIBRARY__NO_DATE_RELABELLING__NO_BACKTEST__CORE_OBJECTIVE_NOT_VALIDATED",
+  "preflight": {
+    "part35_ledger_blob_sha1": "d74c1e8f75fbfc6d4b4103f8d5e000ab44026a31",
+    "part35_ledger_lines": 6152,
+    "part35_report_blob_sha1": "cb9eb4494efab58de10b4ffe5d54852036751c50",
+    "part35_qa_blob_sha1": "f67add9a36584e069e814c5cc259132c8ced108f"
+  },
+  "archives": [
+    {
+      "date": "2026-02-01",
+      "archive": "Reports-Archives-Multiple-01022026.zip",
+      "archive_bytes": 11843268,
+      "archive_sha256": "f2c56354374feb02ee1c0d4244f4eae46f05da377e485d0511aa140e36b515ac",
+      "member": "sec_bhavdata_full_01022026.csv",
+      "member_bytes": 349303,
+      "member_crc32": "ada4f9aa",
+      "member_sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "rows": 3079,
+      "unique_symbols": 3078,
+      "unique_symbol_series": 3079,
+      "duplicate_symbol_series_keys": 0,
+      "date1": "01-Feb-2026",
+      "weekday": "Sunday",
+      "missing_required": 0,
+      "ohlc_invalid_rows": 0,
+      "structure": "PASS",
+      "session_admissibility": "FAIL"
+    },
+    {
+      "date": "2026-11-08",
+      "archive": "Reports-Archives-Multiple-08112026.zip",
+      "archive_bytes": 8567501,
+      "archive_sha256": "d42e556338b128885046a2fec04558e4520e936fb59a9f8e46ecee1207584d2e",
+      "member": "sec_bhavdata_full_08112026.csv",
+      "member_bytes": 387893,
+      "member_crc32": "59796508",
+      "member_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "rows": 3474,
+      "unique_symbols": 3474,
+      "unique_symbol_series": 3474,
+      "duplicate_symbol_series_keys": 0,
+      "date1": "08-Nov-2026",
+      "weekday": "Sunday",
+      "missing_required": 0,
+      "ohlc_invalid_rows": 0,
+      "structure": "PASS",
+      "session_admissibility": "FAIL"
+    }
+  ],
+  "schema": [
+    "SYMBOL",
+    "SERIES",
+    "DATE1",
+    "PREV_CLOSE",
+    "OPEN_PRICE",
+    "HIGH_PRICE",
+    "LOW_PRICE",
+    "LAST_PRICE",
+    "CLOSE_PRICE",
+    "AVG_PRICE",
+    "TTL_TRD_QNTY",
+    "TURNOVER_LACS",
+    "NO_OF_TRADES",
+    "DELIV_QTY",
+    "DELIV_PER"
+  ],
+  "library_saves": [
+    {
+      "path": "/Full Bhavcopy and Security Deliverable data/sec_bhavdata_full_01022026.csv",
+      "status": "SUCCEEDED",
+      "library_file_id": "libfile_a5baba807ff08191b165806b35b701e1"
+    },
+    {
+      "path": "/Full Bhavcopy and Security Deliverable data/sec_bhavdata_full_08112026.csv",
+      "status": "SUCCEEDED",
+      "library_file_id": "libfile_5d330b869e4081919aaeab21645c387d"
+    }
+  ],
+  "gates": {
+    "original_provenance": "UNKNOWN",
+    "NSE_permission": "BLOCKED_NOT_ESTABLISHED",
+    "PIT_membership": "BLOCKED_0_ACCEPTED",
+    "ISIN_continuity": "BLOCKED",
+    "session_spine_maturity": "BLOCKED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "stock_capture_objective": "NOT_VALIDATED"
+  },
+  "actions": {
+    "NSE_access": false,
+    "download": false,
+    "external_contact": false,
+    "date_relabel": false,
+    "synthetic_data": false,
+    "forward_fill": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0
+  }
+}
