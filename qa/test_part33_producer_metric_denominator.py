@@ -1,4 +1,6 @@
 import unittest
+import json
+from io import StringIO
 import pandas as pd
 from pipeline.walk_forward_backtest import (
     _canonical_population_metric_rows,
@@ -86,6 +88,23 @@ class ProducerMetricContractTests(unittest.TestCase):
     def test_malformed_decimal_is_rejected(self):
         with self.assertRaises(AssertionError):
             _metric_decimal("not-a-number")
+
+    def test_csv_json_metric_row_parity(self):
+        out = _canonical_population_metric_rows(self.universe, self.selected)
+        csv_text = pd.DataFrame(out).to_csv(index=False)
+        csv_rows = pd.read_csv(StringIO(csv_text))
+        json_rows = json.loads(json.dumps(out))
+        self.assertEqual(csv_rows["target"].tolist(), [x["target"] for x in json_rows])
+        self.assertEqual(list(csv_rows.columns), list(json_rows[0].keys()))
+        for index, json_row in enumerate(json_rows):
+            for key, expected in json_row.items():
+                actual = csv_rows.iloc[index][key]
+                if expected is None:
+                    self.assertTrue(pd.isna(actual), msg=f"{key} null parity")
+                elif isinstance(expected, float):
+                    self.assertAlmostEqual(float(actual), expected, places=14, msg=f"{key} float parity")
+                else:
+                    self.assertEqual(actual, expected, msg=f"{key} parity")
 
     def test_count_conservation_for_every_target(self):
         out = _canonical_population_metric_rows(self.universe, self.selected)
