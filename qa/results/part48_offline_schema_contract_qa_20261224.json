@@ -1,0 +1,60 @@
+{
+  "part": "108/48",
+  "date": "2026-12-24",
+  "branch": "research/part48-offline-schema-regression",
+  "status": "REGRESSION_SUITE_AUTHORED_STATICALLY_REVIEWED_RUNTIME_NOT_RUN",
+  "test_file": "qa/test_part48_schema_contracts.py",
+  "test_count": 14,
+  "test_blob_sha": "5850c57db64c1ec7153c9bb0b98b00fa49dfa92d",
+  "source_snapshots": {
+    "prospective_watchlist_tracker.py": {
+      "sha": "d211c32d2781c3523a78d5c8b53faa1993c5a0a8",
+      "matches_part47": true
+    },
+    "pipeline/hidden_winner_watchlist.py": {
+      "sha": "13b2e3df3630602fc47828fcdee61c675c382cde",
+      "matches_part47": true
+    },
+    "pipeline/watchlist_selector_experiment.py": {
+      "sha": "6711e7fe6bac90c6e9865ad3cff6d64138256c1d",
+      "matches_part47": true
+    }
+  },
+  "checks": {
+    "tests_authored": "PASS",
+    "source_snapshot_integrity": "PASS",
+    "test_scope_synthetic_temp_fixtures_only": "PASS",
+    "required_schema_and_duplicate_cases": "STATIC_PASS",
+    "calendar_manifest_cases": "STATIC_PASS",
+    "maturity_unknown_semantics": "STATIC_PASS",
+    "hidden_winner_and_experiment_required_fields": "STATIC_PASS",
+    "local_unittest_execution": "NOT_RUN_DNS_CHECKOUT_BLOCKED",
+    "github_actions": "NOT_RUN_OUT_OF_SCOPE",
+    "end_to_end_report_parity": "UNKNOWN_NOT_TESTED"
+  },
+  "execution_attempt": {
+    "command": "git clone --depth 1 --branch research/part47-downstream-consumer-inventory https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR.git /tmp/pw-part48",
+    "result": "FAILED_BEFORE_TEST_EXECUTION: Could not resolve host github.com"
+  },
+  "next_action": "Part-49 execute python -m unittest qa.test_part48_schema_contracts -v in approved local checkout; record runtime/dependency versions and stdout/exit code.",
+  "safety": {
+    "spend_inr": 0,
+    "network_fetch": false,
+    "nse_download": false,
+    "workflow_dispatch": false,
+    "external_send": false,
+    "main_write": false,
+    "merge": false,
+    "deployment": false
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  },
+  "report_commit": "3e62b7c984f783c5613555caa8defd560c368c45"
+}
