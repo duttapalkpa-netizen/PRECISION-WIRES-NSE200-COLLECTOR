@@ -1,0 +1,268 @@
+{
+  "part": "108/47",
+  "date": "2026-12-24",
+  "priority_impact": 100,
+  "decision": "PART47_CORE_WATCHLIST_CONSUMER_CHAIN_MAPPED__SCHEMA_CONTRACTS_PARTIALLY_SPECIFIED__EXTERNAL_CONSUMERS_AND_END_TO_END_PARITY_UNKNOWN",
+  "provenance": {
+    "main_tree_sha": "e39e5026f4ace578cac128bef335536722b5ae1a",
+    "main_tracked_files": 1454,
+    "main_workflow_files": 52,
+    "audit_branch": "audit/prospective-selector-tracking",
+    "audit_tree_sha": "d063905d27fa186135d45320723b5713499ae401",
+    "audit_tracked_files": 154,
+    "part46_branch": "research/part46-external-consumer-compat-audit",
+    "part46_report_blob_sha": "6de79693c3248375e825a2bb0023bf234c6f5937",
+    "continuity_ledger_blob_sha": "2e97705ade56d8f0ba1cba3c86c46711b7291153",
+    "ledger_latest_appended_part": "108-Part31"
+  },
+  "consumers": [
+    {
+      "id": "C01",
+      "path": ".github/workflows/prospective_watchlist_tracking.yml",
+      "ref": "audit/prospective-selector-tracking",
+      "blob_sha": "2b841ac3939503ae726de5b694d956ee4f0e0f06",
+      "role": "orchestrator",
+      "input_families": [
+        "permission gate",
+        "official NSE raw/session data",
+        "security master",
+        "processed market panel",
+        "quarterly/news/macro outputs"
+      ],
+      "output": "prospective-watchlist-audit artifact",
+      "status": "MAPPED_NOT_EXECUTED"
+    },
+    {
+      "id": "C02",
+      "path": "qa/validate_dataset.py",
+      "blob_sha": "35bc5d1961fe726ccb005751f4de1ce4d3b20ae5",
+      "role": "dataset QA producer",
+      "inputs": [
+        "data/raw/sec_bhavdata_full_*.csv",
+        "data/raw/sessions.txt",
+        "data/processed/nse_eq_200_sessions.csv"
+      ],
+      "output": "data/qa/qa_report.json",
+      "schema_fields": [
+        "status",
+        "raw_files",
+        "sessions",
+        "processed_dates",
+        "symbols",
+        "delivery_qty_coverage_pct",
+        "delivery_pct_coverage_pct",
+        "delivery_ready_for_final_selection",
+        "final_selection_data_ready",
+        "issues"
+      ]
+    },
+    {
+      "id": "C03",
+      "path": "pipeline/walk_forward_backtest.py",
+      "blob_sha": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+      "role": "walk-forward metric producer",
+      "input": "data/processed/nse_eq_200_sessions.csv",
+      "outputs": [
+        "outputs/backtest/walk_forward_predictions.csv",
+        "outputs/backtest/walk_forward_metrics.json",
+        "outputs/backtest/walk_forward_universe_probabilities.csv",
+        "outputs/backtest/behavioral_dna_library.json",
+        "outputs/backtest/diagnostic_separation_672.csv",
+        "outputs/backtest/diagnostic_winner_separation.csv",
+        "outputs/backtest/missed_winner_lab.csv",
+        "outputs/backtest/feature_ablation_effects.csv"
+      ],
+      "status": "MAPPED_DENOMINATOR_DEFECT_OPEN"
+    },
+    {
+      "id": "C04",
+      "path": "pipeline/live_prospective_selector.py",
+      "ref": "audit/prospective-selector-tracking",
+      "blob_sha": "6d6cb56b80f4fca3abc984b7ed7c6c75ebbf89d0",
+      "role": "prospective alert candidate producer",
+      "input": "data/processed/nse_eq_200_sessions.csv",
+      "output": "outputs/prospective/latest_picks.csv",
+      "required_fields": [
+        "CUT_OFF",
+        "SYMBOL",
+        "SELECTOR",
+        "WATCH_RANK",
+        "BASE_RANK",
+        "SELECTION_SCORE_VALUE"
+      ],
+      "key": [
+        "CUT_OFF",
+        "SYMBOL",
+        "SELECTOR"
+      ],
+      "status": "STATIC_MAPPED"
+    },
+    {
+      "id": "C05",
+      "path": "prospective_watchlist_tracker.py",
+      "ref": "audit/prospective-selector-tracking",
+      "blob_sha": "d211c32d2781c3523a78d5c8b53faa1993c5a0a8",
+      "role": "prospective outcome ledger consumer",
+      "inputs": {
+        "picks": [
+          "CUT_OFF",
+          "SYMBOL",
+          "SELECTOR",
+          "WATCH_RANK",
+          "BASE_RANK",
+          "SELECTION_SCORE_VALUE"
+        ],
+        "prices": [
+          "DATE",
+          "SYMBOL",
+          "CLOSE_PRICE",
+          "HIGH_PRICE"
+        ],
+        "calendar": [
+          "DATE"
+        ],
+        "manifest": [
+          "calendar_type",
+          "version",
+          "source",
+          "source_url",
+          "retrieved_at",
+          "sha256"
+        ]
+      },
+      "output": "outputs/prospective/watchlist_ledger.csv",
+      "key": [
+        "CUT_OFF",
+        "SYMBOL",
+        "SELECTOR"
+      ],
+      "status": "STATIC_PASS_CALENDAR_FAIL_CLOSED"
+    },
+    {
+      "id": "C06",
+      "path": "pipeline/hidden_winner_watchlist.py",
+      "ref": "audit/prospective-selector-tracking",
+      "blob_sha": "13b2e3df3630602fc47828fcdee61c675c382cde",
+      "role": "historical/hidden winner report consumer",
+      "input": "outputs/backtest/walk_forward_universe_probabilities.csv",
+      "required_fields": [
+        "CUT_OFF",
+        "SYMBOL",
+        "RANKING_SCORE",
+        "FUT3_HIGH_PCT",
+        "FUT5_HIGH_PCT"
+      ],
+      "outputs": [
+        "hidden_winner_watchlist_daily.csv",
+        "hidden_winner_watchlist_historical_picks.csv",
+        "hidden_winner_watchlist_latest.csv",
+        "hidden_winner_watchlist_summary.json"
+      ],
+      "status": "STATIC_PARTIAL"
+    },
+    {
+      "id": "C07",
+      "path": "pipeline/watchlist_selector_experiment.py",
+      "ref": "audit/prospective-selector-tracking",
+      "blob_sha": "6711e7fe6bac90c6e9865ad3cff6d64138256c1d",
+      "role": "selector comparison report consumer",
+      "input": "outputs/backtest/walk_forward_universe_probabilities.csv",
+      "outputs": [
+        "watchlist_selector_experiment_historical.csv",
+        "watchlist_selector_experiment_daily.csv",
+        "watchlist_selector_experiment_latest.csv",
+        "watchlist_selector_experiment_summary.json"
+      ],
+      "status": "STATIC_PARTIAL"
+    },
+    {
+      "id": "C08",
+      "path": "pipeline/final_selection.py",
+      "blob_sha": "8bf216c866030d92f8066e9183c9636880577910",
+      "role": "final shortlist readiness consumer",
+      "inputs": {
+        "candidate": "outputs/finalists/v11_3_risk_adjusted.csv",
+        "qa": "data/qa/qa_report.json",
+        "diagnostics": "outputs/diagnostics/diagnostics_672.csv",
+        "live": "data/live/intraday_1m.csv",
+        "live_status": "data/live/live_1m_status.json"
+      },
+      "outputs": [
+        "ranked_candidates_all.csv",
+        "provisional_top30.csv",
+        "provisional_top10.csv",
+        "provisional_top3.csv",
+        "final_selection_status.json"
+      ],
+      "status": "STATIC_PARTIAL_PROVISIONAL_ONLY_UNLESS_GATES_PASS"
+    },
+    {
+      "id": "C09",
+      "path": "research/part57_metric_contract.py; research/part58_metric_population_contract.py; research/part59_shadow_metrics.py",
+      "blob_shas": [
+        "79dfffd626f3a6c366a863e3bc2278b1900db0d1",
+        "e27800b517d75c89d90d9cea518b6783719e7e86",
+        "276fccaafb1edbe168628601965c3893ae9f6ea0"
+      ],
+      "role": "research-only metric contract sidecars",
+      "status": "STATIC_MAPPED_NOT_INTEGRATED"
+    },
+    {
+      "id": "C10",
+      "path": "docs/DAILY_UNIFIED_TOP5_*; docs/NIGHTLY_ROTATION_BACKTEST_*",
+      "role": "human research report consumers",
+      "inputs": "workflow artifacts and independently reconciled metrics",
+      "outputs": "dated Markdown reports",
+      "status": "HUMAN_REPORT_PATH_AUTOMATED_RENDERER_UNKNOWN"
+    }
+  ],
+  "workflow_drift": {
+    "main_blob": "01c738873881e49a2701e5c2d0417cb37cf44d40",
+    "audit_blob": "2b841ac3939503ae726de5b694d956ee4f0e0f06",
+    "main_push_trigger": true,
+    "main_timeout_minutes": 120,
+    "audit_push_trigger": false,
+    "audit_timeout_minutes": 10,
+    "artifact_lists_differ": true,
+    "status": "FAIL_DRIFT"
+  },
+  "external_delivery": {
+    "webhook_search": "NO_RELEVANT_MATCH",
+    "smtp_email_search": "NO_RELEVANT_MATCH",
+    "telegram_search": "NO_RELEVANT_MATCH",
+    "slack_search": "NO_RELEVANT_MATCH",
+    "discord_search": "NO_RELEVANT_MATCH",
+    "outbound_requests_post_search": "NO_RELEVANT_MATCH",
+    "scope_limit": "Repository search only; connected apps/external services/manual devices UNKNOWN"
+  },
+  "acceptance": {
+    "core_chain_inventory": "MAPPED",
+    "latest_picks_to_tracker": "STATIC_PASS",
+    "tracker_calendar_manifest": "STATIC_PASS",
+    "tracker_maturity_unknown": "STATIC_PASS_WITH_SCHEMA_VERSION_LIMIT",
+    "walk_forward_to_eligible_adapter": "FAIL_NOT_INTEGRATED",
+    "workflow_version_compatibility": "FAIL_DRIFT",
+    "external_consumer_coverage": "UNKNOWN",
+    "artifact_completeness": "UNKNOWN_WARN_IF_NO_FILES",
+    "json_csv_markdown_parity": "NOT_RUN"
+  },
+  "next_task": "Part-48 bounded offline schema-contract tests using isolated temporary fixtures only; no market data or workflow dispatch.",
+  "safety": {
+    "workflow_dispatch": false,
+    "nse_download": false,
+    "external_send": false,
+    "main_write": false,
+    "merge": false,
+    "deployment": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  }
+}
