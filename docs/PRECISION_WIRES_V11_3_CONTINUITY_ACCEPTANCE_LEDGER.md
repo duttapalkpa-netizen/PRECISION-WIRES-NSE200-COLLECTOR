@@ -5358,3 +5358,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Part-55 read-only: code/test edits 0; tests executed 0; workflow dispatches 0; backtests 0; NSE requests/downloads/processing 0; external contact 0; spend ₹0.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged; UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART55_MANIFEST_CALENDAR_200_OF_200_MATCH__OFFICIAL_EXCEPTION_RULES_CHECKED__RAW_BYTES_198_OF_200__DOWNSTREAM_GATES_BLOCKED__READ_ONLY`.
+
+
+### Research Verification 107 — Part-55 Addendum: raw provenance + PIT/ISIN inventory (24-Dec-2026)
+- Mandatory preflight: re-read Part-55 ledger/report/QA; reused Part-55's 200/200 manifest-to-retained-calendar comparison and Part-54 Addendum's exact final-two raw-file verification. Did not repeat PASS work or rebuild raw archives/crosswalks.
+- Corrected Part-55's stale 198/200 raw count: canonical raw byte/SHA-256/DATE1 verification is now 200/200, incorporating the exact Part-54 Addendum payloads.
+- 01-Feb CSV: 349,303 bytes; SHA-256 `18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247`; DATE1 3,079/3,079; duplicate SYMBOL+SERIES 0.
+- 08-Nov CSV: 387,893 bytes; SHA-256 `0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8`; DATE1 3,474/3,474; duplicate SYMBOL+SERIES 0.
+- Bounded Library search found no original NSE retrieval receipt/source ZIP/publication timestamp for the two raw CSVs; provenance remains PARTIAL/UNKNOWN. The hashes confirm byte identity to manifest values, not acquisition chain or use permission.
+- Bounded search for date-aligned MII master payloads at 09-Feb, 27-Feb, 15-Apr and 02-Nov 2026 found no new boundary payloads. Reused prior Part-39 evidence; no MII schema semantics guessed. Public symbol-change CSV original bytes/receipt/SHA-256 remain BLOCKED.
+- PIT active/eligible membership accepted 0; historical session-level ISIN continuity accepted 0; MII DelFlg semantic mapping UNKNOWN; NSE retention/downstream simulation-use permission UNRESOLVED; matured H+1/H+3/H+5 and same-population metrics NOT_ACCEPTED; Fixed Rolling Backtest BLOCKED/NOT_RUN; 2%–20% stock capture NOT_VALIDATED.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART55_RAW_PROVENANCE_PIT_ISIN_GAP_ADDENDUM_20261224.md`; commit `d43fd69ba481cf60567a91b372be4a5a7e3f8644`.
+- QA: `qa/results/part55_raw_provenance_pit_isin_gap_qa_20261224.json`; commit `f0eb50886ec0d765978dc8d53121845c02dec135`.
+- Read-only: code/test edits 0; tests 0; workflows 0; backtests 0; NSE requests/downloads 0; external contact 0; spend ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged.
+- Decision: `PART55_RAW_FILE_COVERAGE_UPDATED_TO_200_OF_200__RETAINED_CALENDAR_MATCH_200_OF_200__ORIGINAL_SOURCE_PROVENANCE_PIT_ISIN_PERMISSION_AND_BACKTEST_GATES_REMAIN_OPEN`.
