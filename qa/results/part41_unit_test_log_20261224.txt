@@ -1,0 +1,9 @@
+test_corrected_metrics_use_eligible_population (test_part41_producer_metrics_boundary.ProducerMetricBoundaryTests.test_corrected_metrics_use_eligible_population) ... ok
+test_duplicate_and_mismatch_fail_closed (test_part41_producer_metrics_boundary.ProducerMetricBoundaryTests.test_duplicate_and_mismatch_fail_closed) ... ok
+test_merge_preserves_unrelated_producer_fields (test_part41_producer_metrics_boundary.ProducerMetricBoundaryTests.test_merge_preserves_unrelated_producer_fields) ... ok
+test_zero_divisors_are_null_not_nan (test_part41_producer_metrics_boundary.ProducerMetricBoundaryTests.test_zero_divisors_are_null_not_nan) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
