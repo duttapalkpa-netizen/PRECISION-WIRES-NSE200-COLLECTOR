@@ -6163,3 +6163,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - No NSE access/download, external contact, date relabel, synthetic data, forward-fill, backtest, workflow dispatch, production change, merge or spend. INR 0.
 - Report `docs/RESEARCH_VERIFICATION_108_PART36_ARCHIVE_MEMBER_SESSION_ADMISSIBILITY_20261224.md`, commit `6631669b1f05225511d5421195171ecd926881c0`; QA `qa/results/part36_archive_member_session_admissibility_qa_20261224.json`, commit `cbe7b0e7c176d12a8d93d94c2d74ec93c0f03548`.
 - Decision: `PART36_ARCHIVE_MEMBER_EXTRACTION_AND_STRUCTURAL_QA_PASS__BOTH_CSV_SESSION_DATES_FAIL_SUNDAY_ADMISSIBILITY__FILES_SAVED_TO_LIBRARY__NO_DATE_RELABELLING__NO_BACKTEST__CORE_OBJECTIVE_NOT_VALIDATED`.
+
+
+## Research Verification 108 — Part-37 Fail-Closed Session Admission Contract (24-Dec-2026)
+- Mandatory preflight: re-fetched Part-36 ledger blob `d2f9c1edb37d71b06beadfb24bede42981605cf2`, report blob `9d8ea56969eded0e2f838e80e98e1815089b5bd0`, and QA blob `e20e6f9996135a4dd5377c73acf0eaf1940004e3`. Part-36 archive/member checks reused, not rerun.
+- Created research-only branch `research/part37-fail-closed-session-admission-contract` from Part-36.
+- Documented fail-closed admission contract: byte integrity, provenance/vintage, uniform DATE1, authoritative session record, exact session identity, schema/key/OHLC, PIT and ISIN continuity, project permission, and matured horizons are independent required gates. Any FAIL => REJECT/QUARANTINE; missing/unproven => UNKNOWN/BLOCKED; only all-PASS => ELIGIBLE.
+- Critical safeguard: weekday is only a coarse rejection screen, not proof of an exchange session; filename dates cannot override DATE1; no nearest-session mapping or date repair.
+- Part-36 files remain quarantined: 01-Feb-2026 and 08-Nov-2026 are Sundays; structure PASS but session-date FAIL and research-backtest inadmissible. Their Library copies are traceability-only.
+- Adversarial decision table: 12/12 expected classifications PASS. This is a documented rule-table review, not executable CI, not deployed validator code.
+- Production validator NOT_IMPLEMENTED; G0 permission BLOCKED_NOT_ESTABLISHED; PIT membership 0 accepted BLOCKED; ISIN continuity BLOCKED; session spine/maturity BLOCKED; Fixed Rolling Backtest BLOCKED/NOT_RUN; stock-capture objective NOT_VALIDATED.
+- No NSE access/download, external contact, date relabel, synthetic data, forward-fill, label generation, backtest, workflow dispatch, production change, merge or spend. INR 0.
+- Report `docs/RESEARCH_VERIFICATION_108_PART37_FAIL_CLOSED_SESSION_ADMISSION_CONTRACT_20261224.md`; QA `qa/results/part37_fail_closed_session_admission_qa_20261224.json`.
+- Decision: `PART37_FAIL_CLOSED_SESSION_ADMISSION_CONTRACT_DOCUMENTED__12_OF_12_DECISION_CASES_PASS__PART36_SUNDAY_FILES_QUARANTINED__NO_PRODUCTION_CODE_CHANGE__NO_BACKTEST__CORE_OBJECTIVE_NOT_VALIDATED`.
