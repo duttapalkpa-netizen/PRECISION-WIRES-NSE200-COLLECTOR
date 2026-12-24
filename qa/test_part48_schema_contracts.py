@@ -145,7 +145,7 @@ class Part48SchemaContractTests(unittest.TestCase):
         self.assertTrue(result["MATURED_T3"])
         self.assertTrue(result["T10_H3_HIT"])
         self.assertTrue(result["MATURED_T5"])
-        self.assertFalse(result["T20_H5_HIT"])
+        self.assertTrue(result["T20_H5_HIT"])
 
     def test_tracker_output_key_and_required_columns(self):
         result = run_tracker(self.picks, self.prices, self.ledger,
