@@ -1,0 +1,31 @@
+{
+  "part": "108/47",
+  "status": "STATIC_INVENTORY_MAPPED_WITH_EXPLICIT_BLOCKERS",
+  "report_commit": "1d9667025587df1b8805898eaf76993daf325403",
+  "inventory_commit": "5ed5527ed86e94e6528e6b8d739ac6f9b7dc564b",
+  "counts": {
+    "main_tracked_files": 1454,
+    "main_workflows": 52,
+    "audit_branch_tracked_files": 154,
+    "core_consumer_components": 10
+  },
+  "checks": {
+    "workflow_branch_drift": "FAIL_DRIFT",
+    "latest_picks_to_tracker": "STATIC_PASS",
+    "tracker_calendar_manifest": "STATIC_PASS",
+    "metric_adapter_integration": "FAIL_NOT_INTEGRATED",
+    "external_consumer_coverage": "UNKNOWN",
+    "runtime_tests": "NOT_RUN",
+    "json_csv_markdown_parity": "NOT_RUN"
+  },
+  "safety": {
+    "workflow_dispatch": false,
+    "nse_download": false,
+    "external_send": false,
+    "main_write": false,
+    "merge": false,
+    "deployment": false,
+    "spend_inr": 0
+  },
+  "overall_decision": "PART47_CORE_WATCHLIST_CONSUMER_CHAIN_MAPPED__SCHEMA_CONTRACTS_PARTIALLY_SPECIFIED__EXTERNAL_CONSUMERS_AND_END_TO_END_PARITY_UNKNOWN"
+}
