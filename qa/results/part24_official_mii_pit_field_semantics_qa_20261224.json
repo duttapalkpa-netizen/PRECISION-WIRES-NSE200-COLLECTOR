@@ -1,0 +1,39 @@
+{
+  "part": "Research Verification 108 Part-24",
+  "date": "2026-12-24",
+  "priority_score": 100,
+  "decision": "PART24_OFFICIAL_MII_DAILY_DISSEMINATION_CONFIRMED__BSE_EXCLUSIVE_VALUE_2_SCOPE_CLARIFIED__GENERIC_PIT_STATUS_SEMANTICS_UNRESOLVED",
+  "preflight": {
+    "master_ledger_pre_part24_blob_sha1": "4eb51f168dfd68ca101790cbde73f69c7f658d5a",
+    "part23_report_reused": true,
+    "part23_qa_reused": true
+  },
+  "official_evidence": {
+    "nse_msd_60315_daily_cm_mii_website_dissemination": "CONFIRMED",
+    "nse_msd_67344_prtdtotrad_value_2_bse_exclusive_scope": "CONFIRMED",
+    "all_reports_mii_listing": "CONFIRMED"
+  },
+  "unresolved": {
+    "generic_prtdtotrad_semantics": "UNKNOWN",
+    "delflg_semantics": "UNKNOWN",
+    "isin_continuity": "UNKNOWN",
+    "pit_accepted_rows": 0,
+    "project_specific_data_permission": "BLOCKED_NOT_ESTABLISHED"
+  },
+  "actions_not_performed": [
+    "external_email_or_application",
+    "NSE_download_or_endpoint_probe",
+    "raw_data_processing",
+    "simulation_or_backtest"
+  ],
+  "spend_inr": 0,
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  }
+}
