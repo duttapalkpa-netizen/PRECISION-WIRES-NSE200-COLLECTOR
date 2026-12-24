@@ -5344,3 +5344,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Part-54 read-only: code/test edits 0; tests executed 0; workflow dispatches 0; backtests 0; NSE requests/downloads/processing 0; external contact 0; spend ₹0.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged; UNKNOWN is neither PASS nor FAIL.
 - Decision: `PART54_SPECIAL_SESSION_DATES_CONFIRMED__RAW_ARCHIVE_198_OF_200__FULL_SESSION_SPINE_AND_DOWNSTREAM_GATES_BLOCKED__READ_ONLY`.
+
+
+### Research Verification 107 — Part-54 Addendum: final two raw payloads (24-Dec-2026)
+- Reused the exact two user-supplied Library CSV raw files previously missing from Part-94; no new NSE request/download or raw acquisition was performed.
+- `sec_bhavdata_full_01022026.csv`: 349,303 bytes; SHA-256 `18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247` exact match to canonical manifest; DATE1 01-Feb-2026 on 3,079/3,079 rows; duplicate SYMBOL+SERIES keys 0.
+- `sec_bhavdata_full_08112026.csv`: 387,893 bytes; SHA-256 `0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8` exact match to canonical manifest; DATE1 08-Nov-2026 on 3,474/3,474 rows; duplicate SYMBOL+SERIES keys 0.
+- Raw-file byte/size/SHA-256/DATE1 coverage updated from 198/200 to 200/200. This supersedes Part-54's 198/200 raw-payload count only; it does not certify the completeness of the full official session spine.
+- Source provenance remains PARTIAL/UNKNOWN: the bytes are user-supplied Library CSVs matching the manifest digests; original NSE receipt/URL/publication timestamp and original ZIPs were not independently recovered. Hash identity is not permission evidence.
+- PIT membership remains 0 accepted/BLOCKED; historical session-level ISIN continuity NOT_ESTABLISHED; NSE downstream-use permission UNRESOLVED; matured H+1/H+3/H+5 labels and same-population metrics NOT_ACCEPTED; Fixed Rolling Backtest BLOCKED/NOT_RUN; 2%–20% capture performance NOT_VALIDATED.
+- Report: `docs/RESEARCH_VERIFICATION_107_PART54_FINAL_TWO_RAW_PAYLOADS_ADDENDUM_20261224.md`; commit `7ef146e4d6611a4682076d9965e673ced64947de`.
+- QA: `qa/results/part54_final_two_raw_payloads_qa_20261224.json`; commit `f65395e8d8878b2dfe217932b10df74f92099f56`.
+- No code/test changes, tests, workflow dispatch, backtest, NSE request, external contact, production integration or spend. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E and IPO-PLX V2.0 unchanged.
+- Decision: `PART54_FINAL_TWO_RAW_PAYLOADS_BYTE_SHA256_DATE1_VERIFIED__RAW_FILE_COVERAGE_200_OF_200__PROVENANCE_PIT_ISIN_PERMISSION_AND_BACKTEST_GATES_REMAIN_OPEN`.
