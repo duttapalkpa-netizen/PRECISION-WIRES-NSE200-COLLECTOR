@@ -1,0 +1,78 @@
+{
+  "part": 37,
+  "date": "2026-12-24",
+  "branch": "research/part37-fail-closed-session-admission-contract",
+  "decision": "PART37_FAIL_CLOSED_SESSION_ADMISSION_CONTRACT_DOCUMENTED__12_OF_12_DECISION_CASES_PASS__PART36_SUNDAY_FILES_QUARANTINED__NO_PRODUCTION_CODE_CHANGE__NO_BACKTEST__CORE_OBJECTIVE_NOT_VALIDATED",
+  "preflight": {
+    "part36_ledger_blob_sha1": "d2f9c1edb37d71b06beadfb24bede42981605cf2",
+    "part36_report_blob_sha1": "9d8ea56969eded0e2f838e80e98e1815089b5bd0",
+    "part36_qa_blob_sha1": "e20e6f9996135a4dd5377c73acf0eaf1940004e3",
+    "prior_archive_and_csv_checks": "REUSED_NOT_RERUN"
+  },
+  "admission_contract": {
+    "required_gates": [
+      "byte_sha256_and_archive_member_integrity",
+      "source_provenance_and_publication_vintage",
+      "uniform_unambiguous_DATE1",
+      "authoritative_exchange_session_record",
+      "exact_session_identity_no_date_substitution",
+      "schema_required_fields_duplicates_OHLC",
+      "cutoff_PIT_membership_and_SYMBOL_SERIES_ISIN",
+      "project_specific_permission",
+      "complete_matured_forward_horizons"
+    ],
+    "rule": "ANY_FAIL=REJECT_QUARANTINE; ANY_MISSING_OR_UNPROVEN=UNKNOWN_BLOCKED; ALL_PASS=ELIGIBLE",
+    "weekday_screen_is_sufficient_for_session_proof": false,
+    "filename_date_overrides_DATE1": false
+  },
+  "part36_files": [
+    {
+      "file": "sec_bhavdata_full_01022026.csv",
+      "date1": "01-Feb-2026",
+      "weekday": "Sunday",
+      "structure": "PASS",
+      "session_date": "FAIL",
+      "admission": "RESEARCH_BACKTEST_INADMISSIBLE",
+      "member_sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247"
+    },
+    {
+      "file": "sec_bhavdata_full_08112026.csv",
+      "date1": "08-Nov-2026",
+      "weekday": "Sunday",
+      "structure": "PASS",
+      "session_date": "FAIL",
+      "admission": "RESEARCH_BACKTEST_INADMISSIBLE",
+      "member_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8"
+    }
+  ],
+  "decision_matrix": {
+    "cases": 12,
+    "pass": 12,
+    "fail": 0,
+    "ci_run": false,
+    "classification": "DOCUMENTED_RULE_TABLE_REVIEW_NOT_EXECUTABLE_TEST"
+  },
+  "gates": {
+    "production_validator": "NOT_IMPLEMENTED",
+    "G0_permission": "BLOCKED_NOT_ESTABLISHED",
+    "PIT_membership": "BLOCKED_0_ACCEPTED",
+    "ISIN_continuity": "BLOCKED",
+    "session_spine_maturity": "BLOCKED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "stock_capture_objective": "NOT_VALIDATED"
+  },
+  "actions": {
+    "NSE_access": false,
+    "download": false,
+    "external_contact": false,
+    "date_relabel": false,
+    "synthetic_data": false,
+    "forward_fill": false,
+    "label_generation": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0
+  }
+}
