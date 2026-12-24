@@ -1,0 +1,59 @@
+{
+  "part": "108/50",
+  "date": "2026-12-24",
+  "branch": "research/part50-runtime-execution-attempt",
+  "status": "SOURCE_SNAPSHOTS_REVERIFIED_CHECKOUT_BLOCKED_UNITTEST_NOT_RUN",
+  "source_blob_sha1": {
+    "qa/test_part48_schema_contracts.py": "5850c57db64c1ec7153c9bb0b98b00fa49dfa92d",
+    "prospective_watchlist_tracker.py": "d211c32d2781c3523a78d5c8b53faa1993c5a0a8",
+    "pipeline/hidden_winner_watchlist.py": "13b2e3df3630602fc47828fcdee61c675c382cde",
+    "pipeline/watchlist_selector_experiment.py": "6711e7fe6bac90c6e9865ad3cff6d64138256c1d"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "pandas_import": "PASS",
+    "working_directory": "/",
+    "checkout_present": false
+  },
+  "checkout_attempt": {
+    "command": "git clone --depth 1 --branch research/part48-offline-schema-regression https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR.git /tmp/pw-part50",
+    "exit_code": 128,
+    "stderr": "fatal: unable to access 'https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR.git/': Could not resolve host: github.com"
+  },
+  "tests": {
+    "exact_command": "python -m unittest qa.test_part48_schema_contracts -v",
+    "status": "NOT_RUN",
+    "exit_code": "NOT_AVAILABLE",
+    "stdout": "NOT_AVAILABLE",
+    "stderr": "NOT_AVAILABLE"
+  },
+  "checks": {
+    "continuity_preflight": "PASS",
+    "source_blob_ids_refetched": "PASS",
+    "runtime_identified": "PASS",
+    "clone_checkout": "BLOCKED_DNS",
+    "unittest": "NOT_RUN",
+    "csv_json_parity": "NOT_IMPLEMENTED_NOT_RUN"
+  },
+  "next_action": "Part-51 obtain authorized offline working-tree export/checkout; verify four source hashes; execute unittest and capture output; then implement and run CSV/JSON parity tests.",
+  "safety": {
+    "spend_inr": 0,
+    "nse_download": false,
+    "paid_api": false,
+    "workflow_dispatch": false,
+    "external_send": false,
+    "main_write": false,
+    "merge": false,
+    "deployment": false
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  }
+}
