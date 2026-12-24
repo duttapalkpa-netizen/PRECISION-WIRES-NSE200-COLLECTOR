@@ -10,7 +10,6 @@
     "part58": "a5eece05649c5c8268ad2de80ce0f65ff2da9706",
     "part63": "214fda2c3d564e925fd7e49dcd6e755469a8cf01"
   },
-  "adapter_sha256": "bba2310953bc9c6e9a15c9afe476335405ef8a1cdb95504953b66318a94bbd62",
   "adapted_json_sha256": "d868476119196f80c2a7270c154b5834c87827793b1d05d185af593d4a5d63b6",
   "part58_output_json_sha256": "1c940516569c3aa2fe4db10aeea23deeaa16123405ab6845856a5769e7d71ba5",
   "part58_output_csv_sha256": "d194d374d735423f3a074190ba45b667e1f22d1feb3ca9f08de2fb8a1936ed7b",
@@ -44,5 +43,7 @@
   "workflow_dispatch": false,
   "merge": false,
   "spend_inr": 0,
-  "remaining": "External consumer inventory and V11.3 verified OHLC replay remain open."
+  "remaining": "External consumer inventory and V11.3 verified OHLC replay remain open.",
+  "adapter_git_blob_sha1": "94db3ebaa22541661b44c5e37ded5107c670891a",
+  "integrity_note": "Adapter identity is the exact GitHub read-back blob SHA-1; no source SHA-256 is asserted."
 }
