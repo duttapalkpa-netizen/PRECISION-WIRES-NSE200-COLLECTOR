@@ -1,0 +1,38 @@
+{
+  "part": "Research Verification 108 / Part-85",
+  "date": "2026-12-25",
+  "priority": 100,
+  "branch": "research/part85-g0-permission-evidence-audit-20261225",
+  "base_commit": "ff6a9c9c4696c5bbfa566479198089541a698ff9",
+  "preflight_ledger_blob_sha1": "11b9fd5573e0d916af30bb530b3f3f8d1a4235a2",
+  "reused": [
+    "Part-23 NSE permission clarification package",
+    "Part-83 exact-session forward-label and PIT audit",
+    "Part-84 G0 BLOCKED_NOT_ESTABLISHED decision"
+  ],
+  "no_duplicate_work": true,
+  "mailbox_searches": [
+    "to:(nseri@nse.co.in)",
+    "in:sent to:(@nse.co.in OR @nseindia.com OR @nseindia.in)",
+    "from NSE domains with permission terms",
+    "from NSE domains with Data for Research terms"
+  ],
+  "project_specific_submission_found": false,
+  "written_permission_found": false,
+  "permission_scope_accepted": false,
+  "g0_status": "BLOCKED_NOT_ESTABLISHED",
+  "external_contact_sent": false,
+  "nse_download_or_processing": false,
+  "backtest_run": false,
+  "sha256_of_new_nse_raw_files": null,
+  "pit_membership_accepted_rows": 0,
+  "historical_session_isin_continuity_accepted_rows": 0,
+  "matured_h1_h3_h5_replay": "NOT_VALIDATED",
+  "production_changes": false,
+  "engine_a_to_e_changes": false,
+  "core_672_changes": false,
+  "spend_inr": 0,
+  "unknown_is_pass": false,
+  "overall_part85_scope": "OFFLINE_G0_EVIDENCE_AUDIT_COMPLETE",
+  "overall_project_acceptance": "BLOCKED"
+}
