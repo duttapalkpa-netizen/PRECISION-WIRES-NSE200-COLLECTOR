@@ -1,7 +1,8 @@
 """Research-only exact exchange-session forward labels.
 
-Consumes an already available processed panel and frozen (CUT_OFF, SYMBOL[, SERIES])
-keys. It does not collect data, rank securities, or import production selectors.
+This module consumes an already available processed panel and a frozen set of
+(CUT_OFF, SYMBOL[, SERIES]) keys. It performs no collection, model fitting,
+ranking, NSE access, or production imports.
 
 A label is MATURED_VALID only when every one of the next h dates on the
 exchange-wide session spine exists for that exact security identity and has a
@@ -57,7 +58,8 @@ def build_exact_forward_labels(panel: pd.DataFrame,
                      if int(series_per_symbol.get(s, 0)) > 1]
         if ambiguous:
             raise AssertionError(f"cutoff SERIES required for multi-series symbols: {ambiguous[:5]}")
-        c["SERIES"] = c["SYMBOL"].map(p.groupby("SYMBOL")["SERIES"].first().to_dict())
+        symbol_series = p.groupby("SYMBOL")["SERIES"].first().to_dict()
+        c["SERIES"] = c["SYMBOL"].map(symbol_series)
     c["SERIES"] = c["SERIES"].astype(str)
 
     if p.duplicated(["SYMBOL", "SERIES", "DATE"]).any():
@@ -95,14 +97,22 @@ def build_exact_forward_labels(panel: pd.DataFrame,
             if full:
                 future_high = max(highs)
                 pct = (future_high / close - Decimal("1")) * Decimal("100")
-                status, pct_text, high_text = "MATURED_VALID", format(pct, "f"), format(future_high, "f")
+                status = "MATURED_VALID"
+                pct_text = format(pct, "f")
+                high_text = format(future_high, "f")
             else:
-                status, pct_text, high_text = "UNKNOWN_CENSORED", None, None
+                status = "UNKNOWN_CENSORED"
+                pct_text = None
+                high_text = None
             output.append({
-                "CUT_OFF": cutoff, "SYMBOL": symbol, "SERIES": series,
-                "HORIZON_SESSIONS": h, "EXPECTED_FUTURE_SESSIONS": h,
+                "CUT_OFF": cutoff,
+                "SYMBOL": symbol,
+                "SERIES": series,
+                "HORIZON_SESSIONS": h,
+                "EXPECTED_FUTURE_SESSIONS": h,
                 "OBSERVED_FUTURE_SESSIONS": sum(v is not None for v in highs),
-                "MATURITY_STATUS": status, "FUTURE_MAX_HIGH": high_text,
+                "MATURITY_STATUS": status,
+                "FUTURE_MAX_HIGH": high_text,
                 "FUTURE_HIGH_PCT": pct_text,
             })
     return pd.DataFrame(output)
