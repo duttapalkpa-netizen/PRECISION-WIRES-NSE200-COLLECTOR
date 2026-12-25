@@ -42,8 +42,8 @@ Scope: read-only inspection of existing Library archives; no new NSE acquisition
 
 - Per-session ZIP SHA-256, Bhavcopy SHA-256/row counts/duplicate-key results, MII gzip SHA-256/row counts and receipt state are recorded in `qa/results/part90_dec2025_20_session_coverage_20261226.csv`.
 - Machine-readable coverage summary is in `qa/results/part90_dec2025_archive_inventory_20261226.json`.
-- CSV SHA-256: `7d16f7a0dc0cc206c33d69e716175613ebcee2eae0a4c9ccf1782f3b74290f77`.
-- JSON SHA-256: `160d4b2c66df4ef9f6df21891fb7810a645eb16e7f52ffec7fa6fd22e12542f2` (local generated summary source; GitHub copy is recorded in the QA commit).
+- GitHub CSV blob SHA: `67156e2339eb851ea505647462e2a5c4a940363d`.
+- GitHub JSON summary blob SHA: `7b755f6d5f26cfeb381da15f455febf638528e67`.
 - Library upload metadata does not independently prove original NSE URL, retrieval timestamp or publication vintage.
 
 ## Exact acceptance boundary
