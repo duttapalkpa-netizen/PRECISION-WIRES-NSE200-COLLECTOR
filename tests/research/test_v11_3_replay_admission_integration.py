@@ -5,7 +5,7 @@ class ReplayAdmissionIntegrationTests(unittest.TestCase):
  def setUp(self):
   self.admission={
    "schema_version":"1.0","use_authorization_status":"VERIFIED_WRITTEN_PERMISSION",
-   "permission_evidence":{"verification_status":"VERIFIED_PRIMARY_DOCUMENT","scope":"SPECULATIVE_RESEARCH_SIMULATION","issuer":"NSE","document_ref":"permission-document-001","document_sha256":H},
+   "permission_evidence":{"verification_status":"VERIFIED_PRIMARY_DOCUMENT","scope":"SPECULATIVE_RESEARCH_SIMULATION","issuer":"NSE","document_ref":"permission-document-001","document_sha256":H,"valid_from":"2025-12-01","valid_to":"2026-12-31"},
    "official_calendar_receipt":{"verification_status":"VERIFIED_PRIMARY_BYTES","source_ref":"official-calendar-receipt-001","source_url":"https://example.invalid/calendar.csv","byte_count":128,"source_sha256":H},
    "date_window":{"start_date":"2026-01-01","end_date":"2026-01-02"},
    "official_sessions":["2026-01-01","2026-01-02"],
@@ -29,6 +29,9 @@ class ReplayAdmissionIntegrationTests(unittest.TestCase):
  def test_permission_scope_mismatch_fails_closed(self):
   a=dict(self.admission); a["permission_evidence"]=dict(a["permission_evidence"],scope="ACADEMIC_RESEARCH")
   with self.assertRaisesRegex(ValueError,"scope does not explicitly cover"): validate_replay_admission(a,self.sessions,self.keys)
+ def test_permission_expiry_before_replay_window_fails_closed(self):
+  a=dict(self.admission); a["permission_evidence"]=dict(a["permission_evidence"],valid_to="2025-12-31")
+  with self.assertRaisesRegex(ValueError,"validity does not cover"): validate_replay_admission(a,self.sessions,self.keys)
  def test_calendar_receipt_without_bytes_fails_closed(self):
   a=dict(self.admission); a["official_calendar_receipt"]=dict(a["official_calendar_receipt"],byte_count=0)
   with self.assertRaisesRegex(ValueError,"positive byte_count"): validate_replay_admission(a,self.sessions,self.keys)
