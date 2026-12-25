@@ -6158,3 +6158,23 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Exact Part-31 adapter newline-terminated bytes restored and verified: blob SHA-1 `7d11f4a833cc6507aa0591706c63e16b26470c91`.
 - Final artifact commits after byte-preserving read-back: adapter `0386d9ca61e6899dc6ca8ac35ebd6be6178becae`; Part-41 helper `94d34879429adce46dc2ee25696392a83b835de3`; tests `f9884a8399477556d783cabe7f5ebc665440ff88`; integration runner `757565c4dc9163c7a27a308eb0c713b57e685c48`; patch proposal `c515442a63464c6b84cbe67a98d2189e6c199a4e`; report `763aaf2ffc8aed3680bb9adf6e238a2560997c97`; QA `3e3c0f089247e989fc94b5acc0cf8a960ef4e60a`; integration result `696e4d834d7dc09f17bc623f0b742527f9eac156`; unit log `795f8ec1e9615267a065cef0b7478816f27b1b9b`; SHA-256 manifest `eb211ebe194bc16a5538f138875b5ee864d644da`.
 - Final continuity ledger Part-41 update supersedes the earlier Part-41 ledger append; current ledger commit is recorded by the latest branch tip after this addendum.
+
+
+
+
+## Research Verification 108/60 — Downstream Metric Schema Compatibility Audit (25-Dec-2026)
+- Re-fetched Master Continuity Ledger; main-ledger blob SHA-1 `2e97705ade56d8f0ba1cba3c86c46711b7291153`. Reused Part-30 producer defect audit and Parts 31/40/41 exact artifacts and tests.
+- Identified that the proposed eligible-universe CSV and JSON sidecars were absent from the prospective-watchlist workflow artifact upload list; full external consumer compatibility remained UNKNOWN.
+- Part-60 research branch `research/part60-metric-schema-compatibility-20261225`; audit commit `8d5906697465f1d096354c3bd05b459b1a164db6`; QA commit `21eaa488b0f6afc53f3bfe9e08f74f7124e52da7`.
+- No main/production source or workflow change, no dispatch, no merge, no NSE access, ₹0.
+
+## Research Verification 108/61 — Sidecar Artifact Retention & Downstream Contract Regression (25-Dec-2026)
+- Mandatory preflight reused Part-60 report/QA and exact Part-31 adapter, Part-40 Run #553 row-level replay and Part-41 helper/tests; no repeated raw data audit or engine rebuild.
+- Created isolated branch `research/part61-sidecar-retention-regression-20261225` from Part-60 branch HEAD `21eaa488b0f6afc53f3bfe9e08f74f7124e52da7`.
+- Added the eligible-universe metric CSV and JSON sidecar paths to the `prospective-watchlist-audit` upload-artifact list while retaining the primary metrics JSON, `if: always()`, and `if-no-files-found: warn`. Main and audit execution branches were not changed.
+- Added `qa/test_part61_sidecar_artifact_contract.py`: six bounded tests for artifact paths, upload policy, preservation of legacy/unrelated metric fields, CSV/JSON three-target parity, censored UNKNOWN handling, and fail-closed nonfinite/mismatch labels.
+- Offline acceptance: 6/6 PASS, 0 FAIL, 0 ERROR. First harness attempt exposed a selector-scope test defect; selector corrected and rerun passed. No GitHub Actions workflow dispatch; artifact upload/read-back NOT_RUN; external consumer compatibility UNKNOWN.
+- Workflow commit `e4934ff88805d734c7dd93fec2b9e6f67a310178`, final blob SHA-1 `c03a337af0204a96e619e6b53e506587154cf2e1`. Test final commit `cd76b3e050b477803361b4d8ce5084b903d0e18a`, blob SHA-1 `d85499c74bffa3ac02e4f70f1ad5038da85bf9df`.
+- Report commit `dc76538c3457e4d46bdd07040d5a19106d58d75e`; QA commit `5850c4f13e7453bd79e474b59a33a9675cfdcebb`.
+- G0 permission remains BLOCKED_NOT_ESTABLISHED; PIT accepted rows 0; historical ISIN continuity 0; official receipt provenance UNKNOWN; Jan-2026 Week-2 raw evidence 0/30; matured H+1/H+3/H+5 and fixed rolling backtest BLOCKED/NOT_RUN; prospective 2%–20% stock-capture NOT_VALIDATED.
+- No NSE contact/download, endpoint probe, raw MII processing, workflow dispatch, production source change, merge, or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2.0 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
