@@ -7,6 +7,8 @@ on:
       - 'pipeline/v11_3_cost_aware_backtest.py'
       - 'tests/research/test_v11_3_cost_unit_guard.py'
       - '.github/workflows/part79-cost-unit-guard.yml'
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
