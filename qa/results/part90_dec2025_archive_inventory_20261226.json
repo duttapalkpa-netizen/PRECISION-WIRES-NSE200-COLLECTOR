@@ -1,0 +1,33 @@
+{
+  "part": "106-Part-90-December-Warmup-Recovery",
+  "date": "2026-12-26",
+  "branch": "audit/part90-library-session-coverage",
+  "library_index_entries": 3732,
+  "expected_sessions": 20,
+  "archives_inspected": 16,
+  "zip_crc_pass": 16,
+  "bhavcopy_sessions_found": 16,
+  "mii_gzip_sessions_pass": 15,
+  "complete_bhavcopy_mii_sessions": 15,
+  "missing_both": [
+    "2025-12-03",
+    "2025-12-04",
+    "2025-12-22",
+    "2025-12-31"
+  ],
+  "bhavcopy_present_mii_missing": [
+    "2025-12-24"
+  ],
+  "mislabeled_archive": "Reports-Archives-Multiple-25122025.zip",
+  "embedded_date_for_mislabeled_archive": "2025-12-24",
+  "duplicate_bhavcopy_date_symbol_series_keys": 0,
+  "mii_csv_columns": 120,
+  "source_receipt_vintage": "UNKNOWN_NOT_RETAINED",
+  "pit_isin_continuity": "NOT_ESTABLISHED",
+  "rolling_backtest": "BLOCKED_NOT_RUN",
+  "matured_h1_h3_h5": "NOT_VALIDATED",
+  "formal_acceptance": "BLOCKED_INCOMPLETE_WARMUP_AND_SOURCE_PROVENANCE",
+  "spend_inr": 0,
+  "production_change": false,
+  "decision": "PART90_DEC_WARMUP_ARCHIVE_AUDIT_PARTIAL_PASS_15_OF_20_COMPLETE_BHAVCOPY_MII_SESSIONS"
+}
