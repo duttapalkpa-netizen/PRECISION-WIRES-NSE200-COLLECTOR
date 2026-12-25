@@ -39,13 +39,13 @@ class Part61SidecarArtifactContractTests(unittest.TestCase):
         self.workflow_text = WORKFLOW.read_text(encoding="utf-8")
 
     def test_primary_and_both_sidecars_are_retained(self):
-        upload_section = self.workflow_text.split("name: prospective-watchlist-audit", 1)[1]
+        upload_section = self.workflow_text.split("- name: Upload prospective audit report", 1)[1]
         for artifact in EXPECTED_ARTIFACTS:
             with self.subTest(artifact=artifact):
                 self.assertIn(artifact, upload_section)
 
     def test_upload_step_remains_warn_only_and_always_runs(self):
-        upload_section = self.workflow_text.split("name: prospective-watchlist-audit", 1)[1]
+        upload_section = self.workflow_text.split("- name: Upload prospective audit report", 1)[1]
         self.assertIn("if: always()", upload_section)
         self.assertIn("if-no-files-found: warn", upload_section)
 
