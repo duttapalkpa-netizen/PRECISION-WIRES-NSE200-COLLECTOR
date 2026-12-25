@@ -6121,3 +6121,20 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - PW-LSN-20261223-001/-002 remain OPEN, NOT_RUN; Part-30 denominator defect remains OPEN; no duplicate lesson and no new lesson from secondary movers. Part-31 adapter acceptance test is next bounded task, pending authorization.
 - Report: docs/NIGHTLY_ROTATION_BACKTEST_RESEARCH_REVIEW_20261224.md; isolated branch research/nightly-review-20261224; report commit 583a5fda06a0581482b3818eb44fa727b8a141ae. SHA-256 NOT_COMPUTED; no hash-integrity PASS claimed.
 - Acceptance: PARTIAL/BLOCKED; no validation PASS, no performance metrics admitted, no production/selector/engine changes.
+
+
+
+## Nightly Rotation Review — 25-Dec-2026 (22:00 IST)
+- Preflight: re-read the research/nightly-review-20261224 ledger through 24-Dec Part-31/nightly review; re-read main Part-107 Part-83 PIT identity report and Part-106 Part-83 Run #553 denominator reconciliation. Reused the 24-Dec review and canonical panel lineage; no data rebuild, duplicate ZIP download, or workflow dispatch.
+- 25-Dec is an official NSE Capital Market holiday under NSE/CMTR/71775 (12-Dec-2025); no 25-Dec session outcome or full-day mover register exists. Next regular session is 28-Dec after the weekend.
+- Ultimate capture alert: all +2/+5/+10/+15/+20 unique hits, misses, eligible denominators, signal-row counts and rates UNKNOWN/BLOCKED. 23-Dec morning alert H+1 was due 24-Dec but original PIT alert rows and accepted official EOD outcome package remain unavailable; H+3/H+5 immature.
+- V11.4 NOT_VALIDATED: Part-30 producer denominator defect remains; Part-31 adapter tests NOT_RUN/integration NOT_AUTHORIZED; Part-107 PIT membership blocked and historical ISIN continuity not established (2,958/3,001 anchor matches; 43 gaps; continuity accepted 0/43).
+- V11.3 UNKNOWN/NOT_AUTHORIZED. GCR PAUSED/BLOCKED; no GCR research or integration.
+- Latest main workflow #4431, run ID 51815198182, head 358076ed237db9c065300f9ec7ec561a7730e4e3, completed FAILURE at 2026-12-25T16:33:13Z. Jobs endpoint returned an empty jobs array and run-specific artifact endpoint returned none; failure root cause UNKNOWN. Commit changed only this ledger (15 additions, 0 deletions); no validation PASS inferred.
+- Full-universe 24-Dec winner/missed-winner audit remains BLOCKED: accepted raw EQ EOD, PIT eligible universe/ISIN, delivery/circuit/surveillance, corporate-action reconciliation and cutoff decision ledger missing. 25-Dec audit NOT_APPLICABLE (holiday).
+- Best-3 historical lists and 28-Dec prospective picks UNKNOWN/BLOCKED; stale 24-Dec movers are not promoted. No five-name evidence-ranked shortlist fabricated.
+- Existing lessons PW-LSN-20261223-001/-002 and Part-30 denominator defect remain OPEN/NOT_RUN; Part-83 identity gap remains OPEN. No duplicate lesson. Run #4431 execution gap recorded with UNKNOWN cause; no filter/selector blame.
+- Next: bounded Part-31 offline tests; recover 23-Dec PIT alert + 24-Dec official EOD package; retain PIT identity gaps UNKNOWN pending dated official evidence. No production integration, NSE acquisition, or main-branch merge.
+- Report: docs/NIGHTLY_ROTATION_BACKTEST_RESEARCH_REVIEW_20261225.md; isolated branch commit a5f416a41bcdf69d7e15ad6d28d92f924d63f9f4. Report SHA-256 NOT_COMPUTED; no hash-integrity PASS.
+- Decision: PARTIAL_BLOCKED__HOLIDAY_NO_SESSION__V11_4_NOT_VALIDATED__V11_3_NOT_AUTHORIZED__GCR_PAUSED__RUN4431_FAILURE_LOGS_ARTIFACTS_UNAVAILABLE.
+- Invariants unchanged: ₹0; no synthetic data, forward-fill, guessed mapping, fabricated timestamps, look-ahead, Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E or IPO-PLX V2.0 changes.
