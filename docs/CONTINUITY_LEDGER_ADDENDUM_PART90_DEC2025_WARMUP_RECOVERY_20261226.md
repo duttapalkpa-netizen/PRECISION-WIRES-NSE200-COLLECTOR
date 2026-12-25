@@ -1,0 +1,11 @@
+# Continuity Ledger Addendum — Research Verification 106 Part-90 December Warm-up Recovery (26-Dec-2026)
+
+- Preflight: re-read Part-90 report/manifest/QA, Part-91 failure diagnosis, Part-92 manifest regression and latest visible Part-89 ledger entries before doing work.
+- Inspected existing Library index snapshot `06_Library_Files_Index.json` (3,732 entries) and materialized the 16 December 2025 archive ZIPs already in Library. No new NSE acquisition or external source request.
+- All 16 ZIP CRC checks PASS. Sixteen Bhavcopy CSV members found, with embedded DATE1 matching actual session on each. All present files had zero duplicate (DATE1, SYMBOL, SERIES) keys. Fifteen MII gzip members decompressed successfully; each parsed as a 120-column CSV.
+- Of the 20 official CM warm-up sessions from 03–31 Dec 2025 (25 Dec excluded under NSE Circular NSE/CMTR/65587), 15 have complete Bhavcopy+MII bundles. Four session bundles (03, 04, 22, 31 Dec) are absent from the inspected Library index. 24 Dec Bhavcopy is present in a ZIP named 25 Dec but has embedded DATE1=24-Dec and no MII gzip member.
+- Row-level SHA/row-count coverage register: `qa/results/part90_dec2025_20_session_coverage_20261226.csv`; blob SHA read-back to be recorded after commit. Machine-readable summary: `qa/results/part90_dec2025_archive_inventory_20261226.json`.
+- Part-90 recovery report: `docs/RESEARCH_VERIFICATION_106_PART90_DEC2025_WARMUP_ARCHIVE_RECOVERY_20261226.md`.
+- States: Library index bounded search PASS; ZIP CRC 16/16 PASS; complete raw pair coverage PARTIAL 15/20; original NSE URL/retrieval receipt/vintage UNKNOWN; PIT universe/ISIN continuity NOT_ESTABLISHED; fixed rolling backtest BLOCKED_NOT_RUN; matured H+1/H+3/H+5 NOT_VALIDATED; 2%–20% selector capture NOT_VALIDATED.
+- ₹0; existing Library bytes only; no external contact, workflow dispatch, merge, main or production modification. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Next mandatory work: recover 03/04/22/31-Dec complete session bundles and 24-Dec MII only through an admitted permission-compliant source/receipt path; then validate PIT/ISIN continuity before January rolling replay.
