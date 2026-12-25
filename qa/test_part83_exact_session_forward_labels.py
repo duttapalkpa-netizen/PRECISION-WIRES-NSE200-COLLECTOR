@@ -1,3 +1,4 @@
+"""Regression tests for exact exchange-session maturity and no-lookahead."""
 import unittest
 import pandas as pd
 
@@ -10,7 +11,7 @@ class ExactSessionForwardLabelTests(unittest.TestCase):
             {"SYMBOL":"A","SERIES":"EQ","DATE":f"2026-01-0{i}","HIGH_PRICE":v,"CLOSE_PRICE":100}
             for i,v in enumerate([999,101,103,102,106,105], start=1)
         ]
-        # B supplies the exchange-wide session spine when A misses a date.
+        # B supplies the exchange-wide session spine even when A misses a date.
         rows += [
             {"SYMBOL":"B","SERIES":"EQ","DATE":f"2026-01-0{i}","HIGH_PRICE":50+i,"CLOSE_PRICE":50}
             for i in range(1,7)
@@ -48,11 +49,13 @@ class ExactSessionForwardLabelTests(unittest.TestCase):
 
     def test_duplicate_panel_identity_date_fails_closed(self):
         p=pd.concat([self.panel(),self.panel().iloc[[0]]],ignore_index=True)
-        with self.assertRaises(AssertionError): build_exact_forward_labels(p,self.cutoff(),(1,))
+        with self.assertRaises(AssertionError):
+            build_exact_forward_labels(p,self.cutoff(),(1,))
 
     def test_duplicate_cutoff_key_fails_closed(self):
         c=pd.concat([self.cutoff(),self.cutoff()],ignore_index=True)
-        with self.assertRaises(AssertionError): build_exact_forward_labels(self.panel(),c,(1,))
+        with self.assertRaises(AssertionError):
+            build_exact_forward_labels(self.panel(),c,(1,))
 
     def test_series_identity_isolated(self):
         p=self.panel(); extra=p.copy(); extra["SERIES"]="BE"; extra["HIGH_PRICE"]=500
@@ -70,4 +73,5 @@ class ExactSessionForwardLabelTests(unittest.TestCase):
             build_exact_forward_labels(self.panel(),self.cutoff(date="2026-01-07"),(1,))
 
 
-if __name__=="__main__": unittest.main()
+if __name__=="__main__":
+    unittest.main()
