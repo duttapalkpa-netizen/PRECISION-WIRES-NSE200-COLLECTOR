@@ -6178,3 +6178,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report commit `dc76538c3457e4d46bdd07040d5a19106d58d75e`; QA commit `5850c4f13e7453bd79e474b59a33a9675cfdcebb`.
 - G0 permission remains BLOCKED_NOT_ESTABLISHED; PIT accepted rows 0; historical ISIN continuity 0; official receipt provenance UNKNOWN; Jan-2026 Week-2 raw evidence 0/30; matured H+1/H+3/H+5 and fixed rolling backtest BLOCKED/NOT_RUN; prospective 2%–20% stock-capture NOT_VALIDATED.
 - No NSE contact/download, endpoint probe, raw MII processing, workflow dispatch, production source change, merge, or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2.0 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 108 — Part-65 (25-Dec-2026)
+- Mandatory preflight reused Part-63 permission evidence, Part-67 PIT gate contract, Part-89 official MII semantics correction, Part-34 identity crosswalk and Part-65 raw-session recovery follow-up. No repeated raw-file hashing, crosswalk, 43-pair audit or prior PASS tests.
+- Isolated branch: `research/part65-pit-membership-source-audit-20261225`, based on `research/part64-pit-isin-evidence-reconciliation-20261225`.
+- Official NSE CMTR/73927 confirms value 2 only for legacy `security.txt` / `nnf_security.dat` field 6 `PermittedToTrade`; its separate MII field-17 `PrtdToTrad` row has blank new-value/description cells. Do not transfer legacy mapping to MII.
+- NSE Master Data v1.5 Delete Flag semantics are specific to `security.txt`; MII `DelFlg` remains UNKNOWN. NSE/MSD/60315 confirms daily MII publication and filename pattern, not a dated active/eligible decision ledger.
+- Existing 20-Nov MII master remains a single-date identity snapshot (48,153×120; decompressed SHA-256 `63ec4c552e1332aebe3792b8c438185dc645c226aaf7bf2191a0acdabd4de0ad`). Existing 2,958/3,001 exact identity matches and 43 unmatched pairs reused unchanged.
+- Part-65 raw-session recovery result 200/200 is reused; Security Bhavcopy files lack ISIN and do not prove PIT membership. Official raw receipt/provenance remains UNKNOWN.
+- Full dated Active/Eligible membership evidence NOT_FOUND_IN_REVIEWED_RETAINED_SCOPE; PIT accepted rows 0; historical per-session ISIN continuity accepted rows 0; MII field 17 numeric mapping and DelFlg semantics UNKNOWN; G0 permission BLOCKED_NOT_ESTABLISHED.
+- Report commit `9ac7c6bc01507063ada45c76869684b40b495a7a`; QA commit `9090649093f910761ce9e50285bc6ca54eedd64d`.
+- Fixed Rolling Backtest and matured H+1/H+3/H+5 remain BLOCKED/NOT_RUN; 2%–20% stock capture NOT_VALIDATED. No NSE contact/download, endpoint probe, raw MII processing, workflow dispatch, backtest, merge, production change or spend. ₹0.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2.0 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
