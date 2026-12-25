@@ -1,6 +1,6 @@
 # PRECISION-WIRES V11.3 — Research Verification 108, Part-77
 Date: 25-Dec-2026 (Asia/Kolkata)
-Priority: 100/100 — wire Part-76 admission gates into the research replay entrypoint
+Priority: 100/100 — harden permission/calendar evidence and replay-window admission
 Branch: `research/part77-v11-3-replay-admission-integration-20261225`
 Parent: Part-76 ledger addendum commit `884ae94a64467b3aac958c83afc62299cf34e39c`
 
@@ -14,15 +14,16 @@ Parent: Part-76 ledger addendum commit `884ae94a64467b3aac958c83afc62299cf34e39c
 - No production selector, ranking, Engines A–E, CORE-672, IPO-PLX or GCR code was changed.
 
 ## 2. Implementation
-- Extended `pipeline/v11_3_replay_admission.py` with `validate_replay_admission`: requires schema version 1.0, explicit `VERIFIED_WRITTEN_PERMISSION`, official-calendar receipt reference + SHA-256, exact official-vs-observed session spine, exact signal-key coverage, one effective PIT identity per signal, and cutoff-safe feature lineage.
+- Extended `pipeline/v11_3_replay_admission.py` with `validate_replay_admission`: requires schema version 1.0; permission evidence document reference/hash, explicit speculative-research/simulation scope, independent-verification status and validity dates covering the entire replay window; official calendar primary-byte receipt with source URL, byte count and SHA-256; exact official-vs-observed session spine; signal cutoffs inside the declared window and on official sessions; exact signal-key coverage; one effective PIT identity per signal; and cutoff-safe feature lineage.
+- Important limitation: the validator checks declared evidence metadata and hash format, not the authenticity of the permission document or calendar bytes. An independent reviewer must verify those source bytes and the permission scope before setting the verification status; a JSON flag is not itself legal permission.
 - Wired `pipeline/v11_3_cost_aware_backtest.py` to require an `--admission` JSON manifest. Before any trade simulation, it hashes the exact OHLC and signal input bytes, compares both hashes to the manifest, derives the observed session spine, and validates every signal's admission record. Missing/extra signal keys, absent permission, calendar/PIT/lineage failures or input-byte mismatch stop execution.
 - The admission result is embedded in the output metrics manifest. The engine remains research-only; no selector or live-trading behavior is introduced.
-- Added `tests/research/test_v11_3_replay_admission_integration.py` with seven focused cases: one complete admission PASS and fail-closed cases for missing written permission, missing calendar receipt, missing session, signal-key mismatch, missing PIT identity and post-cutoff feature availability.
+- Added `tests/research/test_v11_3_replay_admission_integration.py` with twelve focused cases, including permission evidence/scope/validity, primary calendar receipt/byte count, signal cutoff session/window, PIT identity and post-cutoff feature availability.
 
 ## 3. Verification and limitations
-- A separately reconstructed logic-level harness exercised the same admission contract: positive case PASS and six negative cases rejected (6/6 expected outcomes).
-- The newly committed repository unittest file was NOT executed in the repository runtime. The modified replay engine was NOT executed or bytecode-compiled in this environment. Therefore repository test-suite PASS and engine runtime integration PASS are NOT_CLAIMED.
-- No real written permission, official calendar receipt, dated PIT rows or signal/feature lineage was supplied. The literal permission gate intentionally rejects the current project state.
+- Repository unittest suite was NOT executed. A public Git clone attempt to run the tests failed because this execution environment could not resolve `github.com`; this is an environment limitation, not a test result.
+- The modified replay engine was NOT executed or bytecode-compiled in this environment. Repository test-suite PASS and engine runtime integration PASS are NOT_CLAIMED.
+- No real written permission, official calendar receipt, dated PIT rows or signal/feature lineage was supplied. The current project state remains rejected. The permission verification status is a human-reviewed evidence assertion, not a cryptographic authenticity mechanism; document authenticity and legal scope remain an independent manual gate.
 - The SHA-256 fields on the calendar/PIT/feature evidence are format-checked by the admission layer; independent verification of those source bytes remains an upstream evidence responsibility. The two replay input files are byte-hashed and matched directly by the engine.
 - No NSE data was read, no backtest/replay was run, and no stock outcome or performance metric was generated.
 
@@ -33,8 +34,8 @@ Parent: Part-76 ledger addendum commit `884ae94a64467b3aac958c83afc62299cf34e39c
 | Complete admission orchestrator | IMPLEMENTED |
 | Replay entrypoint admission wiring | IMPLEMENTED |
 | Input data/signals byte-hash binding | IMPLEMENTED |
-| Repository integration unittest | ADDED / NOT_EXECUTED |
-| Logic-level positive/negative harness | 1 PASS + 6 fail-closed / PASS |
+| Repository integration unittest | 12 CASES ADDED / NOT_EXECUTED (clone blocked by DNS) |
+| Logic-level harness | NOT_RUN AGAINST REPOSITORY CODE |
 | Engine runtime integration | NOT_EXECUTED |
 | Written permission | NOT_ESTABLISHED / BLOCKED |
 | Real official calendar receipt | NOT_PROVIDED / UNKNOWN |
