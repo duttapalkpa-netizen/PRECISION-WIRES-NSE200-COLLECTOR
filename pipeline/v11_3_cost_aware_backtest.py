@@ -38,23 +38,23 @@ def simulate_one(bars, cutoff, symbol, series, isin, target_pct, horizon, cost_p
     cutoff=pd.Timestamp(cutoff)
     future=[d for d in dates if d>cutoff]
     if len(future)<horizon:
-        return _empty(cutoff,symbol,target_pct,horizon,"HORIZON_NOT_MATURED",cost_pct)
+        return _empty(cutoff,symbol,target_pct,horizon,"HORIZON_NOT_MATURED",cost_pct,series,isin)
     window_dates=future[:horizon]
     indexed=bars.copy()
     indexed["DATE"]=parsed_dates
     sym=indexed[(indexed["SYMBOL"].astype(str).eq(str(symbol))) & (indexed["SERIES"].astype(str).eq(str(series))) & (indexed["ISIN"].astype(str).eq(str(isin)))].set_index("DATE")
     if cutoff not in sym.index:
-        return _empty(cutoff,symbol,target_pct,horizon,"CUTOFF_SYMBOL_ROW_MISSING",cost_pct)
+        return _empty(cutoff,symbol,target_pct,horizon,"CUTOFF_SYMBOL_ROW_MISSING",cost_pct,series,isin)
     if any(d not in sym.index for d in window_dates):
-        return _empty(cutoff,symbol,target_pct,horizon,"SYMBOL_SESSION_MISSING",cost_pct)
+        return _empty(cutoff,symbol,target_pct,horizon,"SYMBOL_SESSION_MISSING",cost_pct,series,isin)
     rows=[sym.loc[d] for d in window_dates]
     if any(isinstance(r,pd.DataFrame) for r in rows):
-        return _empty(cutoff,symbol,target_pct,horizon,"DUPLICATE_SYMBOL_DATE",cost_pct)
+        return _empty(cutoff,symbol,target_pct,horizon,"DUPLICATE_SYMBOL_DATE",cost_pct,series,isin)
     if any(not _valid_bar(r) for r in rows):
-        return _empty(cutoff,symbol,target_pct,horizon,"INVALID_OR_NONTRADED_OHLC",cost_pct)
+        return _empty(cutoff,symbol,target_pct,horizon,"INVALID_OR_NONTRADED_OHLC",cost_pct,series,isin)
     entry=float(rows[0]["OPEN_PRICE"])
     if entry<=0 or not np.isfinite(entry):
-        return _empty(cutoff,symbol,target_pct,horizon,"INVALID_ENTRY_PRICE",cost_pct)
+        return _empty(cutoff,symbol,target_pct,horizon,"INVALID_ENTRY_PRICE",cost_pct,series,isin)
     target=entry*(1+target_pct/100)
     stop=entry*(1-3.0/100)
     exit_price=None; exit_date=None; reason=None
