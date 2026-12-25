@@ -208,5 +208,79 @@
     "IPO_PLX_V2": "UNCHANGED",
     "GCR": "UNCHANGED",
     "unknown_is_pass": false
+  },
+  "implementation": {
+    "builder_path": "research/part83_exact_session_forward_labels.py",
+    "builder_blob_sha1": "4d07a7e6f27aa24ebdd6fad8aca2a4410d52f82b",
+    "test_path": "qa/test_part83_exact_session_forward_labels.py",
+    "test_blob_sha1": "9519af318f9776cf5874463a1099cac5ac330124",
+    "local_unit_tests": {
+      "python_version": "3.13.5",
+      "tests_run": 9,
+      "passed": 9,
+      "failed": 0,
+      "errors": 0,
+      "result": "PASS_LOCAL"
+    },
+    "full_panel_run": {
+      "cutoff_symbol_keys": 259326,
+      "horizon_rows": 777978,
+      "elapsed_seconds_approx": 7.08,
+      "decimal_arithmetic": true,
+      "only_matured_valid_in_denominators": true
+    },
+    "exact_decimal_metrics": [
+      {
+        "target": "T5_H1",
+        "matured_valid": 258728,
+        "censored_unknown": 598,
+        "universe_positives": 23267,
+        "selected_valid": 2997,
+        "selected_censored": 3,
+        "tp": 695,
+        "fp": 2302,
+        "fn": 22572,
+        "precision": 0.23189856523189856,
+        "recall": 0.029870632225899342,
+        "base_rate": 0.08992841903466188
+      },
+      {
+        "target": "T10_H3",
+        "matured_valid": 257657,
+        "censored_unknown": 1669,
+        "universe_positives": 16786,
+        "selected_valid": 2978,
+        "selected_censored": 22,
+        "tp": 426,
+        "fp": 2552,
+        "fn": 16360,
+        "precision": 0.1430490261920752,
+        "recall": 0.025378291433337304,
+        "base_rate": 0.06514862782691717
+      },
+      {
+        "target": "T20_H5",
+        "matured_valid": 256731,
+        "censored_unknown": 2595,
+        "universe_positives": 5247,
+        "selected_valid": 2968,
+        "selected_censored": 32,
+        "tp": 170,
+        "fp": 2798,
+        "fn": 5077,
+        "precision": 0.05727762803234501,
+        "recall": 0.032399466361730515,
+        "base_rate": 0.020437734437991517
+      }
+    ],
+    "prior_float_preliminary_metrics": "SUPERSEDED_BY_EXACT_DECIMAL_BUILDER",
+    "outputs": {
+      "csv_sha256": "d62140b61c943e641753163033393426cf4d2dc1e1621a4b8ff90d57ea7ae79b",
+      "json_sha256": "b9b20f3aad7c0ad6f71fb24dcfe40ac67dee9f7b845d978b372043c744ab36b6",
+      "csv_blob_sha1": "ef1fc15369221efb83ab687a7793079fd364186d",
+      "json_blob_sha1": "6be3779dbb5bd502a06ba7e2be71deb3dff5a876"
+    },
+    "integration": "NOT_DONE_RESEARCH_ONLY",
+    "accepted_performance": "NOT_VALIDATED"
   }
 }
