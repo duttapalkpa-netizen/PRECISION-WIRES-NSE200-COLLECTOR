@@ -1,0 +1,40 @@
+{
+  "part":"Research Verification 108 / Part-89",
+  "date":"2026-12-25",
+  "preflight_main_ledger_blob_sha1":"36c291594c4cbc1fa44bc820125f6915cf9ef02a",
+  "sources_read":{
+    "part23_blob_sha1":"3ea0d8292fcfabe7acf381507074a74f5bfa7e55",
+    "part85_blob_sha1":"6e5e2a7382c030c5cb808ef1d2d2c6e82c32c1b4",
+    "part88_blob_sha1":"987bdc756a65caee02d5bcdfc94606549cb41191"
+  },
+  "offline_response_adjudication_matrix":"PASS_PREPARED",
+  "mandatory_scope_fields":["issuer_authenticity","applicant_eligibility","intended_purpose","simulation_backtesting","dataset_identity","date_range_vintage","retrieval_mode","storage_retention","derived_outputs","public_github_redistribution","cost_waiver","agreement_nda_reporting","effective_date_expiry","scope_conflicts"],
+  "decision_rule":"Any mandatory unresolved or ambiguous field keeps G0 BLOCKED_NOT_ESTABLISHED; explicit N/A requires issuer confirmation.",
+  "inventory_scope_guard":{
+    "part23_broader_raw_sessions":"198/200; missing 2026-02-01 and 2026-11-08",
+    "part86_mii_sessions":"52 archive + 3 prior-direct + 145 missing = 200",
+    "interpretation":"Different artifact families may be represented; no row-level crosswalk found in inspected source excerpts.",
+    "global_raw_session_completeness":"UNKNOWN",
+    "mii_coverage_arithmetic":"PASS_WITHIN_PART86_MII_INVENTORY_ONLY",
+    "crosswalk_required":true
+  },
+  "applicant_details":"NOT_PROVIDED",
+  "explicit_send_authorization":"NOT_GRANTED",
+  "email_submission":"NOT_SUBMITTED",
+  "nse_response":"NOT_PRESENT",
+  "g0":"BLOCKED_NOT_ESTABLISHED",
+  "official_raw_sha256_acceptance":"BLOCKED",
+  "pit_membership":"BLOCKED",
+  "sessionwise_isin":"BLOCKED",
+  "matured_h1_h3_h5_rolling_backtest":"NOT_VALIDATED",
+  "stock_capture_2pct_to_20pct":"NOT_VALIDATED",
+  "external_contact":false,
+  "nse_data_access":false,
+  "raw_processing":false,
+  "backtest":false,
+  "production_changes":false,
+  "merge":false,
+  "spend_inr":0,
+  "unknown_is_pass":false,
+  "decision":"PART89_OFFLINE_ADJUDICATION_MATRIX_READY__G0_BLOCKED__INVENTORY_SCOPE_RECONCILIATION_REQUIRED"
+}
