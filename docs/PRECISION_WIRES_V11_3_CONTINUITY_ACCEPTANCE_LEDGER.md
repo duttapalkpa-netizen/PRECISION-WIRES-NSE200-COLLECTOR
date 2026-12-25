@@ -6182,3 +6182,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: `PART86_200_SESSION_MII_COVERAGE_RECONCILED__55_COVERED_145_BLOCKED__VARIANT_RECEIPTS_INCOMPLETE__NO_DOWNLOAD`.
 - Coverage arithmetic and register consistency PASS only. Variant identity for 52 archive members UNKNOWN; prior-direct provenance incomplete; official raw-source acceptance, G0, PIT membership and historical session-wise ISIN remain BLOCKED; matured H+1/H+3/H+5 fixed rolling backtest and 2%–20% stock capture NOT_VALIDATED.
 - No NSE download, endpoint probe, external contact, raw MII processing, backtest, workflow dispatch, production modification, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672, IPO-PLX V2 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 108 — Part-88 G0 Submission Readiness and Authorization Boundary Audit (25-Dec-2026)
+- Mandatory preflight: re-read main ledger; pre-Part-88 blob SHA-1 `5c64b6055b6ed439d99caba6b396fd147b5bf6b0`. Reused Part-23 clarification package, Part-85 G0 evidence audit and Part-86 coverage reconciliation; did not repeat prior archive, register, label or permission tests.
+- Reviewed Part-23 draft: substantive purpose disclosure and NSE questions are present. The draft is review-ready but not submission-ready: applicant legal name, contact email, country confirmation, affiliation statement and explicit authorization to send to `nseri@nse.co.in` are not provided/confirmed.
+- Part-87 instruction to continue research is not treated as consent for external communication. No identity fields inferred from estimated location or connected account data. No email or form was sent.
+- Report: `docs/RESEARCH_VERIFICATION_108_PART88_G0_SUBMISSION_READINESS_AUTHORIZATION_AUDIT_20261225.md`; commit `52b6fbbedf57846655dd9b081c12ebc402607a60`.
+- QA: `qa/results/part88_g0_submission_readiness_authorization_qa_20261225.json`; commit `8df3c8a64fc13f19da999eb2cff6cdae9b0efe8a`.
+- Decision: `PART88_DRAFT_CONTENT_READY__IDENTITY_AND_USER_AUTHORIZATION_MISSING__NO_SUBMISSION`.
+- Part-23 draft content review PASS only. Applicant identity fields NOT_PROVIDED/NOT_CONFIRMED; explicit outbound-send authorization NOT_GRANTED; email NOT_SENT; NSE response absent; G0 BLOCKED_NOT_ESTABLISHED. Raw source acquisition BLOCKED; PIT/ISIN BLOCKED; matured H+1/H+3/H+5 rolling backtest and 2%–20% stock capture NOT_VALIDATED.
+- Next dependency: user must confirm legal name, contact email, country, actual affiliation (or explicitly no affiliation) and authorize sending the exact truthful draft. An outbound request is not permission; only an issuer-authenticated written response with explicit project scope can change G0.
+- No external contact, NSE download, endpoint probe, raw MII processing, simulation, backtest, workflow dispatch, production edit, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672, IPO-PLX V2 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
