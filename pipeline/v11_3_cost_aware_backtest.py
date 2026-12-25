@@ -102,6 +102,7 @@ def _empty(cutoff,symbol,target,horizon,status,cost,series="",isin=""):
         "SOURCE_FILE":"","SOURCE_ROW_OR_KEY":None}
 
 def run(data_path, signals_path, out_dir, admission_path, cost_pct_points=COST_PCT_POINTS):
+    cost_pct_points = validate_cost_pct_points(cost_pct_points)
     # Admission is checked before any trade simulation; hashes bind the manifest to exact input bytes.
     admission=json.loads(Path(admission_path).read_text())
     data_sha=hashlib.sha256(Path(data_path).read_bytes()).hexdigest()
