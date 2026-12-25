@@ -1,0 +1,87 @@
+{
+  "part": "Research Verification 106 Part-104",
+  "date": "2026-12-26",
+  "branch": "audit/part104-annexure-retrieval-boundary",
+  "base_head": "dc494e11fc7f5d74f2ed3301996ab50e6cfd920b",
+  "checks": [
+    {
+      "check": "Part103_prior_artifacts_readback",
+      "status": "PASS",
+      "evidence": "Exact report, QA and ledger blob SHA-1s verified before work"
+    },
+    {
+      "check": "55276_reference_and_attached_table_claim",
+      "status": "PASS",
+      "evidence": "Public notice confirms ISO-tag headers and an attached format/path table; attachment bytes not available"
+    },
+    {
+      "check": "55276_original_annexure_bytes",
+      "status": "BLOCKED_NOT_RECOVERED",
+      "evidence": "TeamLease View Document resolves to inaccessible fileviewer; no original bytes in Library search"
+    },
+    {
+      "check": "56654_scope",
+      "status": "SUPPORTED_LIMITED",
+      "evidence": "Public notice describes Currency Derivatives and Capital Market Equity Trade enhancements and says no value/content change; not a CM Security Master field dictionary"
+    },
+    {
+      "check": "56654_original_annexure_bytes",
+      "status": "BLOCKED_NOT_RECOVERED",
+      "evidence": "View Document attachment inaccessible; no original bytes in Library search"
+    },
+    {
+      "check": "MII_DelFlg_code_semantics",
+      "status": "UNKNOWN",
+      "evidence": "No CM MII Security Master-specific authoritative permitted-value table recovered"
+    },
+    {
+      "check": "MII_DelFlg_equals_legacy_security_txt_DeleteFlag",
+      "status": "NOT_PROVEN",
+      "evidence": "Legacy definition remains format-scoped; no crosswalk"
+    },
+    {
+      "check": "PrtdToTrad_2",
+      "status": "PASS_REUSED",
+      "evidence": "Part-102 official NSE/MSD/67344 result"
+    },
+    {
+      "check": "PrtdToTrad_0_1_MII_semantics",
+      "status": "UNKNOWN",
+      "evidence": "No MII-specific field dictionary recovered"
+    },
+    {
+      "check": "G0_project_specific_NSE_permission",
+      "status": "BLOCKED_NOT_ESTABLISHED",
+      "evidence": "Part-85/88/89; draft not submitted, applicant details and explicit send authorization absent"
+    },
+    {
+      "check": "date_aligned_NSE_only_MII_PIT_ISIN",
+      "status": "BLOCKED_NOT_ACCEPTED",
+      "evidence": "No new authorized raw MII snapshots or receipts; accepted full-universe PIT rows remain 0"
+    },
+    {
+      "check": "matured_H1_H3_H5",
+      "status": "NOT_VALIDATED",
+      "evidence": "Upstream provenance/PIT/ISIN gates unresolved"
+    },
+    {
+      "check": "fixed_rolling_backtest",
+      "status": "NOT_READY_BLOCKED",
+      "evidence": "Do not run/admit before G0 and upstream hard gates"
+    },
+    {
+      "check": "production_invariants",
+      "status": "UNCHANGED",
+      "evidence": "No production, selector, Engine A-E, CORE-672, RANKING_SCORE, PRESSURE_FADE or GCR changes"
+    }
+  ],
+  "decision": "PART104_55276_56654_ANNEXURES_NOT_RECOVERED__56654_SCOPE_NOT_SECURITY_MASTER__DELFLG_UNKNOWN__PIT_BLOCKED",
+  "next_part": "105",
+  "spend_inr": 0,
+  "external_contact": false,
+  "nse_download": false,
+  "workflow_dispatch": false,
+  "merge": false,
+  "production_change": false,
+  "unknown_is_pass": false
+}
