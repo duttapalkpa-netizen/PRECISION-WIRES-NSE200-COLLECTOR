@@ -6,6 +6,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from pipeline.v11_3_replay_admission import validate_replay_admission
+
 COST_PCT = 0.22
 TARGETS = ((5.0, 1), (10.0, 3), (20.0, 5))
 REQUIRED = {"SYMBOL","DATE","OPEN_PRICE","HIGH_PRICE","LOW_PRICE","CLOSE_PRICE","TTL_TRD_QNTY"}
@@ -87,7 +89,13 @@ def _empty(cutoff,symbol,target,horizon,status,cost):
         "NET_RETURN_PCT":None,"TARGET_HIT":None,"STOP_HIT":None,"EXECUTABLE":False,"DATA_STATUS":status,
         "SOURCE_FILE":"","SOURCE_ROW_OR_KEY":None}
 
-def run(data_path, signals_path, out_dir, cost_pct=COST_PCT):
+def run(data_path, signals_path, out_dir, admission_path, cost_pct=COST_PCT):
+    # Admission is checked before any trade simulation; hashes bind the manifest to exact input bytes.
+    admission=json.loads(Path(admission_path).read_text())
+    data_sha=hashlib.sha256(Path(data_path).read_bytes()).hexdigest()
+    signals_sha=hashlib.sha256(Path(signals_path).read_bytes()).hexdigest()
+    if admission.get("data_sha256") != data_sha: raise ValueError("admission data_sha256 does not match input bytes")
+    if admission.get("signals_sha256") != signals_sha: raise ValueError("admission signals_sha256 does not match input bytes")
     bars=pd.read_csv(data_path)
     missing=REQUIRED-set(bars.columns)
     if missing: raise ValueError(f"OHLC input missing columns: {sorted(missing)}")
@@ -98,6 +106,9 @@ def run(data_path, signals_path, out_dir, cost_pct=COST_PCT):
     if not {"CUT_OFF","SYMBOL"}.issubset(signals.columns): raise ValueError("Signals require CUT_OFF and SYMBOL")
     signals["CUT_OFF"]=pd.to_datetime(signals["CUT_OFF"],errors="coerce")
     if signals["CUT_OFF"].isna().any(): raise ValueError("Invalid signal cutoff")
+    signal_keys=[(d.date().isoformat(),str(sym)) for d,sym in signals[["CUT_OFF","SYMBOL"]].drop_duplicates().itertuples(index=False)]
+    observed_sessions=sorted(pd.to_datetime(bars["DATE"]).dt.date.astype(str).unique().tolist())
+    admission_result=validate_replay_admission(admission,observed_sessions,signal_keys)
     rows=[]
     for s in signals[["CUT_OFF","SYMBOL"]].drop_duplicates().itertuples(index=False):
         for target,horizon in TARGETS:
@@ -125,8 +136,8 @@ def run(data_path, signals_path, out_dir, cost_pct=COST_PCT):
         "target":"intraday HIGH touch","stop_loss_pct":3.0,"same_bar_ambiguity":"stop first",
         "no_target_exit":"horizon final session CLOSE","slippage":"not modelled",
         "data_path":str(data_path),"signals_path":str(signals_path),
-        "data_sha256":hashlib.sha256(Path(data_path).read_bytes()).hexdigest(),
-        "signals_sha256":hashlib.sha256(Path(signals_path).read_bytes()).hexdigest(),
+        "data_sha256":data_sha,
+        "signals_sha256":signals_sha,"admission_result":admission_result,
         "rows":len(trades),"metrics":metrics,"python":platform.python_version(),"pandas":pd.__version__,"numpy":np.__version__}
     mp=out/"cost_aware_backtest_metrics.json"; mp.write_text(json.dumps(manifest,indent=2,default=str))
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in [trade_path,mp]}
@@ -138,6 +149,7 @@ if __name__=="__main__":
     ap.add_argument("--data",default="data/processed/nse_eq_200_sessions.csv")
     ap.add_argument("--signals",default="outputs/backtest/walk_forward_predictions.csv")
     ap.add_argument("--out",default="outputs/backtest/cost_aware_v11_3")
+    ap.add_argument("--admission",required=True,help="verified written-permission + calendar/PIT/lineage admission JSON")
     ap.add_argument("--cost-pct",type=float,default=COST_PCT)
     a=ap.parse_args()
-    run(a.data,a.signals,a.out,a.cost_pct)
+    run(a.data,a.signals,a.out,a.admission,a.cost_pct)
