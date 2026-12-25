@@ -83,6 +83,10 @@ def validate_replay_admission(admission, observed_sessions, signal_keys):
         raise ValueError("permission scope does not explicitly cover speculative research/simulation")
     if not permission.get("issuer") or not permission.get("document_ref") or not _SHA256.fullmatch(str(permission.get("document_sha256",""))):
         raise ValueError("permission evidence requires issuer, document_ref and document SHA-256")
+    permission_start=_date(permission.get("valid_from"),"permission.valid_from")
+    permission_end=_date(permission.get("valid_to"),"permission.valid_to")
+    if permission_start > permission_end:
+        raise ValueError("permission validity window is inverted")
     receipt=admission.get("official_calendar_receipt")
     if not isinstance(receipt,dict) or receipt.get("verification_status") != "VERIFIED_PRIMARY_BYTES":
         raise ValueError("official calendar must have independently verified primary bytes")
@@ -92,6 +96,10 @@ def validate_replay_admission(admission, observed_sessions, signal_keys):
         raise ValueError("official calendar receipt requires positive byte_count")
     window=admission.get("date_window")
     if not isinstance(window,dict): raise ValueError("date_window is required")
+    window_start=_date(window.get("start_date"),"date_window.start_date")
+    window_end=_date(window.get("end_date"),"date_window.end_date")
+    if permission_start > window_start or permission_end < window_end:
+        raise ValueError("written permission validity does not cover the complete replay date window")
     session_result=validate_session_spine(observed_sessions, admission.get("official_sessions",[]),
                                           window.get("start_date"), window.get("end_date"))
     session_dates=set(admission.get("official_sessions",[]))
@@ -104,6 +112,9 @@ def validate_replay_admission(admission, observed_sessions, signal_keys):
         if not isinstance(sig,dict): raise ValueError("each admission record requires signal object")
         key=(str(sig.get("cutoff_date","")),str(sig.get("symbol","")))
         _date(key[0],"signal.cutoff_date")
+        cutoff_day=_date(key[0],"signal.cutoff_date")
+        if cutoff_day < window_start or cutoff_day > window_end:
+            raise ValueError(f"signal cutoff is outside the declared replay date window: {key[0]}")
         if key[0] not in session_dates:
             raise ValueError(f"signal cutoff is not an official session: {key[0]}")
         if key in indexed: raise ValueError(f"duplicate admission signal: {key}")
