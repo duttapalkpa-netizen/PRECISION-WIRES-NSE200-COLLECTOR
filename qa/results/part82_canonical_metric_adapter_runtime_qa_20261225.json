@@ -1,0 +1,71 @@
+{
+  "part": 82,
+  "date": "2026-12-25",
+  "priority_score": 100,
+  "branch": "research/part82-canonical-metric-tests-20261225",
+  "decision": "PART82_CANONICAL_METRIC_ADAPTER_EXACT_SOURCE_RUNTIME_TESTS_8_OF_8_PASS__RUN553_ROW_LEVEL_REPLAY_NOT_RUN__PRODUCER_INTEGRATION_NOT_AUTHORIZED",
+  "preflight": {
+    "master_ledger_blob_sha1": "2e97705ade56d8f0ba1cba3c86c46711b7291153",
+    "part31_report_and_qa_reused": true,
+    "part31_adapter_and_tests_reused": true,
+    "part81_cost_unit_ci_job_reused": true,
+    "duplicate_artifact_download": false
+  },
+  "source_identity": {
+    "adapter_path": "research/part31_eligible_universe_adapter.py",
+    "adapter_blob_sha1": "7d11f4a833cc6507aa0591706c63e16b26470c91",
+    "test_path": "qa/test_part31_eligible_universe_adapter.py",
+    "test_blob_sha1": "49bbcfd25d29b2240d4b807bc3e83ef079f0ffc7",
+    "byte_for_byte_git_blob_recheck": "PASS"
+  },
+  "runtime": {
+    "python_version": "3.13.5",
+    "environment": "isolated local environment",
+    "command": "python -m unittest qa/test_part31_eligible_universe_adapter.py -v",
+    "tests_run": 8,
+    "passed": 8,
+    "failed": 0,
+    "errors": 0,
+    "result": "PASS_LOCAL_EXACT_SOURCE_RUNTIME_NOT_GITHUB_ACTIONS_CI"
+  },
+  "coverage": {
+    "same_population_denominators_and_csv_json_serialization": "PASS",
+    "decimal_threshold_precision": "PASS",
+    "duplicate_universe_keys_fail_closed": "PASS",
+    "duplicate_selected_keys_fail_closed": "PASS",
+    "outside_universe_selection_fail_closed": "PASS",
+    "selected_label_mismatch_fail_closed": "PASS",
+    "missing_selected_label_fail_closed": "PASS",
+    "zero_selected_and_zero_positive_safe": "PASS"
+  },
+  "unresolved": {
+    "run553_row_level_adapter_replay": "NOT_RUN",
+    "original_run553_denominator_defect": "OPEN",
+    "producer_integration": "NOT_AUTHORIZED",
+    "G0_permission": "BLOCKED_NOT_ESTABLISHED",
+    "PIT_membership": "BLOCKED",
+    "historical_ISIN_continuity": "BLOCKED",
+    "official_raw_session_acceptance": "BLOCKED",
+    "session_spine_and_maturity": "BLOCKED_NOT_RUN",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "stock_capture_2_to_20_percent": "NOT_VALIDATED"
+  },
+  "safety": {
+    "nse_contact_or_download": false,
+    "endpoint_probe_or_scraping": false,
+    "raw_mii_processing": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "plus_1_pressure_fade": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "CORE_672": "UNCHANGED",
+    "IPO_PLX_V2": "UNCHANGED",
+    "GCR": "UNCHANGED",
+    "unknown_is_pass": false
+  }
+}
