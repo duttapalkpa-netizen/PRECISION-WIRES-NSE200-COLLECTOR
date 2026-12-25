@@ -6205,3 +6205,9 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: `PART89_OFFLINE_ADJUDICATION_MATRIX_READY__G0_BLOCKED__INVENTORY_SCOPE_RECONCILIATION_REQUIRED`.
 - Offline adjudication control PASS (prepared only). Applicant details and explicit send authorization remain missing; email NOT_SUBMITTED; NSE response NOT_PRESENT; G0 BLOCKED_NOT_ESTABLISHED. MII coverage arithmetic PASS only within Part-86's MII inventory. Broader raw-session completeness UNKNOWN; official raw SHA-256 acceptance, PIT/ISIN BLOCKED; matured H+1/H+3/H+5 rolling backtest and 2%–20% stock capture NOT_VALIDATED.
 - No external contact, NSE data access/download, raw processing, simulation, backtest, workflow dispatch, production change, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672, IPO-PLX V2 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+### Part-89 QA read-back correction (25-Dec-2026)
+- The initial QA file creation acknowledgement did not result in a retrievable file at the expected path. Re-created the QA artifact and verified its exact branch path by GitHub read-back.
+- Final QA artifact commit: `6376246149de201f411a2d9924e5368695c01a13`; blob SHA-1: `daa32125b9c83a056a3e60d3db619a72276ba4f2`. This verified commit supersedes the initially reported QA commit identifier `2065814c1d599933ca7e0f718b51df97ac9b4967`.
+- Report read-back blob SHA-1: `8d3fce1c4bf5e4a49325f0d75c0e2b0290100f00`. Ledger Part-89 entry remains as recorded above; this addendum makes QA provenance explicit.
