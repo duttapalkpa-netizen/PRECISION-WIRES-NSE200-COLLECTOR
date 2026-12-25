@@ -110,8 +110,10 @@ def validate_replay_admission(admission, observed_sessions, signal_keys):
         if not isinstance(rec,dict): raise ValueError("each admission signal must be an object")
         sig=rec.get("signal")
         if not isinstance(sig,dict): raise ValueError("each admission record requires signal object")
-        key=(str(sig.get("cutoff_date","")),str(sig.get("symbol","")))
+        key=(str(sig.get("cutoff_date","")),str(sig.get("symbol","")),str(sig.get("series","")),str(sig.get("isin","")))
         _date(key[0],"signal.cutoff_date")
+        if any(not part for part in key[1:]):
+            raise ValueError("signal identity key requires non-empty symbol, series and isin")
         cutoff_day=_date(key[0],"signal.cutoff_date")
         if cutoff_day < window_start or cutoff_day > window_end:
             raise ValueError(f"signal cutoff is outside the declared replay date window: {key[0]}")
@@ -119,7 +121,17 @@ def validate_replay_admission(admission, observed_sessions, signal_keys):
             raise ValueError(f"signal cutoff is not an official session: {key[0]}")
         if key in indexed: raise ValueError(f"duplicate admission signal: {key}")
         indexed[key]=rec
-    expected={(str(c),str(s)) for c,s in signal_keys}
+    expected=set()
+    for item in signal_keys:
+        if not isinstance(item,(tuple,list)) or len(item)!=4:
+            raise ValueError("signal_keys must contain (cutoff_date, symbol, series, isin) tuples")
+        key=tuple(str(x) for x in item)
+        _date(key[0],"expected signal cutoff_date")
+        if any(not x for x in key[1:]):
+            raise ValueError("expected signal identity requires non-empty symbol, series and isin")
+        if key in expected:
+            raise ValueError(f"duplicate expected signal identity: {key}")
+        expected.add(key)
     if set(indexed)!=expected:
         raise ValueError(f"admission signal-key mismatch: missing={sorted(expected-set(indexed))}, extra={sorted(set(indexed)-expected)}")
     for key,rec in indexed.items():
