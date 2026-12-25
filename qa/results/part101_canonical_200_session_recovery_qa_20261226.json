@@ -1,0 +1,86 @@
+{
+  "schema": "PRECISION-WIRES-PART101-CANONICAL-200-SESSION-RECOVERY-v1",
+  "part": 101,
+  "date": "2026-12-26",
+  "branch": "audit/part101-final-two-session-recovery",
+  "canonical_manifest_sha256": "ad31c8b18cb3261211e0a7809e558d57159fbae5a68f4eb5746e05a963e1723d",
+  "canonical_sessions": 200,
+  "unique_dates": 200,
+  "prior_verified_reused": 198,
+  "newly_verified": 2,
+  "verified_total": 200,
+  "remaining_raw_hash_unknown": 0,
+  "remaining_DATE1_unknown": 0,
+  "mismatches": 0,
+  "new_files": [
+    {
+      "file": "sec_bhavdata_full_01022026.csv",
+      "library_file_id": "file_0000000005bc921191568f367b3b0001",
+      "bytes": 349303,
+      "expected_bytes": 349303,
+      "sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "expected_sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "DATE1": "01-Feb-2026",
+      "rows": 3079,
+      "columns": 15,
+      "duplicate_key_count": 0,
+      "provenance": "User-supplied Library report bundle; original NSE receipt/URL/publication timestamp UNKNOWN"
+    },
+    {
+      "file": "sec_bhavdata_full_08112026.csv",
+      "library_file_id": "file_00000000a594921198760cc034d20814",
+      "bytes": 387893,
+      "expected_bytes": 387893,
+      "sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "expected_sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "DATE1": "08-Nov-2026",
+      "rows": 3474,
+      "columns": 15,
+      "duplicate_key_count": 0,
+      "provenance": "User-supplied Library report bundle; original NSE receipt/URL/publication timestamp UNKNOWN"
+    }
+  ],
+  "session_calendar": {
+    "manifest_chronological": true,
+    "filename_date_alignment": "200/200 (Part-92 structural QA reused)",
+    "official_2026_CM_holidays_in_manifest": [],
+    "weekend_dates": [
+      "2026-02-01",
+      "2026-11-08"
+    ],
+    "weekend_session_circulars": {
+      "2026-02-01": [
+        "NSE/CMTR/72349",
+        "NCL/CMPT/72384"
+      ],
+      "2026-11-08": [
+        "NSE/CMTR/76941"
+      ]
+    }
+  },
+  "source_provenance_unknown_entries": 12,
+  "gates": {
+    "raw_integrity": "PASS_200_OF_200",
+    "session_spine": "PASS_200_UNIQUE_CHRONOLOGICAL_DATES",
+    "original_NSE_vintage": "UNKNOWN_PARTIAL",
+    "PIT_eligibility": "NOT_ACCEPTED",
+    "ISIN_continuity": "NOT_ESTABLISHED",
+    "H1_H3_H5": "NOT_VALIDATED",
+    "rolling_backtest": "NOT_READY",
+    "selector_capture": "NOT_VALIDATED",
+    "final_acceptance": "BLOCKED"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "synthetic_rows": false,
+    "guessed_mappings": false,
+    "date_relabeling": false,
+    "forward_fill": false,
+    "lookahead": false,
+    "production_selector_changed": false,
+    "engines_A_E_changed": false,
+    "core_672_changed": false,
+    "workflow_dispatched": false,
+    "merge": false
+  }
+}
