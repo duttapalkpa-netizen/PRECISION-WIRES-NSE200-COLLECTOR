@@ -2,7 +2,7 @@ name: Part-79 explicit replay cost-unit guard
 on:
   push:
     branches:
-      - research/part79-cost-unit-guard-20261225
+      - research/part80-cost-guard-ci-verification-20261225
     paths:
       - 'pipeline/v11_3_cost_aware_backtest.py'
       - 'tests/research/test_v11_3_cost_unit_guard.py'
