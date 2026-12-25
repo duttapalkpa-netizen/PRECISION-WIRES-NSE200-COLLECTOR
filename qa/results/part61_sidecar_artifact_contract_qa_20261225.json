@@ -1,0 +1,67 @@
+{
+  "part": "108/61",
+  "date": "2026-12-25",
+  "priority_impact": 100,
+  "decision": "PART61_SIDECAR_RETENTION_PATHS_ADDED_ON_ISOLATED_RESEARCH_BRANCH__SIX_OFFLINE_CONTRACT_TESTS_PASS__NO_WORKFLOW_DISPATCH_OR_PRODUCTION_CHANGE",
+  "branch": "research/part61-sidecar-retention-regression-20261225",
+  "base_part60_head": "21eaa488b0f6afc53f3bfe9e08f74f7124e52da7",
+  "preflight": {
+    "main_ledger_blob_sha1": "1af3b12da863740fa92c17f7eb43b1903529a255",
+    "part60_reused": true,
+    "part31_part40_part41_reused": true,
+    "raw_data_rebuild": false
+  },
+  "changes": {
+    "workflow_path": ".github/workflows/prospective_watchlist_tracking.yml",
+    "sidecars_added": [
+      "outputs/backtest/walk_forward_eligible_universe_metrics.csv",
+      "outputs/backtest/walk_forward_eligible_universe_metrics.json"
+    ],
+    "primary_metrics_json_preserved": true,
+    "upload_always_and_warn_only_preserved": true,
+    "test_path": "qa/test_part61_sidecar_artifact_contract.py",
+    "test_cases": 6
+  },
+  "validation": {
+    "offline_contract_tests": "PASS",
+    "tests_passed": 6,
+    "tests_failed": 0,
+    "tests_errored": 0,
+    "github_actions_dispatch": "NOT_RUN",
+    "artifact_upload_readback": "NOT_RUN",
+    "full_repository_ci": "NOT_RUN",
+    "external_consumer_compatibility": "UNKNOWN"
+  },
+  "git": {
+    "workflow_commit": "e4934ff88805d734c7dd93fec2b9e6f67a310178",
+    "workflow_blob_sha1": "c03a337af0204a96e619e6b53e506587154cf2e1",
+    "test_initial_commit": "d417d9390b9f27a44c7ca52377f49eb774875d8f",
+    "test_final_commit": "cd76b3e050b477803361b4d8ce5084b903d0e18a",
+    "test_blob_sha1": "d85499c74bffa3ac02e4f70f1ad5038da85bf9df",
+    "part41_helper_blob_sha1": "88fc1a18fce620f0c9619b6f8bf5be8539c5405d",
+    "part31_adapter_blob_sha1": "7d11f4a833cc6507aa0591706c63e16b26470c91"
+  },
+  "project_gates": {
+    "G0": "BLOCKED_NOT_ESTABLISHED",
+    "PIT_accepted_rows": 0,
+    "historical_ISIN_continuity": 0,
+    "official_raw_receipt_provenance": "UNKNOWN",
+    "jan2026_week2_raw": "0/30_EVIDENCED",
+    "matured_H1_H3_H5": "BLOCKED_NOT_RUN",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "stock_capture_objective": "NOT_VALIDATED"
+  },
+  "invariants": {
+    "production_selector_unchanged": true,
+    "engines_A_E_unchanged": true,
+    "CORE672_unchanged": true,
+    "unknown_is_not_pass": true
+  },
+  "actions": {
+    "nse_contact_or_download": false,
+    "workflow_dispatch": false,
+    "main_or_production_change": false,
+    "merge": false,
+    "spend_inr": 0
+  }
+}
