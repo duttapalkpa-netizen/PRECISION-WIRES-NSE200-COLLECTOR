@@ -5,7 +5,8 @@ class ReplayAdmissionIntegrationTests(unittest.TestCase):
  def setUp(self):
   self.admission={
    "schema_version":"1.0","use_authorization_status":"VERIFIED_WRITTEN_PERMISSION",
-   "official_calendar_receipt":{"source_ref":"official-calendar-receipt-001","source_sha256":H},
+   "permission_evidence":{"verification_status":"VERIFIED_PRIMARY_DOCUMENT","scope":"SPECULATIVE_RESEARCH_SIMULATION","issuer":"NSE","document_ref":"permission-document-001","document_sha256":H},
+   "official_calendar_receipt":{"verification_status":"VERIFIED_PRIMARY_BYTES","source_ref":"official-calendar-receipt-001","source_url":"https://example.invalid/calendar.csv","byte_count":128,"source_sha256":H},
    "date_window":{"start_date":"2026-01-01","end_date":"2026-01-02"},
    "official_sessions":["2026-01-01","2026-01-02"],
    "signals":[{"signal":{"cutoff_date":"2026-01-01","symbol":"ABC","series":"EQ","isin":"INE000A01000","signal_timestamp":"2026-01-01T15:30:00+05:30"},
@@ -21,7 +22,19 @@ class ReplayAdmissionIntegrationTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,"written permission"): validate_replay_admission(a,self.sessions,self.keys)
  def test_calendar_receipt_missing_fails_closed(self):
   a=dict(self.admission,official_calendar_receipt={})
-  with self.assertRaisesRegex(ValueError,"calendar receipt"): validate_replay_admission(a,self.sessions,self.keys)
+  with self.assertRaisesRegex(ValueError,"calendar must have independently verified"): validate_replay_admission(a,self.sessions,self.keys)
+ def test_permission_status_string_without_document_fails_closed(self):
+  a=dict(self.admission); a.pop("permission_evidence")
+  with self.assertRaisesRegex(ValueError,"permission_evidence is required"): validate_replay_admission(a,self.sessions,self.keys)
+ def test_permission_scope_mismatch_fails_closed(self):
+  a=dict(self.admission); a["permission_evidence"]=dict(a["permission_evidence"],scope="ACADEMIC_RESEARCH")
+  with self.assertRaisesRegex(ValueError,"scope does not explicitly cover"): validate_replay_admission(a,self.sessions,self.keys)
+ def test_calendar_receipt_without_bytes_fails_closed(self):
+  a=dict(self.admission); a["official_calendar_receipt"]=dict(a["official_calendar_receipt"],byte_count=0)
+  with self.assertRaisesRegex(ValueError,"positive byte_count"): validate_replay_admission(a,self.sessions,self.keys)
+ def test_signal_cutoff_not_official_session_fails_closed(self):
+  a=dict(self.admission); a["signals"]=[dict(a["signals"][0],signal=dict(a["signals"][0]["signal"],cutoff_date="2026-01-03"))]
+  with self.assertRaisesRegex(ValueError,"signal cutoff is not an official session"): validate_replay_admission(a,self.sessions,[("2026-01-03","ABC")])
  def test_missing_market_session_fails_closed(self):
   with self.assertRaisesRegex(ValueError,"session spine mismatch"): validate_replay_admission(self.admission,["2026-01-01"],self.keys)
  def test_signal_key_missing_or_extra_fails_closed(self):
