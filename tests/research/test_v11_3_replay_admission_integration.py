@@ -13,7 +13,7 @@ class ReplayAdmissionIntegrationTests(unittest.TestCase):
     "pit_rows":[{"symbol":"ABC","series":"EQ","isin":"INE000A01000","effective_from":"2025-01-01","effective_to":None,"active":True,"eligible":True,"identity_source_status":"VERIFIED_PRIMARY","source_sha256":H}],
     "feature_lineage":[{"feature_name":"f1","max_source_timestamp":"2026-01-01T15:00:00+05:30","available_at":"2026-01-01T15:05:00+05:30","source_sha256":H,"source_ref":"official-file-001"}]}]}
   self.sessions=["2026-01-01","2026-01-02"]
-  self.keys=[("2026-01-01","ABC")]
+  self.keys=[("2026-01-01","ABC","EQ","INE000A01000")]
  def test_complete_admission_passes(self):
   r=validate_replay_admission(self.admission,self.sessions,self.keys)
   self.assertEqual(r["status"],"PASS"); self.assertEqual(r["signals"],1)
@@ -37,11 +37,23 @@ class ReplayAdmissionIntegrationTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,"positive byte_count"): validate_replay_admission(a,self.sessions,self.keys)
  def test_signal_cutoff_not_official_session_fails_closed(self):
   a=dict(self.admission); a["signals"]=[dict(a["signals"][0],signal=dict(a["signals"][0]["signal"],cutoff_date="2026-01-03"))]
-  with self.assertRaisesRegex(ValueError,"signal cutoff is not an official session"): validate_replay_admission(a,self.sessions,[("2026-01-03","ABC")])
+  with self.assertRaisesRegex(ValueError,"signal cutoff is not an official session"): validate_replay_admission(a,self.sessions,[("2026-01-03","ABC","EQ","INE000A01000")])
  def test_missing_market_session_fails_closed(self):
   with self.assertRaisesRegex(ValueError,"session spine mismatch"): validate_replay_admission(self.admission,["2026-01-01"],self.keys)
  def test_signal_key_missing_or_extra_fails_closed(self):
   with self.assertRaisesRegex(ValueError,"signal-key mismatch"): validate_replay_admission(self.admission,self.sessions,[])
+ def test_series_or_isin_mismatch_fails_closed(self):
+  with self.assertRaisesRegex(ValueError,"signal-key mismatch"):
+   validate_replay_admission(self.admission,self.sessions,[("2026-01-01","ABC","P1","INE000A01000")])
+ def test_missing_series_or_isin_fails_closed(self):
+  a=dict(self.admission); a["signals"]=[dict(self.admission["signals"][0],signal=dict(a["signals"][0]["signal"]))]
+  a["signals"][0]["signal"].pop("isin")
+  with self.assertRaisesRegex(ValueError,"non-empty symbol, series and isin"):
+   validate_replay_admission(a,self.sessions,self.keys)
+ def test_duplicate_full_identity_fails_closed(self):
+  a=dict(self.admission); a["signals"]=self.admission["signals"]*2
+  with self.assertRaisesRegex(ValueError,"duplicate admission signal"):
+   validate_replay_admission(a,self.sessions,self.keys)
  def test_pit_missing_fails_closed(self):
   a=dict(self.admission); a["signals"]=[dict(self.admission["signals"][0],pit_rows=[])]
   with self.assertRaisesRegex(ValueError,"exactly one"): validate_replay_admission(a,self.sessions,self.keys)
