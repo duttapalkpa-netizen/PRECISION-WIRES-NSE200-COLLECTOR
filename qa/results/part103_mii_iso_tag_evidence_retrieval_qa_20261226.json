@@ -1,0 +1,56 @@
+{
+  "part": "103",
+  "date": "2026-12-26",
+  "base_commit": "d92cfa3af0941273fa3b6d2228b2d7d705586b1b",
+  "scope": "Retrieve NSE MII ISO-tag circular chain and authoritative field semantics, especially DelFlg",
+  "checks": [
+    {
+      "check": "54422_ISO_tag_context",
+      "status": "PASS",
+      "basis": "Official circular states ISO tags for standardized MII files published separately / as headers"
+    },
+    {
+      "check": "55276_reference_and_header_dissemination",
+      "status": "PASS_LIMITED",
+      "basis": "NSE-linked notice identifies ISO-tag header dissemination and attachment table, but full annexure not accessible"
+    },
+    {
+      "check": "56654_reference_chain",
+      "status": "PASS_LIMITED",
+      "basis": "Official NSE/MSD/57416 references 56654; original 56654 attachment not retrieved"
+    },
+    {
+      "check": "57416_CM_MII_gzip_nomenclature",
+      "status": "PASS",
+      "basis": "Official NSE circular confirms filename and compressed format transition"
+    },
+    {
+      "check": "67344_PrtToTrad_field17_value2",
+      "status": "PASS_REUSED",
+      "basis": "Official NSE circular directly documents BSE-listed alternative venue meaning"
+    },
+    {
+      "check": "MII_DelFlg_code_semantics",
+      "status": "UNKNOWN",
+      "basis": "No authoritative MII-specific value mapping recovered"
+    },
+    {
+      "check": "MII_DelFlg_equals_security_txt_DeleteFlag",
+      "status": "NOT_PROVEN",
+      "basis": "No direct MII crosswalk; legacy mapping must not be transferred"
+    },
+    {
+      "check": "55276_56654_original_annexures",
+      "status": "BLOCKED_NOT_RECOVERED",
+      "basis": "Official archive URLs inaccessible through retrieval path; not present in Library search"
+    },
+    {
+      "check": "PIT_ISIN_matured_labels_backtest",
+      "status": "BLOCKED_NOT_READY",
+      "basis": "Upstream date-aligned MII/PIT and identity gates unresolved"
+    }
+  ],
+  "decision": "PART103_MII_ISO_TAG_REFERENCE_CHAIN_CONFIRMED__ANNEXURES_NOT_RECOVERED__DELFLG_UNKNOWN",
+  "next_part": "104",
+  "invariants_unchanged": true
+}
