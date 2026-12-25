@@ -1,0 +1,64 @@
+{
+  "part": "102",
+  "date": "2026-12-26",
+  "base_commit": "1e6bd2ac77b4f20d640a28d142ad8779d9a174b9",
+  "scope": "MII field semantics and PIT evidence boundary; research-only",
+  "checks": [
+    {
+      "check": "official_population_distinction",
+      "status": "PASS",
+      "basis": "NSE/MSD/67344 separates NSE-listed-only and NSE-listed+BSE-exclusive MII report populations"
+    },
+    {
+      "check": "PrtdToTrad_value_2",
+      "status": "PASS",
+      "basis": "NSE/MSD/67344 states BSE-listed, tradeable only upon alternative venue invocation"
+    },
+    {
+      "check": "legacy_security_txt_DeleteFlag",
+      "status": "PASS_LIMITED_SCOPE",
+      "basis": "NSE Masters Data v1.6 definition applies to security.txt only"
+    },
+    {
+      "check": "MII_DelFlg_semantics",
+      "status": "UNKNOWN",
+      "basis": "No authoritative MII-specific crosswalk found; retain raw values"
+    },
+    {
+      "check": "dated_MII_receipts_and_vintage",
+      "status": "UNKNOWN",
+      "basis": "No new exact date-specific receipts/URLs/publication timestamps acquired"
+    },
+    {
+      "check": "full_200_session_PIT_membership",
+      "status": "BLOCKED_NOT_ACCEPTED",
+      "basis": "No complete date-aligned NSE-listed-only MII universe"
+    },
+    {
+      "check": "historical_ISIN_continuity",
+      "status": "NOT_ESTABLISHED",
+      "basis": "Prior identity baseline includes 36 unmatched and 3 ISIN conflicts"
+    },
+    {
+      "check": "matured_H1_H3_H5_and_rolling_backtest",
+      "status": "NOT_READY_NOT_VALIDATED",
+      "basis": "Upstream PIT, source-vintage, denominator and label gates remain open"
+    },
+    {
+      "check": "production_invariants",
+      "status": "UNCHANGED",
+      "basis": "No selector, Engines A-E, CORE-672, ranking, workflow or production changes"
+    }
+  ],
+  "prior_identity_baseline": {
+    "exact_symbol_series_matches": 2767,
+    "total_rows": 2803,
+    "unmatched": 36,
+    "isin_conflicts": 3,
+    "neither_source": 10,
+    "run614_only": 26,
+    "accepted_pit_rows": 0
+  },
+  "decision": "PART102_MII_POPULATION_AND_PRTDTOTRAD_BOUNDARY_PASS__DELFLG_AND_DATE_ALIGNED_PIT_UNKNOWN_BLOCKED",
+  "next_part": "103"
+}
