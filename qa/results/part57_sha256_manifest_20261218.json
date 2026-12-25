@@ -1,8 +1,0 @@
-{
-  "part": "Research Verification 106 Part-57",
-  "files": [
-    {"path":"docs/RESEARCH_VERIFICATION_106_PART57_METRIC_CONTRACT_20261218.md","sha256":"f401e8fefb683648142e176578cd303d849a79161339f717a54d6dd5510d742c","bytes":3831},
-    {"path":"qa/results/part57_metric_contract_qa_20261218.json","sha256":"842f2b75c2f0d2f941fff44fb50d2c88b877713ce3149214e036933d23830a19","bytes":1556}
-  ],
-  "note": "SHA-256 values computed over exact UTF-8 content before GitHub commit."
-}

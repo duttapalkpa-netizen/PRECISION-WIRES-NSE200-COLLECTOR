@@ -1,8 +1,0 @@
-record_type,symbol,prior_artifact,history_evidence,effective_date_or_candidate_date,classification,decision
-2026_symbol_history_hit,SETFNN50,Part-37 crosswalk; NSE_Symbol_Change_History.csv,Old-symbol row maps to SBINEXT50,30-OCT-2026,REVIEW_ONLY,No accepted expected-new mapping or verified source provenance
-2026_symbol_history_hit,SHUKRAPHAR,Part-37 crosswalk; NSE_Symbol_Change_History.csv,Old-symbol row maps to SHUKRAMED,20-NOV-2026,REVIEW_ONLY,No accepted expected-new mapping or verified source provenance
-2026_symbol_history_hit,VIRAT,Part-37 crosswalk; NSE_Symbol_Change_History.csv,Old-symbol row maps to BRAHMVIRAT,19-NOV-2026,REVIEW_ONLY,No accepted expected-new mapping or verified source provenance
-unresolved,SETFGOLD,Part-35/37; NSE_Symbol_Change_History.csv,No old-symbol row; prior 2015 row shows SETFGOLD as new symbol from SBIGETS,24-NOV-2015 historical predecessor,UNRESOLVED,2015 predecessor row does not resolve 2026 candidate
-unresolved,SETFNIF50,Part-35/37; NSE_Symbol_Change_History.csv,No old-symbol row; prior 2015 row shows SETFNIF50 as new symbol from SETFNIFTY,24-NOV-2015 historical predecessor,UNRESOLVED,2015 predecessor row does not resolve 2026 candidate
-unresolved,SETFNIFBK,Part-35/37; NSE_Symbol_Change_History.csv,No old-symbol row; prior 2015 row shows SETFNIFBK as new symbol from SETFBANK,24-NOV-2015 historical predecessor,UNRESOLVED,2015 predecessor row does not resolve 2026 candidate
-unresolved,SPELS,Part-55 research_only_55_historical_exception_resolution_v2.csv,Old-symbol EQ observation; no official symbol resolution in that audit; no match in 1,091-row history file,09-SEP-2026 candidate date; observed 17-AUG-2026 to 09-SEP-2026,UNRESOLVED,Additional seventh record outside Part-35 43-row audit

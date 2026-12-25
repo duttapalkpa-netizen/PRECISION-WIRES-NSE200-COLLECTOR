@@ -1,0 +1,27 @@
+name: Part-81 full repository cost-unit guard verification
+on:
+  push:
+    branches:
+      - research/part81-cost-guard-full-repo-ci-20261225
+    paths:
+      - 'pipeline/v11_3_cost_aware_backtest.py'
+      - 'pipeline/v11_3_replay_admission.py'
+      - 'tests/research/test_v11_3_cost_unit_guard.py'
+      - '.github/workflows/part79-cost-unit-guard.yml'
+      - '.github/workflows/part81-cost-unit-guard.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cost-unit-guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python --version
+      - run: python -m pip install numpy pandas
+      - run: python -m py_compile pipeline/v11_3_cost_aware_backtest.py pipeline/v11_3_replay_admission.py
+      - run: python -m unittest tests.research.test_v11_3_cost_unit_guard -v
