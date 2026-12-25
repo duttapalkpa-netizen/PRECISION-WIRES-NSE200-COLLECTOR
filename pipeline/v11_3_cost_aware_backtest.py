@@ -10,7 +10,7 @@ from pipeline.v11_3_replay_admission import validate_replay_admission
 
 COST_PCT = 0.22
 TARGETS = ((5.0, 1), (10.0, 3), (20.0, 5))
-REQUIRED = {"SYMBOL","DATE","OPEN_PRICE","HIGH_PRICE","LOW_PRICE","CLOSE_PRICE","TTL_TRD_QNTY"}
+REQUIRED = {"SYMBOL","SERIES","ISIN","DATE","OPEN_PRICE","HIGH_PRICE","LOW_PRICE","CLOSE_PRICE","TTL_TRD_QNTY"}
 
 def _valid_bar(row):
     vals=[row[k] for k in ("OPEN_PRICE","HIGH_PRICE","LOW_PRICE","CLOSE_PRICE")]
@@ -19,7 +19,7 @@ def _valid_bar(row):
     o,h,l,c=map(float,vals)
     return h >= max(o,l,c) and l <= min(o,h,c) and float(row["TTL_TRD_QNTY"]) > 0
 
-def simulate_one(bars, cutoff, symbol, target_pct, horizon, cost_pct=COST_PCT):
+def simulate_one(bars, cutoff, symbol, series, isin, target_pct, horizon, cost_pct=COST_PCT):
     """Entry next global session OPEN; stop -3%; target intraday HIGH; stop-first on ambiguous OHLC bar."""
     if not np.isfinite(cost_pct) or cost_pct < 0:
         raise ValueError("cost_pct must be finite and non-negative")
@@ -32,8 +32,8 @@ def simulate_one(bars, cutoff, symbol, target_pct, horizon, cost_pct=COST_PCT):
     parsed_dates=pd.to_datetime(bars["DATE"],errors="coerce")
     if parsed_dates.isna().any():
         raise ValueError("invalid DATE values")
-    if bars.assign(_DATE=parsed_dates).duplicated(["SYMBOL","_DATE"]).any():
-        raise ValueError("duplicate SYMBOL/DATE keys")
+    if bars.assign(_DATE=parsed_dates).duplicated(["SYMBOL","SERIES","ISIN","_DATE"]).any():
+        raise ValueError("duplicate SYMBOL/SERIES/ISIN/DATE keys")
     dates=sorted(parsed_dates.unique())
     cutoff=pd.Timestamp(cutoff)
     future=[d for d in dates if d>cutoff]
@@ -42,7 +42,7 @@ def simulate_one(bars, cutoff, symbol, target_pct, horizon, cost_pct=COST_PCT):
     window_dates=future[:horizon]
     indexed=bars.copy()
     indexed["DATE"]=parsed_dates
-    sym=indexed[indexed["SYMBOL"].astype(str).eq(str(symbol))].set_index("DATE")
+    sym=indexed[(indexed["SYMBOL"].astype(str).eq(str(symbol))) & (indexed["SERIES"].astype(str).eq(str(series))) & (indexed["ISIN"].astype(str).eq(str(isin)))].set_index("DATE")
     if cutoff not in sym.index:
         return _empty(cutoff,symbol,target_pct,horizon,"CUTOFF_SYMBOL_ROW_MISSING",cost_pct)
     if any(d not in sym.index for d in window_dates):
@@ -75,15 +75,15 @@ def simulate_one(bars, cutoff, symbol, target_pct, horizon, cost_pct=COST_PCT):
         exit_price=float(last["CLOSE_PRICE"]); exit_date=window_dates[-1]; reason="HORIZON_CLOSE"
     gross=(exit_price/entry-1)*100
     net=gross-cost_pct
-    return {"CUT_OFF":cutoff.date().isoformat(),"SYMBOL":str(symbol),"SIGNAL_TIMESTAMP":cutoff.isoformat(),
+    return {"CUT_OFF":cutoff.date().isoformat(),"SYMBOL":str(symbol),"SERIES":str(series),"ISIN":str(isin),"SIGNAL_TIMESTAMP":cutoff.isoformat(),
         "ENTRY_SESSION":window_dates[0].date().isoformat(),"ENTRY_PRICE":entry,"ENTRY_STATUS":"EXECUTED",
         "TARGET_PCT":float(target_pct),"HORIZON_SESSIONS":int(horizon),"EXIT_SESSION":exit_date.date().isoformat(),
         "EXIT_PRICE":float(exit_price),"EXIT_REASON":reason,"GROSS_RETURN_PCT":gross,"COST_PCT":float(cost_pct),
         "NET_RETURN_PCT":net,"TARGET_HIT":reason=="TARGET" and net>=0,"STOP_HIT":reason.startswith("STOP"),
         "EXECUTABLE":True,"DATA_STATUS":"VERIFIED_OHLC","SOURCE_FILE":"","SOURCE_ROW_OR_KEY":f"{symbol}|{window_dates[0].date()}"}
 
-def _empty(cutoff,symbol,target,horizon,status,cost):
-    return {"CUT_OFF":pd.Timestamp(cutoff).date().isoformat(),"SYMBOL":str(symbol),"SIGNAL_TIMESTAMP":pd.Timestamp(cutoff).isoformat(),
+def _empty(cutoff,symbol,target,horizon,status,cost,series="",isin=""):
+    return {"CUT_OFF":pd.Timestamp(cutoff).date().isoformat(),"SYMBOL":str(symbol),"SERIES":str(series),"ISIN":str(isin),"SIGNAL_TIMESTAMP":pd.Timestamp(cutoff).isoformat(),
         "ENTRY_SESSION":None,"ENTRY_PRICE":None,"ENTRY_STATUS":status,"TARGET_PCT":float(target),"HORIZON_SESSIONS":int(horizon),
         "EXIT_SESSION":None,"EXIT_PRICE":None,"EXIT_REASON":status,"GROSS_RETURN_PCT":None,"COST_PCT":float(cost),
         "NET_RETURN_PCT":None,"TARGET_HIT":None,"STOP_HIT":None,"EXECUTABLE":False,"DATA_STATUS":status,
@@ -101,18 +101,19 @@ def run(data_path, signals_path, out_dir, admission_path, cost_pct=COST_PCT):
     if missing: raise ValueError(f"OHLC input missing columns: {sorted(missing)}")
     bars["DATE"]=pd.to_datetime(bars["DATE"],errors="coerce")
     if bars["DATE"].isna().any(): raise ValueError("Invalid DATE values; refusing implicit date repair")
-    if bars.duplicated(["SYMBOL","DATE"]).any(): raise ValueError("Duplicate SYMBOL/DATE keys; fail closed")
+    if bars.duplicated(["SYMBOL","SERIES","ISIN","DATE"]).any(): raise ValueError("Duplicate SYMBOL/SERIES/ISIN/DATE keys; fail closed")
     signals=pd.read_csv(signals_path)
-    if not {"CUT_OFF","SYMBOL"}.issubset(signals.columns): raise ValueError("Signals require CUT_OFF and SYMBOL")
+    if not {"CUT_OFF","SYMBOL","SERIES","ISIN"}.issubset(signals.columns): raise ValueError("Signals require CUT_OFF, SYMBOL, SERIES and ISIN")
     signals["CUT_OFF"]=pd.to_datetime(signals["CUT_OFF"],errors="coerce")
     if signals["CUT_OFF"].isna().any(): raise ValueError("Invalid signal cutoff")
-    signal_keys=[(d.date().isoformat(),str(sym)) for d,sym in signals[["CUT_OFF","SYMBOL"]].drop_duplicates().itertuples(index=False)]
+    identity_cols=["CUT_OFF","SYMBOL","SERIES","ISIN"]
+    signal_keys=[(d.date().isoformat(),str(sym),str(series),str(isin)) for d,sym,series,isin in signals[identity_cols].drop_duplicates().itertuples(index=False)]
     observed_sessions=sorted(pd.to_datetime(bars["DATE"]).dt.date.astype(str).unique().tolist())
     admission_result=validate_replay_admission(admission,observed_sessions,signal_keys)
     rows=[]
-    for s in signals[["CUT_OFF","SYMBOL"]].drop_duplicates().itertuples(index=False):
+    for s in signals[identity_cols].drop_duplicates().itertuples(index=False):
         for target,horizon in TARGETS:
-            row=simulate_one(bars,s.CUT_OFF,s.SYMBOL,target,horizon,cost_pct)
+            row=simulate_one(bars,s.CUT_OFF,s.SYMBOL,s.SERIES,s.ISIN,target,horizon,cost_pct)
             row["SOURCE_FILE"]=str(data_path)
             rows.append(row)
     trades=pd.DataFrame(rows)
