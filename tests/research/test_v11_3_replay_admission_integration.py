@@ -36,7 +36,7 @@ class ReplayAdmissionIntegrationTests(unittest.TestCase):
   a=dict(self.admission); a["official_calendar_receipt"]=dict(a["official_calendar_receipt"],byte_count=0)
   with self.assertRaisesRegex(ValueError,"positive byte_count"): validate_replay_admission(a,self.sessions,self.keys)
  def test_signal_cutoff_not_official_session_fails_closed(self):
-  a=dict(self.admission); a["signals"]=[dict(a["signals"][0],signal=dict(a["signals"][0]["signal"],cutoff_date="2026-01-03"))]
+  a=dict(self.admission); a["date_window"]=dict(a["date_window"],end_date="2026-01-03"); a["signals"]=[dict(a["signals"][0],signal=dict(a["signals"][0]["signal"],cutoff_date="2026-01-03"))]
   with self.assertRaisesRegex(ValueError,"signal cutoff is not an official session"): validate_replay_admission(a,self.sessions,[("2026-01-03","ABC","EQ","INE000A01000")])
  def test_missing_market_session_fails_closed(self):
   with self.assertRaisesRegex(ValueError,"session spine mismatch"): validate_replay_admission(self.admission,["2026-01-01"],self.keys)
