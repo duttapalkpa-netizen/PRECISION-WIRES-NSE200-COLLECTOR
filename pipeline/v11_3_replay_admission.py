@@ -67,3 +67,37 @@ def validate_signal_lineage(signal, feature_lineage):
         if not item.get("source_ref"): raise ValueError(f"{name} source_ref required")
     if len(names)!=len(set(names)): raise ValueError("duplicate feature_name lineage entries")
     return {"status":"PASS","cutoff_date":cutoff.isoformat(),"signal_timestamp":signal_ts.isoformat(),"features":len(names)}
+
+def validate_replay_admission(admission, observed_sessions, signal_keys):
+    """Validate the complete replay admission manifest before any trade simulation."""
+    if not isinstance(admission, dict): raise ValueError("admission manifest must be an object")
+    if admission.get("schema_version") != "1.0": raise ValueError("unsupported admission schema_version")
+    if admission.get("use_authorization_status") != "VERIFIED_WRITTEN_PERMISSION":
+        raise ValueError("written permission for this exact research/simulation use is not verified")
+    receipt=admission.get("official_calendar_receipt")
+    if not isinstance(receipt,dict) or not receipt.get("source_ref") or not _SHA256.fullmatch(str(receipt.get("source_sha256",""))):
+        raise ValueError("official calendar receipt requires source_ref and SHA-256")
+    window=admission.get("date_window")
+    if not isinstance(window,dict): raise ValueError("date_window is required")
+    session_result=validate_session_spine(observed_sessions, admission.get("official_sessions",[]),
+                                          window.get("start_date"), window.get("end_date"))
+    records=admission.get("signals")
+    if not isinstance(records,list) or not records: raise ValueError("admission signals must be a non-empty list")
+    indexed={}
+    for rec in records:
+        if not isinstance(rec,dict): raise ValueError("each admission signal must be an object")
+        sig=rec.get("signal")
+        if not isinstance(sig,dict): raise ValueError("each admission record requires signal object")
+        key=(str(sig.get("cutoff_date","")),str(sig.get("symbol","")))
+        if key in indexed: raise ValueError(f"duplicate admission signal: {key}")
+        indexed[key]=rec
+    expected={(str(c),str(s)) for c,s in signal_keys}
+    if set(indexed)!=expected:
+        raise ValueError(f"admission signal-key mismatch: missing={sorted(expected-set(indexed))}, extra={sorted(set(indexed)-expected)}")
+    for key,rec in indexed.items():
+        sig=rec["signal"]
+        validate_pit_identity(sig,rec.get("pit_rows",[]))
+        validate_signal_lineage(sig,rec.get("feature_lineage",[]))
+    return {"status":"PASS","sessions":session_result["sessions"],"signals":len(indexed),
+            "authorization":"VERIFIED_WRITTEN_PERMISSION"}
+
