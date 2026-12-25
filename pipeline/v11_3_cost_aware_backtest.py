@@ -12,6 +12,18 @@ COST_PCT = 0.22
 TARGETS = ((5.0, 1), (10.0, 3), (20.0, 5))
 REQUIRED = {"SYMBOL","SERIES","ISIN","DATE","OPEN_PRICE","HIGH_PRICE","LOW_PRICE","CLOSE_PRICE","TTL_TRD_QNTY"}
 
+def validate_cost_pct_points(value):
+    """Validate an explicitly percentage-point-denominated round-trip cost."""
+    if isinstance(value, bool):
+        raise ValueError("cost_pct_points must be a finite non-negative percentage-point number")
+    try:
+        cost = float(value)
+    except (TypeError, ValueError) as exc:
+        raise ValueError("cost_pct_points must be a finite non-negative percentage-point number") from exc
+    if not np.isfinite(cost) or cost < 0:
+        raise ValueError("cost_pct_points must be a finite non-negative percentage-point number")
+    return cost
+
 def _valid_bar(row):
     vals=[row[k] for k in ("OPEN_PRICE","HIGH_PRICE","LOW_PRICE","CLOSE_PRICE")]
     if not all(pd.notna(v) and np.isfinite(float(v)) and float(v)>0 for v in vals):
