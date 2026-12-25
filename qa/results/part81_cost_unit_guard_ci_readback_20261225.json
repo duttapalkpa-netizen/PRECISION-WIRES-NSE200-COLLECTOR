@@ -1,0 +1,41 @@
+{
+  "part": "108-Part-81",
+  "date": "2026-12-25",
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "research/part81-cost-guard-full-repo-ci-20261225",
+  "commit": "d9eefed14bc38290e9cdb589a69f035842175693",
+  "workflow_run_id": 51806952783,
+  "workflow_run_number": 2,
+  "workflow_status": "completed",
+  "workflow_conclusion": "success",
+  "job_id": 160162870708,
+  "job_name": "cost-unit-guard",
+  "job_status": "completed",
+  "job_conclusion": "success",
+  "runtime": "CPython 3.12.16",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  },
+  "compiled_modules": [
+    "pipeline/v11_3_cost_aware_backtest.py",
+    "pipeline/v11_3_replay_admission.py"
+  ],
+  "tests": {
+    "module": "tests.research.test_v11_3_cost_unit_guard",
+    "passed": 8,
+    "failed": 0,
+    "errors": 0
+  },
+  "artifact_count": 0,
+  "full_repository_test_suite": "NOT_RUN",
+  "cli_manifest_integration": "NOT_RUN",
+  "real_nse_replay": "BLOCKED_NOT_RUN",
+  "nse_permission": "BLOCKED_NOT_ESTABLISHED",
+  "matured_h1_h3_h5": "NOT_VALIDATED",
+  "target_capture_2_to_20_percent": "NOT_VALIDATED",
+  "production_change": false,
+  "main_branch_change": false,
+  "spend_inr": 0,
+  "decision": "PART81_COST_UNIT_GUARD_CI_JOB_PASS__8_UNIT_TESTS_PASS__TWO_MODULES_COMPILE_PASS__NO_ARTIFACT__REAL_NSE_REPLAY_BLOCKED_NOT_RUN"
+}
