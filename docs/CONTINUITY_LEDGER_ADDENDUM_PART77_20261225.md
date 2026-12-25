@@ -10,3 +10,11 @@
 - Report: `docs/RESEARCH_VERIFICATION_108_PART77_REPLAY_ADMISSION_INTEGRATION_20261225.md`.
 - QA: `qa/results/part77_replay_admission_integration_qa_20261225.json`.
 - Decision: `PART77_REPLAY_ENTRYPOINT_FAIL_CLOSED_ADMISSION_WIRED__OFFLINE_GATE_LOGIC_CHECKS_PASS__ENGINE_RUNTIME_TESTS_NOT_EXECUTED__REAL_DATA_REPLAY_BLOCKED_BY_PERMISSION_AND_EVIDENCE`.
+
+## Part-77 follow-up hardening — evidence and date-window contract
+- Tightened permission gate: status string alone no longer suffices; manifest must carry a primary-document reference/hash, issuer, exact speculative-research/simulation scope, verification assertion and validity interval covering the entire replay date window.
+- Tightened official-calendar receipt metadata: primary-byte verification assertion, source reference/URL, positive byte count and SHA-256 required. Signal cutoff must fall within the declared replay window and be an official session.
+- Added five further fail-closed test methods; integration test file now contains 12 test methods. These tests remain NOT_EXECUTED.
+- Attempted a shallow clone to run the suite; environment DNS could not resolve github.com. This is NOT a test failure or pass. Engine runtime/compile remains NOT_EXECUTED.
+- Critical limitation: validator checks metadata and digest format; it cannot authenticate a permission document, establish legal scope, or independently verify calendar bytes. A human must verify the underlying primary evidence before setting the verification assertion. No real permission or calendar receipt has been admitted.
+- Updated report and QA; exact current commits are recorded by the branch head. Replay remains BLOCKED_NOT_RUN; no NSE data, workflow dispatch, merge, production change or spend. ₹0.
