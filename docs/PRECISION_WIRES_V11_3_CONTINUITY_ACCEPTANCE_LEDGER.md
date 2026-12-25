@@ -6232,3 +6232,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part68_primary_pdf_mii_pit_g0_qa_20261225.json; commit e214587442f13c5b58224c126dd895dca3c762f7.
 - Decision: PART68_INCREMENTAL_NSE_PRIMARY_PDF_REFERENCES_FOUND__BINARY_RECEIPTS_AND_MII_DAILY_RAW_FILES_NOT_ACQUIRED__ISIN_CONTINUITY_0__PIT_SCHEMA_AND_G0_BLOCKED__BACKTEST_NOT_RUN.
 - ₹0; no NSE contact, paid API, endpoint probe, workflow dispatch, backtest, merge or production change. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2.0 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 108 — Part-69 NSE Speculative-Use Policy Gate (25-Dec-2026)
+- Mandatory preflight: reused Part-68 report/QA and Part-67 symbol/ETF evidence at Part-68 branch head `ec2155bd27656ffa334b1d3727b8f59b25407ca8`. PASS work was not repeated.
+- Reviewed current official NSE disclaimer (updated 15-Dec-2026): no-cost research-oriented data excludes commercial, speculative or investigative purposes; access/use/download is restricted to individuals from accredited academic institutions, recognized research organizations and think tanks; NDA and periodic reports may apply.
+- Reviewed current NSE Website Terms clauses 8–9: website data copying/storage restricted without prior written permission subject to downloadable-content condition; use for gaming, virtual trading or simulation is prohibited; systematic/automated data collection is prohibited.
+- Project purpose remains speculative swing-momentum research and historical backtesting. The no-cost research-data category therefore does not cover the declared purpose; institutional affiliation alone would not cure the speculative-purpose exclusion or simulation clause. A separate written permission/licence explicitly covering intended use is required before data acquisition/use for backtesting.
+- 145-date MII register remains 145/145 BLOCKED_PERMISSION_NOT_ESTABLISHED; new MII raw files/receipts/SHA-256 = 0/0/0; PIT dated Active/Eligible rows = 0; historical session-wise ISIN continuity rows = 0; fixed rolling backtest BLOCKED_NOT_RUN; matured H+1/H+3/H+5 NOT_RUN; 2%–20% capture NOT_VALIDATED.
+- Existing canonical raw-session byte-integrity result 200/200 is unchanged; original source provenance remains a separate gate and does not authorize simulation.
+- No NSE contact/application, download, endpoint probe, workflow dispatch, backtest, merge to main, production modification or spend. ₹0.
+- Report: `docs/RESEARCH_VERIFICATION_108_PART69_SPECULATIVE_USE_POLICY_GATE_20261225.md`; report commit `2f0ac76b03c3ea0521aad015bfbe3a6263469c26`.
+- QA: `qa/results/part69_speculative_use_policy_gate_qa_20261225.json`; QA commit `36b8a4a02203fec6591e052f30c4a12acb560d8f`.
+- Decision: `PART69_OFFICIAL_NSE_TERMS_AND_RESEARCH_DISCLAIMER_REVIEWED__SPECULATIVE_BACKTEST_PURPOSE_NOT_COVERED_BY_NO_COST_RESEARCH_DATA_DESCRIPTION__WRITTEN_PERMISSION_REQUIRED__MII_PIT_AND_BACKTEST_REMAIN_BLOCKED`.
+- Invariants unchanged: Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2.0 and GCR. UNKNOWN is neither PASS nor FAIL.
