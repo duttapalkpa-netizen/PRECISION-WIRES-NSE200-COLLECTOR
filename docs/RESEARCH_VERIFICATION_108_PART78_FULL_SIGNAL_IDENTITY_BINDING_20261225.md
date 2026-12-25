@@ -5,7 +5,7 @@ Branch: `research/part78-signal-identity-key-20261225`
 Parent: Part-77 latest ledger commit `c44882200043beb9b224096735bb94ae3f3c2aae`
 
 ## Decision
-`PART78_FULL_SIGNAL_IDENTITY_BINDING_IMPLEMENTED__15_TEST_CASES__CI_PENDING__REAL_REPLAY_BLOCKED`
+`PART78_FULL_SIGNAL_IDENTITY_BINDING_IMPLEMENTED__15_OF_15_TESTS_PASS__PY_COMPILE_PASS__REAL_REPLAY_BLOCKED`
 
 ## Preflight
 - Re-read Part-77 report, QA, ledger addendum, admission module, replay engine and the Master Continuity Ledger's project invariants.
@@ -23,7 +23,9 @@ Parent: Part-77 latest ledger commit `c44882200043beb9b224096735bb94ae3f3c2aae`
 - Added three regression cases: series/ISIN mismatch, missing identity field, duplicate full identity. Total focused test methods: 15.
 
 ## Verification
-- Repository integration tests: 15 cases present; CI execution pending at report creation.
+- GitHub Actions Run #3 / ID 51798317892: SUCCESS; head commit `d6311bffa0068ad8c1e6193cd907da0dace71dfa`.
+- Python 3.12 `py_compile` PASS for both admission and replay modules; focused unittest PASS 15/15 (15 tests, 0.001s). The first run exposed one test-fixture assertion mismatch; fixture was corrected so the cutoff is inside the declared window but absent from the official-session list; rerun passed.
+- Run URL: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR/actions/runs/51798317892
 - Engine runtime against market data: NOT_RUN.
 - No real NSE data, permission document, official calendar bytes, PIT rows or feature lineage admitted.
 - No backtest, stock outcome or performance metric produced.
@@ -35,7 +37,7 @@ Parent: Part-77 latest ledger commit `c44882200043beb9b224096735bb94ae3f3c2aae`
 | Full signal identity binding in admission | IMPLEMENTED |
 | Full identity required in signal/ohlc CSV schemas | IMPLEMENTED |
 | Exact OHLC identity filtering | IMPLEMENTED |
-| Focused integration tests | 15 CASES / CI PENDING |
+| Focused integration tests | PASS 15/15 (Run #3) |
 | Written permission | NOT_ESTABLISHED / BLOCKED |
 | Official calendar receipt | NOT_PROVIDED / UNKNOWN |
 | PIT Active/Eligible + historical ISIN evidence | 0 accepted rows / BLOCKED |
