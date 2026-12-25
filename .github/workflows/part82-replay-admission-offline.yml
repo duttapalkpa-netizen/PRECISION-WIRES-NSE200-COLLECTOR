@@ -1,0 +1,28 @@
+name: Part-82 replay admission offline regression
+on:
+  push:
+    branches:
+      - research/part82-admission-validator-offline-tests-20261225
+    paths:
+      - 'pipeline/v11_3_replay_admission.py'
+      - 'tests/research/test_v11_3_replay_admission.py'
+      - 'tests/research/test_v11_3_replay_admission_e2e.py'
+      - 'tests/research/test_v11_3_cost_unit_guard.py'
+      - 'tests/research/test_part74_offline_backtest_contract.py'
+      - '.github/workflows/part82-replay-admission-offline.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay-admission-offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python --version
+      - run: python -m pip install numpy pandas
+      - run: python -m py_compile pipeline/v11_3_cost_aware_backtest.py pipeline/v11_3_replay_admission.py
+      - run: python -m unittest tests.research.test_v11_3_replay_admission tests.research.test_v11_3_replay_admission_e2e tests.research.test_v11_3_cost_unit_guard tests.research.test_part74_offline_backtest_contract -v
