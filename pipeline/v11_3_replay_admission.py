@@ -74,13 +74,27 @@ def validate_replay_admission(admission, observed_sessions, signal_keys):
     if admission.get("schema_version") != "1.0": raise ValueError("unsupported admission schema_version")
     if admission.get("use_authorization_status") != "VERIFIED_WRITTEN_PERMISSION":
         raise ValueError("written permission for this exact research/simulation use is not verified")
+    permission=admission.get("permission_evidence")
+    if not isinstance(permission,dict):
+        raise ValueError("permission_evidence is required; a status string alone is not evidence")
+    if permission.get("verification_status") != "VERIFIED_PRIMARY_DOCUMENT":
+        raise ValueError("permission document is not independently verified")
+    if permission.get("scope") != "SPECULATIVE_RESEARCH_SIMULATION":
+        raise ValueError("permission scope does not explicitly cover speculative research/simulation")
+    if not permission.get("issuer") or not permission.get("document_ref") or not _SHA256.fullmatch(str(permission.get("document_sha256",""))):
+        raise ValueError("permission evidence requires issuer, document_ref and document SHA-256")
     receipt=admission.get("official_calendar_receipt")
-    if not isinstance(receipt,dict) or not receipt.get("source_ref") or not _SHA256.fullmatch(str(receipt.get("source_sha256",""))):
-        raise ValueError("official calendar receipt requires source_ref and SHA-256")
+    if not isinstance(receipt,dict) or receipt.get("verification_status") != "VERIFIED_PRIMARY_BYTES":
+        raise ValueError("official calendar must have independently verified primary bytes")
+    if not receipt.get("source_ref") or not receipt.get("source_url") or not _SHA256.fullmatch(str(receipt.get("source_sha256",""))):
+        raise ValueError("official calendar receipt requires source_ref, source_url and SHA-256")
+    if receipt.get("byte_count",0) <= 0:
+        raise ValueError("official calendar receipt requires positive byte_count")
     window=admission.get("date_window")
     if not isinstance(window,dict): raise ValueError("date_window is required")
     session_result=validate_session_spine(observed_sessions, admission.get("official_sessions",[]),
                                           window.get("start_date"), window.get("end_date"))
+    session_dates=set(admission.get("official_sessions",[]))
     records=admission.get("signals")
     if not isinstance(records,list) or not records: raise ValueError("admission signals must be a non-empty list")
     indexed={}
@@ -89,6 +103,9 @@ def validate_replay_admission(admission, observed_sessions, signal_keys):
         sig=rec.get("signal")
         if not isinstance(sig,dict): raise ValueError("each admission record requires signal object")
         key=(str(sig.get("cutoff_date","")),str(sig.get("symbol","")))
+        _date(key[0],"signal.cutoff_date")
+        if key[0] not in session_dates:
+            raise ValueError(f"signal cutoff is not an official session: {key[0]}")
         if key in indexed: raise ValueError(f"duplicate admission signal: {key}")
         indexed[key]=rec
     expected={(str(c),str(s)) for c,s in signal_keys}
