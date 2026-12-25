@@ -1,0 +1,44 @@
+[
+  {
+    "target": "T5_H1",
+    "matured_valid": 258728,
+    "censored_unknown": 598,
+    "universe_positives": 23237,
+    "selected_valid": 2997,
+    "selected_censored": 3,
+    "tp": 692,
+    "fp": 2305,
+    "fn": 22545,
+    "precision": 0.23089756423089755,
+    "recall": 0.029780092094504454,
+    "base_rate": 0.08981246714696516
+  },
+  {
+    "target": "T10_H3",
+    "matured_valid": 257657,
+    "censored_unknown": 1669,
+    "universe_positives": 16765,
+    "selected_valid": 2978,
+    "selected_censored": 22,
+    "tp": 426,
+    "fp": 2552,
+    "fn": 16339,
+    "precision": 0.1430490261920752,
+    "recall": 0.02541008052490307,
+    "base_rate": 0.06506712412237975
+  },
+  {
+    "target": "T20_H5",
+    "matured_valid": 256731,
+    "censored_unknown": 2595,
+    "universe_positives": 5247,
+    "selected_valid": 2968,
+    "selected_censored": 32,
+    "tp": 170,
+    "fp": 2798,
+    "fn": 5077,
+    "precision": 0.05727762803234501,
+    "recall": 0.032399466361730515,
+    "base_rate": 0.020437734437991517
+  }
+]
