@@ -1,0 +1,20 @@
+# Continuity Ledger Addendum — Research Verification 108 Part-75 (25-Dec-2026)
+
+- New isolated branch: `research/part75-v11-3-replay-static-audit-20261225`.
+- Parent: Part-74A ledger commit `52f7879816c928d8c0d46e4a3c50b841549bb2ca`.
+- Re-read Part-74 report and Part-74/74A ledger addenda; reused Part-69 to Part-73 policy/data eligibility evidence and Part-70 permission request package. No duplicate NSE request was created.
+- Part-75 report: `docs/RESEARCH_VERIFICATION_108_PART75_V11_3_COST_AWARE_REPLAY_STATIC_AUDIT_20261225.md`; commit `56e2e0a79feadae89ade3ef76e264de46f6d54a5`.
+- Part-75 QA: `qa/results/part75_v11_3_cost_aware_replay_static_audit_qa_20261225.json`; commit `3518aee091ebb0026264767b7ec94682af209751`.
+- Inspected existing V11.3 replay `pipeline/v11_3_cost_aware_backtest.py` blob `32b556717dab70d0b37de69a6e3d98105edd1702`; existing 10-method unit test file blob `e8e0cae0fdbd86ef199fed63dd9c23ad6f80a045`; isolated push/PR unit workflow blob `9d0cbac5f7fa7373437cbdd6adc5f3c38832b6aa`; frozen contract blob `d06734cce715eacc609d663bead7e1853af5a79f`.
+- Confirmed implemented mechanics: 0.22 percentage-point cost default deducted once; next global observed date OPEN entry; future symbol-session presence required; OHLC checks; 3% stop; same-bar stop-first; intraday HIGH target; horizon CLOSE; input data/signals SHA-256 recorded; slippage limitation disclosed.
+- P0 blockers: (1) session spine is inferred from observed OHLC dates, not verified against official NSE session calendar; a whole-market missing session can compress horizon; (2) no SERIES, ISIN or dated Active/Eligible PIT membership fields; (3) signal feature timestamp/source-vintage/cutoff-only lineage is not validated, so no-look-ahead is not independently proven.
+- P1/P2 findings: cost unit guard absent (ambiguous 0.0022 accepted); only +5/+10/+20 target pairs implemented (no +2/+15 mapping); circuit/price-band/executable liquidity checks absent; manifest missing script/config/commit/source-receipt/calendar/PIT/run provenance; metrics omit required quantiles/expectancy/MAE-MFE/CI/cost sensitivity/denominator reconciliation; TARGET_HIT conflates target exit and net profitability; positive-infinite quantity not explicitly rejected; gap-through-target assumes open fill; slippage/market impact unmodelled.
+- Existing 10 tests were inspected, not executed. No new tests added, no workflow dispatched. Findings are static source gaps, not runtime test failures.
+- Part-70 already contains the transparent consolidated NSE permission request to `nseri@nse.co.in` and `dl-epr-all@nse.co.in`, PREPARED_NOT_SENT. Part-74 draft is duplicative and should be reconciled into Part-70; do not send two requests. No external contact, application or legal clearance.
+- SEBI public regulatory-disclosure/value-addition basis, NSE Terms clause 8 simulation restriction, and SEBI 08-May-2026 education data lag are distinct. The NISM one-day simulation exception is not granted to this project. Gate D remains unresolved.
+- New raw NSE files/receipts/SHA-256: 0/0/0. PIT Active/Eligible accepted rows: 0. Historical session-wise ISIN continuity accepted rows: 0. Market-data rolling backtest BLOCKED_NOT_RUN; matured H+1/H+3/H+5 and 2%–20% stock capture NOT_VALIDATED.
+- ₹0; no data acquisition, endpoint probing, automated collection, workflow dispatch, merge, production change or paid service.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2.0 and GCR unchanged. V11.3 replay, V11.4 selector and GCR remain separate.
+- Next action: only after explicit approval, reconcile/send the existing Part-70 permission request; separately authorize isolated research-only engine corrections and unit tests. No market-data replay until legal, source, session, PIT and ISIN gates pass.
+- Decision: `PART75_STATIC_AUDIT_COMPLETE__V11_3_REPLAY_NOT_ACCEPTED__P0_SESSION_PIT_AND_CUTOFF_PROVENANCE_GAPS__NO_DATA_BACKTEST_OR_PRODUCTION_CHANGE`.
+- UNKNOWN is neither PASS nor FAIL.
