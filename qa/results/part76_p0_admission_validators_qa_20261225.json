@@ -1,0 +1,76 @@
+{
+  "part": "Research Verification 108 Part-76",
+  "date": "2026-12-25",
+  "priority": 100,
+  "decision": "PART76_P0_ADMISSION_VALIDATORS_IMPLEMENTED__14_OFFLINE_FIXTURE_TESTS_PASS__NO_MARKET_DATA_OR_REPLAY__P0_EVIDENCE_GATES_STILL_BLOCKED_PENDING_REAL_SOURCE_PROOF",
+  "parent_commit": "04f0fa2350e29d96a894e216b4e81b2757c01a5f",
+  "branch": "research/part76-p0-admission-gates-20261225",
+  "files": {
+    "module": {
+      "path": "pipeline/v11_3_replay_admission.py",
+      "blob_sha1": "abb09d6e76d9625fc80177c61b0b3c2f2953c3f9",
+      "sha256": "059cd5656d1d08611b049e1d406883f4691927813ca7248edc434fb9452ac994"
+    },
+    "tests": {
+      "path": "tests/research/test_v11_3_replay_admission.py",
+      "blob_sha1": "c9fa20d6103246580fc5ed15be0ed3b697dce0d9",
+      "sha256": "f031b285d0a880c870c8bb8d3c1a8d64a3f8bf07993e371a17b9e1654874abdf"
+    }
+  },
+  "test_execution": {
+    "runner": "python -m unittest discover -s tests -p 'test_v11_3_replay_admission.py' -v",
+    "methods": 14,
+    "passed": 14,
+    "failed": 0,
+    "errors": 0,
+    "py_compile": "PASS",
+    "market_data_used": false,
+    "network_used": false,
+    "fixtures": "isolated toy data only"
+  },
+  "gates": {
+    "session_spine": {
+      "implemented": true,
+      "fixture_tests": "PASS",
+      "real_official_calendar": "NOT_PROVIDED_UNKNOWN",
+      "source_authentication": "UPSTREAM_REQUIRED"
+    },
+    "pit_identity": {
+      "implemented": true,
+      "fixture_tests": "PASS",
+      "real_pit_rows_accepted": 0,
+      "status": "BLOCKED",
+      "source_bytes_digest_verification": "UPSTREAM_REQUIRED"
+    },
+    "signal_lineage": {
+      "implemented": true,
+      "fixture_tests": "PASS",
+      "real_lineage": "NOT_PROVIDED_UNKNOWN"
+    }
+  },
+  "integration": {
+    "replay_engine_modified": false,
+    "replay_engine_integration": "NOT_DONE",
+    "engine_acceptance": "NOT_ACCEPTED"
+  },
+  "execution": {
+    "new_raw_files": 0,
+    "receipts": 0,
+    "sha256_receipts": 0,
+    "market_data_backtest": "BLOCKED_NOT_RUN",
+    "external_contact": false,
+    "workflow_dispatch": false,
+    "spend_inr": 0,
+    "production_changed": false,
+    "merge": false
+  },
+  "invariants": {
+    "production_selector_unchanged": true,
+    "ranking_score_unchanged": true,
+    "pressure_fade_unchanged": true,
+    "core_672_unchanged": true,
+    "engines_a_to_e_unchanged": true,
+    "ipo_plx_v2_unchanged": true,
+    "gcr_unchanged": true
+  }
+}

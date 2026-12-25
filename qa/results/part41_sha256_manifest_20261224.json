@@ -1,0 +1,42 @@
+{
+  "part": "Research Verification 108 Part-41",
+  "date": "2026-12-24",
+  "files": {
+    "part31_eligible_universe_adapter.py": {
+      "sha256": "bf7b1912b0ab4e141b50781cd3218cf50bf898d2a4ea317351b51988bcbc523e",
+      "bytes": 4855
+    },
+    "part41_producer_metrics_boundary.py": {
+      "sha256": "f686830bbe85f5aaa141345ed0c1e7f6c213883194018e1664cd4f3191367a6f",
+      "bytes": 2914
+    },
+    "test_part41_producer_metrics_boundary.py": {
+      "sha256": "51fc1629d37c9c739da932f6518dba296f7868fdd302db5266447f16f25271e6",
+      "bytes": 2457
+    },
+    "run_part41_artifact_integration.py": {
+      "sha256": "e83a15d0911ebaebbc056566f459be278674474b8a046f27773a77d4690b1c44",
+      "bytes": 2313
+    },
+    "PART41_PRODUCER_INTEGRATION_PATCH_PROPOSAL.md": {
+      "sha256": "a487399c85c685ebdb4b39da7723c59c91c03edfa6c5198a12dfc3bf13d43209",
+      "bytes": 2558
+    },
+    "Part41_Report.md": {
+      "sha256": "db112849766102f3ea7b16458d29113ed3204f67c765c6ead644c80625ba313a",
+      "bytes": 5258
+    },
+    "Part41_QA.json": {
+      "sha256": "ace67b7821f2064e54e7fbb0997f4d28ac248c993d9465d9ee4f5d9c43c63cb1",
+      "bytes": 4912
+    },
+    "integration.json": {
+      "sha256": "3b45b6aed7136e661d98a62ddd7e5117c6ecaaa6f4a4f48c99d0f7cb4bdecc90",
+      "bytes": 1526
+    },
+    "unit_test.log": {
+      "sha256": "bac1ed7eb11b0b424b458ccec837fa30746461625c3ae2c6beb6a4b72dd74711",
+      "bytes": 738
+    }
+  }
+}

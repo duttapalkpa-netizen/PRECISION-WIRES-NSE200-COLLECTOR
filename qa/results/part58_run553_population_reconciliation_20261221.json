@@ -1,0 +1,13 @@
+{
+  "artifact_sha256":"b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "raw_date_only_population":{"rows":265522,"cutoff_dates":100},
+  "eligible_scanner_population":{"rows":259326,"unique_cutoff_symbol_keys":259326},
+  "raw_rows_not_eligible":6196,
+  "eligible_keys_all_present_in_raw":true,
+  "source_filter_exclusion_split":{"missing_tomorrow_expansion_score":1278,"score_non_null_but_history_depth_lt_20":4918,"total":6196},
+  "raw_date_only_positives":{"T5_H1":24428,"T10_H3":10916,"T20_H5":2227},
+  "eligible_positive_counts":{"T5_H1":23307,"T10_H3":10209,"T20_H5":2083},
+  "selected_tp":{"T5_H1":693,"T10_H3":1265,"T20_H5":563},
+  "eligible_denominator_contract":{"T5_H1":{"valid":259174,"censored_unknown":152,"precision":0.231,"recall":0.02973355644227056,"base_rate":0.08992800203724138},"T10_H3":{"valid":259326,"censored_unknown":0,"precision":0.4216666666666667,"recall":0.12391027524733078,"base_rate":0.039367437125471416},"T20_H5":{"valid":259326,"censored_unknown":0,"precision":0.18766666666666668,"recall":0.2702832453192511,"base_rate":0.008032360812259472}},
+  "conclusion":"Original JSON recall/base_rate denominators use all_by_date raw population, while precision numerator and selected predictions use eligible scanner x. The 6,196-row mismatch explains the JSON/eligible CSV divergence."
+}

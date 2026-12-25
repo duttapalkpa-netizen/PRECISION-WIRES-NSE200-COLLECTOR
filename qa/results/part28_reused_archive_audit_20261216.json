@@ -1,0 +1,55 @@
+{
+  "part": 28,
+  "audit_date": "2026-12-16",
+  "reused_artifact": {
+    "run_id": 45027842316,
+    "artifact_id": 14757294944,
+    "zip_sha256": "212a84103f2a9f47681865c7e165fe0247001b02d9563a5cef578636fb0b1898",
+    "new_download": false
+  },
+  "guard_tests": {
+    "tests": 9,
+    "passed": 9,
+    "failed": 0,
+    "coverage": [
+      "filename date equals manifest trade_date",
+      "single nonblank DATE1 value across every row",
+      "DATE1 equals manifest trade_date",
+      "DATE1 is in official expected-session calendar",
+      "duplicate actual DATE1 across files rejected",
+      "missing expected sessions in archive date span rejected",
+      "special weekend session accepted when official calendar marks it expected",
+      "missing DATE1 and multi-date files rejected",
+      "duplicate calendar dates rejected"
+    ]
+  },
+  "reused_archive_audit": {
+    "status": "FAIL_EXPECTED_LEGACY_ARCHIVE_REJECTED",
+    "manifest_entries": 200,
+    "raw_files_with_single_DATE1": 200,
+    "unique_manifest_trade_dates": 200,
+    "unique_actual_DATE1_dates": 188,
+    "expected_sessions_within_manifest_span": 189,
+    "observed_expected_sessions_within_manifest_span": 188,
+    "duplicate_actual_DATE1_groups": 12,
+    "manifest_trade_date_DATE1_mismatches": 12,
+    "missing_expected_sessions": [
+      "2026-11-08"
+    ],
+    "error_count": 25
+  },
+  "constraints": {
+    "production_files_changed": false,
+    "engine_A_to_E_changed": false,
+    "production_selector_changed": false,
+    "ranking_score_changed": false,
+    "core_672_changed": false,
+    "nse_download_performed": false,
+    "paid_api": false,
+    "workflow_dispatch": false,
+    "synthetic_rows": false,
+    "forward_fill": false,
+    "cost_inr": 0
+  },
+  "decision": "RESEARCH_GUARD_REGRESSION_PASS__LEGACY_ARCHIVE_SEMANTIC_REJECTION_CONFIRMED"
+}

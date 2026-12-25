@@ -1,0 +1,21 @@
+name: Part-78 Replay Admission Identity Tests
+on:
+  push:
+    branches:
+      - research/part78-signal-identity-key-20261225
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  admission-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile research-only admission and replay modules
+        run: python -m py_compile pipeline/v11_3_replay_admission.py pipeline/v11_3_cost_aware_backtest.py
+      - name: Run focused offline admission regression suite
+        run: python -m unittest discover -s tests/research -p 'test_v11_3_replay_admission_integration.py' -v

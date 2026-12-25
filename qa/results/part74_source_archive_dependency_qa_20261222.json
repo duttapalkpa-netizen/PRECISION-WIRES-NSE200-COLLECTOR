@@ -1,0 +1,15 @@
+{
+ "part":"Research Verification 107 Part-74",
+ "date":"2026-12-22",
+ "priority":100,
+ "decision":"PART74_SOURCE_ARCHIVE_DEPENDENCY_PINNED__ORIGINAL_BUNDLE_BYTES_NOT_AVAILABLE_IN_SEARCHED_LIBRARY_RESULTS__198_OF_200_BLOCKED",
+ "continuity":{"ledger_pre_update_blob_sha":"5e6fce49456d919748d9e3640c893a6c7e00e3dd","reused_parts":[72,73,94],"library_search_performed":true,"duplicate_198_rebuild":false},
+ "targets":[
+  {"date":"2026-02-01","member":"sec_bhavdata_full_01022026.csv","source_archive":"Reports-Archives-Multiple-01022026.zip","expected_archive_sha256":"f2c56354374feb02ee1c0d4244f4eae46f05da377e485d0511aa140e36b515ac","expected_member_bytes":349303,"expected_member_sha256":"18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247","archive_bytes_materialized":false,"member_recovered":false,"status":"UNKNOWN"},
+  {"date":"2026-11-08","member":"sec_bhavdata_full_08112026.csv","source_archive":"Reports-Archives-Multiple-08112026.zip","expected_archive_sha256":"d42e556338b128885046a2fec04558e4520e936fb59a9f8e46ecee1207584d2e","expected_member_bytes":387893,"expected_member_sha256":"0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8","archive_bytes_materialized":false,"member_recovered":false,"status":"UNKNOWN"}
+ ],
+ "library_scope_note":"Semantic search did not surface exact source ZIP files. Recursive listing attempt timed out; absence from entire Library is not asserted.",
+ "counts":{"canonical":200,"verified":198,"new_recoveries":0,"remaining_unknown":2,"accepted_mismatches":0,"integrity":"NOT_PASS"},
+ "invariants":{"synthetic":false,"substitution":false,"date_relabel":false,"guessed_mapping":false,"forward_fill":false,"engine_A_E_changed":false,"CORE_672_changed":false,"production_changed":false,"backtest":false,"workflow_dispatched":false,"paid_source":false,"external_contact":false,"spend_inr":0},
+ "next_action":"Recover exact two source ZIPs by expected filename and ZIP SHA-256; verify archive SHA, CRC, then exact member bytes, SHA-256 and DATE1. If not available, request only missing ZIP(s) from user."
+}

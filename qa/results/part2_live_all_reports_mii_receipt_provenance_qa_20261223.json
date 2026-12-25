@@ -1,0 +1,65 @@
+{
+  "part": "108-Part-2",
+  "date": "2026-12-23",
+  "priority_impact": 100,
+  "preflight": {
+    "master_ledger_blob": "762f9a4d286d799ad4e780846502f5b71a252ac2",
+    "part1_report_reused": true,
+    "part1_qa_reused": true,
+    "part91_schema_pass_reused": true,
+    "part97_semantics_reused": true,
+    "part98_dual_label_boundary_reused": true,
+    "part100_annexure_index_audit_reused": true,
+    "no_payload_reparse": true,
+    "no_rehash": true,
+    "no_engine_rebuild": true
+  },
+  "live_all_reports": {
+    "page": "https://www.nseindia.com/all-reports",
+    "dual_labels_visible": true,
+    "date_selector_visible": true,
+    "generated_download_url_exposed_in_text_capture": false,
+    "download_response_headers_exposed": false,
+    "per_file_receipts_acquired": 0,
+    "interpretation": "STATIC_CAPTURE_LIMITATION_NOT_PROOF_INTERACTIVE_DOWNLOAD_UNAVAILABLE"
+  },
+  "library_search": {
+    "exact_title_queries": [
+      "NSE_CM_security_19112026.csv.gz",
+      "NSE_CM_security_20112026.csv.gz",
+      "NSE/MSD/55276",
+      "NSE/MSD/56654",
+      "Annexure 10 MII Security File structure"
+    ],
+    "original_55276": "NOT_RECOVERED",
+    "original_56654": "NOT_RECOVERED",
+    "annexure10_field_table": "NOT_RECOVERED",
+    "part91_four_receipts": "NOT_FOUND"
+  },
+  "semantics": {
+    "prtdtotrad_2": "VERIFIED_BSE_EXCLUSIVE_ALTERNATIVE_VENUE_CONDITION",
+    "prtdtotrad_0_1": "UNKNOWN",
+    "mii_delflg_n_y": "UNKNOWN",
+    "legacy_mapping_transferred": false
+  },
+  "pit": {
+    "accepted_full_universe_rows": 0,
+    "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "v11_4": "BLOCKED_NOT_ADMISSIBLE",
+    "part91_payload_population_binding": "UNKNOWN"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "paid_api": false,
+    "external_contact": false,
+    "synthetic_data": false,
+    "guessed_mapping": false,
+    "fabricated_receipts": false,
+    "workflow_dispatch": false,
+    "tests": false,
+    "production_changes": false,
+    "engines_a_e_rebuilt": false,
+    "core_672_changed": false
+  },
+  "decision": "PART2_LIVE_ALL_REPORTS_DUAL_MII_LABELS_CONFIRMED__STATIC_CAPTURE_DOES_NOT_EXPOSE_DATE_SELECTED_DOWNLOAD_RECEIPTS__PART91_POPULATION_BINDING_UNKNOWN__PIT_BLOCKED"
+}

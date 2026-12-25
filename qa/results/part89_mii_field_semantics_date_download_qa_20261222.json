@@ -1,0 +1,14 @@
+{
+  "part": "107-Part-89",
+  "date": "2026-12-22",
+  "priority_score": 100,
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "preflight": {"ledger_blob_sha_before_part89": "12ae35ac3d2a5ba7bfab89485c99fd1ae4e819d4", "reports_reused": ["Part-4", "Part-85", "Part-87", "Part-88"], "prior_20nov_master": "REUSED_PRIOR_PASS_48153x120", "prior_hashes_rehashed": false},
+  "official_sources": {"consolidated_circular": "NSE/CMTR/73927", "date": "2026-04-28", "pages": "90-93", "two_mii_distribution_labels": "CONFIRMED", "daily_filename_pattern": "NSE_CM_security_ddmmyyyy.csv.gz", "bse_exclusive_conditional_venue_rule": "CONFIRMED"},
+  "field_semantics": {"legacy_security_txt_field6_value2": "BSE_LISTED_CONFIRMED", "mii_csv_field17_name": "PrtdToTrad", "mii_csv_field17_value2": "UNKNOWN_NOT_EXPLICITLY_PRINTED_IN_MII_ROW", "legacy_to_mii_value_transfer": false, "mii_DelFlg": "UNKNOWN", "market_specific_fields_distinct": true, "bse_eligible_means_unconditional_nse_tradable": false},
+  "date_download": {"official_date_input": "VISIBLE", "historical_generated_response_href": "NOT_EXPOSED", "original_19nov_payload": "NOT_LOCATED", "20nov_single_date_anchor": "REUSED_PRIOR_PASS_ONLY", "paired_four_file_dataset": "NOT_ACQUIRED", "missing_payload_hashes_claimed": false, "guessed_url_or_mirror_used": false},
+  "identity": {"SHUKRAMED_current_isin": "INE551C01044", "SHUKRAMED_dated_mii_row": "NOT_VERIFIED", "BRAHMVIRAT_current_isin": "INE467D01017", "BRAHMVIRAT_current_series": "BE", "BRAHMVIRAT_dated_mii_row": "NOT_VERIFIED", "BE_EQ_coercion": false},
+  "acceptance": {"historical_per_session_isin_accepted": 0, "pit_active_eligible_membership_accepted": 0, "full_universe_pit_ledger": "NOT_BUILT_BLOCKED", "v11_4": "BLOCKED_NOT_ADMISSIBLE"},
+  "invariants": {"spend_inr": 0, "synthetic_rows": false, "guessed_mappings": false, "forward_fill": false, "fabricated_timestamps": false, "workflow_dispatch": false, "tests": false, "production_changes": false, "engine_A_E_rebuild": false, "core_672_rebuild": false, "unknown_is_pass_or_fail": false},
+  "decision": "PART89_OFFICIAL_MII_BSE_EXCLUSIVE_RULE_CONFIRMED__SECURITY_TXT_VALUE_NOT_TRANSFERABLE_TO_MII_FIELD17__HISTORICAL_PAYLOAD_NOT_EXPOSED__PIT_LEDGER_BLOCKED"
+}

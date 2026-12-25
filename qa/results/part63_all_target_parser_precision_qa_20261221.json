@@ -1,0 +1,62 @@
+{
+  "part": "63",
+  "date": "2026-12-21",
+  "scope": "Full-target numeric parser precision sweep on immutable Run #553 CSVs",
+  "artifact_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "results": {
+    "eligible": {
+      "T5_H1": {
+        "rows": 259326,
+        "default_parser_positive": 23307,
+        "roundtrip_positive": 23307,
+        "exact_decimal_positive": 23307,
+        "default_false_positive": 0,
+        "reverse_flip": 0
+      },
+      "T10_H3": {
+        "rows": 259326,
+        "default_parser_positive": 10209,
+        "roundtrip_positive": 10209,
+        "exact_decimal_positive": 10209,
+        "default_false_positive": 0,
+        "reverse_flip": 0
+      },
+      "T20_H5": {
+        "rows": 259326,
+        "default_parser_positive": 2187,
+        "roundtrip_positive": 2083,
+        "exact_decimal_positive": 2083,
+        "default_false_positive": 104,
+        "reverse_flip": 0
+      }
+    },
+    "selected": {
+      "T5_H1": {
+        "rows": 3000,
+        "default_parser_positive": 693,
+        "roundtrip_positive": 693,
+        "exact_decimal_positive": 693,
+        "default_false_positive": 0,
+        "reverse_flip": 0
+      },
+      "T10_H3": {
+        "rows": 3000,
+        "default_parser_positive": 1265,
+        "roundtrip_positive": 1265,
+        "exact_decimal_positive": 1265,
+        "default_false_positive": 0,
+        "reverse_flip": 0
+      },
+      "T20_H5": {
+        "rows": 3000,
+        "default_parser_positive": 568,
+        "roundtrip_positive": 563,
+        "exact_decimal_positive": 563,
+        "default_false_positive": 5,
+        "reverse_flip": 0
+      }
+    }
+  },
+  "finding": "Parser precision does not change T5_H1 or T10_H3. T20_H5 alone has 104 eligible and 5 selected false-positive classifications under default parsing; round-trip and exact decimal text match 2,083 and 563.",
+  "decision": "PART63_ALL_TARGET_PARSER_SWEEP_PASS__T5_H1_AND_T10_H3_UNCHANGED__T20_H5_ONLY_104_AND_5_FLOAT_PARSER_FALSE_POSITIVES__NO_METRIC_PROMOTION"
+}

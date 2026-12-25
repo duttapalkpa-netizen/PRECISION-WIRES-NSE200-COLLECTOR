@@ -1,0 +1,4 @@
+event_id,event_date,issuer,FBIL_reference_rate_INR_per_USD,official_page_observation,raw_FBIL_JSON,excluded_Mumbai_Port_USD_rate,excluded_source,acceptance,notes
+HPCL_MURBAN_2026-06-11,2026-06-11,HPCL,95.7205,RBI Table 223 dated 2026-07-31,NOT_CAPTURED,95.15,Mumbai Port Authority datewise USD rate,OFFICIAL_DAILY_PAGE_OBSERVATION_ONLY,Not raw FBIL JSON; RBI table says data based on RBI reference rate and FBIL dissemination from 2018
+IOC_UPPER_ZAKUM_2026-07-29,2026-07-29,IOC,UNKNOWN,NOT_VERIFIED,NOT_CAPTURED,95.30,Mumbai Port Authority datewise USD rate,UNKNOWN,Separate government USD-rate series; not proven FBIL reference rate
+HPCL_MURBAN_TENDER_2026-08-13,2026-08-13,HPCL,UNKNOWN,NOT_VERIFIED,NOT_CAPTURED,95.01,Mumbai Port Authority datewise USD rate,UNKNOWN,Separate government USD-rate series; not proven FBIL reference rate

@@ -1,0 +1,71 @@
+{
+  "part": "107-Part-67",
+  "date": "2026-12-21",
+  "priority_impact": 100,
+  "preflight": {
+    "ledger_blob_sha1": "9500070959392f8cb40196b5f658deee7a1c3185",
+    "reused_library_evidence": [
+      "Part-34 QA/crosswalk/gap",
+      "Part-35 rename audit/QA",
+      "Part-39 unresolved reconciliation",
+      "Part-41 official route triage"
+    ],
+    "duplicate_pass_work": false
+  },
+  "identity": {
+    "panel_symbol_series_pairs": 3001,
+    "exact_matches": 2958,
+    "match_rate_pct": 98.5671,
+    "unmatched": 43,
+    "matched_isin_nonblank": 2958,
+    "matched_unique_isin": 2958,
+    "historical_isin_continuity_accepted": 0
+  },
+  "raw_status_counts": {
+    "PrtdToTrad": {
+      "0": 2711,
+      "1": 247
+    },
+    "SctyStsNrmlMkt": {
+      "1": 486,
+      "3": 9,
+      "6": 2463
+    },
+    "ElgbltyNrmlMkt": {
+      "0": 180,
+      "1": 2778
+    },
+    "DelFlg": {
+      "N": 2951,
+      "Y": 7
+    },
+    "SctyTpFlg": {
+      "0": 2595,
+      "4": 363
+    }
+  },
+  "gates": {
+    "dated_active_eligible_membership": "BLOCKED_UNKNOWN",
+    "official_mii_field_semantics": "BLOCKED_UNKNOWN",
+    "historical_isin_continuity": "BLOCKED_ZERO_ACCEPTED",
+    "unmatched_43": "UNKNOWN",
+    "canonical_pit_adapter": "NOT_BUILT_BLOCKED",
+    "active_membership_accepted": 0
+  },
+  "prohibitions": [
+    "no active/eligible/tradable inference",
+    "no legacy security.txt semantics transferred to MII CSV",
+    "no historical ISIN backfill",
+    "no delisting inference from absence"
+  ],
+  "constraints": {
+    "spend_inr": 0,
+    "external_contact": false,
+    "workflow_dispatch": false,
+    "fresh_nse_acquisition": false,
+    "backtest": false,
+    "production_change": false,
+    "engine_rebuild": false
+  },
+  "decision": "PART67_PIT_GATE_EVIDENCE_BOUNDARIES_FORMALIZED__2958_IDENTITY_ANCHORS_ONLY__0_ACTIVE_MEMBERSHIP_ACCEPTED__0_HISTORICAL_ISIN_CONTINUITY_ACCEPTED__NO_PROMOTION"
+}

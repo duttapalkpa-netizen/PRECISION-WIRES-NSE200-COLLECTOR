@@ -1,0 +1,14 @@
+{
+  "part":"Research Verification 106 Part-56",
+  "date":"2026-12-17",
+  "run":{"number":553,"id":50098090645,"attempt":1,"head_sha":"bb9ff16e40ad2d2df855bad48f2e0d8d2567c5dd","job_id":154462049784,"job":"collect-and-test","job_conclusion":"success","checkout_step":"success","checkout_action":"actions/checkout@v4","workflow_blob":"215374af536e9518c633f119c8eea481bfa1ec8a","source":"pipeline/walk_forward_backtest.py","source_blob":"d085f7a2d35a88b4c4eaba65144a429a06961b09","source_matches_run_head":true,"artifact_id":17138800063,"artifact_zip_sha256":"b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd"},
+  "population":{"raw_date_only_rows":265522,"eligible_export_rows":259326,"difference":6196,"cutoffs":100,"symbols":2931,"selected_rows":3000,"selected_join":"3000/3000","h1_censored_unknown":152,"h3_censored_unknown":0,"h5_censored_unknown":0},
+  "metrics":[
+    {"target":"T5_H1","valid_rows":259174,"positives":23307,"tp":693,"fp":2307,"fn":22614,"precision":0.231,"recall":0.02973355644227056,"base_rate":0.08992800203724138,"json_recall":0.02836908465695104,"json_base_rate":0.09199990961200954,"parity":"FAIL"},
+    {"target":"T10_H3","valid_rows":259326,"positives":10209,"tp":1265,"fp":1735,"fn":8944,"precision":0.4216666666666667,"recall":0.12391027524733078,"base_rate":0.039367437125471416,"json_recall":0.11588493953829242,"json_base_rate":0.04111147098922123,"parity":"FAIL"},
+    {"target":"T20_H5","valid_rows":259326,"positives":2187,"tp":568,"fp":2432,"fn":1619,"precision":0.18933333333333333,"recall":0.2597165066300869,"base_rate":0.00843340043034636,"json_recall":0.25280646609788954,"json_base_rate":0.008387252280413676,"parity":"FAIL"}
+  ],
+  "shadow_metric_table":{"rows":3,"csv_json_roundtrip":"PASS","float_tolerance":1e-12},
+  "acceptance":{"exact_run_source_identity":"PASS","root_cause":"CONFIRMED","original_json_csv_parity":"FAIL_OPEN","h1_censoring":"UNKNOWN_NOT_NEGATIVE","code_patch":"NOT_DONE","workflow_dispatch":false,"production_change":false,"spend_inr":0},
+  "decision":"PART56_RUN553_HEAD_AND_SOURCE_IDENTITY_CONFIRMED__6196_RAW_ROWS_OUTSIDE_EXPORTED_ELIGIBLE_UNIVERSE__JSON_DENOMINATOR_MISMATCH_CONFIRMED__SHADOW_METRIC_TABLE_SERIALIZATION_PARITY_PASS__ORIGINAL_JSON_CSV_PARITY_FAIL_OPEN__152_H1_CENSORED_ROWS_UNKNOWN__NO_PRODUCTION_CHANGE"
+}

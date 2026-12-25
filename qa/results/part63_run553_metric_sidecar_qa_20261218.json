@@ -1,0 +1,51 @@
+{
+  "part": "106-Part-63",
+  "status": "PARTIAL_PASS_FAIL_OPEN",
+  "checks": {
+    "artifact_zip_sha256": "PASS",
+    "original_csv_unique_keys": "PASS",
+    "selected_key_join": "PASS_3000_OF_3000",
+    "exact_decimal_h5_boundary": "PASS",
+    "h1_censored_unknown_152": "PASS",
+    "corrected_sidecar_csv_json_parity": "PASS",
+    "focused_local_tests": "PASS_5_OF_5",
+    "github_actions_ci": "NOT_RUN",
+    "original_json_recall_base_rate_parity": "FAIL_OPEN",
+    "part61_part62_ledger_library_reconciliation": "NOT_VERIFIED",
+    "processed_panel_200_valid_session_semantics": "NOT_REASSERTED",
+    "v11_4": "NOT_VALIDATED"
+  },
+  "counts": {
+    "universe_rows": 259326,
+    "unique_symbols": 2931,
+    "cutoffs": 100,
+    "selected_rows": 3000,
+    "h1": {
+      "valid": 259174,
+      "censored_unknown": 152,
+      "positives": 23307,
+      "tp": 693,
+      "fp": 2307,
+      "fn": 22614
+    },
+    "h3": {
+      "valid": 259326,
+      "censored_unknown": 0,
+      "positives": 10209,
+      "tp": 1265,
+      "fp": 1735,
+      "fn": 8944
+    },
+    "h5": {
+      "valid": 259326,
+      "censored_unknown": 0,
+      "positives": 2083,
+      "tp": 563,
+      "fp": 2437,
+      "fn": 1520
+    }
+  },
+  "no_production_change": true,
+  "no_workflow_dispatch": true,
+  "spend_inr": 0
+}

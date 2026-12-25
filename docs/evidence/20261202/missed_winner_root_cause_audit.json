@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-02",
+  "market_date": "2026-12-01",
+  "status": "PARTIAL_BLOCKED",
+  "findings": [
+    {
+      "symbol": "RATNAVEER",
+      "classification": "SUPPORTED",
+      "event_date": "2026-11-21",
+      "summary": "Official long-term supply agreements/order confirmations for nearly 50% of planned CCL capacity; not causal proof."
+    },
+    {
+      "symbol": "MTARTECH",
+      "classification": "POST-MOVE_NEWS / HYPOTHESIS",
+      "event_date": "2026-12-01",
+      "summary": "SpaceX/Bloom Energy report followed the price move; company clarified it was neither party to nor involved in negotiations."
+    },
+    {
+      "symbols": [
+        "HEGAM",
+        "DHANBANK",
+        "AFCONS",
+        "SYNCOMF",
+        "TEJASNET",
+        "DENTA",
+        "ENNATURE"
+      ],
+      "classification": "NO_VERIFIED_PRE_MOVE_CATALYST / UNKNOWN"
+    },
+    {
+      "symbols": [
+        "TTL",
+        "POLYSPIN",
+        "MPDL"
+      ],
+      "classification": "DATA_QUALITY_OR_MICROSTRUCTURE_HYPOTHESIS",
+      "summary": "Low turnover/trade counts make microstructure plausible; not verified."
+    }
+  ],
+  "decision_trace_available": false,
+  "filter_attribution": "UNKNOWN",
+  "missing": [
+    "full eligible-universe decision ledger",
+    "raw official EOD and corporate-action files",
+    "cutoff feature/source timestamps",
+    "ASM/GSM/price-band history",
+    "official catalyst chronology for all movers"
+  ]
+}

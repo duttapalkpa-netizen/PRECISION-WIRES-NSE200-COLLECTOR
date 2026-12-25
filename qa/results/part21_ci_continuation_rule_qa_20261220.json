@@ -1,0 +1,91 @@
+{
+  "project": "PRECISION-WIRES V11.3",
+  "part": "Research Verification 107 Part-21 CI Continuation Addendum",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "preflight": {
+    "master_ledger_reread": true,
+    "part21_report_and_qa_reread": true,
+    "part2_manifest_reread": true,
+    "prior_pass_work_reused": true,
+    "engine_A_E_rebuilt": false,
+    "CORE_672_rebuilt": false,
+    "canonical_200_session_dataset_rebuilt": false,
+    "part19_workbook_rescanned": false
+  },
+  "library_recovery": {
+    "targeted_queries_run": true,
+    "new_admissible_january_raw_payloads_found": 0,
+    "new_date_aligned_january_pit_mii_packages_found": 0,
+    "previously_known_material_only": true,
+    "bounded_search_not_exhaustive": true,
+    "raw_bytes_processed": false
+  },
+  "rule": {
+    "name": "Fixed Rolling Backtest and Continuous Improvement Rule — January 2026 Week-2",
+    "warmup_sessions": 20,
+    "cutoff_sessions": 5,
+    "forward_sessions": [
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-16",
+      "2026-01-19"
+    ],
+    "excluded_holiday": "2026-01-15",
+    "total_slots": 30,
+    "targets_percent": [
+      2,
+      5,
+      10,
+      15,
+      20
+    ],
+    "priority_score_range": [
+      60,
+      100
+    ],
+    "defer_score_range": [
+      1,
+      40
+    ],
+    "exact_session_labels": [
+      "H+1",
+      "H+3",
+      "H+5"
+    ],
+    "no_lookahead": true
+  },
+  "gates": {
+    "jan_original_raw": "0/30_EVIDENCED",
+    "raw_qa": "NOT_RUN",
+    "pit_mii_isin": "UNKNOWN",
+    "jan19_session_admission": "UNKNOWN_PENDING_RAW_DATE1_AND_SESSION_SPINE",
+    "nse_downstream_simulation_permission": "UNRESOLVED_BLOCKED",
+    "matured_horizons": "NOT_VERIFIED",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "performance_accuracy": "UNKNOWN_NOT_ACCEPTED"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "external_contact": false,
+    "paid_api": false,
+    "nse_download": false,
+    "scraping": false,
+    "synthetic_rows": false,
+    "fabricated_timestamps": false,
+    "guessed_mappings": false,
+    "date_relabeling": false,
+    "forward_fill": false,
+    "proxy_labels": false,
+    "production_changed": false,
+    "engine_A_E_rebuilt_or_changed": false,
+    "CORE_672_rebuilt_or_changed": false,
+    "selector_ranking_pressure_fade_changed": false,
+    "workflow_dispatched": false,
+    "tests_run": false,
+    "backtest_run": false,
+    "unknown_is_neither_pass_nor_fail": true
+  },
+  "decision": "PART21_CI_RULE_DOCUMENTED__NO_NEW_ADMISSIBLE_JANUARY_RAW_OR_PIT_EVIDENCE_SURFACED__BACKTEST_BLOCKED"
+}

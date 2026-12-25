@@ -1,0 +1,85 @@
+{
+  "schema": "PRECISION-WIRES-PART74-ACQUISITION-QA-v2",
+  "part": "106-Part-74",
+  "date": "2026-12-19",
+  "session_date": "2026-12-18",
+  "file": "2026-12-18_Full_Bhavcopy.csv",
+  "bytes": 405026,
+  "sha256": "f483a67f0bff49c691be457e2910642993dd1d942a0584563191ac7b1f146ed2",
+  "row_count": 3582,
+  "column_count": 15,
+  "checks": [
+    {
+      "name": "csv_parse",
+      "status": "PASS"
+    },
+    {
+      "name": "expected_session_date_all_rows",
+      "status": "PASS",
+      "rows": 3582
+    },
+    {
+      "name": "blank_symbol",
+      "status": "PASS",
+      "count": 0
+    },
+    {
+      "name": "duplicate_SYMBOL_SERIES_DATE1",
+      "status": "PASS",
+      "count": 0
+    },
+    {
+      "name": "core_numeric_parse_and_nonnegative",
+      "status": "PASS",
+      "fields": 10,
+      "errors": 0,
+      "negative": 0
+    },
+    {
+      "name": "low_le_high",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "close_within_low_high",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "delivery_dash_pairing",
+      "status": "PASS",
+      "dash_rows": 206,
+      "mismatch": 0
+    },
+    {
+      "name": "delivery_numeric_parse",
+      "status": "PASS",
+      "malformed_non_dash": 0
+    },
+    {
+      "name": "original_NSE_receipt_and_byte_identity",
+      "status": "UNKNOWN"
+    },
+    {
+      "name": "separate_MTO_18122026_DAT",
+      "status": "NOT_FOUND_NOT_RUN"
+    }
+  ],
+  "series_counts": {
+    "EQ": 2803,
+    "SM": 358,
+    "BE": 175,
+    "ST": 95,
+    "GS": 56,
+    "GB": 38,
+    "BZ": 31,
+    "IV": 15,
+    "RR": 6,
+    "E1": 5
+  },
+  "overall": "STRUCTURAL_FILE_QA_PASS__SOURCE_PROVENANCE_UNKNOWN__SEPARATE_MTO_PENDING",
+  "production_top30": "UNCHANGED",
+  "rank31_50": "SHADOW_ONLY",
+  "engines_A_E": "UNCHANGED_NOT_REBUILT",
+  "core672": "UNCHANGED_NOT_REBUILT"
+}

@@ -1,0 +1,56 @@
+{
+  "part": 30,
+  "audit_date": "2026-12-16",
+  "reused_prior_evidence": {
+    "workflow_run_id": 45027842316,
+    "artifact_id": 14757294944,
+    "zip_bytes": 31126264,
+    "zip_sha256": "212a84103f2a9f47681865c7e165fe0247001b02d9563a5cef578636fb0b1898",
+    "manifest_entries": 200,
+    "window_start": "2026-02-16",
+    "window_end": "2026-11-20"
+  },
+  "official_research_data_policy": {
+    "nse_data_list_url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Data%20list%20under%20NSE%20Data%20Sharing%20Policy%20for%20Research%20and%20Analysis_20250728.pdf",
+    "first_basket_daily_reports": "Historical reports including daily/monthly Bhavcopy archives are listed as research data at NSE All Reports.",
+    "voluminous_historical_eod": "Historical End of Day data including Bhavcopy/security/trade details is separately listed under First Basket (Voluminous data; >2GB; Chargeable).",
+    "interpretation": "A one-date report download through the official All Reports UI is distinct from a >2GB bulk historical EOD package. This policy list does not itself prove that a specific requested date file is currently downloadable or grant permission for systematic automated collection."
+  },
+  "official_delivery_route": {
+    "all_reports_url": "https://www.nseindia.com/all-reports#cr_equity_archives",
+    "report_label": "Full Bhavcopy and Security Deliverable data",
+    "download_mode": "manual, date-selected official website download only",
+    "automated_collection": "NOT_AUTHORIZED_WITHOUT_EXPRESS_WRITTEN_CONSENT",
+    "bulk_historical_eod_package": "CHARGEABLE_PER_NSE_DATA_LIST; NOT_USED"
+  },
+  "missing_security_eod": {
+    "2026-02-01": {
+      "filename_expected": "sec_bhavdata_full_01022026.csv",
+      "manifest_entry_present": false,
+      "raw_bytes_present": false,
+      "sha256": null,
+      "retrieval_status": "NOT_RETRIEVED"
+    },
+    "2026-11-08": {
+      "filename_expected": "sec_bhavdata_full_08112026.csv",
+      "manifest_entry_present": false,
+      "raw_bytes_present": false,
+      "sha256": null,
+      "retrieval_status": "NOT_RETRIEVED"
+    }
+  },
+  "access_decision": "OFFICIAL_SINGLE_DATE_REPORT_ROUTE_IDENTIFIED__RAW_BYTES_PENDING_MANUAL_USER_DOWNLOAD",
+  "constraints": {
+    "new_nse_download": false,
+    "automated_collection": false,
+    "paid_api": false,
+    "workflow_dispatch": false,
+    "production_changes": false,
+    "engine_A_to_E_changed": false,
+    "selector_changed": false,
+    "ranking_score_changed": false,
+    "core_672_changed": false,
+    "synthetic_rows": false,
+    "cost_inr": 0
+  }
+}

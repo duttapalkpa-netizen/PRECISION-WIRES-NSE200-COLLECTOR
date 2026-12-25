@@ -1,0 +1,58 @@
+{
+  "project": "PRECISION-WIRES V11.3",
+  "continuation": "Research Verification 108 Part-9",
+  "date": "2026-12-23",
+  "priority_impact": 100,
+  "artifact_type": "preimplementation_checklist_file_plan_offline_acceptance_design_only",
+  "preflight": {
+    "master_ledger_read": "PASS",
+    "part8_report_read": "PASS",
+    "part8_qa_read": "PASS",
+    "targeted_library_permission_search": "PASS_NO_NEW_NSE_PERMISSION_INSTRUMENT_SURFACED",
+    "six_enforcement_point_sources_refetched": "PASS",
+    "prior_pass_work_reused": true
+  },
+  "baseline_blob_shas": {
+    "main_nse_collector_workflow": "f1b87584fd2b859c7b0e57f60804f0ab0b47a423",
+    "main_prospective_workflow": "850b7c266bfa29e01f70722dbf342988730fc351",
+    "audit_prospective_workflow": "b0baec361494d502dbb59a5c876898a1d013b916",
+    "research_backfill_workflow": "85a848eb0f2b97503249ad01a67c048d3da33bdd",
+    "main_nse_download_collector": "1450b0ad5f577187c426f4be42cf9e65fce1d816",
+    "research_backfill_collector": "a5f5bcdb051bff1abba50bcf262961c8514e872a"
+  },
+  "acceptance": {
+    "six_point_source_baseline": "PASS_STATIC_READ",
+    "file_by_file_plan": "PASS_DESIGN",
+    "preimplementation_checklist": "PASS_DESIGN",
+    "offline_acceptance_matrix_16_cases": "PASS_DESIGN_NOT_EXECUTED",
+    "permission_gate_separation": "PASS_DESIGN"
+  },
+  "current_gates": {
+    "G0_project_specific_written_NSE_permission": "BLOCKED_NOT_ESTABLISHED",
+    "G1_user_authorization_for_named_implementation": "NOT_GRANTED_IN_PART9",
+    "G2_implementation": "NOT_IMPLEMENTED",
+    "G3_offline_tests": "NOT_RUN",
+    "G4_independent_bypass_review": "NOT_RUN",
+    "G5_actual_workflow_runtime_state": "UNKNOWN_NOT_QUERIED",
+    "G6_NSE_collection_raw_processing_simulation_backtest": "BLOCKED"
+  },
+  "actions_not_performed": [
+    "code_workflow_register_branch_or_repository_setting_mutation",
+    "tests",
+    "workflow_dispatch_or_cancellation",
+    "NSE_network_request_download_or_endpoint_probe",
+    "raw_file_creation_or_processing",
+    "backtest",
+    "external_contact_or_application",
+    "production_or_ranking_change"
+  ],
+  "invariants": {
+    "spend_inr": 0,
+    "engines_a_to_e_unchanged": true,
+    "core_672_unchanged": true,
+    "production_selector_unchanged": true,
+    "ranking_score_unchanged": true,
+    "plus1_pressure_fade_unchanged": true
+  },
+  "decision": "PART9_PREIMPLEMENTATION_REVIEW_AND_SIX_POINT_FILE_PLAN_COMPLETED__IMPLEMENTATION_NOT_AUTHORIZED_OR_PERFORMED__NSE_PERMISSION_REMAINS_BLOCKED"
+}

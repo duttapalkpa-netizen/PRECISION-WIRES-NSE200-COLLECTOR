@@ -1,0 +1,10 @@
+task_id,review_date,source,checkpoint,status,evidence_or_reason
+C504,2026-12-09,BPRL official Operations page,Ruwais EPS development status,DEVELOPMENT_UNDERWAY_PILOT_EXPECTED_SHORTLY,"No dated commissioning/start-up, first-oil volume, lifting or cargo identifier disclosed"
+C504,2026-12-09,IndianOil FY2025-26 Annual Report,UBPL Abu Dhabi Onshore Block 1 discoveries,PASS_WITH_LIMITS,"Two discoveries stated: unconventional Shilaif and conventional Habshan; not Ruwais first oil or commercial production"
+C504,2026-12-09,BPRL official Operations page,EPS commissioning and start-up,NOT_VERIFIED,"No official dated commissioning/mechanical-completion/start-up milestone located"
+C504,2026-12-09,BPRL official Operations page,Ruwais first oil date and volume,UNKNOWN,"No achieved first-oil date or measured production volume"
+C504,2026-12-09,Official issuer/terminal/customs/port/refinery records,Cargo nomination and lifting,UNKNOWN,"No new cargo nomination/lifting reference"
+C504,2026-12-09,Official issuer/terminal/customs/port/refinery records,Grade quantity loading terminal and date,NOT_AVAILABLE,"No cargo-level record"
+C504,2026-12-09,Official issuer/terminal/customs/port/refinery records,Vessel voyage and bill of lading,NOT_AVAILABLE,"No matched vessel/BOL"
+C504,2026-12-09,Official customs/port/refinery records,UAE export to India discharge and refinery receipt,NOT_LINKED,"No cargo-identity-linked export/discharge/refinery receipt chain"
+C504,2026-12-09,Internal event-study panel,Issuer-event exposure and causal market attribution,NOT_AUTHORIZED,"C495 descriptive-only panel reused unchanged; no matched cargo exposure"

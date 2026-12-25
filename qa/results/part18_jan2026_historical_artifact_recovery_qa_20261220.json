@@ -1,0 +1,89 @@
+{
+  "part": "Research Verification 107 Part-18",
+  "date": "2026-12-20",
+  "priority_score": 100,
+  "status": "BLOCKED_PENDING_ORIGINAL_JANUARY_EVIDENCE",
+  "decision": "PART18_NO_JAN2026_FROZEN_MANIFEST_OR_RAW_BUNDLE_SURFACED__JAN_WINDOW_UNKNOWN__FIXED_ROLLING_BACKTEST_BLOCKED",
+  "preflight": {
+    "master_ledger_readback": "PASS",
+    "part17_report_and_qa_readback": "PASS",
+    "prior_pass_evidence_reused": [
+      "canonical 200-session manifest",
+      "Part-93 raw-byte reconciliation",
+      "Part-94 recovery report and QA"
+    ],
+    "duplicate_part17_work_created": false
+  },
+  "search": {
+    "surfaces": [
+      "library",
+      "conversation"
+    ],
+    "targeted_terms": [
+      "2026-01-05 to 2026-01-09 cutoffs",
+      "2026-01-12 to 2026-01-16 forward dates",
+      "20 warm-up + 5 cutoff + 5 forward",
+      "January 2026 NSE raw Bhavcopy/sec_bhavdata_full/Reports-Archives",
+      "30-session frozen manifest and prior January backtest artifacts"
+    ],
+    "january_manifest_surfaced": false,
+    "january_raw_bundle_surfaced": false,
+    "accepted_january_backtest_package_surfaced": false,
+    "absence_from_all_library_or_history_claimed": false
+  },
+  "reused_canonical_manifest": {
+    "file": "PRECISION_WIRES_RESEARCH_ONLY_CANONICAL_200_SESSION_SHA256_MANIFEST_20261216.json",
+    "sha256": "ad31c8b18cb3261211e0a7809e558d57159fbae5a68f4eb5746e05a963e1723d",
+    "sessions": 200,
+    "first_date": "2026-02-01",
+    "last_date": "2026-11-20",
+    "includes_january_2026": false
+  },
+  "january_week2": {
+    "window_sessions": 30,
+    "warmup_sessions": 20,
+    "warmup_date_keys": "UNKNOWN",
+    "cutoffs": [
+      "2026-01-05",
+      "2026-01-06",
+      "2026-01-07",
+      "2026-01-08",
+      "2026-01-09"
+    ],
+    "forward_dates": [
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-15",
+      "2026-01-16"
+    ],
+    "cutoff_forward_manifest_verified": false,
+    "original_raw_files_evidenced": "0/30",
+    "pit_mii_symbol_series_isin": "UNKNOWN",
+    "source_vintage": "UNKNOWN",
+    "matured_h1_h3_h5": "UNKNOWN",
+    "nse_permission": "UNRESOLVED",
+    "backtest": "BLOCKED_NOT_RUN",
+    "prospective_2_to_20_accuracy": "UNKNOWN_NOT_ACCEPTED"
+  },
+  "invariants": {
+    "engine_a_e_rebuilt": false,
+    "core672_rebuilt": false,
+    "selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "nse_requests": 0,
+    "data_downloaded": false,
+    "external_contact": false,
+    "code_changed": false,
+    "tests_run": false,
+    "workflow_dispatched": false,
+    "merge_or_deployment": false,
+    "backtest_run": false,
+    "synthetic_rows": false,
+    "fabricated_timestamps": false,
+    "guessed_date_keys": false,
+    "spend_inr": 0,
+    "unknown_is_neither_pass_nor_fail": true
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "PASS_WITH_RECALL_GAP_CONFIRMED",
+  "checks": {
+    "source_zip_sha256_verified": true,
+    "universe_rows": 259326,
+    "unique_universe_keys": 259326,
+    "selected_rows": 3000,
+    "unique_selected_keys": 3000,
+    "cutoffs": 100,
+    "selected_per_cutoff": 30,
+    "missed_winner_lab_rows": 9676,
+    "unique_missed_keys": 9676,
+    "missed_keys_all_match_universe": true,
+    "h1_valid_label_rows": 259174,
+    "h1_unknown_rows": 152,
+    "h3_valid_label_rows": 259326,
+    "h5_valid_label_rows": 259326,
+    "exact_decimal_comparison": true,
+    "float_rounding_trap_identified": {
+      "raw_19_999999999999996_rounded_to_20": 104
+    },
+    "target_horizon_cells": 15,
+    "capacity_curve_cells": 32,
+    "all_tp_fp_fn_reconciled": true,
+    "rank_unknown_preserved": true,
+    "engine_or_production_changes": 0,
+    "recorded_top30_equals_full_universe_ranking_score_top30": true,
+    "selected_30_rows_per_cutoff": true,
+    "rank_unknown_rows_preserved": true,
+    "h1_top100_valid_selected_rows": 9990,
+    "h1_top100_unknown_selected_rows": 10,
+    "h1_top200_valid_selected_rows": 19983,
+    "h1_top200_unknown_selected_rows": 17,
+    "h1_censored_unknown_excluded_from_false_positive_denominator": true
+  },
+  "miss_reason_counts": {
+    "RANKED_OUT": 6700,
+    "LOW_WINNER_PROBABILITY": 2959,
+    "CONTAMINATED": 17
+  },
+  "driver_gap_counts": {
+    "RELATIVE_STRENGTH;PROGRESSION": 4690,
+    "RELATIVE_STRENGTH": 731,
+    "PROGRESSION": 690,
+    "UNKNOWN": 3565
+  },
+  "decision": "PART71_RUN553_MISSED_WINNER_9676_AUDIT_PASS__EXACT_DECIMAL_15_CELL_GRID_PASS__TOP30_RECALL_GAP_CONFIRMED__RANK31_100_SHADOW_CURVE_ONLY__NO_PRODUCTION_CHANGE",
+  "corrections": {
+    "capacity_csv_blob": "aca78ca3a201fff06e907d766561db29b3c9607c",
+    "capacity_csv_sha256": "c9d976b7bb9f91e1f8369641e44a839fe3748d0bd92e5e2c88cc3f6cafa95e80",
+    "report_blob": "38c789f43105e953ce3e4339c5712f49c7c38354"
+  }
+}

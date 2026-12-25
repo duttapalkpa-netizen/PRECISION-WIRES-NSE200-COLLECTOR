@@ -1,0 +1,25 @@
+{
+ "part":"Research Verification 107 Part-73",
+ "date":"2026-12-22",
+ "priority":100,
+ "decision":"PART73_OFFICIAL_NSE_DOMAIN_ALIAS_AND_EXTRANET_ROUTE_CLARIFIED__DATE_SPECIFIC_PAYLOADS_UNAVAILABLE__198_OF_200_BLOCKED",
+ "continuity":{"ledger_pre_update_blob_sha":"c6227d7be342703e43fd5231dcc25066bf101633","reused_parts":[70,71,72,94],"library_checked":true,"duplicate_198_rebuild":false},
+ "new_official_host":"https://www.nseindia.in/all-reports",
+ "report_name":"Full Bhavcopy and Security Deliverable data",
+ "report_date_selector":true,
+ "api_retest":{"endpoint":"https://www.nseindia.in/api/reports","dates":["01-Feb-2026","08-Nov-2026"],"readable_response":false,"payload_bytes":null,"status":"INACCESSIBLE_VIA_RETRIEVAL_TOOL"},
+ "direct_archive_retests":[
+  "https://nsearchives.nseindia.in/products/content/sec_bhavdata_full_01022026.csv",
+  "https://nsearchives.nseindia.in/products/content/sec_bhavdata_full_08112026.csv",
+  "https://archives.nseindia.in/products/content/sec_bhavdata_full_01022026.csv",
+  "https://archives.nseindia.in/products/content/sec_bhavdata_full_08112026.csv"
+ ],
+ "extranet_lead":{"official_circulars":["NSE/MSD/74764","NSE/MSD/75910"],"path":"/cmftp/common/bhavcopy","product":"FCM_INTRM_BC*.DAT","public_anonymous_access_verified":false,"same_as_full_bhavcopy_csv_proven":false,"accepted_as_substitute":false},
+ "targets":[
+  {"date":"2026-02-01","filename":"sec_bhavdata_full_01022026.csv","expected_bytes":349303,"expected_sha256":"18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247","actual_bytes":null,"actual_sha256":null,"DATE1":null,"status":"UNKNOWN"},
+  {"date":"2026-11-08","filename":"sec_bhavdata_full_08112026.csv","expected_bytes":387893,"expected_sha256":"0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8","actual_bytes":null,"actual_sha256":null,"DATE1":null,"status":"UNKNOWN"}
+ ],
+ "counts":{"canonical":200,"verified_original_raw":198,"new_recoveries":0,"remaining_unknown":2,"accepted_mismatches":0,"integrity":"NOT_PASS"},
+ "invariants":{"synthetic":false,"substitution":false,"date_relabel":false,"guessed_mapping":false,"forward_fill":false,"engine_A_E_changed":false,"CORE_672_changed":false,"production_changed":false,"backtest":false,"workflow_dispatched":false,"paid_source":false,"external_contact":false,"spend_inr":0},
+ "next_action":"Use an authenticated/user-accessible NSE browser or authorized member Extranet session to obtain exact Full Bhavcopy CSVs; or user supplies originals. Do not accept DAT/UDiFF/PR/mirror alternatives. Verify exact bytes, SHA-256 and DATE1."
+}

@@ -7,7 +7,6 @@ on:
       - 'pipeline/v11_3_cost_aware_backtest.py'
       - 'pipeline/v11_3_replay_admission.py'
       - 'tests/research/test_v11_3_cost_unit_guard.py'
-      - '.github/workflows/part79-cost-unit-guard.yml'
       - '.github/workflows/part81-cost-unit-guard.yml'
   workflow_dispatch:
 permissions:

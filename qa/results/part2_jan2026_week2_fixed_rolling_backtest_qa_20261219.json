@@ -1,0 +1,98 @@
+{
+  "part": "Research Verification 107 Part-2",
+  "date": "2026-12-19",
+  "timezone": "Asia/Kolkata",
+  "priority_score": 100,
+  "decision": "PART2_JAN2026_WEEK2_WINDOW_AND_SESSION_REQUIREMENTS_FROZEN__OFFICIAL_RAW_SESSION_BYTES_AND_PIT_UNIVERSE_NOT_AVAILABLE__BACKTEST_BLOCKED",
+  "continuity": {
+    "ledger_readback": "PASS",
+    "part101_report_qa_readback": "PASS",
+    "part94_reused": "198/200 verified; 2 UNKNOWN; coverage begins 2026-02-01",
+    "part89_jan_week1_reused": "NOT_RUN due missing Jan sessions and Dec warm-up",
+    "duplicate_pass_work": false,
+    "engine_A_E_rebuilt": false,
+    "core672_rebuilt": false
+  },
+  "window": {
+    "label": "January 2026 calendar Week-2",
+    "target_start": "2026-01-05",
+    "target_end": "2026-01-09",
+    "target_sessions": [
+      "2026-01-05",
+      "2026-01-06",
+      "2026-01-07",
+      "2026-01-08",
+      "2026-01-09"
+    ],
+    "warmup_sessions": 20,
+    "warmup_dates": [
+      "2025-12-05",
+      "2025-12-08",
+      "2025-12-09",
+      "2025-12-10",
+      "2025-12-11",
+      "2025-12-12",
+      "2025-12-15",
+      "2025-12-16",
+      "2025-12-17",
+      "2025-12-18",
+      "2025-12-19",
+      "2025-12-22",
+      "2025-12-23",
+      "2025-12-24",
+      "2025-12-26",
+      "2025-12-29",
+      "2025-12-30",
+      "2025-12-31",
+      "2026-01-01",
+      "2026-01-02"
+    ],
+    "forward_maturity_sessions": 5,
+    "forward_dates": [
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-15",
+      "2026-01-16"
+    ],
+    "total_required_sessions": 30
+  },
+  "source_checks": {
+    "official_raw_data_portal": "selector/year/CSV action described; dataset-specific daily export not exposed",
+    "official_all_reports": "date-driven catalogue available; Jan 2026 selected payload not retrieved",
+    "direct_probe_urls": [
+      "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_05012026.csv",
+      "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_16012026.csv",
+      "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260105_F_0000.csv.zip"
+    ],
+    "direct_probe_result": "inaccessible/internal errors; no HTTP status or bytes",
+    "exact_payload_bytes": 0,
+    "external_contact": false,
+    "paid_api": false,
+    "third_party_mirror_accepted": false
+  },
+  "gates": {
+    "warmup_acquired": 0,
+    "target_acquired": 0,
+    "forward_acquired": 0,
+    "official_source_receipts": "NOT_VERIFIED",
+    "sha256": "NOT_RUN",
+    "schema_date_qa": "NOT_RUN",
+    "duplicate_row_qa": "NOT_RUN",
+    "pit_universe_isin": "NOT_ESTABLISHED",
+    "matured_labels": "NOT_RUN",
+    "backtest": "BLOCKED_NOT_RUN",
+    "performance_percentages": "NOT_GENERATED"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "synthetic_rows": false,
+    "fabricated_timestamps": false,
+    "guessed_mappings": false,
+    "forward_fill": false,
+    "date_relabeling": false,
+    "production_changes": false,
+    "workflow_dispatch": false,
+    "merge": false
+  }
+}

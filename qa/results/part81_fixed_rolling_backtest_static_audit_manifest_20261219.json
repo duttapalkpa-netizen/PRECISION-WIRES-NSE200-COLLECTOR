@@ -1,0 +1,49 @@
+{
+  "part": "106-Part-81",
+  "date": "2026-12-19",
+  "inputs": [
+    {
+      "path": "pipeline/walk_forward_backtest.py",
+      "blob_sha": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+      "status": "STATICALLY_INSPECTED"
+    },
+    {
+      "path": "pipeline/v11_3_cost_aware_backtest.py",
+      "blob_sha": "32b556717dab70d0b37de69a6e3d98105edd1702",
+      "status": "STATICALLY_INSPECTED"
+    },
+    {
+      "path": "research/part57_metric_contract.py",
+      "blob_sha": "79dfffd626f3a6c366a863e3bc2278b1900db0d1",
+      "status": "PRIOR_IMPLEMENTATION_REUSED"
+    },
+    {
+      "path": "docs/V11_4_FORWARD_LABEL_V2_RESEARCH_ONLY_ACCEPTANCE_SPEC_CONTINUATION89_20261120.md",
+      "blob_sha": "c445b4f115a93d75dc9745790c76d7bbd9a0e145",
+      "status": "PRIOR_SPEC_REUSED"
+    },
+    {
+      "path": "docs/V11_4_FORWARD_LABEL_V2_SPECIFICATION_INDEPENDENT_REVIEW_CONTINUATION90_20261120.md",
+      "blob_sha": "e176345a7e48171e4a46036db945b0ca0850fb42",
+      "status": "PRIOR_REVIEW_REUSED"
+    },
+    {
+      "path": "docs/DAILY_HISTORICAL_ROLLING_BACKTEST_PERFORMANCE_ACCEPTANCE_CONTRACT_20261119.md",
+      "blob_sha": "92c5f46bda07277f5d0529ab24b17aa307b61dba",
+      "status": "PRIOR_CONTRACT_REUSED"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "RESEARCH_VERIFICATION_106_PART81_FIXED_ROLLING_BACKTEST_STATIC_AUDIT_20261219.md",
+      "status": "CREATED"
+    },
+    {
+      "name": "part81_fixed_rolling_backtest_static_audit_qa_20261219.json",
+      "status": "CREATED"
+    }
+  ],
+  "no_code_change": true,
+  "no_workflow_dispatch": true,
+  "no_backtest_execution": true
+}

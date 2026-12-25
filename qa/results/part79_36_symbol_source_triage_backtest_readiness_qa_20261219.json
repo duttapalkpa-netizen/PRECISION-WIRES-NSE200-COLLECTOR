@@ -1,0 +1,85 @@
+{
+  "part": "106-Part-79",
+  "date": "2026-12-19",
+  "preflight": "PASS",
+  "reused": [
+    "Master Continuity Ledger through Part78",
+    "Part78 report/QA and 36-row exception CSV",
+    "Part77 report/QA",
+    "Part35 audit",
+    "Part34 accepted PIT crosswalk/manifest"
+  ],
+  "repeated_work": [
+    "none: Engine A-E",
+    "none: CORE-672",
+    "none: Part78 exact join",
+    "none: 200-session rebuild",
+    "none: workflow dispatch"
+  ],
+  "exception_rows": 36,
+  "status": "UNKNOWN_RETAINED",
+  "isin_promotions": 0,
+  "nse_all_reports": {
+    "latest_visible_mii_file": "NSE_CM_security_17122026.csv.gz",
+    "date": "2026-12-17",
+    "raw_bytes_acquired": false,
+    "raw_sha256": null,
+    "page_open": "REGIONAL_SERVICE_TEMPORARILY_UNAVAILABLE"
+  },
+  "official_nse_route": {
+    "circular": "NSE/MSD/60315",
+    "filename": "NSE_CM_security_ddmmyyyy.csv.gz"
+  },
+  "msei_cross_venue_symbols": [
+    "ATOMBERG",
+    "PRISMOYO",
+    "LALBABA",
+    "FIBE",
+    "INCRDFIN",
+    "VERITASFIN",
+    "MILEGEARS",
+    "GUJVICTORY",
+    "HEGRAPHITE",
+    "INTEGRIS",
+    "TMCINDIA",
+    "TRAVELPLUS",
+    "SKCIL",
+    "ENCUBE",
+    "SWARA",
+    "FOODLINK",
+    "SPECTSTM",
+    "MAHACOAL",
+    "CRYSTALCP",
+    "JKSHAH"
+  ],
+  "msei_scope": "Cross-venue corroboration only; not NSE identity or active membership proof.",
+  "official_amc_etf_symbols": [
+    "MOMID100",
+    "MOPVTBANK",
+    "MOPSUBANK",
+    "MOREIT",
+    "MOGROWTH",
+    "MONIFTY"
+  ],
+  "amc_scope": "ETF type corroboration only; not dated NSE MII identity evidence.",
+  "full_nse_identity_resolution": false,
+  "canonical_panel": {
+    "rows": 502866,
+    "dates": 200,
+    "first": "2026-02-01",
+    "last": "2026-11-20",
+    "original_receipt_publication_timestamp": "UNKNOWN"
+  },
+  "pit_membership": {
+    "anchor": "2026-11-20",
+    "daily_historical_membership": false,
+    "active_eligible": "UNKNOWN_BLOCKED",
+    "historical_isin_continuity": "UNKNOWN_BLOCKED"
+  },
+  "latest_matured_h5_cutoff": "2026-12-11",
+  "target_metrics_computed": false,
+  "annual_2026_backtest_readiness": "NOT_READY",
+  "production_changes": false,
+  "spend_inr": 0,
+  "decision": "PART79_OFFICIAL_SOURCE_TRIAGE_PARTIAL__36_NSE_PIT_IDENTITIES_NOT_RESOLVED__2026_FINAL_ROLLING_BACKTEST_NOT_READY__NO_PERFORMANCE_CLAIM__NO_PRODUCTION_RELEASE"
+}

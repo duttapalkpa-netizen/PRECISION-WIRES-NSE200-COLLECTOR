@@ -1,0 +1,48 @@
+{
+  "part": "108/62",
+  "date": "2026-12-25",
+  "priority_impact": 100,
+  "decision": "PART62_BOUNDED_CONSUMER_SEARCH_COMPLETE__NO_ADDITIONAL_RUNTIME_SIDECAR_CONSUMER_IDENTIFIED__WORKFLOW_PATHS_PRESENT__LIVE_ARTIFACT_READBACK_NOT_RUN__STRICT_SCHEMA_COMPATIBILITY_UNKNOWN",
+  "preflight": {
+    "part61_head": "8a94a250fa33afdb2d925c620e296c777727e8e5",
+    "part61_test_blob": "d85499c74bffa3ac02e4f70f1ad5038da85bf9df",
+    "pass_work_reused": true
+  },
+  "findings": {
+    "metrics_token_search_matches": 30,
+    "exact_sidecar_name_search_matches": 0,
+    "producer_found": "pipeline/walk_forward_backtest.py",
+    "workflow_found": ".github/workflows/prospective_watchlist_tracking.yml",
+    "additional_runtime_sidecar_consumer": "NOT_IDENTIFIED_BOUNDED_SEARCH",
+    "exhaustive_consumer_inventory": "UNKNOWN",
+    "strict_schema_compatibility": "UNKNOWN",
+    "workflow_primary_json": "PASS_STATIC",
+    "workflow_csv_sidecar": "PASS_STATIC",
+    "workflow_json_sidecar": "PASS_STATIC",
+    "actual_artifact_upload_readback": "NOT_RUN"
+  },
+  "project_gates": {
+    "G0": "BLOCKED_NOT_ESTABLISHED",
+    "PIT_accepted_rows": 0,
+    "historical_ISIN_continuity_rows": 0,
+    "official_receipt_provenance": "UNKNOWN",
+    "matured_H1_H3_H5": "BLOCKED_NOT_RUN",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "stock_capture_2_to_20": "NOT_VALIDATED"
+  },
+  "invariants": {
+    "production_selector_unchanged": true,
+    "engines_A_E_unchanged": true,
+    "CORE672_unchanged": true,
+    "unknown_is_not_pass": true
+  },
+  "actions": {
+    "nse_contact": false,
+    "nse_acquisition": false,
+    "workflow_dispatch": false,
+    "pr": false,
+    "merge": false,
+    "production_change": false,
+    "spend_inr": 0
+  }
+}

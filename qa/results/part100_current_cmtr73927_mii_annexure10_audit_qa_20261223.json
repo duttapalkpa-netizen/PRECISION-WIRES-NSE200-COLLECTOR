@@ -1,0 +1,72 @@
+{
+  "part": "107-Part-100",
+  "audit_date": "2026-12-23",
+  "priority_score": 100,
+  "decision": "PART100_CURRENT_NSE_CMTR73927_RECONFIRMS_MII_DUAL_POPULATION_AND_MEMBER_PATHS__NO_MII_DELFLG_CODEBOOK_IN_CONSOLIDATED_PDF__PIT_BLOCKED",
+  "preflight": {
+    "master_ledger_read": true,
+    "pre_part100_ledger_blob_sha": "f6342d0cc01735643e29dfc1756efc291c6ff166",
+    "part99_report_read": true,
+    "part99_report_blob_sha": "cb3310f43d4f41e7d2304b3430aa374b0b15cc66",
+    "part99_qa_blob_sha": "30b0e0ad7694b75fd44611eea13a66766b146d71",
+    "library_searched": true,
+    "prior_pass_reused": true,
+    "raw_payload_reprocessed": false,
+    "hashes_recomputed": false,
+    "identity_joins_recomputed": false,
+    "status_distributions_recomputed": false,
+    "engines_a_to_e_rebuilt": false,
+    "core672_rebuilt": false
+  },
+  "official_source": {
+    "circular": "NSE/CMTR/73927",
+    "date": "2026-04-28",
+    "pages": "91-93",
+    "supersedes": "NSE/CMTR/67774 2025-04-30",
+    "official_pdf_retrieved": true,
+    "mii_prdttotrad2_reconfirmed": true,
+    "dual_population_labels_reconfirmed": true,
+    "nse_only_population_member_scope": "members exclusively registered and enabled on NSE",
+    "nse_bse_member_extranet_path": "/cmftp/common/ntneat/interop",
+    "daily_appropriate_master_upload_advised": true,
+    "same_basename_pattern": true
+  },
+  "annexure10": {
+    "mii_structure_listed_in_annexure_index": true,
+    "annexure10_table_in_retrieved_101_page_pdf": false,
+    "DelFlg_find_match": false,
+    "absence_is_not_proof_no_separate_attachment": true
+  },
+  "field_semantics": {
+    "PrtdToTrad_2": "VERIFIED_BSE_EXCLUSIVE_ALTERNATIVE_VENUE_REQUIRED",
+    "PrtdToTrad_0": "UNKNOWN",
+    "PrtdToTrad_1": "UNKNOWN",
+    "DelFlg_N": "UNKNOWN",
+    "DelFlg_Y": "UNKNOWN",
+    "legacy_delete_flag_mapping_transferred": false
+  },
+  "pit": {
+    "part91_schema_composite_key": "PASS_REUSED",
+    "dual_population_labels_and_member_paths": "PASS",
+    "part91_file_to_population_receipt": "UNKNOWN",
+    "accepted_full_universe_rows": 0,
+    "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "v11_4": "BLOCKED_NOT_ADMISSIBLE"
+  },
+  "invariants": {
+    "research_spend_inr": 0,
+    "paid_apis": false,
+    "external_contact": false,
+    "synthetic_data": false,
+    "guessed_mapping": false,
+    "fabricated_receipts": false,
+    "workflow_dispatch": false,
+    "tests_run": false,
+    "production_selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "core672_changed": false,
+    "engines_a_to_e_rebuilt": false,
+    "unknown_is_neither_pass_nor_fail": true
+  }
+}

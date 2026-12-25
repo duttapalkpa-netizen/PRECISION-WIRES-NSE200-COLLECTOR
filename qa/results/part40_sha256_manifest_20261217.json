@@ -1,0 +1,18 @@
+{
+  "part": "106-Part-40",
+  "date": "2026-12-17",
+  "files": {
+    "RESEARCH_VERIFICATION_106_PART40_OFFICIAL_NCL_AND_MII_EVIDENCE_20261217.md": {
+      "bytes": 5731,
+      "sha256": "55efc8e2764058c476526ef83c55075a9b5a2e5d35f3bb2dca15c972eef8bf62"
+    },
+    "PRECISION_WIRES_PART40_OFFICIAL_SYMBOL_EVIDENCE_QA_20261217.json": {
+      "bytes": 2191,
+      "sha256": "17bae498a447cf602e37b92ead9a99df1ea45f4ae42333dea20db7b795feade4"
+    },
+    "PRECISION_WIRES_PART40_FOUR_UNRESOLVED_SYMBOL_DISPOSITION_20261217.csv": {
+      "bytes": 934,
+      "sha256": "acc0decba244bb83f41fb5c094b8bdc9806b5b45ff49eca654bf4d8027f250a4"
+    }
+  }
+}

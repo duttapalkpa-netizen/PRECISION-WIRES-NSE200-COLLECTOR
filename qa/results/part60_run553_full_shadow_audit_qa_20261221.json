@@ -1,0 +1,45 @@
+{
+  "part": "Part-60",
+  "date": "2026-12-21",
+  "status": "BLOCKED_FAIL_CLOSED__IMMUTABLE_ARCHIVE_HASH_VERIFIED__INDEPENDENT_RECOMPUTATION_DOES_NOT_RECONCILE_WITH_PART58_ACCEPTED_COUNTS",
+  "artifact": {
+    "run_id": 50098090645,
+    "artifact_id": 17138800063,
+    "zip_bytes": 63733200,
+    "sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+    "archive_files": 25
+  },
+  "execution": {
+    "raw_rows": 265522,
+    "eligible_file_rows": 259326,
+    "selected_rows": 3000,
+    "cutoffs": 100
+  },
+  "reconciliation": {
+    "T5_H1": {
+      "eligible_positive_count": 23307,
+      "selected_tp": 693,
+      "part58_match": true
+    },
+    "T10_H3": {
+      "eligible_positive_count": 10209,
+      "selected_tp": 1265,
+      "part58_match": true
+    },
+    "T20_H5": {
+      "recomputed_eligible_positive_count": 2187,
+      "part58_accepted_eligible_positive_count": 2083,
+      "recomputed_selected_tp": 568,
+      "part58_accepted_selected_tp": 563,
+      "raw_positive_count": 2227,
+      "match": false
+    }
+  },
+  "production": {
+    "changed": false,
+    "workflow_dispatch": false,
+    "nse_acquisition": false,
+    "spend_inr": 0
+  },
+  "decision": "PART60_FAIL_CLOSED__ARCHIVE_HASH_PASS__T5_T10_RECONCILED__T20_H5_ELIGIBLE_LINEAGE_MISMATCH_OPEN__NO_METRICS_PROMOTION__NO_PRODUCTION_CHANGE"
+}

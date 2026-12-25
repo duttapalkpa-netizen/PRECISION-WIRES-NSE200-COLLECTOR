@@ -1,0 +1,57 @@
+{
+  "schema": "PRECISION-WIRES-PART74-SESSION-SOURCE-MANIFEST-v2",
+  "part": "106-Part-74",
+  "date": "2026-12-19",
+  "session_date": "2026-12-18",
+  "files": [
+    {
+      "role": "full_bhavcopy_with_embedded_delivery_fields",
+      "library_name": "2026-12-18_Full_Bhavcopy.csv",
+      "library_file_id": "libfile_b1c2f7f5d5a88191badeb1bb3933ea50",
+      "file_id": "file_0000000075d48211a659bb48a7bcd8dd",
+      "library_created_at": "2026-12-19T06:29:17Z",
+      "bytes": 405026,
+      "sha256": "f483a67f0bff49c691be457e2910642993dd1d942a0584563191ac7b1f146ed2",
+      "rows": 3582,
+      "columns": 15,
+      "date_value": "18-Dec-2026",
+      "series_counts": {
+        "EQ": 2803,
+        "SM": 358,
+        "BE": 175,
+        "ST": 95,
+        "GS": 56,
+        "GB": 38,
+        "BZ": 31,
+        "IV": 15,
+        "RR": 6,
+        "E1": 5
+      },
+      "delivery_columns": [
+        "DELIV_QTY",
+        "DELIV_PER"
+      ],
+      "source_provenance": "Library file located; original NSE receipt, retrieval timestamp and byte-identity proof UNKNOWN"
+    },
+    {
+      "role": "separate_security_wise_delivery_positions",
+      "official_filename": "MTO_18122026.DAT",
+      "library_search_status": "NOT_FOUND",
+      "raw_bytes_acquired": false,
+      "bytes": null,
+      "sha256": null,
+      "row_count": null,
+      "qa_status": "NOT_RUN"
+    },
+    {
+      "role": "CM-UDiFF_common_bhavcopy_final_zip",
+      "official_filename": "BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+      "library_search_status": "NOT_CONFIRMED",
+      "raw_bytes_acquired": false,
+      "bytes": null,
+      "sha256": null,
+      "qa_status": "NOT_RUN"
+    }
+  ],
+  "decision": "FULL_BHAVCOPY_FILE_FOUND_HASHED_AND_STRUCTURAL_QA_PASS__ORIGINAL_NSE_PROVENANCE_UNKNOWN__SEPARATE_MTO_PENDING"
+}

@@ -1,0 +1,43 @@
+{
+  "part": "106-Part-66",
+  "date": "2026-12-18",
+  "preflight": "PASS",
+  "ledger_pre_blob": "99fde5873dee95b0a4315c47443876c798f71bb8",
+  "part65_report_blob": "57d03770a7cc33ad92cffaa31a165caca999b395",
+  "part65_qa_blob": "5e005d9b84ac59663725aa1d436b29927b91efbf",
+  "library_search": "No dedicated Part-65 Library report surfaced; older Parts 34/35/36/41/42 results surfaced",
+  "workflow_id": 423501026,
+  "event_filter": "push",
+  "runs": [
+    {
+      "run_id": 50235219637,
+      "run_number": 3418,
+      "head_commit": "2a0761b17e05de05c569b424aaa871d1c45cdcb7",
+      "conclusion": "failure"
+    },
+    {
+      "run_id": 50235520655,
+      "run_number": 3423,
+      "head_commit": "3e0000271660320b5ec546a3539e08197718b005",
+      "conclusion": "failure"
+    }
+  ],
+  "workflow_yaml_blob_main": "0dae40f9b3715caeba8d3160f53325c42aa5ec37",
+  "workflow_yaml_blob_at_both_heads": "0dae40f9b3715caeba8d3160f53325c42aa5ec37",
+  "declared_triggers": [
+    "workflow_dispatch"
+  ],
+  "contradiction": "PUSH_EVENT_FILTER_RETURNS_RUNS_BUT_HEAD_YAML_MANUAL_ONLY",
+  "job_lookups": "empty arrays",
+  "root_cause": "UNKNOWN",
+  "workflow_changed": false,
+  "rerun": false,
+  "merge": false,
+  "part64_ci_run": 50235522357,
+  "part64_ci": "SUCCESS_7_OF_7_NOT_REPEATED",
+  "engines_A_E_rebuilt": false,
+  "core672_rerun": false,
+  "production_changed": false,
+  "spend_inr": 0,
+  "decision": "PART66_PUSH_EVENT_ASSOCIATION_CONFIRMED_BY_EVENT_FILTER__WORKFLOW_FILE_AT_BOTH_HEADS_MANUAL_ONLY__TRIGGER_CONTRADICTION_UNRESOLVED__JOB_DETAILS_UNAVAILABLE__NO_CHANGE_OR_RERUN"
+}

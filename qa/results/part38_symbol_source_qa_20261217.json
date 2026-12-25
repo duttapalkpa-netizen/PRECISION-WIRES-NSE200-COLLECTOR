@@ -1,0 +1,23 @@
+{
+  "part": "106-Part-38",
+  "date": "2026-12-17",
+  "official_source_page_discovered": true,
+  "official_symbol_csv_listed": true,
+  "official_csv_display_size": "62 KB",
+  "official_page_updated": "2026-12-08",
+  "official_csv_bytes_retrieved": false,
+  "retrieval_receipt_created": false,
+  "official_csv_sha256": null,
+  "library_reference_rows": 1091,
+  "library_reference_sha256": "ddb7e00772fe21b32cdbc8595b85f8b7dcac749b92b45cf3217d2bfaee462a32",
+  "part37_rename_candidates": 37,
+  "part37_exact_matches": 37,
+  "part37_unresolved_count": 6,
+  "new_instruction_unresolved_count": 7,
+  "unresolved_count_conflict": true,
+  "official_csv_comparison": "NOT_RUN",
+  "historical_isin_continuity_accepted": 0,
+  "active_membership_accepted": 0,
+  "production_mapping_promoted": 0,
+  "decision": "PART38_OFFICIAL_NSE_SYMBOL_CSV_DISCOVERED_BUT_BYTES_UNAVAILABLE__RETRIEVAL_RECEIPT_AND_SHA256_BLOCKED__UNRESOLVED_COUNT_7_VS_6_CONFLICT__NO_MAPPING_PROMOTION"
+}

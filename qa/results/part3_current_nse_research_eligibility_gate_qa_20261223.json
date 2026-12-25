@@ -1,0 +1,94 @@
+{
+  "part": "108-Part-3",
+  "date": "2026-12-23",
+  "priority_impact": 100,
+  "preflight": {
+    "master_ledger_blob": "e0a05382af1e2dc981558258f1c767c070e877e5",
+    "part2_report_reused": "95b607fa37cbac611357be36c42f716ead2d775d",
+    "part2_qa_reused": "0bd20d038ffcbc0d1508f85ddb180a5b842c047f",
+    "part12_and_part29_permission_reviews_reused": true,
+    "part91_schema_pass_reused": true,
+    "part97_prtdtotrad2_correction_reused": true,
+    "part98_dual_label_boundary_reused": true,
+    "part99_iso_source_chain_reused": true,
+    "no_payload_reparse": true,
+    "no_rehash": true,
+    "no_engine_rebuild": true
+  },
+  "current_official_sources": {
+    "terms_of_use": {
+      "url": "https://www.nseindia.in/static/nse-terms-of-use",
+      "clause8_simulation_restriction": true,
+      "clause9_automated_collection_restriction": true,
+      "crawled": "2026-12-23"
+    },
+    "disclaimer": {
+      "url": "https://www.nseindia.in/static/nse-disclaimer",
+      "speculative_purpose_excluded_from_research_oriented_data": true,
+      "eligible_access_groups": [
+        "accredited academic institutions",
+        "recognized research organizations",
+        "think tanks"
+      ],
+      "nda_and_periodic_reporting_may_apply": true
+    },
+    "data_for_research": {
+      "url": "https://nseindia.in/static/research/initiatives-data-for-research",
+      "updated": "2026-11-04",
+      "academic_and_noncommercial_only": true,
+      "approved_project_required": true
+    },
+    "data_for_analytics": {
+      "url": "https://www.nseindia.in/static/research/initiatives-data-for-analytics",
+      "updated": "2026-11-04",
+      "proposal_and_external_committee_approval_required": true,
+      "time_bound_data_room_access": true
+    },
+    "data_sharing_policy": {
+      "url": "https://nseindia.in/static/market-data/nse-data-policy",
+      "research_requests_routed_through_epr": true,
+      "underlying_documentation_and_confidentiality_required": true
+    }
+  },
+  "intended_use": {
+    "project": "2%-20% NSE swing-momentum stock identification and 1-5 session historical simulation/backtest",
+    "academic_policy_research_eligibility": "NOT_ESTABLISHED",
+    "speculative_purpose_compatibility": "NOT_ESTABLISHED_MATERIAL_INCOMPATIBILITY",
+    "written_permission": "NOT_PRESENT",
+    "systematic_collection_authorization": "NOT_PRESENT"
+  },
+  "gates": {
+    "public_all_reports_dual_labels": "PASS_PUBLICATION_ONLY",
+    "nse_free_research_eligibility": "UNKNOWN_NOT_ESTABLISHED",
+    "simulation_backtest_permission": "BLOCKED",
+    "automated_collection_permission": "BLOCKED",
+    "part91_exact_label_receipts": "UNKNOWN",
+    "annexure10_and_original_msd_attachments": "NOT_RECOVERED",
+    "prtdtotrad_2": "VERIFIED",
+    "prtdtotrad_0_1": "UNKNOWN",
+    "mii_delflg_n_y": "UNKNOWN",
+    "accepted_full_universe_pit_rows": 0,
+    "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "v11_4": "BLOCKED_NOT_ADMISSIBLE",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "prospective_2_to_20_accuracy": "UNKNOWN_NOT_ACCEPTED"
+  },
+  "actions": {
+    "external_contact": false,
+    "application": false,
+    "paid_licence": false,
+    "nse_download": false,
+    "automated_collection": false,
+    "endpoint_probe": false,
+    "raw_processing": false,
+    "tests": false,
+    "code_changes": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "production_changes": false,
+    "engine_a_e_rebuilt": false,
+    "core_672_changed": false,
+    "spend_inr": 0
+  },
+  "decision": "PART3_CURRENT_NSE_RESEARCH_ACCESS_IS_INSTITUTIONALLY_RESTRICTED_AND_EXCLUDES_SPECULATIVE_PURPOSES__PROJECT_ELIGIBILITY_AND_WRITTEN_PERMISSION_NOT_ESTABLISHED__NSE_SIMULATION_AND_AUTOMATED_COLLECTION_REMAIN_BLOCKED"
+}

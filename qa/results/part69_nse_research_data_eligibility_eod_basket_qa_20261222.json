@@ -1,0 +1,55 @@
+{
+  "part": "107-Part-69",
+  "date": "2026-12-22",
+  "priority": "100/100",
+  "preflight": {
+    "ledger_read_through": "Part-68 plus 22-Dec daily alert entry",
+    "pre_task_ledger_blob": "a05b4971cca0f6746ac35811a61cbedecec86e25",
+    "library_preflight": true,
+    "duplicate_archive_inventory": false
+  },
+  "official_evidence": {
+    "nse_research_data_list_pdf": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Data%20list%20under%20NSE%20Data%20Sharing%20Policy%20for%20Research%20and%20Analysis_20250728.pdf",
+    "freely_available_basket_includes": [
+      "securities available for trading for the day",
+      "daily OHLC and turnover",
+      "archives of daily/monthly Bhavcopy, Market Activity and Mode of Trading"
+    ],
+    "voluminous_chargeable_basket_includes": [
+      "historical EOD Bhavcopy security/trade details for CM, WDM and F&O (>2GB)",
+      "historical securities/contracts master"
+    ],
+    "raw_research_portal": "https://data.nseindia.com/raw-data",
+    "research_eligibility": "under-2GB research-oriented data may be free but access restricted to qualifying accredited academic/research/think-tank individuals; applicable terms/NDA/reports may apply"
+  },
+  "adjudication": {
+    "public_daily_all_reports_route": "SUPPORTED_BY_OFFICIAL_FREE_RESEARCH_BASKET",
+    "bulk_historical_eod_gt_2gb": "CHARGEABLE_BASKET",
+    "user_institutional_eligibility": "UNKNOWN",
+    "exact_two_missing_files_available": "NOT_VERIFIED",
+    "exact_two_missing_files_downloaded": 0
+  },
+  "gates": {
+    "raw_integrity": "NOT_PASS_198_OF_200",
+    "missing_dates": [
+      "2026-02-01",
+      "2026-11-08"
+    ],
+    "pit_membership": "BLOCKED_UNKNOWN",
+    "historical_isin": "BLOCKED_UNKNOWN",
+    "v11_4": "NOT_VALIDATED"
+  },
+  "controls": {
+    "automated_scraping": false,
+    "login": false,
+    "application": false,
+    "contact": false,
+    "payment": false,
+    "external_request": false,
+    "spend_inr": 0,
+    "synthetic_data": false,
+    "production_change": false,
+    "engine_rebuild": false
+  },
+  "decision": "PART69_NSE_OFFICIAL_FREE_RESEARCH_BASKET_AND_CHARGEABLE_BULK_EOD_DISTINGUISHED__PUBLIC_DAILY_ARCHIVE_ROUTE_RETAINED__NO_MISSING_PAYLOAD_RECOVERED__198_OF_200_GATE_BLOCKED"
+}

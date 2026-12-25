@@ -1,0 +1,43 @@
+{
+  "part": 6,
+  "date": "2026-12-23",
+  "priority_score": 100,
+  "decision": "PART6_FAIL_CLOSED_CONTROL_DESIGN_DOCUMENTED__NSE_PERMISSION_UNRESOLVED__NO_WORKFLOW_OR_PRODUCTION_MUTATION",
+  "scope": "design_only",
+  "preflight": {
+    "master_ledger_blob_sha": "24e54784e74c0e3297c25a743fb62906066080da",
+    "part3_report_blob_sha": "ab08cb542909466bcc17baab1c94ab0e9bbb919b",
+    "part4_report_blob_sha": "6c66c4ec57fc13dfb9071e2cd6aa5f8a6b0009e2",
+    "part5_report_blob_sha": "e32f7593a5befb4fe91f9e7d084ed769f6362a7b",
+    "continuity_preflight": "PASS"
+  },
+  "execution_surfaces": {
+    "default_nse_collector": "VERIFIED_CONFIGURED_BLOCKED_BY_POLICY",
+    "default_prospective_schedule": "VERIFIED_CONFIGURED_BLOCKED_BY_POLICY",
+    "audit_branch_prospective_dispatch": "VERIFIED_CONFIGURED_BLOCKED_BY_POLICY",
+    "research_57_session_backfill_dispatch": "VERIFIED_CONFIGURED_BLOCKED_BY_POLICY"
+  },
+  "permission": "BLOCKED_NOT_ESTABLISHED",
+  "durable_fail_closed_implementation": "NOT_IMPLEMENTED",
+  "accepted_full_universe_pit_rows": 0,
+  "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+  "v11_4": "BLOCKED_NOT_ADMISSIBLE",
+  "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+  "prospective_accuracy": "UNKNOWN_NOT_ACCEPTED",
+  "actions": {
+    "workflow_changes": 0,
+    "collector_changes": 0,
+    "branch_changes": 0,
+    "workflow_dispatches": 0,
+    "workflow_cancellations": 0,
+    "tests_run": 0,
+    "nse_downloads": 0,
+    "raw_processing": 0,
+    "backtests": 0,
+    "production_or_ranking_changes": 0,
+    "engine_a_to_e_rebuilds": 0,
+    "core_672_rebuilds": 0,
+    "spend_inr": 0
+  },
+  "acceptance": "DESIGN_DOCUMENTED_ONLY_NO_RUNTIME_OR_PERMISSION_PASS"
+}

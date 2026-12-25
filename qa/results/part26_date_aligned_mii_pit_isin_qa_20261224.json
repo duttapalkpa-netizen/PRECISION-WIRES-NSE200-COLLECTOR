@@ -1,0 +1,67 @@
+{
+  "part": "Research Verification 108 Part-26",
+  "date": "2026-12-24",
+  "priority_score": 100,
+  "decision": "PART26_DATE_ALIGNED_MII_SOURCE_SCOPE_CONFIRMED__EXISTING_SNAPSHOT_EVIDENCE_REUSED__PIT_AND_HISTORICAL_ISIN_CONTINUITY_REMAIN_BLOCKED",
+  "preflight": {
+    "master_ledger_head_before_part26": "7fe9bbd96f982b26e7f5fa180a9ab2a4b61a902c",
+    "master_ledger_blob_sha1_before_part26": "eb660d72ec75b24723f54ef58a98969766a3ba68",
+    "part24_report_reused": true,
+    "part24_qa_reused": true,
+    "legacy_page26_three_snapshot_audit_reused": true,
+    "part34_identity_anchor_reused": true
+  },
+  "official_evidence": {
+    "nse_msd_60315_daily_mii_dissemination": "CONFIRMED",
+    "nse_msd_67344_two_report_scopes": "CONFIRMED",
+    "prtdtotrad_value_2_bse_exclusive_alternative_venue": "CONFIRMED_NARROW_SCOPE"
+  },
+  "reused_identity_evidence": {
+    "snapshots": [
+      "2026-11-08 NSE-only",
+      "2026-11-08 NSE+BSE-exclusive",
+      "2026-11-09 NSE-only"
+    ],
+    "three_snapshot_reconciliation": "14_OF_18_MATCHED__4_UNKNOWN",
+    "pit_anchor_date": "2026-11-20",
+    "pit_anchor_rows": 48153,
+    "pit_anchor_columns": 120,
+    "panel_distinct_eq_symbols": 3001,
+    "exact_symbol_series_matches": 2958,
+    "unmatched_symbol_series_pairs": 43,
+    "matched_nonblank_isin": 2958
+  },
+  "gates": {
+    "all_200_sessions_date_aligned_nse_only_mii": "NOT_ESTABLISHED",
+    "all_200_sessions_date_aligned_expanded_mii": "NOT_ESTABLISHED",
+    "generic_prtdtotrad_semantics": "UNKNOWN",
+    "mii_delflg_semantics": "UNKNOWN",
+    "pit_accepted_rows": 0,
+    "historical_per_session_isin_continuity_accepted": 0,
+    "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "project_specific_nse_permission": "BLOCKED_NOT_ESTABLISHED",
+    "nse_dependent_backtest": "BLOCKED"
+  },
+  "prohibited_actions_not_performed": [
+    "NSE_email_or_application",
+    "NSE_download_or_endpoint_probe",
+    "raw_mii_processing",
+    "simulation_or_backtest",
+    "workflow_dispatch",
+    "production_or_selector_change"
+  ],
+  "spend_inr": 0,
+  "invariants": {
+    "synthetic_data": false,
+    "guessed_mapping": false,
+    "fabricated_timestamp": false,
+    "forward_fill": false,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  }
+}

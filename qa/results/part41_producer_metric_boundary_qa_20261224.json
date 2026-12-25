@@ -1,0 +1,157 @@
+{
+  "part": "Research Verification 108 Part-41",
+  "date": "2026-12-24",
+  "priority_impact": 100,
+  "decision": "PART41_RESEARCH_ONLY_PRODUCER_BOUNDARY_IMPLEMENTED__4_OF_4_UNIT_TESTS_PASS__RUN553_ORIGINAL_ARTIFACT_INTEGRATION_PASS__PRODUCTION_PATCH_NOT_APPLIED",
+  "continuity": {
+    "base_commit": "5a46ab4c99476d8da96a46ab919c01f0c3062f93",
+    "part40_reused": true,
+    "part39_and_part31_reused": true,
+    "no_repeat_raw_session_audit": true,
+    "no_new_market_data_acquisition": true
+  },
+  "source": {
+    "pipeline_walk_forward_backtest_sha1": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "audited_legacy_denominator": "raw_date_only_all_by_date",
+    "selected_population": "pred",
+    "eligible_population": "universe_pred"
+  },
+  "adapter": {
+    "part31_git_blob_sha1": "7d11f4a833cc6507aa0591706c63e16b26470c91",
+    "part31_sha256": "bf7b1912b0ab4e141b50781cd3218cf50bf898d2a4ea317351b51988bcbc523e"
+  },
+  "part41_files": {
+    "part31_eligible_universe_adapter.py": {
+      "sha256": "bf7b1912b0ab4e141b50781cd3218cf50bf898d2a4ea317351b51988bcbc523e",
+      "bytes": 4855
+    },
+    "part41_producer_metrics_boundary.py": {
+      "sha256": "f686830bbe85f5aaa141345ed0c1e7f6c213883194018e1664cd4f3191367a6f",
+      "bytes": 2914
+    },
+    "test_part41_producer_metrics_boundary.py": {
+      "sha256": "51fc1629d37c9c739da932f6518dba296f7868fdd302db5266447f16f25271e6",
+      "bytes": 2457
+    },
+    "run_part41_artifact_integration.py": {
+      "sha256": "e83a15d0911ebaebbc056566f459be278674474b8a046f27773a77d4690b1c44",
+      "bytes": 2313
+    },
+    "PART41_PRODUCER_INTEGRATION_PATCH_PROPOSAL.md": {
+      "sha256": "a487399c85c685ebdb4b39da7723c59c91c03edfa6c5198a12dfc3bf13d43209",
+      "bytes": 2558
+    },
+    "integration.json": {
+      "sha256": "3b45b6aed7136e661d98a62ddd7e5117c6ecaaa6f4a4f48c99d0f7cb4bdecc90",
+      "bytes": 1526
+    },
+    "unit_test.log": {
+      "sha256": "bac1ed7eb11b0b424b458ccec837fa30746461625c3ae2c6beb6a4b72dd74711",
+      "bytes": 738
+    }
+  },
+  "unit_tests": {
+    "passed": 4,
+    "failed": 0,
+    "exit_code": 0,
+    "runtime_seconds": 0.001
+  },
+  "artifact_integration": {
+    "workflow_run_id": 50098090645,
+    "artifact_id": 17138800063,
+    "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+    "zip_bytes": 63733200,
+    "universe_rows": 259326,
+    "selected_rows": 3000,
+    "selected_subset_and_labels": "PASS",
+    "integer_conservation": "PASS_ALL_3_TARGETS",
+    "original_precision_parity": "PASS",
+    "original_recall_base_rate_defect": "REPRODUCED",
+    "preserve_unrelated_metrics_fields": "PASS"
+  },
+  "target_metrics": [
+    {
+      "target": "T5_H1",
+      "eligible_rows": 259326,
+      "valid_labels": 259174,
+      "censored_unknown": 152,
+      "positives": 23307,
+      "selected": 3000,
+      "tp": 693,
+      "fp": 2307,
+      "fn": 22614,
+      "precision": 0.231,
+      "recall": 0.02973355644227056,
+      "base_rate": 0.08992800203724138
+    },
+    {
+      "target": "T10_H3",
+      "eligible_rows": 259326,
+      "valid_labels": 259326,
+      "censored_unknown": 0,
+      "positives": 10209,
+      "selected": 3000,
+      "tp": 1265,
+      "fp": 1735,
+      "fn": 8944,
+      "precision": 0.4216666666666667,
+      "recall": 0.12391027524733078,
+      "base_rate": 0.039367437125471416
+    },
+    {
+      "target": "T20_H5",
+      "eligible_rows": 259326,
+      "valid_labels": 259326,
+      "censored_unknown": 0,
+      "positives": 2083,
+      "selected": 3000,
+      "tp": 563,
+      "fp": 2437,
+      "fn": 1520,
+      "precision": 0.18766666666666668,
+      "recall": 0.2702832453192511,
+      "base_rate": 0.008032360812259472
+    }
+  ],
+  "producer_patch": {
+    "proposal_created": true,
+    "applied_to_pipeline": false,
+    "workflow_dispatched": false,
+    "merge_or_pr": false,
+    "downstream_schema_validation": "NOT_RUN",
+    "user_production_authorization": "NOT_GRANTED"
+  },
+  "open_gates": {
+    "G0_permission": "BLOCKED_NOT_ESTABLISHED",
+    "PIT_rows": 0,
+    "historical_ISIN_continuity": 0,
+    "canonical_raw_sessions": "198/200",
+    "January_2026_week2_sessions": "0/30_EVIDENCED",
+    "maturity": "BLOCKED_NOT_RUN",
+    "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+    "core_2_to_20pct_objective": "NOT_VALIDATED"
+  },
+  "safety": {
+    "NSE_contact": false,
+    "new_NSE_data_download": false,
+    "raw_MII_processing": false,
+    "production_change": false,
+    "workflow_dispatch": false,
+    "merge": false,
+    "spend_inr": 0,
+    "synthetic_market_rows": false,
+    "guessed_mapping": false,
+    "fabricated_timestamps": false,
+    "forward_fill": false,
+    "lookahead": false
+  },
+  "invariants": {
+    "Production_Selector": "UNCHANGED",
+    "RANKING_SCORE": "UNCHANGED",
+    "plus1_PRESSURE_FADE": "UNCHANGED",
+    "CORE_672": "UNCHANGED",
+    "Engines_A_to_E": "UNCHANGED",
+    "IPO_PLX_V2": "UNCHANGED",
+    "GCR": "UNCHANGED"
+  }
+}

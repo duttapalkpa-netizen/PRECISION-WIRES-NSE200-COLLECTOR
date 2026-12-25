@@ -1,0 +1,44 @@
+{
+  "status": "PASS_SINGLE_NEW_CUTOFF_ONLY__NOT_INDEPENDENT_VALIDATION",
+  "old_run_zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "new_run_zip_sha256": "c8e632e4c816b9d48696cf8300d0341942e93c94749be8b3be61013a8a287722",
+  "old_cutoffs": 100,
+  "new_cutoffs": 100,
+  "overlap_cutoffs": 99,
+  "new_cutoffs_only": [
+    "2026-12-11"
+  ],
+  "cutoff_rows": 2757,
+  "unique_cutoff_symbols": 2757,
+  "missing_ranking_score_rows": 1,
+  "recorded_top30_rows": 30,
+  "top30_rank_parity": true,
+  "rank31_50_rows": 20,
+  "rank51_100_rows": 50,
+  "fully_matured_h1_h3_h5_cutoff": "2026-12-11",
+  "exact_decimal_thresholds": true,
+  "metrics_cells": 15,
+  "shadow_symbols": 20,
+  "shadow_state_counts": {
+    "HIDDEN_WINNER_RECOVERY": 20
+  },
+  "shadow_transition_counts": {
+    "PRESSURE_FADE": 9,
+    "STABLE_TRANSITION": 7,
+    "DEMAND_CONFIRMATION": 2,
+    "PRESSURE_BUILD": 1,
+    "EXHAUSTION_BUILD": 1
+  },
+  "shadow_turnover_lacs_min": "0.52",
+  "shadow_turnover_lacs_median": "107.285",
+  "shadow_turnover_lacs_max": "10981.13",
+  "shadow_sector_field_available": false,
+  "bootstrap_or_confidence_interval_estimated": false,
+  "production_change": false,
+  "engine_rebuild_performed_by_this_script": false,
+  "live_feed_status": "BLOCKED_SOURCE_ACCESS_403",
+  "final_selection_state": "PROVISIONAL_ONLY_FINAL_SELECTION_BLOCKED",
+  "workflow_path_ignore_commit": "069d8f476f2fed46e1ac1238441ce024f518d0d7",
+  "workflow_path_ignore_blob": "f1b87584fd2b859c7b0e57f60804f0ab0b47a423",
+  "decision": "PART73_ONE_NEW_MATURED_CUTOFF_ONLY__RANK31_50_SHADOW_ONLY__INDEPENDENT_VALIDATION_UNKNOWN__AUTO_RERUN_PATH_FILTER_FIXED__TOP30_PRODUCTION_UNCHANGED"
+}

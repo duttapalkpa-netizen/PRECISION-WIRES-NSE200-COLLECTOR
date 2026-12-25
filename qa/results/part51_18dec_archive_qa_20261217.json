@@ -1,0 +1,32 @@
+{
+  "part": "Part-51",
+  "date": "2026-12-17",
+  "archive_sha256": "54b8ba6705ea54954feda8b6f1c8978c31b1ee573b96c37a5a98f78ffd2fc28a",
+  "archive_bytes": 31635313,
+  "zip_entries": 74,
+  "zip_integrity": "PASS",
+  "bhavcopy_18dec_present": false,
+  "files_found": [
+    "sec_bhavdata_full_17122026.csv",
+    "sec_bhavdata_full_16122026.csv"
+  ],
+  "dec17_rows": 3573,
+  "dec17_eq_rows": 2808,
+  "dec17_sha256": "0c2e574dd74e833b28dff49faea05664358cd9191cb99c5f4ea8847c36992b14",
+  "dec17_duplicate_keys": 0,
+  "dec17_blank_symbols": 0,
+  "dec17_eq_missing_delivery": 0,
+  "dec17_invalid_ohlc": 0,
+  "dec16_rows": 3563,
+  "dec16_eq_rows": 2804,
+  "dec16_sha256": "affa389793044a6846d9ae6f9d2ea700a4cd360af89a4f482ca0d36e57fdad3e",
+  "eq_band_changes_18dec_rows": 9,
+  "sme_bands_18dec_rows": 589,
+  "candidate_overlap": 0,
+  "universe_rows_reused": 3027,
+  "history_rebuild": false,
+  "core672_rerun": false,
+  "production_change": false,
+  "spend_inr": 0,
+  "decision": "WAIT_FOR_TRUE_18DEC_EOD_BHAVCOPY"
+}

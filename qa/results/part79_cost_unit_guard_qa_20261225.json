@@ -1,0 +1,67 @@
+{
+  "part": 79,
+  "date": "2026-12-25",
+  "priority_score": 100,
+  "branch": "research/part79-cost-unit-guard-20261225",
+  "parent_commit": "bd44b76f6f74555dea7e02b28f810ab32cacca8e",
+  "decision": "PART79_COST_UNIT_EXPLICIT_PERCENTAGE_POINTS_IMPLEMENTED__8_REGRESSION_TESTS_ADDED_NOT_EXECUTED__REAL_REPLAY_BLOCKED",
+  "preflight": {
+    "part78_report_qa_addendum_engine_and_tests_read": true,
+    "part78_pass_tests_repeated": false,
+    "part75_cost_unit_gap_confirmed": true
+  },
+  "implementation": {
+    "cost_argument": "cost_pct_points",
+    "cost_unit": "PERCENTAGE_POINTS",
+    "cli_flag": "--cost-pct-points",
+    "legacy_ambiguous_cli_flag_removed": true,
+    "default_numeric_value": 0.22,
+    "default_rate_verified": false,
+    "silent_fraction_rescaling": false,
+    "round_trip_deduction_applied_once": true,
+    "trade_row_field": "COST_PCT_POINTS",
+    "manifest_fields": [
+      "cost_pct_points",
+      "cost_unit"
+    ]
+  },
+  "validation": {
+    "rejects": [
+      "boolean",
+      "non_numeric",
+      "negative",
+      "NaN",
+      "infinity"
+    ],
+    "accepts": [
+      "zero",
+      "finite_non_negative_percentage_points"
+    ],
+    "regression_tests_added": 8,
+    "regression_tests_executed": "NOT_RUN",
+    "py_compile": "NOT_RUN",
+    "github_actions": "NOT_OBSERVED"
+  },
+  "artifacts": {
+    "engine_blob": "6674bd2012adbe4e134c18bc9f44ba7e8d5250c8",
+    "test_blob": "816ebb385d9b71a312545f118f202a2e6f735e13",
+    "workflow_blob": "965fcae805f921aa5b0fd6097679158492a43506",
+    "branch_head": "5c74e29638cd791988044c5785e455ed668350ce"
+  },
+  "real_evidence": {
+    "written_permission": "NOT_ESTABLISHED",
+    "official_calendar": "UNKNOWN",
+    "pit_isin": "NOT_PROVIDED",
+    "feature_lineage": "UNKNOWN",
+    "real_data_replay": "BLOCKED_NOT_RUN"
+  },
+  "safety": {
+    "nse_data_acquired": false,
+    "external_contact": false,
+    "merged": false,
+    "production_modified": false,
+    "spend_inr": 0,
+    "unknown_is_not_pass": true
+  },
+  "limitation": "Eight new tests and syntax checks have not been executed; no CI success is claimed. Draft PR #44 was closed unmerged after its comparison against main showed 74 changed files and 130 commits, so it was not used as a CI proof."
+}

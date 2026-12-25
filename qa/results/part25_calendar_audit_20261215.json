@@ -1,0 +1,48 @@
+{
+  "artifact": "NIFTY50_calendar_reconciliation_2026-01-21_to_2026-12-09.csv",
+  "bytes": 34057,
+  "sha256": "ad08b0791fae7169b6210844351ccb3913a3ec4778d6e10fc5ffb4c381998f7e",
+  "row_count": 323,
+  "date_start": "2026-01-21",
+  "date_end": "2026-12-09",
+  "duplicate_dates": 0,
+  "strictly_ordered": true,
+  "daily_date_spine_contiguous": true,
+  "calendar_class_counts": {
+    "REGULAR_WEEKDAY_SESSION": 217,
+    "WEEKEND_NO_REGULAR_SESSION": 90,
+    "OFFICIAL_WEEKDAY_HOLIDAY": 14,
+    "SPECIAL_WEEKEND_SESSION": 2
+  },
+  "calendar_class_mismatches": [],
+  "weekday_mismatches": [],
+  "expected_session_flag_mismatches": [],
+  "non_match_reconciliation_rows": [],
+  "expected_session_count": 219,
+  "session_mappings": {
+    "2026-11-20": {
+      "H1": "2026-11-23",
+      "H3": "2026-11-26",
+      "H5": "2026-11-30"
+    },
+    "2026-11-23": {
+      "H1": "2026-11-25",
+      "H3": "2026-11-27",
+      "H5": "2026-12-01"
+    }
+  },
+  "official_sources": {
+    "holiday_circular": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+    "jan15_holiday_amendment": "https://archives.nseindia.com/content/circulars/CMTR72260.pdf",
+    "union_budget_special_session": "https://nsearchives.nseindia.com/content/circulars/CMTR72349.pdf",
+    "muhurat_special_session": "https://archives.nseindia.com/content/circulars/CMTR76941.pdf",
+    "official_holiday_page": "https://www.nseindia.in/resources/exchange-communication-holidays"
+  },
+  "decision": "CALENDAR_CLASSIFICATION_CROSSCHECK_PASS_INDEX_OBSERVATION_AND_SECURITY_ROW_COVERAGE_NOT_VERIFIED",
+  "limitations": [
+    "The retained CSV is a NIFTY50 calendar reconciliation, not an original NSE calendar file.",
+    "observation_present is an assertion inside the retained file and was not independently reconciled to raw NIFTY50 index rows here.",
+    "No security-level NSE EOD rows, DATE1 parity, point-in-time membership, or ISIN identity were joined.",
+    "Calendar classification PASS is not acceptance of the full 200-session dataset or a production session spine."
+  ]
+}

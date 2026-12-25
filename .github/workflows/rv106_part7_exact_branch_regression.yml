@@ -1,0 +1,37 @@
+name: RV106 Part-7 Exact Branch Regression
+
+on:
+  push:
+    branches:
+      - research/pit-dl-adapter-envelope-20261211
+    paths:
+      - ".github/workflows/rv106_part7_exact_branch_regression.yml"
+      - "qa/point_in_time_decision_ledger.py"
+      - "qa/pit_dl_core672_adapter.py"
+      - "tests/test_pit_dl_adapter_envelope.py"
+      - "docs/RESEARCH_VERIFICATION_106_PART7_EXECUTION_TRIGGER_20261212.md"
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact pushed branch commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify checked-out source blob identities
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "${GITHUB_SHA}"
+          git ls-tree HEAD qa/point_in_time_decision_ledger.py qa/pit_dl_core672_adapter.py tests/test_pit_dl_adapter_envelope.py
+      - name: Run exact Part-4 regression suite
+        run: python -m unittest tests.test_pit_dl_adapter_envelope -v

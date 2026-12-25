@@ -1,0 +1,15 @@
+{
+  "part": "106-Part-36",
+  "date": "2026-12-17",
+  "files": {
+    "PRECISION_WIRES_PART36_OFFICIAL_SYMBOL_CHANGE_EVIDENCE_20261217.csv": {
+      "sha256": "8c6c1f6fcc56ec7a81cf130fbdaeb66095cf428b16ce538faa25976c4a13808b",
+      "bytes": 1711
+    },
+    "RESEARCH_VERIFICATION_106_PART36_OFFICIAL_SYMBOL_CHANGE_EVIDENCE_20261217.md": {
+      "sha256": "12fe41c4627ed1fa5ab423db39b774dd451acc4c77104df7abc34562a991eb5e",
+      "bytes": 3768
+    }
+  },
+  "scope": "bounded official symbol-change source evidence; no mapping promotion"
+}

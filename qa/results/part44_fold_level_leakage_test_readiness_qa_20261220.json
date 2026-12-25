@@ -1,0 +1,69 @@
+{
+  "part": 44,
+  "date": "2026-12-20",
+  "priority": 100,
+  "rule": "Fixed Rolling Backtest and Continuous Improvement Rule",
+  "decision": "PART44_TC01_TC16_MAPPED__ZERO_DIRECT_FOLD_CUTOFF_TESTS_IMPLEMENTED__FOUR_PARTIAL_OVERLAPS__EIGHT_CASES_NO_ADEQUATE_COVERAGE__SEPARATE_AUTHORIZATION_REQUIRED__NO_TEST_EXECUTION",
+  "preflight": "PASS",
+  "pre_part44_ledger_blob_sha1": "659aaf0c2fbfdf32f7375c3ecc0208414630ef2d",
+  "inputs": {
+    "part43_report": "443239d281060f08747ee1c54b89fa9106dc5c83",
+    "part43_qa": "a6b3a0ab4ad262f22fda9dfea397c9a07e2613ef",
+    "part14_report": "1b037433a263d49a0b2cca1c6614ce0942c328c9",
+    "part26_report": "249b8a3051ea2310f1d0c325263482edd490bb6c",
+    "part26_qa": "77f39a9665dd8d2a3da58a2476746edbb237dc6d",
+    "forward_label_helper": "9d70ba2da93e37f94905b732c73cbaee85ee0ffc",
+    "forward_label_tests": "1716eedb33ef10d81b254f1edf9a7e4b65ffaadb"
+  },
+  "tc01_tc16": {
+    "direct_fold_cutoff_tests_verified": 0,
+    "adjacent_reusable_cases": [
+      "TC09",
+      "TC10",
+      "TC11",
+      "TC12"
+    ],
+    "partial_specification_overlap": [
+      "TC01",
+      "TC03",
+      "TC07",
+      "TC15"
+    ],
+    "no_adequate_coverage": [
+      "TC02",
+      "TC04",
+      "TC05",
+      "TC06",
+      "TC08",
+      "TC13",
+      "TC14",
+      "TC16"
+    ],
+    "total": 16
+  },
+  "strict_contract": "label_end_session < T AND label_available_at <= T AND all feature/source-vintage timestamps <= T",
+  "implementation": "NOT_IMPLEMENTED",
+  "runtime_tests": "NOT_RUN",
+  "separate_authorization_required": true,
+  "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+  "pit_membership_isin": "BLOCKED_ZERO_ACCEPTED",
+  "nse_simulation_permission": "UNRESOLVED_HARD_GATE",
+  "raw_archive": "200_OF_200_BYTE_SHA256_DATE1_PASS_PROVENANCE_CAVEAT",
+  "production_code_changes": 0,
+  "research_code_changes": 0,
+  "test_changes": 0,
+  "tests_executed": 0,
+  "workflow_dispatches": 0,
+  "backtests": 0,
+  "nse_requests": 0,
+  "external_contact": 0,
+  "spend_inr": 0,
+  "engine_a_e_changes": 0,
+  "core672_changes": 0,
+  "production_selector_changes": 0,
+  "ranking_score_changes": 0,
+  "pressure_fade_changes": 0,
+  "unknown_is_neither_pass_nor_fail": true,
+  "partial_specification_overlap_count": 4,
+  "no_adequate_coverage_count": 8
+}

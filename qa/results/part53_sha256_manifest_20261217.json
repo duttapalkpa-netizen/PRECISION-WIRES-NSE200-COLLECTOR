@@ -1,0 +1,14 @@
+{
+  "RESEARCH_VERIFICATION_106_PART53_BAND_CHANGE_UNIVERSE_CROSSWALK_20261217.md": {
+    "bytes": 5035,
+    "sha256": "f1299aaa49830a686243501dc293e18b22a7d099493445f984d05ca760baa8a8"
+  },
+  "part53_band_change_universe_qa_20261217.json": {
+    "bytes": 3815,
+    "sha256": "786e907c38b6d8e5d663d6a548a8177f64a797a59b0f22c8ca56d025c1961079"
+  },
+  "part53_band_change_9symbol_crosswalk_20261217.csv": {
+    "bytes": 2381,
+    "sha256": "332c1992158be0b68d2b4548fb655e45cad4c3ef8361905c0d4e3b9838b2d7da"
+  }
+}

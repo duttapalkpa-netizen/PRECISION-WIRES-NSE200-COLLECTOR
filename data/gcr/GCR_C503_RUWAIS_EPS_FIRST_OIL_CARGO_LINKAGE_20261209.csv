@@ -1,0 +1,11 @@
+task_id,review_date,link,checkpoint,status,evidence_or_reason,source_url
+C503,2026-12-09,Ruwais EPS commissioning,mechanical_completion_commissioning_startup,NOT_VERIFIED,"No official commissioning certificate or start-up notice located in bounded public-source review",https://bharatpetroresources.in/Operations/Operations.aspx
+C503,2026-12-09,Ruwais first oil,first_oil_date_and_UBPL_volume,UNKNOWN,"BPRL page says development underway and pilot production expected shortly; no achieved date or volume",https://bharatpetroresources.in/Operations/Operations.aspx
+C503,2026-12-09,Cargo nomination,UBPL_IOC_BPRL_lifting_nomination,UNKNOWN,"No nomination or lifting reference identified",https://bharatpetroresources.in/Operations/Operations.aspx
+C503,2026-12-09,Cargo identity,grade_quantity_terminal_loading_date,NOT_AVAILABLE,"No matched cargo record",https://bharatpetroresources.in/Operations/Operations.aspx
+C503,2026-12-09,Vessel and BOL,vessel_voyage_bill_of_lading,NOT_AVAILABLE,"No matched vessel or bill of lading",https://bharatpetroresources.in/Operations/Operations.aspx
+C503,2026-12-09,UAE export,customs_terminal_export_record,NOT_LOCATED,"Bounded official/public-source review; no cargo identifier to reconcile",https://bharatpetroresources.in/Operations/Operations.aspx
+C503,2026-12-09,India discharge,customs_port_discharge,UNKNOWN,"No matched India import/discharge record",https://bharatpetroresources.in/Operations/Operations.aspx
+C503,2026-12-09,Refinery receipt,named_refinery_receipt_quantity_date,UNKNOWN,"No refinery receipt or issuer attribution",https://bharatpetroresources.in/Operations/Operations.aspx
+C503,2026-12-09,Event exposure,issuer_event_date_exposure_panel,NOT_AVAILABLE,"No matched cargo-to-refinery date/quantity; C495 stays descriptive",https://bharatpetroresources.in/Operations/Operations.aspx
+C503,2026-12-09,Market attribution,causal_stock_attribution,NOT_AUTHORIZED,"Exposure chain not established; no causal claim",https://bharatpetroresources.in/Operations/Operations.aspx

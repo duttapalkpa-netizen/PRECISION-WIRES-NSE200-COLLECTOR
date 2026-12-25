@@ -1,0 +1,49 @@
+2026-11-19 initial no-credential IMF BOP public route probe
+
+2026-11-19 fetch-DSD_BOP-24.0.0-metadata
+
+2026-11-19 retry-after-syntax-fix-DSD-BOP-24.0.0
+
+2026-11-19 fetch-exact-BOP-DSD-concept-scheme-and-codelists
+
+2026-11-19 retry-after-workflow-yaml-fix-dsd-codelists
+
+2026-11-19 exact-key-BOP-observation-smoketest-BRA-IND-portfolio-flows
+
+2026-11-19 broad-BOP-key-diagnostic-after-empty-exact-series
+
+2026-11-19 capture-targeted-BRA-IND-portfolio-P_F-quarterly-flows
+
+2026-11-19 validate-186-row-BOP-portfolio-panel-against-broad-raw-capture
+
+2026-11-19 re-run-full-attribute-preservation-and-raw-panel-validator
+
+2026-11-19 retry-strict-attribute-preservation-validator-after-fix
+
+2026-11-19 fetch-CS_MASTER_SYSTEM-SCALE-concept-semantics
+
+2026-11-19 retry-CS_MASTER_SYSTEM-scale-concept-after-syntax-fix
+
+2026-11-19 retry-public-IMF-BOP-metadata-observations-panel
+
+2026-11-19 test-alternate-public-routes-for-CS_MASTER_SYSTEM-SCALE
+
+2026-11-19 fetch-latest-CS_MASTER_SYSTEM-and-CL_UNIT_MULT-code6-definition
+
+2026-11-19 durable-evidence-archive-after-pilot
+
+2026-11-19 retry-unit-multiplier-code-list-after-manifest-fix
+
+2026-11-19 retry-rebase-safe-evidence-commit
+
+2026-11-19 exact-CL_UNIT_MULT-1.0.2-codes-and-durable-metadata-capture
+
+2026-11-19 compare-Brazil-BCB-registered-BOP-BPM6-XML-against-IMF-BOP6-observations
+
+2026-11-19 validate-Brazil-SCALE-6-against-BCB-monthly-asset-liability-flows
+
+2026-11-19 strict-47-quarter-BCB-to-IMF-USD-scale-reconciliation
+
+2026-11-19 expand-BCB-scale-sign-reconciliation-to-all-47-quarters-94-checks
+
+2026-11-19 retry-full-94-quarter-scale-sign-validation-after-syntax-fix

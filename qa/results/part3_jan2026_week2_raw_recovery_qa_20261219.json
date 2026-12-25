@@ -1,0 +1,57 @@
+{
+  "part": "107-Part-3",
+  "date": "2026-12-19",
+  "priority_score": 100,
+  "decision": "PART3_OFFICIAL_NSE_REPORT_TYPES_AND_FILE_NOMENCLATURE_CONFIRMED__HISTORICAL_DOWNLOAD_HREF_NOT_EXPOSED__30_RAW_SESSIONS_NOT_ACQUIRED__BACKTEST_BLOCKED",
+  "continuity_preflight": "PASS",
+  "prior_pass_reuse": true,
+  "engine_rebuild": false,
+  "official_sources": {
+    "raw_data_portal": "portal content confirms dataset/year selection and CSV preparation; date-specific export href not exposed",
+    "all_reports": "Full Bhavcopy and Security Deliverable and CM-UDiFF final report types listed; date-specific href not exposed",
+    "circular_2025": "NSE/CMTR/70563, 2025-10-01; PRddmmyy.zip nomenclature confirmed only",
+    "circular_2022": "NSE/MSD/54028, 2022-10-11; legacy CM common bhavcopy nomenclature confirmed only",
+    "exact_jan_filename_search": "no official indexed result",
+    "web_open": "dynamic official page inaccessible through reader",
+    "container_request": "DNS resolution failed before HTTP; no HTTP status"
+  },
+  "sessions": {
+    "required": 30,
+    "attempted_individually": 0,
+    "acquired": 0,
+    "verified": 0,
+    "warmup_acquired": 0,
+    "target_acquired": 0,
+    "forward_acquired": 0,
+    "all_session_status": "NOT_ATTEMPTED"
+  },
+  "qa": {
+    "byte_count": "NOT_RUN",
+    "sha256": "NOT_RUN",
+    "date1": "NOT_RUN",
+    "schema": "NOT_RUN",
+    "row_count": "NOT_RUN",
+    "duplicate_keys": "NOT_RUN",
+    "pit_universe_isin": "NOT_ESTABLISHED",
+    "matured_labels": "NOT_RUN",
+    "backtest": "BLOCKED_NOT_RUN"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "official_free_sources_only": true,
+    "paid_api": false,
+    "external_contact": false,
+    "third_party_mirror_accepted": false,
+    "guessed_urls": false,
+    "synthetic_rows": false,
+    "fabricated_timestamps": false,
+    "guessed_mappings": false,
+    "forward_fill": false,
+    "date_relabeling": false,
+    "workflow_dispatch": false,
+    "merge": false,
+    "production_changes": false,
+    "engine_A_E_rebuilt": false,
+    "core672_rebuilt": false
+  }
+}

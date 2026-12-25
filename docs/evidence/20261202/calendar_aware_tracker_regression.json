@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-02",
+  "run_id": 46765393447,
+  "artifact_id": 15550263239,
+  "artifact_zip_sha256": "1058f903107e2932be367cf09835dd90463847f0488b0fda6f0c918587dc5f99",
+  "dataset_sha256": "36c58e5be21dffce91a756aa3036e2d130de5c9cdde122ad7582edd7cd67301a",
+  "status": "FAIL_NOT_ACCEPTED",
+  "date_labels": 200,
+  "official_holiday_dates_in_dataset": 13,
+  "valid_session_dates": 187,
+  "duplicate_pairs": [
+    [
+      "2026-03-02",
+      "2026-03-03",
+      2423
+    ],
+    [
+      "2026-03-25",
+      "2026-03-26",
+      2438
+    ],
+    [
+      "2026-03-30",
+      "2026-03-31",
+      2448
+    ],
+    [
+      "2026-04-02",
+      "2026-04-03",
+      2451
+    ],
+    [
+      "2026-04-13",
+      "2026-04-14",
+      2456
+    ],
+    [
+      "2026-04-30",
+      "2026-05-01",
+      2455
+    ],
+    [
+      "2026-05-27",
+      "2026-05-28",
+      2463
+    ],
+    [
+      "2026-06-25",
+      "2026-06-26",
+      2406
+    ],
+    [
+      "2026-09-11",
+      "2026-09-14",
+      2637
+    ],
+    [
+      "2026-10-01",
+      "2026-10-02",
+      2662
+    ],
+    [
+      "2026-10-19",
+      "2026-10-20",
+      2698
+    ],
+    [
+      "2026-11-09",
+      "2026-11-10",
+      2743
+    ],
+    [
+      "2026-11-23",
+      "2026-11-24",
+      2773
+    ]
+  ],
+  "duplicate_check": "All holiday dates have the same symbol/series keys and every non-date field as the preceding session.",
+  "run_414_tracker": {
+    "rows": 370,
+    "t1_flags": 351,
+    "t1_flags_missing_date": 343,
+    "t3_flags": 326,
+    "t3_flags_missing_date": 318,
+    "t5_flags": 298,
+    "t5_flags_missing_date": 290,
+    "nov27_t1_flags": 10,
+    "nov27_dates_present": 0,
+    "nov30_signal_rows": 10,
+    "nov30_unique_symbols": 7
+  },
+  "acceptance": "FAIL; historical metrics remain UNKNOWN."
+}

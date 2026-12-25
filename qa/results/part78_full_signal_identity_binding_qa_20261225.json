@@ -1,0 +1,61 @@
+{
+  "part": 78,
+  "date": "2026-12-25",
+  "priority_score": 100,
+  "branch": "research/part78-signal-identity-key-20261225",
+  "parent_commit": "c44882200043beb9b224096735bb94ae3f3c2aae",
+  "decision": "PART78_FULL_SIGNAL_IDENTITY_BINDING_IMPLEMENTED__15_OF_15_TESTS_PASS__PY_COMPILE_PASS__REAL_REPLAY_BLOCKED",
+  "preflight": {
+    "part77_report_qa_addendum_and_code_read": true,
+    "master_ledger_invariants_read": true,
+    "part77_tests_repeated": false
+  },
+  "implementation": {
+    "admission_key": [
+      "cutoff_date",
+      "symbol",
+      "series",
+      "isin"
+    ],
+    "signal_csv_requires": [
+      "CUT_OFF",
+      "SYMBOL",
+      "SERIES",
+      "ISIN"
+    ],
+    "ohlc_requires": [
+      "SYMBOL",
+      "SERIES",
+      "ISIN"
+    ],
+    "ohlc_exact_identity_filter": true,
+    "duplicate_full_identity_rejected": true,
+    "integration_test_methods": 15
+  },
+  "verification": {
+    "repository_unittest_execution": "PASS_15_OF_15",
+    "workflow_run_id": 51798317892,
+    "workflow_run_number": 3,
+    "workflow_head_commit": "d6311bffa0068ad8c1e6193cd907da0dace71dfa",
+    "workflow_conclusion": "success",
+    "py_compile": "PASS_BOTH_MODULES",
+    "engine_market_data_runtime": "NOT_RUN"
+  },
+  "real_evidence": {
+    "written_permission": "NOT_ESTABLISHED",
+    "official_calendar_receipt": "NOT_PROVIDED_UNKNOWN",
+    "pit_active_eligible_isin_rows_accepted": 0,
+    "signal_feature_lineage": "NOT_PROVIDED_UNKNOWN",
+    "rolling_backtest": "BLOCKED_NOT_RUN"
+  },
+  "safety": {
+    "nse_data_acquired": false,
+    "external_contact": false,
+    "merged": false,
+    "production_modified": false,
+    "spend_inr": 0,
+    "unknown_is_not_pass": true
+  },
+  "limitations": "Tests use fixture metadata only; the example.invalid URL is not a real source. No claim of legal permission or evidence authenticity.",
+  "workflow_url": "https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR/actions/runs/51798317892"
+}

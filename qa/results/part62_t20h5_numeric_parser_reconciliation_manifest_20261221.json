@@ -1,0 +1,21 @@
+{
+  "report": {
+    "path": "docs/RESEARCH_VERIFICATION_107_PART62_T20_H5_NUMERIC_PARSER_RECONCILIATION_20261221.md",
+    "sha256": "4170a77f86f018340a95d4fd9a46345d904f5d1d9f152f826c94ddfa8e276e44"
+  },
+  "qa": {
+    "path": "qa/results/part62_t20h5_numeric_parser_reconciliation_qa_20261221.json",
+    "sha256": "f9f9df0fb390f980f40e960d5ba9ab53093ecb724861c567e2bd468ef8f6a3be"
+  },
+  "eligible_parser_sensitive_rows": {
+    "file": "eligible_universe_parser_sensitive_rows.csv",
+    "rows": 104,
+    "sha256": "2dd31734be4765577f64ae78631ed70a0e40726ce28b146ce9f378b03d54440e"
+  },
+  "selected_parser_sensitive_rows": {
+    "file": "selected_predictions_parser_sensitive_rows.csv",
+    "rows": 5,
+    "sha256": "708ef8f4fe0ccd0ebd23ba7da2918b2d566648f869c01aa327632bab27bbaf6e"
+  },
+  "source_artifact_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd"
+}

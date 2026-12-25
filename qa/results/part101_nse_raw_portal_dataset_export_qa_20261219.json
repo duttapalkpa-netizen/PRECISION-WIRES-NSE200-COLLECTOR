@@ -1,0 +1,69 @@
+{
+  "part": "Research Verification 107 Part-101",
+  "date": "2026-12-19",
+  "timezone": "Asia/Kolkata",
+  "priority_score": 100,
+  "decision": "PART101_PORTAL_AND_DATASET_SELECTOR_CONFIRMED__EXPORT_ACTION_UNAVAILABLE_TO_RESEARCH_CLIENT__18DEC_NSE_LISTED_MII_PAYLOAD_NOT_ACQUIRED",
+  "continuity": {
+    "part100_commit": "b16b178984ce603ea4e0a1254cae2220c9868813",
+    "part100_report_readback": "PASS",
+    "part100_qa_readback": "PASS",
+    "ledger_readback": "PASS",
+    "duplicate_work": "NOT_REPEATED"
+  },
+  "portal": {
+    "url": "https://data.nseindia.com/raw-data",
+    "official": true,
+    "dataset_selector_visible": "YES",
+    "year_selector_visible": "2026",
+    "download_action_described": "YES",
+    "dataset_options_exposed": "NO",
+    "dataset_specific_export_url": "NOT_EXPOSED",
+    "action_response": "NOT_OBTAINED",
+    "direct_retrieval": "DNS_RESOLUTION_FAILED_BEFORE_HTTP"
+  },
+  "target": {
+    "date": "2026-12-18",
+    "variant": "CM - MII - Security File (.gz) (NSE Listed securities)",
+    "approx_size_mb": 1.24,
+    "excluded_variant": "NSE Listed and BSE Exclusive securities",
+    "excluded_approx_size_mb": 1.51
+  },
+  "retrieval": {
+    "exact_payload_bytes": 0,
+    "sha256": null,
+    "compressed_bytes": null,
+    "uncompressed_bytes": null,
+    "schema_qa": "NOT_RUN",
+    "row_count": null,
+    "embedded_date_qa": "NOT_RUN",
+    "isin_reconciliation": "NOT_RUN"
+  },
+  "carried_forward": {
+    "exact_symbol_series_matches": 2767,
+    "eq_rows": 2803,
+    "unmatched": 36,
+    "isin_conflicts": 3,
+    "neither_source": 10,
+    "run614_only": 26,
+    "verified_sessions": 198,
+    "unknown_sessions": 2,
+    "pit_membership": "NOT_ACCEPTED",
+    "historical_isin_continuity": "NOT_ESTABLISHED",
+    "fixed_rolling_backtest": "NOT_READY"
+  },
+  "controls": {
+    "backtest_run": false,
+    "synthetic_rows": false,
+    "guessed_mappings": false,
+    "fabricated_timestamps": false,
+    "paid_api": false,
+    "external_contact": false,
+    "workflow_dispatch": false,
+    "merge": false,
+    "production_change": false,
+    "engine_A_E_rebuilt": false,
+    "core672_rebuilt": false,
+    "spend_inr": 0
+  }
+}

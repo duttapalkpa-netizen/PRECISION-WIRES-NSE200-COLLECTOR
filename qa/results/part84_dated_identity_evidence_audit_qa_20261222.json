@@ -1,0 +1,44 @@
+{
+  "schema": "PRECISION-WIRES-PART84-DATED-IDENTITY-EVIDENCE-AUDIT-QA-v1",
+  "part": "Research Verification 107 Part-84",
+  "date": "2026-12-22",
+  "preflight": {
+    "main_head": "bd03965e047142a800d5ac5d28bb11711c2033ed",
+    "ledger_blob_sha": "8bfb67f1661d12b9e6ecfd3e3477a4deaf46524d",
+    "part83_report_sha": "7cc56c7b3bf05d314c7be9e17032dddef7125c10",
+    "part83_qa_sha": "4cdf4d4b7f205122cf8a0aa8b6697f65bfe1a2a0",
+    "duplicate_work": false,
+    "prior_parts_reused": [
+      34,
+      35,
+      83
+    ]
+  },
+  "audit": {
+    "unresolved_pairs": 43,
+    "rename_candidates_reused": 37,
+    "same_isin_current_anchor_crosschecks": 20,
+    "mii_only_or_out_of_legacy_equity_l_scope": 17,
+    "accepted_historical_old_to_new_mappings": 0,
+    "library_symbol_change_history_found": true,
+    "original_nse_provenance_verified": false,
+    "exact_dated_official_identity_acceptances": 0
+  },
+  "gates": {
+    "pit_active_eligible": "UNKNOWN_BLOCKED",
+    "historical_isin_continuity": "UNKNOWN_NOT_ESTABLISHED",
+    "exact_session_forward_labels": "BLOCKED_NOT_ADMISSIBLE",
+    "v114": "BLOCKED_NOT_ADMISSIBLE"
+  },
+  "invariants": {
+    "spend_inr": 0,
+    "synthetic_rows": false,
+    "guessed_mappings": false,
+    "forward_fill": false,
+    "production_changed": false,
+    "engines_A_E_changed": false,
+    "core_672_changed": false,
+    "workflow_dispatched": false
+  },
+  "decision": "PART84_RENAME_CANDIDATES_REUSED__NO_DATED_OFFICIAL_43_PAIR_IDENTITY_ACCEPTANCE__PIT_AND_V114_BLOCKED"
+}

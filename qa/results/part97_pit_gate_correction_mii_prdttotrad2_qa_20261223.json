@@ -1,0 +1,63 @@
+{
+  "part": "107-Part-97",
+  "audit_date": "2026-12-23",
+  "priority_score": 100,
+  "decision": "PART97_PIT_GATE_CORRECTED_FOR_MII_PRTDTOTRAD_2_BSE_EXCLUSIVE__ZERO_AND_ONE_AND_DELFLG_REMAIN_UNKNOWN__PIT_BLOCKED",
+  "preflight": {
+    "master_ledger_read": true,
+    "pre_part97_ledger_blob_sha": "63b3e77ae60d98af9da7acc7374ea783e472401f",
+    "part92_gate_read": true,
+    "pre_part97_part92_blob_sha": "5598c1c70f4db5609207358e5c5e4c1fc0d36f41",
+    "part96_report_and_qa_read": true,
+    "prior_pass_reused": true,
+    "raw_payload_reprocessed": false,
+    "hashes_recomputed": false,
+    "identity_joins_recomputed": false,
+    "raw_status_distributions_recomputed": false
+  },
+  "official_evidence": {
+    "source": "NSE/MSD/67344",
+    "date": "2025-03-28",
+    "page": 2,
+    "section_C2": true,
+    "section_C3": true,
+    "url": "https://nsearchives.nseindia.com/content/circulars/MSD67344.pdf",
+    "mii_field": "PrtdToTrad",
+    "mii_value_2": "BSE listed / BSE-exclusive",
+    "alternative_trading_venue_invocation_required": true
+  },
+  "pit_field_treatment": {
+    "PrtdToTrad_2": "VERIFIED_BSE_EXCLUSIVE",
+    "PrtdToTrad_0": "UNKNOWN",
+    "PrtdToTrad_1": "UNKNOWN",
+    "DelFlg_N": "UNKNOWN",
+    "DelFlg_Y": "UNKNOWN"
+  },
+  "provenance": {
+    "exact_part91_payload_to_all_reports_label": "UNKNOWN",
+    "MSD55276_attachment": false,
+    "MSD56654_attachment": false
+  },
+  "pit": {
+    "accepted_full_universe_rows": 0,
+    "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "v11_4": "BLOCKED_NOT_ADMISSIBLE",
+    "row_acceptance_promoted": false
+  },
+  "invariants": {
+    "research_spend_inr": 0,
+    "paid_apis": false,
+    "external_contact": false,
+    "synthetic_rows": false,
+    "guessed_mapping": false,
+    "fabricated_receipts": false,
+    "workflow_dispatch": false,
+    "tests_run": false,
+    "production_selector_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "core672_changed": false,
+    "engines_a_to_e_rebuilt": false,
+    "unknown_is_neither_pass_nor_fail": true
+  }
+}
