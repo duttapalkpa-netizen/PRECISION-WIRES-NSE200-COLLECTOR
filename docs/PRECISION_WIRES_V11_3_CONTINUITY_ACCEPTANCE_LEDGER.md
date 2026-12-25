@@ -6191,3 +6191,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report commit `9ac7c6bc01507063ada45c76869684b40b495a7a`; QA commit `9090649093f910761ce9e50285bc6ca54eedd64d`.
 - Fixed Rolling Backtest and matured H+1/H+3/H+5 remain BLOCKED/NOT_RUN; 2%–20% stock capture NOT_VALIDATED. No NSE contact/download, endpoint probe, raw MII processing, workflow dispatch, backtest, merge, production change or spend. ₹0.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2.0 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 108 — Part-66 (25-Dec-2026)
+- Preflight reused Part-65 source-boundary report/QA, Part-34 immutable 43-row unmatched gap, Part-36 symbol-change evidence and retained symbol-change history. No raw-session hash, MII master join, 43-gap source data or prior PASS test was repeated.
+- Isolated branch: `research/part66-unmatched-43-symbol-crosswalk-20261225`, based on Part-65 branch `research/part65-pit-membership-source-audit-20261225`.
+- Read-only reconciliation of all 43 EQ symbol+series gap rows found 39 old→new symbol rows in retained `NSE_Symbol_Change_History.csv`; its original source receipt/URL/publication timestamp/hash was not independently reverified, so these are candidate-only unless separately cross-referenced.
+- Part-36 already contains four primary NSE source-backed symbol changes (ABCOTS→ABCIND, AKZOINDIA→JSWDULUX, ARISINFRA→ARIS, LTIM→LTM) and one corroborative-only case (INFIBEAM→CCAVENUE). Historical ISIN continuity remains to validate.
+- Additional NSE-archive issuer filings support VISASTEEL old symbol and VISACHROME later symbol; exact exchange effective date UNKNOWN. Three symbols have no successor row in retained symbol history: SETFGOLD, SETFNIF50, SETFNIFBK; remain UNKNOWN.
+- Identity-change candidates now recorded for 40/43; 34 candidate-only symbol-history rows require primary-source revalidation. No symbol is silently rewritten in the immutable 20-Nov anchor or historical panel.
+- Added 43-row candidate crosswalk CSV commit `2fb8d8b530787f6848030ba064d12be91f0225ba`; report commit `db1b172fd94b7783eb352a2b62e0edde8b1ba771`; QA commit `4ea851ff8008fc8fd3b8e9b93c1e4cdc758ba703`.
+- New accepted historical per-session ISIN continuity rows 0; PIT Active/Eligible accepted rows 0; G0 permission BLOCKED_NOT_ESTABLISHED; fixed rolling backtest/matured H+1/H+3/H+5 BLOCKED/NOT_RUN; 2%–20% stock capture NOT_VALIDATED.
+- No NSE contact/download, endpoint probe, raw MII processing, workflow dispatch, backtest, merge, production change or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2.0 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
