@@ -106,6 +106,8 @@ jobs:
             outputs/prospective/watchlist_ledger.csv
             outputs/prospective/latest_picks.csv
             outputs/backtest/walk_forward_metrics.json
+            outputs/backtest/walk_forward_eligible_universe_metrics.csv
+            outputs/backtest/walk_forward_eligible_universe_metrics.json
             outputs/backtest/watchlist_selector_experiment_summary.json
             outputs/prospective/historical_20_cutoff_paired_comparison.json
             outputs/prospective/historical_20_cutoff_daily.csv
