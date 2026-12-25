@@ -1,0 +1,60 @@
+{
+  "part": "108/66",
+  "date": "2026-12-25",
+  "priority_impact": 100,
+  "branch": "research/part66-unmatched-43-symbol-crosswalk-20261225",
+  "input_pairs": 43,
+  "series": "EQ",
+  "symbol_change_history_matches": 39,
+  "additional_issuer_old_new_symbol_evidence": 1,
+  "identity_change_candidates": 40,
+  "successor_unresolved": 3,
+  "unresolved_symbols": [
+    "SETFGOLD",
+    "SETFNIF50",
+    "SETFNIFBK"
+  ],
+  "part36_primary_nse_source_cases": [
+    "ABCOTS->ABCIND",
+    "AKZOINDIA->JSWDULUX",
+    "ARISINFRA->ARIS",
+    "LTIM->LTM"
+  ],
+  "part36_corroborative_only": [
+    "INFIBEAM->CCAVENUE"
+  ],
+  "other_history_candidates_requiring_primary_revalidation": 34,
+  "visa_steel": {
+    "old_symbol": "VISASTEEL",
+    "new_symbol": "VISACHROME",
+    "identity_evidence": "issuer filings in NSE archive",
+    "effective_date": "UNKNOWN"
+  },
+  "accepted_new_historical_isin_continuity_rows": 0,
+  "pit_active_eligible_rows": 0,
+  "G0_permission": "BLOCKED_NOT_ESTABLISHED",
+  "fixed_rolling_backtest": "BLOCKED_NOT_RUN",
+  "matured_H1_H3_H5": "BLOCKED_NOT_RUN",
+  "stock_capture_2_to_20": "NOT_VALIDATED",
+  "original_43_gap_immutable": true,
+  "guessed_mapping": false,
+  "synthetic_data": false,
+  "forward_fill": false,
+  "nse_download": false,
+  "endpoint_probe": false,
+  "nse_contact": false,
+  "workflow_dispatch": false,
+  "backtest": false,
+  "production_change": false,
+  "merge": false,
+  "spend_inr": 0,
+  "invariants": {
+    "production_selector_unchanged": true,
+    "engines_A_E_unchanged": true,
+    "CORE672_unchanged": true,
+    "RANKING_SCORE_unchanged": true,
+    "plus1_pressure_fade_unchanged": true,
+    "unknown_is_not_pass": true
+  },
+  "decision": "PART66_43_PAIR_RECONCILIATION_ADVANCED__39_SYMBOL_CHANGE_RECORDS_FOUND__1_ADDITIONAL_ISSUER_OLD_NEW_SYMBOL_EVIDENCE__3_NO_SUCCESSOR_RETAINED_UNKNOWN__HISTORICAL_ISIN_CONTINUITY_NOT_ACCEPTED"
+}
