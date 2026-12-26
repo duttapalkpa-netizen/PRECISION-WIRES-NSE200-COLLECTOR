@@ -1,0 +1,93 @@
+{
+  "part": "109/41",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "preflight": {
+    "head": "6726806e9e2506927bc7b2a22c9aa3687b1068a0",
+    "ledger_blob": "05fc6b94758be9412bc5bf8442c528bc1500da76",
+    "part40_report_blob": "36e7790d2d688df78f806e46f8b4c06ec778c1cd",
+    "part40_qa_blob": "55ba6be98e769b01b7391ed87e89d622470f5d08",
+    "read_back": true
+  },
+  "new_official_source": {
+    "source": "NSE/MSD/67344",
+    "date": "2025-03-28",
+    "url": "https://nsearchives.nseindia.com/content/circulars/MSD67344.pdf",
+    "primary_retrieved": true,
+    "dual_population_labels": [
+      "CM - MII - Security File (.gz) - (NSE Listed securities)",
+      "CM - MII - Security File (.gz) - (NSE Listed and BSE Exclusive securities)"
+    ],
+    "mii_field17": {
+      "name": "PrtdToTrad",
+      "value": 3,
+      "meaning": "BSE listed"
+    },
+    "tradeability_condition": "Eligible state; tradeable only upon invocation of alternative trading venue mechanism",
+    "status": "NEW_PASS"
+  },
+  "correction": {
+    "prior_claim": "MII PrtdToTrad new-value cell blank / no new value documented",
+    "corrected": "MSD/67344 explicitly documents MII field-17 value 3 = BSE listed",
+    "scope_limit": "Does not establish 0/1/2 codebook or population identity of four retained files"
+  },
+  "reused_official_sources": {
+    "NSE_MSD_60315": "PASS_REUSED",
+    "NSE_MSD_57416": "PASS_REUSED",
+    "NSE_MSD_55276": "PRIMARY_NOT_RETRIEVED",
+    "NSE_MSD_56654": "PRIMARY_NOT_RETRIEVED"
+  },
+  "use_policy": {
+    "official_terms_url": "https://betanseapi.nseindia.com/static/nse-terms-of-use",
+    "section8": "Copying/storing restrictions; website content not to be used for gaming, virtual trading or simulation under any circumstances",
+    "section9": "Systematic or automated data collection prohibited",
+    "project_gate": "BLOCKED_PERMITTED_USE_BASIS_NOT_ESTABLISHED",
+    "no_legal_conclusion": true
+  },
+  "minimum_cohort": {
+    "INE551C01044_19NOV": "PIT_BLOCKED",
+    "INE551C01044_20NOV": "SYMBOL_SERIES_CONCORDANCE_PASS_REUSED_NOT_PIT",
+    "INE467D01017": "EQ_BE_NOT_EQUIVALENT",
+    "PrtdToTrad_3": "OFFICIALLY_DOCUMENTED_BSE_LISTED",
+    "PrtdToTrad_0_1_2": "UNKNOWN_NOT_ESTABLISHED",
+    "MII_DelFlg": "UNKNOWN",
+    "four_file_population_receipts": "UNKNOWN_4_OF_4",
+    "snapshot_cutoff_availability": "UNKNOWN",
+    "direct_CM_to_MII_ISIN_join": "BLOCKED_CM_LACKS_ISIN",
+    "accepted_pit_rows": 0,
+    "minimum_cohort_PIT": "BLOCKED",
+    "G0": "BLOCKED",
+    "backtest": "NOT_RUN"
+  },
+  "reused_integrity": {
+    "four_retained_file_byte_metadata": "PASS_REUSED_PART40",
+    "four_SHA256_gzip_schema_internal_ISIN": "PASS_REUSED_PART33"
+  },
+  "safeguards": {
+    "new_nse_download": false,
+    "scraping": false,
+    "automated_collection": false,
+    "endpoint_probing": false,
+    "raw_MII_reprocessing": false,
+    "rehash": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "production_edit": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "separate_gcr": "UNCHANGED"
+  },
+  "decision": "PART41_PRIMARY_MSD67344_RETRIEVED__DUAL_MII_POPULATIONS_CONFIRMED__PRDTTOTRAD_VALUE_3_BSE_LISTED_CONFIRMED__PRIOR_BLANK_VALUE_STATEMENT_CORRECTED__PRDTTOTRAD_0_1_2_AND_DELFLG_UNKNOWN__FOUR_FILE_POPULATION_RECEIPTS_UNKNOWN__NSE_DATA_USE_SIMULATION_GATE_BLOCKED__MINIMUM_PIT_G0_BLOCKED__NO_BACKTEST"
+}
