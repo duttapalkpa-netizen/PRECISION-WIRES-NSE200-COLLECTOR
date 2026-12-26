@@ -1,0 +1,106 @@
+{
+  "part": "109/31",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "decision": "PART31_OFFICIAL_NSE_DAILY_MII_WEBSITE_DISSEMINATION_ROUTE_AND_FILENAME_RULE_PASS__PER_FILE_HISTORICAL_RECEIPT_UNKNOWN__BRAHMVIRAT_EQ_BE_SERIES_CROSSWALK_UNKNOWN__SHUKRA_MII_SNAPSHOT_CUTOFF_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST",
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "visibility": "public",
+    "branch": "main",
+    "latest_commit_before_part31": "06b2e41bbc7ca6e1abb488caecce2d6c2085030a",
+    "ledger_blob_sha1_before_part31": "811d10c9896497d5691a854072843a98707c3932"
+  },
+  "official_nse_source": {
+    "department": "Member Service Department",
+    "download_ref": "NSE/MSD/60315",
+    "circular_ref": "03/2024",
+    "date": "2024-01-19",
+    "effective_date": "2024-02-05",
+    "daily_website_dissemination": true,
+    "segment": "CM",
+    "filename": "NSE_CM_security_ddmmyyyy.csv.gz",
+    "display_name": "CM - MII - Security File (.gz)",
+    "website_path": "https://www.nseindia.com/all-reports",
+    "pdf": "https://nsearchives.nseindia.com/content/circulars/MSD60315.pdf",
+    "new_pass": "official daily public distribution route and naming/display convention"
+  },
+  "payloads_reused": [
+    {
+      "date": "2026-11-19",
+      "variant": "01",
+      "bytes": 1284829,
+      "sha256": "75fecd1c851bbfc6a742b0df8578ca80d5055588614338d064629a16ab5d5136"
+    },
+    {
+      "date": "2026-11-19",
+      "variant": "02",
+      "bytes": 1563770,
+      "sha256": "d2506ad45a6026b854e44c6b934e3d7838082efcbcecd70b9119326c7c895def"
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "01",
+      "bytes": 1284571,
+      "sha256": "1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d"
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "02",
+      "bytes": 1564844,
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d"
+    }
+  ],
+  "cohort": [
+    {
+      "company": "Shukra Medtech",
+      "isin": "INE551C01044",
+      "symbol_mapping": "PASS_REUSED_PART30",
+      "mii_19nov": "SHUKRAMED",
+      "cm_19nov": "SHUKRAPHAR EQ",
+      "symbol_effective_date": "2026-11-20",
+      "snapshot_cutoff_availability": "UNKNOWN",
+      "pit": "BLOCKED"
+    },
+    {
+      "company": "Brahm Virat Industries Corporation",
+      "isin": "INE467D01017",
+      "symbol_mapping": "PASS_REUSED_PART30",
+      "mii": "BRAHMVIRAT EQ",
+      "cm": "BRAHMVIRAT BE on 19/20-Nov",
+      "series_equivalence": "UNKNOWN",
+      "pit": "BLOCKED"
+    }
+  ],
+  "gates": {
+    "official_daily_mii_website_distribution": "PASS_NEW",
+    "historical_per_file_receipt_population_label": "UNKNOWN",
+    "brahmvirat_eq_be_crosswalk": "UNKNOWN",
+    "shukra_snapshot_cutoff": "UNKNOWN",
+    "mii_prtdtotrad_0_1": "UNKNOWN",
+    "mii_delflg_y_n": "UNKNOWN",
+    "minimum_cohort_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_per_session_isin_continuity_accepted": 0,
+    "g0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "controls": {
+    "new_nse_download": false,
+    "rehash_four_payloads": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "simulation": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0,
+    "production_selector_unchanged": true,
+    "engines_a_to_e_unchanged": true,
+    "core_672_unchanged": true,
+    "gcr_separate": true,
+    "unknown_is_not_pass": true
+  }
+}
