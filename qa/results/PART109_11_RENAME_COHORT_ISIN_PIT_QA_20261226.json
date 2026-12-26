@@ -1,0 +1,32 @@
+{
+  "part": "109/11",
+  "date": "2026-12-26",
+  "source_ref": "turn54file0",
+  "source_rows": 43,
+  "classification": {
+    "dual_anchor_equity_candidates": 20,
+    "etf_mii_only_candidates": 17,
+    "unresolved_or_unmapped": 6
+  },
+  "checks": {
+    "all_43_classified": true,
+    "old_symbol_historical_isin_continuity": "BLOCKED_NOT_ESTABLISHED",
+    "date_specific_pit": "BLOCKED_0_NEWLY_ACCEPTED",
+    "mii_variant_receipt": "UNKNOWN_52_VARIANTS_RETAINED",
+    "raw_nse_sha256": "NO_NEW_VERIFICATION_IN_THIS_PART",
+    "rolling_backtest": "NOT_READY_BLOCKED_NOT_RUN",
+    "matured_H1_H3_H5": "NOT_VALIDATED",
+    "capture_2_to_20_percent": "NOT_VALIDATED",
+    "final_acceptance": "BLOCKED"
+  },
+  "constraints": {
+    "spend_inr": 0,
+    "new_nse_acquisition": false,
+    "paid_api": false,
+    "scraping": false,
+    "endpoint_probe": false,
+    "synthetic_data": false,
+    "guessed_mapping": false,
+    "production_edit": false
+  }
+}
