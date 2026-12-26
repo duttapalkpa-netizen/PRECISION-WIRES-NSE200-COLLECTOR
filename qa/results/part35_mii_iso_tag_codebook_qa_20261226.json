@@ -1,0 +1,88 @@
+{
+  "part": "109/35",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "mode": "HIGH_IMPACT_EVIDENCE_FIRST",
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "branch": "main",
+    "pre_part35_ledger_commit": "1457cc8a9cb89a83916ce7c593b9a9c5e0a905cc",
+    "pre_part35_ledger_blob": "d42ffde25635b00d5d164c5edfc1f8bdc15c6054",
+    "part34_report_blob": "631c6c069ac64ae660b4e02815639c0e16c6165d",
+    "part34_qa_blob": "052dea82a9a443c8c415f75a40912e474275ccd1",
+    "read_back": true
+  },
+  "official_sources": {
+    "NSE/MSD/54422": {
+      "date": "2022-11-14",
+      "iso_tags_separately_announced": true,
+      "codebook_in_reviewed_circular": false
+    },
+    "NSE/MSD/57416": {
+      "date": "2023-07-04",
+      "references": [
+        "NSE/MSD/54422",
+        "NSE/MSD/55276",
+        "NSE/MSD/56654"
+      ],
+      "compressed_mii_security_filename": "PASS",
+      "requested_field_codebook_in_reviewed_text": false
+    },
+    "NSE/MSD/60315": {
+      "date": "2024-01-19",
+      "daily_all_reports_route": "PASS_REUSED"
+    },
+    "NSE/MSD/67344": {
+      "date": "2025-03-28",
+      "legacy_security_txt_field6_value2": "LEGACY_ONLY_PASS",
+      "mii_field17_value_cell": "BLANK"
+    },
+    "NSE/CMTR/73927": {
+      "date": "2026-04-28",
+      "repeats_legacy_vs_mii_distinction": true
+    }
+  },
+  "retrieval": {
+    "official_55276_attachment": "BLOCKED_NOT_RETRIEVED",
+    "official_56654_attachment": "BLOCKED_NOT_RETRIEVED",
+    "bounded_search_only": true,
+    "third_party_summaries_accepted_as_semantics": false
+  },
+  "gates": {
+    "mii_prtdtotrad_0": "UNKNOWN",
+    "mii_prtdtotrad_1": "UNKNOWN",
+    "mii_prtdtotrad_2": "UNKNOWN_NOT_ESTABLISHED",
+    "mii_delflg_n": "UNKNOWN",
+    "mii_delflg_y": "UNKNOWN",
+    "four_file_receipt_population_binding": "UNKNOWN_4_OF_4",
+    "minimum_cohort_pit": "BLOCKED",
+    "accepted_pit_rows": 0,
+    "backtest": "NOT_RUN"
+  },
+  "reused": {
+    "four_mii_raw_sha_gzip_schema_identity": "PASS_REUSED",
+    "no_rehash": true
+  },
+  "safeguards": {
+    "new_nse_download": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "raw_file_reprocessing": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "production_edit": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "separate_gcr": "UNCHANGED"
+  },
+  "decision": "PART35_OFFICIAL_ISO_TAG_CIRCULAR_CHAIN_PASS__PRIMARY_55276_56654_ATTACHMENT_NOT_RETRIEVED__MII_PRDTTOTRAD_0_1_2_UNKNOWN__MII_DELFLG_Y_N_UNKNOWN__FOUR_FILE_RECEIPT_BINDING_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST"
+}
