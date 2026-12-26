@@ -6500,3 +6500,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part37_official_population_minimum_pit_qa_20261226.json; commit e00a5eb23b65fe689357be45e2e22d472add28b4.
 - Decision: PART37_OFFICIAL_DAILY_MII_ROUTE_PASS__OFFICIAL_DUAL_POPULATION_LABELS_PASS__FOUR_RETAINED_FILE_RECEIPTS_UNKNOWN__LEGACY_TO_MII_STATUS_MAPPING_PROHIBITED__MII_PRDTTOTRAD_AND_DELFLG_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST.
 - No new NSE download, scraping, endpoint probing, raw-file reprocessing, rehash, external contact, institutional application, workflow dispatch, backtest, production edit, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 109 — Part-38 (26-Dec-2026): MII ISO update and field-value semantics boundary
+- Mandatory preflight: main HEAD 500eec5dd4f1d5b8a4c822640d0736a004a94a5c; pre-Part-38 Ledger blob c334cc193e7b2a8339a6fea865d642c86dd9012d; Part-37 report blob 58a87658464b020c2e086b601ec20cc9e369c930; Part-37 QA blob 22db711c8361aa746d99a53c799f61caf22e3f34; all fetched/read back. Prior raw PASS reused, not repeated.
+- Official NSE/MSD/57416 confirms circular chain 54422/55276/56654 and compressed MII filename; it does not reproduce the field-value dictionary. Official NSE/MSD/54422 establishes ISO tags as a separate publication/header layer, not a status-value codebook.
+- A publicly indexed secondary-hosted copy of NSE/MSD/56654 (09-May-2023, Circular 23/2023) says no change in values/content currently provided in MII files. This is discovery-only, not authoritative evidence: the primary NSE-hosted annexure was not independently retrieved; no field mapping promoted.
+- NSE/MSD/67344 legacy security.txt field-6 value 2 vs MII field-17 PrtdToTrad blank-cell distinction remains PASS_REUSED; no cross-format mapping. NSE/MSD/60315 route and NSE/MSD/67344 dual population labels PASS_REUSED; four retained-file receipts UNKNOWN 4/4.
+- Four MII SHA/gzip/schema/internal ISIN checks PASS_REUSED. INE551C01044 19-Nov PIT BLOCKED; 20-Nov concordance PASS_REUSED but not PIT; CM lacks ISIN. INE467D01017 EQ/BE NOT_EQUIVALENT. PrtdToTrad/DelFlg UNKNOWN; accepted PIT rows 0; G0 BLOCKED; backtest NOT_RUN.
+- Report: docs/RESEARCH_VERIFICATION_109_PART38_MII_ISO_UPDATE_VALUE_SEMANTICS_BOUNDARY_20261226.md; commit 55d64c51b7c82243d05ba5b391d8f9c51e0aa5c3.
+- QA: qa/results/part38_mii_iso_update_value_semantics_qa_20261226.json; commit d1e54e58d830fb61efb62b3450183607e821f010.
+- Decision: PART38_OFFICIAL_CIRCULAR_CHAIN_REVIEWED__56654_SECONDARY_COPY_DISCOVERY_ONLY__NO_FIELD_VALUE_CODEBOOK_ESTABLISHED__MII_PRDTTOTRAD_AND_DELFLG_UNKNOWN__FOUR_RECEIPTS_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST.
+- No NSE download, scraping, endpoint probing, raw-file reprocessing, rehash, external contact, institutional application, workflow dispatch, backtest, production edit, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
