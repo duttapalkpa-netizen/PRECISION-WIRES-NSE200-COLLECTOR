@@ -1,0 +1,99 @@
+{
+  "part": "109/9",
+  "date": "2026-12-26",
+  "scope": "symbol event circular evidence plus NSE data-use and MII permission gate; no market-data acquisition",
+  "prior_gates": {
+    "security_bhavcopy_integrity": "PASS_200_OF_200_REUSED",
+    "mii_covered_dates": 55,
+    "mii_missing_dates": 145,
+    "mii_variant_identity": "UNKNOWN_52",
+    "pit_accepted_rows": 0,
+    "historical_isin_accepted_rows": 0,
+    "rolling_backtest": "NOT_READY",
+    "matured_H1_H3_H5": "NOT_VALIDATED"
+  },
+  "symbol_events": [
+    {
+      "old": "ABCOTS",
+      "new": "ABCIND",
+      "effective": "2026-11-02",
+      "circular": "NSE/CML/77131",
+      "evidence": "DIRECT_NSE_CIRCULAR",
+      "url": "https://nsearchives.nseindia.com/corporate/rujjainkar_28102026181849_CML77131.pdf"
+    },
+    {
+      "old": "AKZOINDIA",
+      "new": "JSWDULUX",
+      "effective": "2026-04-15",
+      "circular": "NSE/CML/73652",
+      "evidence": "DIRECT_NSE_CIRCULAR",
+      "url": "https://nsearchives.nseindia.com/corporate/vinodn_08042026181313_CML73652.pdf",
+      "isin_conflict": [
+        "INE133A01011",
+        "INE133A01029"
+      ]
+    },
+    {
+      "old": "ARISINFRA",
+      "new": "ARIS",
+      "effective": "2026-02-09",
+      "circular": "NSE/CML/72592",
+      "evidence": "DIRECT_NSE_CIRCULAR",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML72592.pdf"
+    },
+    {
+      "old": "LTIM",
+      "new": "LTM",
+      "effective": "2026-02-27",
+      "circular": "NSE/CML/72948",
+      "evidence": "DIRECT_NSE_CIRCULAR",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML72948.pdf"
+    },
+    {
+      "old": "AMIRCHAND",
+      "new": "AEROPLANE",
+      "effective": "2026-07-20",
+      "circular": "NSE/CML/75196",
+      "evidence": "CORROBORATED_NSE_CIRCULAR_TEXT_PRIMARY_FILE_NOT_RETRIEVED"
+    },
+    {
+      "old": "INFIBEAM",
+      "new": "CCAVENUE",
+      "effective": "2026-02-03",
+      "circular": "NSE/CML/72519",
+      "evidence": "CORROBORATIVE_ONLY_PRIMARY_NOT_RETRIEVED"
+    }
+  ],
+  "acceptance": {
+    "direct_symbol_event_mappings": "PASS_4_CIRCULARS_EVENT_ONLY",
+    "amirchand_aeroplane": "SUPPORTED_CORROBORATED_PRIMARY_FILE_PENDING",
+    "infibeam_ccavenue": "CORROBORATIVE_ONLY",
+    "historical_sessionwise_isin": "BLOCKED_0_ACCEPTED",
+    "pit_active_eligible": "BLOCKED_0_ACCEPTED",
+    "mii": "BLOCKED_145_OF_200",
+    "mii_variant_identity": "UNKNOWN_52",
+    "rolling_backtest": "NOT_READY_BLOCKED",
+    "matured_H1_H3_H5": "NOT_VALIDATED",
+    "capture_2_to_20_percent": "NOT_VALIDATED",
+    "final_acceptance": "BLOCKED"
+  },
+  "source_file_sha256": "NOT_GENERATED_NO_SOURCE_BYTES_DOWNLOADED",
+  "nse_data_use_gate": {
+    "website_simulation": "PROHIBITED_BY_CURRENT_TERMS",
+    "systematic_automated_collection": "PROHIBITED_BY_CURRENT_TERMS",
+    "speculative_research_free_data_eligibility": "NOT_ESTABLISHED",
+    "institutional_application_or_outbound_contact": "NOT_PURSUED_PER_USER_STANDING_INSTRUCTION"
+  },
+  "constraints": {
+    "spend_inr": 0,
+    "new_nse_acquisition": false,
+    "login": false,
+    "scraping": false,
+    "endpoint_probe": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "production_changes": false,
+    "synthetic_data": false,
+    "rolling_backtest_run": false
+  }
+}
