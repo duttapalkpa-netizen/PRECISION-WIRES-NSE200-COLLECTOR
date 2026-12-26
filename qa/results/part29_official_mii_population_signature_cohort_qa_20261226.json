@@ -1,0 +1,150 @@
+{
+  "part": "109/29",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "decision": "PART29_OFFICIAL_NSE_POPULATION_RULE_CROSSCHECKED__FOUR_PAYLOAD_VARIANT_IDENTITY_STRUCTURALLY_PASS_4_OF_4__VARIANT02_BSE_EXCLUSIVE_DELTA_100_PERCENT_RULE_MATCH_19315_ROWS__PER_FILE_NSE_RECEIPT_UNKNOWN__MII_PRtdToTrad_0_1_AND_DelFlg_SEMANTICS_UNKNOWN__COHORT_CROSS_FAMILY_CONFLICTS_EXPLICITLY_RETAINED__PIT_BLOCKED__NO_BACKTEST",
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "visibility": "public",
+    "branch": "main",
+    "latest_commit_before_part29": "35c5151a028faf2730f9e88245d613d5e205c066",
+    "ledger_blob_sha1_before_part29": "e924af30c9fd24f447c7e8d7808926b64ae45258"
+  },
+  "official_sources": [
+    {
+      "source": "NSE Circular NSE/MSD/67344",
+      "date": "2025-03-28",
+      "url": "https://nsearchives.nseindia.com/content/circulars/MSD67344.pdf",
+      "claims": [
+        "MII CSV field 17 PrtdToTrad value 2 = BSE listed",
+        "BSE-exclusive symbols have $ suffix",
+        "separate All Reports display names for NSE-only and NSE+BSE-exclusive populations",
+        "BSE-exclusive tradeable only upon invocation of alternative trading venue mechanism"
+      ]
+    },
+    {
+      "source": "NSE All Reports",
+      "url": "https://www.nseindia.in/all-reports",
+      "claim": "Both MII report variants currently displayed as separate reports; not a historical 19/20-Nov receipt"
+    },
+    {
+      "source": "NSE Masters Data v1.5",
+      "url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/NSE_MasterData_Technical_Specifications.pdf",
+      "claim": "Legacy security.txt only; no direct MII DelFlg mapping"
+    }
+  ],
+  "population_comparison": [
+    {
+      "date": "2026-11-19",
+      "variant01_keys": 38487,
+      "variant02_keys": 48144,
+      "added_keys": 9657,
+      "variant01_missing_from_variant02": 0,
+      "added_all_prtdtotrad_2": true,
+      "added_all_dollar_suffix": true,
+      "variant01_prtdtotrad_counts": {
+        "0": 34936,
+        "1": 3551
+      },
+      "variant02_prtdtotrad_counts": {
+        "0": 34936,
+        "1": 3551,
+        "2": 9657
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "variant01_keys": 38495,
+      "variant02_keys": 48153,
+      "added_keys": 9658,
+      "variant01_missing_from_variant02": 0,
+      "added_all_prtdtotrad_2": true,
+      "added_all_dollar_suffix": true,
+      "variant01_prtdtotrad_counts": {
+        "0": 34944,
+        "1": 3551
+      },
+      "variant02_prtdtotrad_counts": {
+        "0": 34944,
+        "1": 3551,
+        "2": 9658
+      }
+    }
+  ],
+  "security_file_evidence": [
+    {
+      "date": "2026-11-19",
+      "file": "Security_File_2026-11-19.csv",
+      "bytes": 401960,
+      "sha256": "b56c51aed13becb823543dafb6aa3d4b2bc7f0f67d7bec9dd38b95bdeb5201b4",
+      "rows": 3555,
+      "columns": 15,
+      "observed": {
+        "SHUKRAMED": null,
+        "SHUKRAPHAR": "EQ",
+        "BRAHMVIRAT": "BE"
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "file": "Security_File_2026-11-20.csv",
+      "bytes": 405548,
+      "sha256": "ec8f1f246ad97ec2b4b57fd06a81084257d45c82b51af5072edbf586a9faaaa3",
+      "rows": 3583,
+      "columns": 15,
+      "observed": {
+        "SHUKRAMED": "EQ",
+        "SHUKRAPHAR": null,
+        "BRAHMVIRAT": "BE"
+      }
+    }
+  ],
+  "cohort": [
+    {
+      "symbol": "SHUKRAMED",
+      "isin": "INE551C01044",
+      "mii": "EQ in both variants on 19/20-Nov",
+      "cm_security_file": "19-Nov SHUKRAPHAR EQ; 20-Nov SHUKRAMED EQ",
+      "cross_family_decision": "19-Nov symbol disagreement observed; cause/effective date UNKNOWN; 20-Nov string aligns; no complete PIT crosswalk PASS"
+    },
+    {
+      "symbol": "BRAHMVIRAT",
+      "isin": "INE467D01017",
+      "mii": "EQ in both variants on 19/20-Nov",
+      "cm_security_file": "BE on both dates",
+      "cross_family_decision": "EQ-vs-BE disagreement; equivalence UNKNOWN"
+    }
+  ],
+  "gates": {
+    "population_signature_classification": "PASS_4_OF_4",
+    "bse_exclusive_added_row_signature": "PASS_19315_OF_19315",
+    "historical_per_file_official_receipt": "UNKNOWN",
+    "mii_prtdtotrad_0_1_semantics": "UNKNOWN",
+    "mii_delflg_y_n_semantics": "UNKNOWN",
+    "shukramed_symbol_change_cause_effective_date": "UNKNOWN",
+    "brahmvirat_eq_be_equivalence": "UNKNOWN",
+    "minimum_cohort_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_per_session_isin_continuity_accepted": 0,
+    "g0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "controls": {
+    "nse_download": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "simulation": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0,
+    "production_selector_unchanged": true,
+    "engines_a_to_e_unchanged": true,
+    "core_672_unchanged": true,
+    "gcr_separate": true,
+    "unknown_is_not_pass": true
+  }
+}
