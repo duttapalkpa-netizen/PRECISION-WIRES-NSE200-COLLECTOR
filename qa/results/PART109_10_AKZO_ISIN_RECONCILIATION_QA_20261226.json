@@ -1,0 +1,80 @@
+{
+  "part": "109/10",
+  "date": "2026-12-26",
+  "scope": "bounded reconciliation of retained AKZOINDIA to JSWDULUX symbol/ISIN evidence",
+  "preflight": {
+    "ledger_blob_sha1": "7931d71cd0dfcdf5b7864b6aa1f6414cf81171b9",
+    "prior_pass_reused": true,
+    "new_nse_acquisition": false,
+    "full_panel_rebuild": false,
+    "repeated_2958_match": false
+  },
+  "evidence": {
+    "nse_circular": {
+      "ref": "NSE/CML/73652",
+      "notice_date": "2026-04-08",
+      "effective_date": "2026-04-15",
+      "old_symbol": "AKZOINDIA",
+      "new_symbol": "JSWDULUX",
+      "status": "DIRECT_EVENT_MAPPING_PASS"
+    },
+    "post_change_isin": "INE133A01029",
+    "part35": {
+      "mii_eq_anchor_date": "2026-11-20",
+      "equity_l_anchor_date": "2026-11-22",
+      "both_isin": "INE133A01029",
+      "scoped_same_isin_check": "PASS_SAME_ISIN_20NOV_MII_AND_22NOV_EQUITY_L",
+      "boundary": "new-symbol anchor agreement only; not old-side continuity or date-wise PIT"
+    },
+    "part36": {
+      "isin_anchor": "INE133A01029",
+      "status": "consistent"
+    },
+    "historical_exception_v2": {
+      "old_symbol": "AKZOINDIA",
+      "old_symbol_last_date": "2026-04-14",
+      "old_symbol_date_row_count": 1,
+      "old_symbol_isin": "NOT_PRESENT",
+      "close": 2986.8,
+      "new_symbol": "JSWDULUX",
+      "effective_date": "2026-04-15",
+      "post_effective_rows": 147,
+      "first_post_effective_date": "2026-04-15",
+      "last_post_effective_date": "2026-11-05",
+      "status": "retained symbol/date transition; old-side ISIN absent"
+    },
+    "official_master_v1": {
+      "as_of": "2026-11-05",
+      "symbol": "JSWDULUX",
+      "isin": "INE133A01029",
+      "category": "NSE_EQUITY"
+    },
+    "prior_conflicting_isin": "INE133A01011",
+    "prior_conflicting_isin_trace": "NO_SUPPORTING_RECORD_LOCATED_IN_RETAINED_PART35_PART36_CROSSWALKS_OR_INSPECTED_HISTORICAL_EXCEPTION_ROW",
+    "prior_conflicting_isin_decision": "UNKNOWN_UNTRACED_NOT_ACCEPTED_NOT_PROVEN_FALSE"
+  },
+  "acceptance": {
+    "symbol_event_mapping": "PASS_EVENT_SCOPE_ONLY",
+    "post_change_identity_anchor": "CONSISTENT_01029_ACROSS_RETAINED_ANCHORS",
+    "historical_symbol_date_transition": "PRESENT_NOT_RAW_BYTE_REVALIDATED",
+    "old_side_isin": "UNKNOWN",
+    "full_historical_sessionwise_isin": "NOT_ESTABLISHED_BLOCKED",
+    "pit_active_eligible": "BLOCKED_0_ACCEPTED_ROWS",
+    "mii_variant_receipt": "UNKNOWN_52_VARIANTS",
+    "rolling_backtest": "NOT_READY_BLOCKED_NOT_RUN",
+    "matured_H1_H3_H5": "NOT_VALIDATED",
+    "capture_2_to_20_percent": "NOT_VALIDATED",
+    "final_acceptance": "BLOCKED"
+  },
+  "constraints": {
+    "spend_inr": 0,
+    "new_nse_acquisition": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "paid_api": false,
+    "scraping": false,
+    "endpoint_probe": false,
+    "synthetic_data": false,
+    "production_edit": false
+  }
+}
