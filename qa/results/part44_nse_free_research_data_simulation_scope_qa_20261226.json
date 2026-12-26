@@ -1,0 +1,95 @@
+{
+  "part": "109/44",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "preflight": {
+    "head": "e2c326af76cb150a6163202b269f18107d6486b3",
+    "ledger_blob": "3aa5a50ceb88acb1c6d4f2abb9e4f3a495f8704f",
+    "part43_report_blob": "7d8dd261f773b5c97c9a18b8c04a49a16fec966b",
+    "part43_qa_blob": "fd3ee4bb0494438ac27365c1fac3adfd2562a7a9",
+    "read_back": true
+  },
+  "official_sources": {
+    "nse_disclaimer": {
+      "url": "https://betanseapi.nseindia.com/static/nse-disclaimer",
+      "free_research_data_threshold": "aggregate <=2GB",
+      "threshold_source": "SEBI circular 2024-12-20",
+      "eligibility": "accredited academic institutions, recognized research organizations, think tanks",
+      "possible_nda": true,
+      "periodic_reports": true,
+      "status": "NEW_PASS"
+    },
+    "test_sim_facility": {
+      "url": "https://betanseapi.nseindia.com/static/trade/platform-services-test-and-simulated-market-facility",
+      "updated": "2026-12-23",
+      "scope": "exchange-member software testing and exchange release simulation",
+      "retail_historical_backtest_authorization": false,
+      "status": "NEW_PASS_SCOPE_CLARIFIED"
+    },
+    "data_analytics": {
+      "overview": "https://betanseapi.nseindia.com/static/nse-data-and-analytics",
+      "vending": "https://betanseapi.nseindia.com/static/nse-data-and-analytics/data-information-vending",
+      "products": [
+        "EOD/historical data",
+        "corporate data"
+      ],
+      "route": "subscription inquiry/tariff",
+      "status": "NEW_PASS"
+    },
+    "terms": {
+      "url": "https://betanseapi.nseindia.com/static/nse-terms-of-use",
+      "section8_simulation_restriction": true,
+      "section9_automated_collection_restriction": true,
+      "status": "PASS_RECONFIRMED"
+    }
+  },
+  "project_decision": {
+    "individual_swing_momentum_research": true,
+    "purpose_classification": "not legally determined; speculative-purpose wording requires caution",
+    "institutional_application": false,
+    "external_contact": false,
+    "new_data_collection": false,
+    "backtest": false,
+    "operational_use_gate": "CLOSED"
+  },
+  "reused_integrity": {
+    "four_file_byte_metadata": "PASS_REUSED_PART40",
+    "four_file_sha256_gzip_schema_internal_isin": "PASS_REUSED_PART33",
+    "msd67344_dual_population_and_prdttotrad3": "PASS_REUSED_PART41"
+  },
+  "cohort": {
+    "INE551C01044_20NOV": "symbol_series_concordance_PASS_REUSED_NOT_PIT",
+    "INE551C01044_19NOV": "PIT_not_established",
+    "INE467D01017": "MII_EQ_vs_CM_BE_non_equivalent",
+    "new_pit_rows": 0,
+    "backtest": "NOT_RUN"
+  },
+  "safeguards": {
+    "download": false,
+    "scraping": false,
+    "automated_collection": false,
+    "endpoint_probing": false,
+    "raw_inspection": false,
+    "rehash": false,
+    "subscription_inquiry": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "production_edit": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "separate_gcr": "UNCHANGED"
+  },
+  "decision": "PART44_NSE_FREE_RESEARCH_DATA_THRESHOLD_CONFIRMED__INSTITUTIONAL_AND_PURPOSE_LIMITS_RETAINED__TEST_SIM_FACILITY_NOT_RETAIL_BACKTEST_AUTHORIZATION__EOD_HISTORICAL_PRODUCTS_IDENTIFIED__NO_NEW_DATA_COLLECTION_OR_BACKTEST"
+}
