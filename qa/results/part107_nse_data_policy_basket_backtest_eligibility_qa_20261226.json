@@ -1,0 +1,74 @@
+{
+  "part": "Research Verification 108 Part-107",
+  "date": "2026-12-26",
+  "priority": 100,
+  "preflight": {
+    "ledger_read": true,
+    "ledger_blob_sha1": "2db41e8d9b984b11c84b68e5d0280f3e67079172",
+    "part98_reused": true,
+    "part99_reused": true,
+    "part100_reused": true,
+    "part105_reused": true,
+    "part106_reused": true,
+    "raw_payload_reparsed": false,
+    "hashes_recomputed": false,
+    "identity_join": false,
+    "download": false,
+    "automated_collection": false,
+    "production_changes": false
+  },
+  "sources": [
+    {
+      "name": "NSE Data List under Data Sharing Policy",
+      "url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Data%20list%20under%20NSE%20Data%20Sharing%20Policy%20for%20Research%20and%20Analysis_20250728.pdf",
+      "findings": [
+        "Daily OHLC/turnover and Bhavcopy archives listed in First Basket for non-commercial academic research.",
+        "Historical EOD over 2GB and historical securities/contracts masters are chargeable.",
+        "MII is not expressly included in the cited OHLCV/Bhavcopy entry."
+      ]
+    },
+    {
+      "name": "NSE Data Sharing & Usage Policy",
+      "url": "https://www.nseindia.com/static/market-data/nse-data-policy",
+      "findings": [
+        "Research requests route through EPR; permitted use and limitations require underlying documentation; confidentiality declaration required.",
+        "Non Commercial Users definition includes Researchers and Students."
+      ]
+    },
+    {
+      "name": "NSE Website Terms",
+      "url": "https://www.nseindia.in/static/nse-terms-of-use",
+      "findings": [
+        "Website data/content use for simulation and systematic/automated collection prohibited."
+      ]
+    }
+  ],
+  "gates": {
+    "daily_ohlc_first_basket": "VERIFIED",
+    "bhavcopy_first_basket": "VERIFIED",
+    "bulk_eod_over_2gb_chargeable": "VERIFIED",
+    "mii_in_ohlcv_entry": "NOT_ESTABLISHED",
+    "individual_researcher_auto_excluded": "NOT_PROVEN",
+    "epr_agreement_required": "VERIFIED",
+    "project_simulation_permission": "NOT_ESTABLISHED",
+    "pit": "BLOCKED_ZERO_ACCEPTED_ROWS",
+    "matured_h1_h3_h5": "NOT_VALIDATED",
+    "rolling_backtest": "BLOCKED",
+    "capture_2_to_20": "NOT_VALIDATED",
+    "final_acceptance": "BLOCKED"
+  },
+  "correction": "Part-106 categorical exclusion of independent individuals corrected; researcher definition does not establish automatic approval or simulation permission.",
+  "decision": "OHLCV_FIELDS_LISTED_IN_FIRST_BASKET_FOR_NONCOMMERCIAL_RESEARCH__BULK_EOD_OVER_2GB_CHARGEABLE__EPR_AGREEMENT_REQUIRED_FOR_RESEARCH_ACCESS__SIMULATION_PERMISSION_NOT_ESTABLISHED__BACKTEST_BLOCKED",
+  "invariants": {
+    "spend_inr": 0,
+    "external_contact": false,
+    "application_sent": false,
+    "downloads": false,
+    "scraping": false,
+    "synthetic_data": false,
+    "production_selector_changed": false,
+    "engines_a_to_e_changed": false,
+    "core672_changed": false,
+    "unknown_is_pass": false
+  }
+}
