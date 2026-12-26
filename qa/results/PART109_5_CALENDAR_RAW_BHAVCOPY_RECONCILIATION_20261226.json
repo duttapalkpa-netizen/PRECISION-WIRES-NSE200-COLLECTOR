@@ -1,0 +1,88 @@
+{
+  "part": "109/5",
+  "date": "2026-12-26",
+  "branch": "research/part109-3-explicit-session-spine-fix-20261226",
+  "preflight": {
+    "ledger_checked": true,
+    "part109_4_checked": true,
+    "pass_work_repeated": false,
+    "scope": "reconcile explicit 200-session calendar spine to canonical 200-session security Bhavcopy manifest; incorporate existing Part-94 and Part-65/Part-108 recovery evidence"
+  },
+  "calendar_manifest_crosswalk": {
+    "calendar_spine_file": "data/research/PART109_4_EXPLICIT_NSE_SESSION_SPINE_200_20260201_20261120.csv",
+    "calendar_spine_blob_sha1": "d4b11e959f93539eaf760a7c3dac1032afde9367",
+    "calendar_spine_dates": 200,
+    "calendar_spine_unique_dates": 200,
+    "canonical_manifest_file": "PRECISION_WIRES_RESEARCH_ONLY_CANONICAL_200_SESSION_SHA256_MANIFEST_20261216.json",
+    "canonical_manifest_sha256": "ad31c8b18cb3261211e0a7809e558d57159fbae5a68f4eb5746e05a963e1723d",
+    "canonical_manifest_entries": 200,
+    "canonical_unique_dates": 200,
+    "date_intersection": 200,
+    "manifest_dates_missing_from_calendar": 0,
+    "calendar_dates_missing_from_manifest": 0,
+    "first_date": "2026-02-01",
+    "last_date": "2026-11-20",
+    "result": "PASS_200_OF_200_EXACT_DATE_SET_MATCH"
+  },
+  "raw_security_bhavcopy_integrity": {
+    "canonical_sessions": 200,
+    "part94_verified_union": 198,
+    "part65_additional_recovered": 2,
+    "total_exact_byte_sha256_DATE1_verified": 200,
+    "byte_mismatches": 0,
+    "sha256_mismatches": 0,
+    "DATE1_mismatches": 0,
+    "provenance_breakdown": {
+      "verified_at_acquisition": 188,
+      "embedded_archive_manifest_receipt_unknown": 10,
+      "user_supplied_library_bundle_original_nse_receipt_unknown": 2
+    },
+    "remaining_original_nse_receipt_or_publication_provenance_unknown": 12,
+    "special_session_2026_02_01": {
+      "bytes": 349303,
+      "sha256": "18aef3b3e75af4eb4d9b199b2fb1af692f4ac1798ceebc5f8a0a9c3cc0102247",
+      "rows": 3079,
+      "DATE1": "01-Feb-2026",
+      "duplicates_SYMBOL_SERIES": 0,
+      "result": "PASS"
+    },
+    "special_session_2026_11_08": {
+      "bytes": 387893,
+      "sha256": "0957123246e06fec4fa4d361c515cbda4bb707a66d7548cced610e8a2e2b4bf8",
+      "rows": 3474,
+      "DATE1": "08-Nov-2026",
+      "duplicates_SYMBOL_SERIES": 0,
+      "result": "PASS"
+    },
+    "security_bhavcopy_has_ISIN_column": false,
+    "original_nse_receipt_url_publication_timestamp_for_12": "UNKNOWN"
+  },
+  "acceptance": {
+    "calendar_date_set": "PASS_200_OF_200",
+    "raw_security_bhavcopy_bytes_sha256_DATE1": "PASS_200_OF_200",
+    "official_source_provenance": "PARTIAL_188_VERIFIED_AT_ACQUISITION_12_UNKNOWN",
+    "PIT_accepted_rows": 0,
+    "historical_ISIN_continuity": "BLOCKED",
+    "MII_variant_PIT": "BLOCKED_OR_UNKNOWN",
+    "fixed_rolling_backtest": "NOT_READY_BLOCKED",
+    "matured_H1_H3_H5": "NOT_VALIDATED",
+    "target_capture_2_to_20_percent": "NOT_VALIDATED",
+    "final_acceptance": "BLOCKED"
+  },
+  "invariants": {
+    "synthetic_data": false,
+    "date_relabeling": false,
+    "forward_fill": false,
+    "guessed_mapping": false,
+    "new_nse_acquisition": false,
+    "external_contact": false,
+    "workflow_dispatch": false,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "+1_PRESSURE_FADE": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "CORE_672": "UNCHANGED",
+    "GCR": "UNCHANGED",
+    "spend_inr": 0
+  }
+}
