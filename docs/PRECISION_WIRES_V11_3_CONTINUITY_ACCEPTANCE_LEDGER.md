@@ -6419,3 +6419,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part31_official_mii_daily_distribution_pit_qa_20261226.json; commit a4f67b34d3e0ce5a3583a0bfc7c82697a2ca0d7e.
 - Decision: PART31_OFFICIAL_NSE_DAILY_MII_WEBSITE_DISSEMINATION_ROUTE_AND_FILENAME_RULE_PASS__PER_FILE_HISTORICAL_RECEIPT_UNKNOWN__BRAHMVIRAT_EQ_BE_SERIES_CROSSWALK_UNKNOWN__SHUKRA_MII_SNAPSHOT_CUTOFF_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 109 — Part-32 (26-Dec-2026): official MII PIT evidence boundary
+- Mandatory preflight: PUBLIC/main; pre-Part-32 HEAD f81e06753ae0472079a8696a9fe9a45eb8ea2f8c; Master Ledger blob SHA-1 28e965d48491af23ef2a2adc7685315643040722. Part-31 PASS work reused.
+- Four retained MII payload byte/hash/gzip/schema/composite-key/ISIN QA and structural population signature PASS 4/4 reused without rehash. Official NSE/MSD/60315 confirms daily MII website dissemination and canonical filename/display name; current official All Reports page shows separate NSE-listed-only and NSE-listed+BSE-exclusive report labels. Neither provides historical per-file 19/20-Nov receipt/download timestamp/population-label provenance. Per-file receipt/population label UNKNOWN 4/4.
+- Official NSE/CML/77472 confirms VIRAT -> BRAHMVIRAT effective 19-Nov-2026 and “Permitted to Trade” category; it does not establish MII EQ vs CM BE series equivalence. EQ/BE crosswalk UNKNOWN.
+- Official NSE/CML/77446 and issuer disclosure confirm SHUKRAPHAR -> SHUKRAMED effective 20-Nov-2026, ISIN INE551C01044. Existing 19-Nov MII SHUKRAMED row does not establish snapshot cutoff or availability timestamp. Snapshot cutoff/availability UNKNOWN; PIT blocked.
+- Official MII material supports PrtdToTrad=2 as BSE-exclusive marker only. MII PrtdToTrad=0/1 and DelFlg=Y/N semantics remain UNKNOWN; no legacy security.txt proxy mapping.
+- Minimum-cohort PIT BLOCKED; full-universe PIT accepted rows 0; historical per-session ISIN continuity accepted 0; G0 BLOCKED_NOT_ESTABLISHED; backtest NOT_RUN.
+- No new NSE download, scraping, endpoint probing, raw payload processing, rehash, external contact, institutional application, backtest, workflow dispatch, production edit, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Report: docs/RESEARCH_VERIFICATION_109_PART32_OFFICIAL_MII_PIT_EVIDENCE_BOUNDARY_20261226.md; commit 1db42b781bce28e6d8ebee8f99f629382ec15776.
+- QA: qa/results/part32_official_mii_pit_evidence_boundary_qa_20261226.json; commit 5969012341488821e7b2d04cff1777354347f8fa.
+- Decision: PART32_OFFICIAL_DAILY_ROUTE_AND_SYMBOL_EFFECTIVE_DATES_REUSED_PASS__FOUR_MII_STRUCTURAL_POPULATION_SIGNATURES_REUSED_PASS__HISTORICAL_PER_FILE_RECEIPTS_UNKNOWN__BRAHMVIRAT_EQ_BE_CROSSWALK_UNKNOWN__SHUKRAMED_MII_CUTOFF_UNKNOWN__MII_FIELD_0_1_AND_DELFLG_SEMANTICS_UNKNOWN__PIT_BLOCKED__NO_BACKTEST.
