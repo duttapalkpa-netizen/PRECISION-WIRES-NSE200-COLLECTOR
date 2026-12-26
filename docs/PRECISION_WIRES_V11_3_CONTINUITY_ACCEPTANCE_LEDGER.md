@@ -6301,3 +6301,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part21_nse_terms_permission_gate_and_mii_stopline_20261226.json`; commit `3dadc4e6281088abed4879dc13bc8abe373ffced`.
 - Decision: `PART21_LEDGER_PREFLIGHT_PASS__NSE_TERMS_CLAUSES_8_9_REVIEWED__AUTOMATED_COLLECTION_AND_SIMULATION_PERMISSION_BLOCKED_NOT_ESTABLISHED__MII_RECEIPTS_AND_SERIES_UNKNOWN__PIT_BLOCKED__NO_BACKTEST`.
 - No MII download, scraping, automated collection, raw processing, rehash, simulation, backtest, workflow dispatch, external contact, institutional application, production edit, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+ 
+## Research Verification 109 — Part-22 (26-Dec-2026): minimum-cohort cross-family PIT admission reconciliation
+- Mandatory preflight: main Master Ledger blob SHA-1 `220dbd52f8b0b0f190f243ceec060eb3b11a6d50`; Part-109/21 permission stopline and earlier PASS work reused.
+- Part-18 dated CM Bhavcopy/Security-file SHA-256 and Part-19/20 official symbol/ISIN identity evidence reused; no rehash or raw-file processing.
+- SHUKRAMED / INE551C01044: official symbol-change evidence and dated CM records support SHUKRAPHAR/EQ (19-Nov) → SHUKRAMED/EQ (20-Nov); CM identity/ISIN continuity PASS_REUSED.
+- BRAHMVIRAT / INE467D01017: official CM records show BRAHMVIRAT/BE on both 19/20-Nov. Prior MII presence is reused only as reported identity presence; MII-vs-CM series binding remains UNKNOWN. No BE→EQ coercion.
+- Four 19/20-Nov MII payload raw-byte/schema/composite-key QA is PASS_REUSED from Part-91/16 only; Part-22 did not rehash or reprocess. Exact per-payload report population receipts remain UNKNOWN; PrtdToTrad 0/1 and DelFlg Y/N semantics UNKNOWN.
+- Minimum-cohort date-by-population MII PIT admission BLOCKED; full-universe PIT accepted rows 0; historical per-session ISIN accepted 0; PIT Decision Ledger BLOCKED/NOT_BUILT; G0 BLOCKED_NOT_ESTABLISHED.
+- Official NSE Terms permission gate from Part-21 remains BLOCKED_NOT_ESTABLISHED. No NSE download, scraping, automated collection, raw processing, rehash, simulation, backtest, workflow dispatch, external contact, institutional application, production edit, merge or spend. ₹0.
+- Report: `docs/RESEARCH_VERIFICATION_109_PART22_MINIMUM_COHORT_CROSS_FAMILY_PIT_ADMISSION_20261226.md`; commit `5b27ee81e821057301205e054826469cb7bc40c3`.
+- QA: `qa/results/part22_minimum_cohort_cross_family_pit_admission_20261226.json`; commit `3f5b834fb445f21f7c3338d869c698b421c539ba`.
+- Decision: `PART22_CM_IDENTITY_EVIDENCE_REUSED__MII_PAYLOAD_QA_REUSED_NOT_REPEATED__BRAHMVIRAT_MII_SERIES_CONFLICT_UNKNOWN__MII_VARIANT_AND_FIELD_SEMANTICS_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST`.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
