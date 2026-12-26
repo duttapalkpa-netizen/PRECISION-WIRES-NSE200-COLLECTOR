@@ -6224,3 +6224,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part15_mii_inventory_family_and_minimum_cohort_stopline_20261226.json`; commit `b8bf6f1f6d4609c0fdbd0fa50a9839be6e1dd011`.
 - Decision: `PART15_LEDGER_PREFLIGHT_PASS__MII_INVENTORY_ARITHMETIC_PASS_WITHIN_SCOPE__RAW_SESSION_FAMILY_CROSSWALK_UNKNOWN__PIT_ISIN_G0_BLOCKED__NO_BACKTEST`.
 - Invariants unchanged: Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and GCR. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 109 — Part-16 (26-Dec-2026): MII payload existence vs PIT admission reconciliation
+- Mandatory preflight: current main Master Ledger blob SHA-1 before Part-16 `07c5dec6447e22faaf724151a8595d82229cd5fe`. Re-read Part-109/15 report, Part-107/91 report+QA, and Part-107/98 provenance report. Prior PASS work reused; no raw reprocessing or rehash.
+- Part-91 already contains four 19/20-Nov-2026 date-by-empirical-variant MII payloads with prior GZIP, 120-column schema, composite-key and identity QA PASS. Their four SHA-256 values, byte counts and row counts are retained in the Part-91 QA; this part did not recompute them.
+- Part-98 controls the admission boundary: the two official NSE MII report populations share the same date-based basename, and no contemporaneous per-file All Reports label receipt/response metadata is retained for the four files. Smaller/larger is empirical only; no population assignment by size, row count or raw status distribution.
+- Minimum cohort: SHUKRAMED / INE551C01044 / EQ and BRAHMVIRAT / INE467D01017 / EQ are present in all four payloads per Part-91. BRAHMVIRAT BE remains distinct; no coercion. This is identity-presence PASS only, not active/eligible PIT membership.
+- Correction to Part-109/15: 19-Nov raw payload bytes are FOUND, not physically absent; their report-population provenance is UNKNOWN and date-by-population PIT admission remains BLOCKED. The 145-date MII register means unresolved/unaccepted register dates, not 145 proven physically absent dates. Preserve 52+3+145 arithmetic only within that register's scope; do not claim added accepted coverage.
+- MII PrtdToTrad generic 0/1 and DelFlg Y/N semantics remain UNKNOWN; full-universe PIT accepted rows 0; historical per-session ISIN accepted 0; full PIT Decision Ledger BLOCKED; G0 BLOCKED; backtest NOT RUN.
+- Part-16 report: `docs/RESEARCH_VERIFICATION_109_PART16_MII_PAYLOAD_EXISTENCE_VS_ADMISSION_RECONCILIATION_20261226.md`; commit `fdfeea000100d7a55a8b48b2d6018e301294fe25`.
+- Part-16 QA: `qa/results/part16_mii_payload_existence_vs_admission_reconciliation_20261226.json`; commit `dd9313575fd43d448fe42ea20feab439384e5c2b`.
+- Part-15 correction addendum commit: `422e5c0827495599ed0e8283c4dbf18b1b59ff93`.
+- Decision: `PART16_FOUR_MII_PAYLOADS_AND_TWO_SYMBOL_IDENTITY_ROWS_REUSED_PASS__REPORT_LABEL_PROVENANCE_UNKNOWN__PIT_ADMISSION_BLOCKED__PART15_MISSING_BYTES_WORDING_CORRECTED`.
+- No download, raw processing, external contact, member-extranet access, backtest, workflow dispatch, production change, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
