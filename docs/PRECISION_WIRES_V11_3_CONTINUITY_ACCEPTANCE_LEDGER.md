@@ -6599,7 +6599,7 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Scope adjudication: V11.3 is short-horizon swing-momentum trading research (1–5 sessions), not evidenced as an investor education/awareness programme. No NISM affiliation/lab access/agreement evidenced. Neither educational 30-day exception nor NISM one-day exception is invoked. This is a conservative operational decision, not a legal opinion.
 - PASS_REUSED: NSE Terms of Use Sections 8–9, NSE Data Sharing & Usage Policy, Part-44 product scope, retained MII integrity and MSD/67344 field/population evidence.
 - No NSE/BSE price-data collection, scraping, bulk download, raw reprocessing, backtest, institutional application/contact, paid route, or permission-register change. ₹0.
-- Report: docs/RESEARCH_VERIFICATION_109_PART45_SEBI_30DAY_EDUCATIONAL_PRICE_DATA_SCOPE_20261226.md; commit 9d69e0d6fe5dcc13eeed017ddf7dccfa36161043; read-back pending.
-- QA: qa/results/part45_sebi_30day_price_data_scope_qa_20261226.json; commit 9d36ce997cc3f58833859fb44ec5e57d489ad40c; read-back pending.
+- Report: docs/RESEARCH_VERIFICATION_109_PART45_SEBI_30DAY_EDUCATIONAL_PRICE_DATA_SCOPE_20261226.md; commit 9d69e0d6fe5dcc13eeed017ddf7dccfa36161043; read-back blob 34834e8f2a5adbccda236b0938b43ac371da63db.
+- QA: qa/results/part45_sebi_30day_price_data_scope_qa_20261226.json; commit 9d36ce997cc3f58833859fb44ec5e57d489ad40c; read-back blob 4948a9f447ccc01184248f36a28270b6870b0d62.
 - Decision: PART45_SEBI_30DAY_EDUCATIONAL_PRICE_DATA_RULE_CONFIRMED__NISM_ONE_DAY_EXCEPTION_SCOPED_TO_NISM_SIMULATION_LAB__NOT_APPLIED_TO_V11_3_SWING_RESEARCH__NO_DATA_COLLECTION_OR_BACKTEST.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged.
