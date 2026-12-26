@@ -6211,3 +6211,14 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - The initial QA file creation acknowledgement did not result in a retrievable file at the expected path. Re-created the QA artifact and verified its exact branch path by GitHub read-back.
 - Final QA artifact commit: `6376246149de201f411a2d9924e5368695c01a13`; blob SHA-1: `daa32125b9c83a056a3e60d3db619a72276ba4f2`. This verified commit supersedes the initially reported QA commit identifier `2065814c1d599933ca7e0f718b51df97ac9b4967`.
 - Report read-back blob SHA-1: `8d3fce1c4bf5e4a49325f0d75c0e2b0290100f00`. Ledger Part-89 entry remains as recorded above; this addendum makes QA provenance explicit.
+
+
+## Research Verification 109 — Part-1 Public Official OHLCV & Security Master Eligibility Audit (26-Dec-2026)
+- Mandatory preflight: re-read the main continuity ledger through Part-89 (preflight blob SHA-1 `2676e3da527b4c8d088d22f8a2ab5125b7ffd5d4`); reused Parts 23, 85, 86, 88 and 89; did not repeat earlier raw-file, MII register, UDiFF or processed-label tests.
+- Audited official NSE first-basket research data list, All Reports publication page, Data-for-Research page, disclaimer, Terms of Use, paid EOD/Historical Data page and MII file-format circular.
+- Official daily OHLCV/Bhavcopy and dated CM-MII Security File publication routes are identified. This is route-identification PASS only, not permission or proof of admissible use.
+- NSE research-data use is described as academic/non-commercial; the current disclaimer restricts research-data access/use/download to individuals from accredited academic institutions, recognised research organisations and think tanks. The user's project is trading-oriented and no qualifying affiliation/permission is established. NSE website Terms prohibit systematic/automated collection.
+- Decision: no verified zero-cost, lawful NSE historical OHLCV + PIT package for this individual trading-oriented project. No application, external contact, NSE login/download, endpoint probing, raw processing, simulation, backtest, workflow dispatch, production change, merge or spend. Do not pursue institutional permission; preserve BLOCKED/UNKNOWN.
+- Existing MII `DelFlg` semantics remain UNKNOWN; accepted full-universe PIT active/eligible membership = 0; historical per-session ISIN acceptance = 0; 145 MII dates remain blocked. No inferred membership or substitution.
+- Report: `docs/RESEARCH_VERIFICATION_109_PART1_PUBLIC_OFFICIAL_OHLCV_SECURITY_MASTER_ELIGIBILITY_AUDIT_20261226.md`; QA: `qa/results/part109_1_public_official_source_eligibility_qa_20261226.json`. Route identification only PASS; intended-use eligibility BLOCKED_NOT_ESTABLISHED; raw SHA-256 NOT_RUN; PIT/ISIN BLOCKED; fixed rolling backtest and matured H+1/H+3/H+5 / 2%–20% capture NOT_VALIDATED.
+- No selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56 × 12), IPO-PLX V2 or separate GCR changes. UNKNOWN is neither PASS nor FAIL.
