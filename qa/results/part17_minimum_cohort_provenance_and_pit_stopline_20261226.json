@@ -1,0 +1,102 @@
+{
+  "part": "Research Verification 109 / Part-17",
+  "date": "2026-12-26",
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "preflight_master_ledger_blob_sha1": "2f577a2b6b00220183f1ed3165ea88aefa68ee67",
+  "preflight_latest_commit": "47b3fc9e04f6b500169a9cab65ca52c2f45992ea",
+  "reused_evidence": {
+    "part16_report_blob_sha1": "3a1a72ddf140210bbf2be9fc1f80002d4ae2b456",
+    "part16_qa_blob_sha1": "addaebf869039f4d3e8c0e5749c5ee270d91ec49",
+    "part98_report_blob_sha1": "164535322ed39cfab1e21df60f631d6e968643ba",
+    "part91_report_blob_sha1": "7a4d992ecdbb224d236c7a72b7d708b5d3c371dc",
+    "part91_qa_blob_sha1": "6e7ef62ce977168750dc81a1baa5beea6aea2dc8"
+  },
+  "bounded_library_search": {
+    "original_all_reports_receipts": "NOT_FOUND_IN_BOUNDED_SEARCH",
+    "per_payload_response_metadata": "NOT_FOUND_IN_BOUNDED_SEARCH",
+    "official_mii_field_codebook_for_unresolved_fields": "NOT_FOUND_IN_BOUNDED_SEARCH",
+    "interpretation": "Search result only; not proof that evidence does not exist elsewhere."
+  },
+  "minimum_cohort": {
+    "SHUKRAMED": {
+      "isin": "INE551C01044",
+      "eq_identity_presence": "PASS_REUSED_4_OF_4",
+      "population": "UNKNOWN",
+      "pit": "BLOCKED"
+    },
+    "BRAHMVIRAT": {
+      "isin": "INE467D01017",
+      "eq_identity_presence": "PASS_REUSED_4_OF_4",
+      "population": "UNKNOWN",
+      "pit": "BLOCKED",
+      "be_eq_coercion": false
+    }
+  },
+  "payloads": [
+    {
+      "date": "2026-11-19",
+      "variant": "smaller_empirical",
+      "bytes": 1284829,
+      "rows": 38487,
+      "sha256": "75fecd1c851bbfc6a742b0df8578ca80d5055588614338d064629a16ab5d5136",
+      "prior_integrity": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-19",
+      "variant": "larger_empirical",
+      "bytes": 1563770,
+      "rows": 48144,
+      "sha256": "d2506ad45a6026b854e44c6b934e3d7838082efcbcecd70b9119326c7c895def",
+      "prior_integrity": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "smaller_empirical",
+      "bytes": 1284571,
+      "rows": 38495,
+      "sha256": "1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d",
+      "prior_integrity": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "larger_empirical",
+      "bytes": 1564844,
+      "rows": 48153,
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "prior_integrity": "PASS_REUSED"
+    }
+  ],
+  "decisions": {
+    "ledger_preflight": "PASS",
+    "two_anchor_identity_presence": "PASS_REUSED",
+    "original_receipt_search": "NOT_FOUND_IN_BOUNDED_SEARCH",
+    "exact_official_population": "UNKNOWN",
+    "mii_prtdtotrad_0_1": "UNKNOWN",
+    "mii_delflg_y_n": "UNKNOWN",
+    "minimum_cohort_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_sessionwise_isin_accepted": 0,
+    "G0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "no_download": true,
+  "no_raw_reprocessing": true,
+  "no_sha_recomputation": true,
+  "no_external_contact": true,
+  "no_member_extranet": true,
+  "no_backtest": true,
+  "no_workflow_dispatch": true,
+  "no_production_change": true,
+  "spend_inr": 0,
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "GCR"
+  ],
+  "decision": "PART17_LEDGER_PREFLIGHT_PASS__NO_ORIGINAL_RECEIPTS_FOUND_IN_LIBRARY_SEARCH__TWO_ANCHOR_IDENTITY_PRESENCE_PASS_REUSED__OFFICIAL_POPULATION_PROVENANCE_UNKNOWN__PIT_BLOCKED__NO_BACKTEST"
+}
