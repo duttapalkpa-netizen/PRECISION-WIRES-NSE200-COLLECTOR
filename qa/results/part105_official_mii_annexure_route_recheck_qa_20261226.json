@@ -1,0 +1,104 @@
+{
+  "part": "Research Verification 106 Part-105",
+  "date": "2026-12-26",
+  "branch": "audit/part104-annexure-retrieval-boundary",
+  "base_head": "f4d27c25af95151e17a1b7da4822824dbf0ef3e1",
+  "preflight": {
+    "ledger_blob_sha": "a866d8982786450b8cafb983fbe502df53c099e2",
+    "part104_report_read": true,
+    "part104_qa_read": true,
+    "part97_semantics_reused": true,
+    "part101_200_session_raw_integrity_reused": true,
+    "no_duplicate_raw_parse_or_hash": true
+  },
+  "checks": [
+    [
+      "official_NSE_MSD60315_daily_MII_route",
+      "PASS",
+      "Official circular confirms daily CM MII Security File publication on All Reports from 05-Feb-2024 and filename pattern."
+    ],
+    [
+      "official_NSE_MSD57416_compressed_MII_path",
+      "PASS_REUSED",
+      "Confirms compressed filename and member path; no field codebook."
+    ],
+    [
+      "official_NSE_forms_formats_page_scope",
+      "PASS_LIMITED",
+      "UDiFF catalogue and Trade/Bhavcopy formats found; not CM MII Security Master DelFlg dictionary."
+    ],
+    [
+      "MSD55276_original_annexure_bytes",
+      "BLOCKED_NOT_RECOVERED",
+      "Direct official archive URL inaccessible in retrieval environment; no bytes/hash."
+    ],
+    [
+      "MSD56654_original_annexure_bytes",
+      "BLOCKED_NOT_RECOVERED",
+      "Direct official archive URL inaccessible in retrieval environment; no bytes/hash."
+    ],
+    [
+      "MII_DelFlg_semantics",
+      "UNKNOWN",
+      "No MII-specific permitted-value definition."
+    ],
+    [
+      "PrtdToTrad_0_1_semantics",
+      "UNKNOWN",
+      "No new authoritative definition."
+    ],
+    [
+      "PrtdToTrad_2",
+      "PASS_REUSED",
+      "Part-97 correction."
+    ],
+    [
+      "G0_permission",
+      "BLOCKED_NOT_ESTABLISHED",
+      "Applicant details and explicit outbound-send authorization absent; no contact."
+    ],
+    [
+      "date_aligned_NSE_only_MII_PIT",
+      "BLOCKED",
+      "No authorized dated raw MII snapshots/receipts acquired."
+    ],
+    [
+      "full_PIT_rows",
+      "BLOCKED_ZERO_ACCEPTED",
+      "No full row-level PIT Decision Ledger."
+    ],
+    [
+      "historical_ISIN_continuity",
+      "NOT_ESTABLISHED",
+      "No full date-aligned MII ledger."
+    ],
+    [
+      "matured_H1_H3_H5",
+      "NOT_VALIDATED",
+      "Upstream provenance/PIT/ISIN gates unresolved."
+    ],
+    [
+      "fixed_rolling_backtest",
+      "NOT_READY_BLOCKED",
+      "Upstream gates not passed."
+    ],
+    [
+      "stock_capture_2_to_20_percent",
+      "NOT_VALIDATED",
+      "No stock picks promoted."
+    ],
+    [
+      "production_invariants",
+      "UNCHANGED",
+      "No production, selector, Engines A-E, CORE-672, ranking, pressure fade or GCR change."
+    ]
+  ],
+  "decision": "PART105_OFFICIAL_DAILY_MII_ROUTE_RECONFIRMED__55276_56654_ATTACHMENT_BYTES_NOT_RECOVERED__DELFLG_UNKNOWN__G0_PIT_BLOCKED",
+  "spend_inr": 0,
+  "external_contact": false,
+  "nse_download": false,
+  "workflow_dispatch": false,
+  "merge": false,
+  "production_change": false,
+  "unknown_is_pass": false
+}
