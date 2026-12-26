@@ -1,0 +1,76 @@
+{
+  "part": "109/42",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "preflight": {
+    "latest_pre_part42_commit": "953a99aa6e75c953ccc65e9874a12a1afb89ce4a",
+    "ledger_blob": "67eb1f846e9041e4922a3204ad1d46aeeb7bfcc8",
+    "part41_report_blob": "7c9926a5b310a23311d93c213becea8659b20215",
+    "part41_qa_blob": "5edce202c82e05c76732250d2c039aaab53c5303",
+    "read_back": true
+  },
+  "official_nse_data_policy": {
+    "url": "https://betanseapi.nseindia.com/static/market-data/nse-data-policy",
+    "page_text_found": true,
+    "subscriber_relevant_agreement_framework": true,
+    "research_noncommercial_documentation_and_confidentiality_declaration": true,
+    "market_data_definition_includes_historical_and_eod_data": true,
+    "pdf_opened": false,
+    "status": "NEW_PASS_PAGE_TEXT_ONLY"
+  },
+  "official_website_terms": {
+    "url": "https://betanseapi.nseindia.com/static/nse-terms-of-use",
+    "section8_download_carveout_and_simulation_restriction": "PASS_REUSED",
+    "section9_systematic_automated_collection_prohibition": "PASS_REUSED",
+    "project_simulation_use_gate": "BLOCKED_NOT_ESTABLISHED",
+    "legal_conclusion": false
+  },
+  "project_specific_permission": {
+    "agreement_or_undertaking_evidenced": false,
+    "confidentiality_declaration_evidenced": false,
+    "status": "UNKNOWN_NOT_EVIDENCED"
+  },
+  "minimum_cohort": {
+    "INE551C01044_19NOV": "PIT_BLOCKED",
+    "INE551C01044_20NOV": "SYMBOL_SERIES_CONCORDANCE_PASS_REUSED_NOT_PIT",
+    "INE467D01017": "EQ_BE_NOT_EQUIVALENT",
+    "PrtdToTrad_3": "OFFICIALLY_DOCUMENTED_BSE_LISTED_PASS_REUSED",
+    "PrtdToTrad_0_1_2": "UNKNOWN",
+    "MII_DelFlg": "UNKNOWN",
+    "four_file_population_receipts": "UNKNOWN_4_OF_4",
+    "accepted_pit_rows": 0,
+    "G0": "BLOCKED",
+    "backtest": "NOT_RUN"
+  },
+  "reused_integrity": {
+    "four_file_byte_metadata": "PASS_REUSED_PART40",
+    "four_file_sha256_gzip_schema_internal_isin": "PASS_REUSED_PART33"
+  },
+  "safeguards": {
+    "new_nse_download": false,
+    "automated_collection": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "raw_content_reprocessing": false,
+    "rehash": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "production_edit": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "separate_gcr": "UNCHANGED"
+  },
+  "decision": "PART42_OFFICIAL_NSE_DATA_POLICY_REVIEWED__RESEARCH_SUBSCRIPTION_DOCUMENTATION_ROUTE_IDENTIFIED__WEBSITE_SIMULATION_AND_AUTOMATED_COLLECTION_RESTRICTIONS_RETAINED__NO_PERMISSION_BASIS_ESTABLISHED__PIT_G0_BLOCKED__NO_BACKTEST"
+}
