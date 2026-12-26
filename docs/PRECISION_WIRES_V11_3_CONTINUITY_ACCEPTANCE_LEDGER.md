@@ -6481,3 +6481,9 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part36_mii_iso_tag_scope_pit_qa_20261226.json; commit fc3416ffdb7f1b18bcd8c2364a3fb82f03a03bac.
 - Decision: PART36_OFFICIAL_MII_ISO_TAG_SCOPE_CLARIFIED__ISO_HEADER_TAGS_NOT_VALUE_CODEBOOK__55276_56654_PRIMARY_ANNEXURES_NOT_RETRIEVED__MII_PRDTTOTRAD_AND_DELFLG_UNKNOWN__FOUR_FILE_RECEIPTS_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST.
 - No new NSE download, scraping, endpoint probing, raw-file reprocessing, rehash, external contact, institutional application, workflow dispatch, backtest, production edit, merge or spend. INR 0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A-E, CORE-672 (56 x 12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+### Part-36 source-provenance correction (26-Dec-2026)
+- The original official NSE/MSD/52596 PDF was not independently retrieved/inspected in Part-36. NSE/MSD/54422 officially references it as a predecessor; the description of its contents came from a secondary indexed summary and is not admitted as primary evidence. Part-36 report and QA were corrected accordingly. The official-source PASS for separate ISO-tag publication is grounded in NSE/MSD/54422 and the official 54422/55276/56654 chain reference in NSE/MSD/57416, not in a direct inspection of 52596.
+- Corrected Part-36 report commit: e7213801b3f8893e5ee7a9d7ba63dd516c1dd28d; report blob: 9a221e112fe28412057704ef439a04ddd47a336a.
+- Corrected Part-36 QA commit: ab74fe9cbf443872ccd7321dd7a83e264ef8e687; QA blob: ed68b6524f86baed7735f1f8991e23130e12bfd0.
