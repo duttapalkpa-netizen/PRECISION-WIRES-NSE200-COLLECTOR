@@ -1,0 +1,107 @@
+{
+  "part": "Research Verification 109 / Part-19",
+  "date": "2026-12-26",
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "priority_score": 100,
+  "preflight": {
+    "ledger_blob_sha1": "9405a7876e73f5bbf5bab657a5bdb6bd9fde6d8c",
+    "latest_commit": "ec36221a6d02f5ea47e8155294ad59f99ada4608",
+    "part18_report_qa_ledger_reviewed": true,
+    "part18_bhavcopy_security_qa_reused": true
+  },
+  "official_sources": [
+    {
+      "type": "NSE circular",
+      "ref": "NSE/CML/77446",
+      "circular_ref": "2061/2026",
+      "date": "2026-11-16",
+      "effective_date": "2026-11-20",
+      "old_symbol": "SHUKRAPHAR",
+      "new_symbol": "SHUKRAMED",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML77446.pdf",
+      "status": "PASS"
+    },
+    {
+      "type": "Issuer filing on NSE",
+      "date": "2026-11-16",
+      "isin": "INE551C01044",
+      "old_symbol": "SHUKRAPHAR",
+      "new_symbol": "SHUKRAMED",
+      "effective_date": "2026-11-20",
+      "url": "https://nsearchives.nseindia.com/corporate/SHUKRA_16112026190531_Reg_30_change_of_name_shukra_sw.pdf",
+      "status": "PASS"
+    },
+    {
+      "type": "NSE circular",
+      "ref": "NSE/CML/77472",
+      "circular_ref": "2075/2026",
+      "date": "2026-11-17",
+      "effective_date": "2026-11-19",
+      "old_symbol": "VIRAT",
+      "new_symbol": "BRAHMVIRAT",
+      "category": "Permitted to Trade",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML77472.pdf",
+      "status": "PASS_SYMBOL_CHANGE_ONLY"
+    }
+  ],
+  "library_supporting_file": {
+    "name": "NSE_Symbol_Change_History.csv",
+    "bytes": 70585,
+    "sha256": "ddb7e00772fe21b32cdbc8595b85f8b7dcac749b92b45cf3217d2bfaee462a32",
+    "retrieval_receipt": "UNKNOWN",
+    "role": "supporting index only"
+  },
+  "minimum_cohort": {
+    "INE551C01044": {
+      "old_symbol": "SHUKRAPHAR",
+      "new_symbol": "SHUKRAMED",
+      "effective_date": "2026-11-20",
+      "dated_bhavcopy_security_series": "EQ on 2026-11-19 and 2026-11-20",
+      "decision": "PASS_TWO_SESSION_SYMBOL_TRANSITION_OFFICIALLY_CORROBORATED"
+    },
+    "BRAHMVIRAT": {
+      "old_symbol": "VIRAT",
+      "new_symbol": "BRAHMVIRAT",
+      "effective_date": "2026-11-19",
+      "official_category": "Permitted to Trade",
+      "dated_bhavcopy_security_series": "BE on 2026-11-19 and 2026-11-20",
+      "isin": "UNKNOWN",
+      "mii_series_binding": "UNKNOWN",
+      "decision": "SYMBOL_CHANGE_PASS__ISIN_AND_SERIES_PIT_BLOCKED"
+    }
+  },
+  "decisions": {
+    "ledger_preflight": "PASS",
+    "official_shukra_circular": "PASS",
+    "official_shukra_issuer_isin_binding": "PASS",
+    "shukra_two_session_isin_continuity": "PASS_REUSED",
+    "official_virat_brahmvirat_circular": "PASS",
+    "brahmvirat_isin_and_be_eq_reconciliation": "UNKNOWN_BLOCKED",
+    "mii_exact_population_provenance": "UNKNOWN",
+    "mii_prtdtotrad_0_1": "UNKNOWN",
+    "mii_delflg_y_n": "UNKNOWN",
+    "minimum_cohort_mii_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_per_session_isin_accepted": 0,
+    "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "G0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "no_backtest": true,
+  "no_production_changes": true,
+  "no_workflow_dispatch": true,
+  "no_external_contact": true,
+  "no_paid_api": true,
+  "spend_inr": 0,
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "GCR"
+  ],
+  "decision": "PART19_LEDGER_PREFLIGHT_PASS__OFFICIAL_NSE_CIRCULAR_CONFIRMS_SHUKRAPHAR_TO_SHUKRAMED_EFFECTIVE_2026_11_20_AND_VIRAT_TO_BRAHMVIRAT_EFFECTIVE_2026_11_19__SHUKRA_ISIN_INE551C01044_CORROBORATED__BRAHMVIRAT_ISIN_AND_MII_SERIES_BINDING_UNKNOWN__MII_POPULATION_UNKNOWN__PIT_BLOCKED__NO_BACKTEST"
+}
