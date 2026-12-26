@@ -1,0 +1,62 @@
+{
+  "part": "109/39",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "preflight": {
+    "head": "7f83966fa223eda5dafbdf7e64a647a85095a8e6",
+    "ledger_blob": "508939518ad639b83d488909e618e6b0596daabd",
+    "part38_report_blob": "f91bf8f45356eb6fd2a95dfa836d59e72a15dfcc",
+    "part38_qa_blob": "61e5f672f5980b45987350770ababaca8f32c332",
+    "read_back": true
+  },
+  "official_sources": {
+    "NSE_MSD_57416": "OFFICIAL_CHAIN_CONFIRMED_PASS_REUSED",
+    "NSE_MSD_60315": "PUBLIC_DAILY_MII_ROUTE_PASS_REUSED",
+    "NSE_MSD_55276": "PRIMARY_URL_NOT_RETRIEVED",
+    "NSE_MSD_56654": "PRIMARY_URL_NOT_RETRIEVED"
+  },
+  "retrieval_attempts": {
+    "MSD55276": "https://archives.nseindia.com/content/circulars/MSD55276.pdf",
+    "MSD56654": "https://archives.nseindia.com/content/circulars/MSD56654.pdf",
+    "result": "INTERNAL_ACCESS_ERROR_FOR_BOTH; NOT_RETRIEVED_ONLY"
+  },
+  "gates": {
+    "four_file_population_receipts": "UNKNOWN_4_OF_4",
+    "PrtdToTrad": "UNKNOWN_NOT_ESTABLISHED",
+    "MII_DelFlg": "UNKNOWN",
+    "INE551C01044_19NOV": "PIT_BLOCKED",
+    "INE551C01044_20NOV": "SYMBOL_SERIES_CONCORDANCE_PASS_REUSED_NOT_PIT",
+    "INE467D01017": "EQ_BE_NOT_EQUIVALENT",
+    "snapshot_cutoff_availability": "UNKNOWN",
+    "accepted_pit_rows": 0,
+    "minimum_cohort_pit": "BLOCKED",
+    "G0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "safeguards": {
+    "new_nse_download": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "raw_file_reprocessing": false,
+    "rehash": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "production_edit": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "separate_gcr": "UNCHANGED"
+  },
+  "decision": "PART39_LEDGER_PREFLIGHT_PASS__PRIOR_PASS_REUSED__PRIMARY_55276_56654_NOT_RETRIEVED__MII_CODEBOOK_AND_FOUR_RECEIPTS_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST"
+}
