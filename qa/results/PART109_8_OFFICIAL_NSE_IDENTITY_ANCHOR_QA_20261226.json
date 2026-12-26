@@ -1,0 +1,131 @@
+{
+  "part": "109/8",
+  "date": "2026-12-26",
+  "scope": "bounded official NSE-hosted filing/listing-circular discovery for remaining Part-109/7 symbol gaps",
+  "prior_gap_pairs": 43,
+  "part109_7_exact_overlap": 5,
+  "remaining_gap_pairs": 38,
+  "official_document_observations": 12,
+  "distinct_gap_symbols_with_official_identity_anchor": 11,
+  "records": [
+    {
+      "gap_symbol": "AMIRCHAND",
+      "observed_symbol": "AMIRCHAND",
+      "isin": "INE05TO01019",
+      "date": "2026-04-16",
+      "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_151111_16042026220017_iXBRL_WEB.html",
+      "status": "identity_anchor_only"
+    },
+    {
+      "gap_symbol": "AMIRCHAND",
+      "observed_symbol": "AEROPLANE",
+      "isin": "INE05TO01019",
+      "date": "2026-08-03",
+      "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_181969_03082026231214_iXBRL_WEB.html",
+      "status": "same_ISIN_candidate_bridge_no_effective_date"
+    },
+    {
+      "gap_symbol": "EXCEL",
+      "observed_symbol": "EXCEL",
+      "isin": "INE688J01023",
+      "date": "2026-05-26",
+      "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_161388_26052026175210_iXBRL_WEB.html",
+      "status": "identity_anchor_only"
+    },
+    {
+      "gap_symbol": "GFSTEELS",
+      "observed_symbol": "GFSTEELS",
+      "isin": "INE534A01028",
+      "date": "2026-07-15",
+      "source": "https://nsearchives.nseindia.com/corporate/ixbrl/PRIOR_INTIMATION_17560_20260715_180550521_WEB.html",
+      "status": "identity_anchor_only"
+    },
+    {
+      "gap_symbol": "HEG",
+      "observed_symbol": "HEG",
+      "isin": "INE545A01024",
+      "date": "2026-08-11",
+      "source": "https://nsearchives.nseindia.com/corporate/ixbrl/IT_1202_20260811_191036483_WEB.html",
+      "status": "identity_anchor_only"
+    },
+    {
+      "gap_symbol": "ICICIPRULI",
+      "observed_symbol": "ICICIPRULI",
+      "isin": "INE726G01019",
+      "date": "2026-04-30",
+      "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_GOVERNANCE_154842_30042026172224_iXBRL_WEB.html",
+      "status": "identity_anchor_only"
+    },
+    {
+      "gap_symbol": "LYPSAGEMS",
+      "observed_symbol": "LYPSAGEMS",
+      "isin": "INE142K01011",
+      "date": "2026-08-06",
+      "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_183020_06082026130549_iXBRL_WEB.html",
+      "status": "identity_anchor_only"
+    },
+    {
+      "gap_symbol": "MIRCELECTR",
+      "observed_symbol": "MIRCELECTR",
+      "isin": "INE831A01028",
+      "date": "2026-05-20",
+      "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_159516_20052026232712_iXBRL_WEB.html",
+      "status": "identity_anchor_only"
+    },
+    {
+      "gap_symbol": "SANGINITA",
+      "observed_symbol": "SANGINITA",
+      "isin": "INE753W01010",
+      "date": "2026-08-13",
+      "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_187012_13082026204631_iXBRL_WEB.html",
+      "status": "identity_anchor_only"
+    },
+    {
+      "gap_symbol": "SBINEQWETF",
+      "observed_symbol": "SBINEQWETF",
+      "isin": "INF200KB1282",
+      "date": "2024-07-16",
+      "source": "https://nsearchives.nseindia.com/content/circulars/CML63026.pdf#page=2",
+      "status": "ETF_listing_anchor_only"
+    },
+    {
+      "gap_symbol": "SBINMID150",
+      "observed_symbol": "SBINMID150",
+      "isin": "INF200KB1AK8",
+      "date": "2026-03-30",
+      "source": "https://nsearchives.nseindia.com/content/circulars/CML73591.pdf#page=2",
+      "status": "ETF_listing_anchor_only"
+    },
+    {
+      "gap_symbol": "SILLYMONKS",
+      "observed_symbol": "SILLYMONKS",
+      "isin": "INE203Y01012",
+      "date": "2026-04-10",
+      "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_GOVERNANCE_150394_10042026172932_iXBRL_WEB.html",
+      "status": "identity_anchor_only"
+    }
+  ],
+  "acceptance": {
+    "official_identity_anchor_discovery": "PASS_DISCOVERY_ONLY_12_OBSERVATIONS_11_GAP_SYMBOL_ROWS",
+    "exact_symbol_change_event_accepted": 0,
+    "historical_sessionwise_isin_accepted_rows": 0,
+    "pit_active_eligible_accepted_rows": 0,
+    "remaining_without_anchor": "UNKNOWN_SEARCH_MISS_NOT_ABSENCE",
+    "mii_variant_population_identity": "UNKNOWN_BLOCKED_52_VARIANTS",
+    "mii_covered_dates": 55,
+    "mii_missing_dates": 145,
+    "rolling_backtest": "NOT_READY_BLOCKED",
+    "matured_H1_H3_H5": "NOT_VALIDATED",
+    "capture_2_to_20_percent": "NOT_VALIDATED",
+    "final_acceptance": "BLOCKED"
+  },
+  "constraints": {
+    "new_nse_acquisition": false,
+    "external_contact": false,
+    "paid_api": false,
+    "spend_inr": 0,
+    "production_changes": false,
+    "isin_backfill": false,
+    "mapping_promotion": false
+  }
+}
