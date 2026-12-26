@@ -1,0 +1,57 @@
+{
+  "part": "109/46",
+  "date": "2026-12-27",
+  "priority": 100,
+  "preflight": {
+    "head": "a646834d787b278be95263b9e34647655cc79976",
+    "ledger_blob": "dab3459970bd76ccae3b61bed5453311598cf692",
+    "part45_report_blob": "34834e8f2a5adbccda236b0938b43ac371da63db",
+    "part45_qa_blob": "4948a9f447ccc01184248f36a28270b6870b0d62",
+    "verified": true
+  },
+  "new_evidence": {
+    "official_nse_research_data_list": "PASS",
+    "url": "https://nsearchives.nseindia.in/web/sites/default/files/inline-files/Data%20list%20under%20NSE%20Data%20Sharing%20Policy%20for%20Research%20and%20Analysis_20250728.pdf",
+    "daily_historical_reports_ohlc_bhavcopy": "first_basket_freely_available_research_data",
+    "historical_eod_and_historical_security_contracts_master": ">2GB_voluminous_chargeable_basket",
+    "scope": "No blanket permission inferred for systematic collection, MII archival or simulation",
+    "tracked_universe_csv": {
+      "path": "config/universe.csv",
+      "blob": "0ad4431b0ba828f1c0b0110ef19dbe8fe9a5e9d3",
+      "bytes": 7,
+      "content": "SYMBOL\n",
+      "status": "PASS_HEADER_ONLY_NOT_3027_STOCK_UNIVERSE"
+    }
+  },
+  "cohort": {
+    "mii_payloads_sha256": "PASS_REUSED_4_OF_4",
+    "variant02_screenshot_linkage": "PASS_REUSED_STRONG_USER_SCREENSHOT_LINKAGE_NOT_NSE_RECEIPT",
+    "variant01_official_population_binding": "UNRESOLVED",
+    "shukramed_ine551c01044": "20NOV_CM_EQ_CONCORDANCE_PASS_REUSED_19NOV_DATE_CONFLICT_PIT_NOT_ADMITTED",
+    "brahmvirat_ine467d01017": "CM_BE_VS_MII_EQ_NOT_EQUIVALENT",
+    "direct_cm_mii_isin_join": "UNAVAILABLE_CM_SCHEMA_HAS_NO_ISIN",
+    "mii_prdttotrad_0_1_and_delflg_y_n": "UNRESOLVED",
+    "official_per_file_population_receipts": "UNRESOLVED_4_OF_4",
+    "accepted_pit_rows": 0,
+    "g0": "NOT_ESTABLISHED",
+    "backtest": "NOT_RUN_NO_APPROVAL"
+  },
+  "controls": {
+    "new_collection": false,
+    "raw_reprocessing": false,
+    "rehash": false,
+    "backtest": false,
+    "simulation": false,
+    "institutional_contact": false,
+    "paid_route": false,
+    "spend_inr": 0,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  },
+  "decision": "PART46_OFFICIAL_NSE_RESEARCH_DATA_BASKETS_CLASSIFIED__DAILY_REPORT_DISCOVERY_DISTINGUISHED_FROM_CHARGEABLE_HISTORICAL_MASTER__TRACKED_UNIVERSE_FILE_CONFIRMED_HEADER_ONLY__MINIMUM_COHORT_EVIDENCE_REUSED__PIT_NOT_PROMOTED__NO_BACKTEST"
+}
