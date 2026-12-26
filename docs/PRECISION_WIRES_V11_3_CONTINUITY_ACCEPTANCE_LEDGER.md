@@ -6455,3 +6455,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: `docs/RESEARCH_VERIFICATION_109_PART34_OFFICIAL_MII_FIELD_SEMANTICS_CORRECTION_20261226.md`; commit `cc9cd4e2cccdc88cc837a908452723e1870b32d1`.
 - QA: `qa/results/part34_official_mii_field_semantics_qa_20261226.json`; commit `2052ca271883ac5c13ebe83cc61298594ef5e73b`.
 - Decision: `PART34_OFFICIAL_NSE_CIRCULAR_REAUDIT_PASS__LEGACY_SECURITY_TXT_FIELD6_VALUE2_PASS_LEGACY_ONLY__MII_PRDTTOTRAD_0_1_2_UNKNOWN__MII_DELFLG_Y_N_UNKNOWN__OFFICIAL_DUAL_POPULATION_LABELS_PASS__PER_FILE_RECEIPT_BINDING_UNKNOWN_4_OF_4__PART33_RAW_SHA_SCHEMA_IDENTITY_CHECKS_REUSED_PASS__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST`.
+
+
+## Research Verification 109 — Part-35 (26-Dec-2026): MII ISO-tag/codebook retrieval boundary
+- Mandatory preflight: latest pre-Part-35 ledger commit 1457cc8a9cb89a83916ce7c593b9a9c5e0a905cc; ledger blob d42ffde25635b00d5d164c5edfc1f8bdc15c6054; Part-34 report and QA fetched/read back. Prior four-MII raw SHA/gzip/schema/identity PASS reused, not repeated.
+- Official NSE/MSD/54422 (14-Nov-2022) says ISO tags for standardized files would be published separately; the reviewed circular itself does not define MII PrtdToTrad or DelFlg values.
+- Official NSE/MSD/57416 (04-Jul-2023) explicitly references NSE/MSD/54422, NSE/MSD/55276 (17-Jan-2023), and NSE/MSD/56654 (09-May-2023) as the ISO-tag standardization circular chain; it confirms compressed MII security-file naming, but reviewed text does not reproduce the requested field codebook.
+- Official NSE/MSD/60315 daily All Reports route/filename and NSE/MSD/67344 + NSE/CMTR/73927 legacy-vs-MII field distinction are reused PASS. In particular, legacy security.txt field-6 value 2 must not be transferred to MII CSV field 17 PrtdToTrad.
+- Bounded official-source search did not retrieve primary 55276/56654 annexures defining PrtdToTrad=0/1/2 or DelFlg=Y/N; direct browser retrieval of expected NSE archive PDF paths returned internal access errors. This is a retrieval limitation, not proof the documents do not exist. Third-party summaries are not accepted as field-semantic evidence.
+- MII PrtdToTrad 0/1/2 UNKNOWN (2 NOT_ESTABLISHED); MII DelFlg Y/N UNKNOWN; four retained MII payload-to-All-Reports-population receipts UNKNOWN 4/4.
+- Minimum cohort reused: INE551C01044 SHUKRAMED/SHUKRAPHAR 19-Nov PIT BLOCKED; 20-Nov symbol+series concordance is narrow PASS only, not PIT admission, and CM file has no ISIN. INE467D01017 BRAHMVIRAT MII EQ vs CM BE remains NOT_EQUIVALENT. Accepted PIT rows 0; no backtest.
+- Report: docs/RESEARCH_VERIFICATION_109_PART35_MII_ISO_TAG_CODEBOOK_RETRIEVAL_BOUNDARY_20261226.md; commit 859136c2dce6094e7b39839c00246019c5d02121.
+- QA: qa/results/part35_mii_iso_tag_codebook_qa_20261226.json; commit 3e07c266a861f423378eb0a0a0592337ad0c8d5c.
+- Decision: PART35_OFFICIAL_ISO_TAG_CIRCULAR_CHAIN_PASS__PRIMARY_55276_56654_ATTACHMENT_NOT_RETRIEVED__MII_PRDTTOTRAD_0_1_2_UNKNOWN__MII_DELFLG_Y_N_UNKNOWN__FOUR_FILE_RECEIPT_BINDING_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST.
+- No NSE download, scraping, endpoint probing, raw-file reprocessing, rehash, external contact, institutional application, workflow dispatch, backtest, production edit, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
