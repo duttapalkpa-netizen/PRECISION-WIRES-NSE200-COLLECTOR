@@ -1,0 +1,56 @@
+{
+  "part": "109/38",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "branch": "main",
+    "pre_part38_head": "500eec5dd4f1d5b8a4c822640d0736a004a94a5c",
+    "pre_part38_ledger_blob": "c334cc193e7b2a8339a6fea865d642c86dd9012d",
+    "part37_report_blob": "58a87658464b020c2e086b601ec20cc9e369c930",
+    "part37_qa_blob": "22db711c8361aa746d99a53c799f61caf22e3f34",
+    "read_back": true
+  },
+  "official_sources": {
+    "NSE_MSD_57416": "OFFICIAL_CIRCULAR_CHAIN_AND_COMPRESSED_FILENAME_PASS_REUSED",
+    "NSE_MSD_56654": "SECONDARY_HOSTED_INDEXED_COPY_SAYS_NO_CHANGE_TO_VALUES_CONTENT; PRIMARY_NSE_ANNEXURE_NOT_INDEPENDENTLY_RETRIEVED; DISCOVERY_ONLY",
+    "NSE_MSD_54422": "ISO_TAGS_SEPARATE_LAYER_PASS_REUSED",
+    "NSE_MSD_67344": "LEGACY_FIELD6_VALUE2_NOT_TRANSFERABLE_TO_MII_FIELD17"
+  },
+  "gates": {
+    "four_mii_sha_gzip_schema_isin": "PASS_REUSED",
+    "four_file_population_receipts": "UNKNOWN_4_OF_4",
+    "PrtdToTrad": "UNKNOWN_NOT_ESTABLISHED",
+    "MII_DelFlg": "UNKNOWN",
+    "INE551C01044_19NOV": "PIT_BLOCKED",
+    "INE551C01044_20NOV": "SYMBOL_SERIES_CONCORDANCE_PASS_REUSED_NOT_PIT",
+    "INE467D01017": "EQ_BE_NOT_EQUIVALENT",
+    "accepted_pit_rows": 0,
+    "minimum_cohort_pit": "BLOCKED",
+    "G0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "safeguards": {
+    "new_nse_download": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "raw_file_reprocessing": false,
+    "rehash": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "production_edit": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "separate_gcr": "UNCHANGED"
+  },
+  "decision": "PART38_OFFICIAL_CIRCULAR_CHAIN_REVIEWED__56654_SECONDARY_COPY_DISCOVERY_ONLY__NO_FIELD_VALUE_CODEBOOK_ESTABLISHED__MII_PRDTTOTRAD_AND_DELFLG_UNKNOWN__FOUR_RECEIPTS_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST"
+}
