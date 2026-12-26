@@ -1,0 +1,4 @@
+cohort,count,retained_evidence_result,identity_or_PIT_acceptance,next_gate
+dual_anchor_equity_candidates,20,"20-Nov MII EQ and 22-Nov Equity-L new-symbol ISIN anchors agree; no date-wise old-symbol ISIN evidence located in reviewed retained files","BLOCKED_NOT_ESTABLISHED","Dated old/new ISIN evidence and PIT active/eligible evidence"
+ETF_MII_only_candidates,17,"20-Nov MII EQ anchor only; 22-Nov Equity-L absent/out-of-scope; no receipt-backed variant identity located","UNKNOWN_BLOCKED","Exact MII variant receipt/index and date-wise PIT evidence"
+unresolved_or_unmapped,6,"No direct verified rename/ISIN anchor in retained Part-35 audit","UNKNOWN","Official dated identity evidence; no guessed mapping"
