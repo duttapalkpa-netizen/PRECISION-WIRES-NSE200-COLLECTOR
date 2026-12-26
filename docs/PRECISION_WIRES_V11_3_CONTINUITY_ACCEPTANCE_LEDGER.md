@@ -6211,3 +6211,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - The initial QA file creation acknowledgement did not result in a retrievable file at the expected path. Re-created the QA artifact and verified its exact branch path by GitHub read-back.
 - Final QA artifact commit: `6376246149de201f411a2d9924e5368695c01a13`; blob SHA-1: `daa32125b9c83a056a3e60d3db619a72276ba4f2`. This verified commit supersedes the initially reported QA commit identifier `2065814c1d599933ca7e0f718b51df97ac9b4967`.
 - Report read-back blob SHA-1: `8d3fce1c4bf5e4a49325f0d75c0e2b0290100f00`. Ledger Part-89 entry remains as recorded above; this addendum makes QA provenance explicit.
+
+
+## Research Verification 109 — Part-15 (26-Dec-2026): MII inventory-family and minimum-cohort stopline
+- Mandatory preflight: current main Master Ledger read-back blob SHA-1 `2676e3da527b4c8d088d22f8a2ab5125b7ffd5d4`; latest preflight main commit `c48b3ab81c067ce033d8f1fc3ea93dae88d3de1e`. Prior PASS work reused; no raw-data tests repeated.
+- Reconciled the two distinct inventories without combining denominators: Part-23 broader raw-session inventory 198/200 (missing 2026-02-01 and 2026-11-08); Part-86 MII-specific inventory 52 archive-member + 3 prior-direct + 145 missing = 200. The MII arithmetic/register consistency is PASS only within its own scope.
+- Part-89 QA explicitly says the artifact families may differ and no row-level artifact-family × date crosswalk was found. Global raw-session completeness remains UNKNOWN; no silent union or denominator substitution.
+- MII inventory: 52 archive-member dates have CRC evidence but variant receipts missing; 3 prior-direct dates have recorded SHA but incomplete byte-count/receipt/vintage/fresh-rehash evidence; 145 missing dates have no bytes, SHA, gzip test or receipt. 19-Nov-2026 remains missing; 20-Nov prior SHA is reused, not rehashed.
+- Minimum cohort anchors reused only: SHUKRAMED ISIN INE551C01044 and BRAHMVIRAT ISIN INE467D01017. Exact date-aligned MII rows are not verified; PIT accepted rows 0; historical per-session ISIN accepted 0; complete PIT Decision Ledger NOT_BUILT/BLOCKED.
+- G0 remains BLOCKED_NOT_ESTABLISHED. No institutional application, external contact, NSE download, endpoint probe, raw processing, simulation, backtest, workflow dispatch, production change, merge or spend. ₹0.
+- Report: `docs/RESEARCH_VERIFICATION_109_PART15_MII_INVENTORY_FAMILY_AND_MINIMUM_COHORT_STOPLINE_20261226.md`; commit `48a9b8126c122e22e7dca77dad0e70910f0263e3`.
+- QA: `qa/results/part15_mii_inventory_family_and_minimum_cohort_stopline_20261226.json`; commit `b8bf6f1f6d4609c0fdbd0fa50a9839be6e1dd011`.
+- Decision: `PART15_LEDGER_PREFLIGHT_PASS__MII_INVENTORY_ARITHMETIC_PASS_WITHIN_SCOPE__RAW_SESSION_FAMILY_CROSSWALK_UNKNOWN__PIT_ISIN_G0_BLOCKED__NO_BACKTEST`.
+- Invariants unchanged: Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and GCR. UNKNOWN is neither PASS nor FAIL.
