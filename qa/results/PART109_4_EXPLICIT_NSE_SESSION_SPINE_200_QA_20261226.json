@@ -1,0 +1,87 @@
+{
+  "part": "109/4",
+  "date": "2026-12-26",
+  "branch": "research/part109-3-explicit-session-spine-fix-20261226",
+  "test_execution": {
+    "method": "isolated local Python unittest harness; GitHub-read-back test module and local mirror of GitHub-read-back research-only builder",
+    "existing_test_methods": 14,
+    "calendar_binding_integration_tests": 4,
+    "total_tests": 18,
+    "passed": 18,
+    "failures": 0,
+    "errors": 0,
+    "duration_seconds": 0.147,
+    "github_actions_ci": "NOT_RUN",
+    "full_repository_checkout": "NOT_RUN",
+    "test_file_blob_sha1": "c1ba6d7d9a507cc3961c4cdd8610dede9dbb04ff",
+    "builder_file_blob_sha1": "5a6d055a26ebf96be2faeb1a88c8b989911ed649"
+  },
+  "calendar": {
+    "source_file": "NIFTY50_calendar_reconciliation_2026-01-21_to_2026-12-09(2).csv",
+    "source_bytes": 34057,
+    "source_sha256": "ad08b0791fae7169b6210844351ccb3913a3ec4778d6e10fc5ffb4c381998f7e",
+    "source_rows": 323,
+    "range_start": "2026-02-01",
+    "range_end": "2026-11-20",
+    "expected_sessions": 200,
+    "unique_sessions": 200,
+    "strictly_ascending": true,
+    "special_weekend_sessions": [
+      "2026-02-01",
+      "2026-11-08"
+    ],
+    "official_weekday_holidays_excluded": [
+      "2026-03-03",
+      "2026-03-26",
+      "2026-03-31",
+      "2026-04-03",
+      "2026-04-14",
+      "2026-05-01",
+      "2026-05-28",
+      "2026-06-26",
+      "2026-09-14",
+      "2026-10-02",
+      "2026-10-20",
+      "2026-11-10"
+    ],
+    "primary_evidence": [
+      "NSE/CMTR/71775 dated 2025-12-12",
+      "NSE/CMTR/72349 dated 2026-01-16",
+      "NSE/CMTR/76941 dated 2026-10-19"
+    ],
+    "calendar_classification": "retained secondary NIFTY50 index-observation reconciliation cross-checked against official NSE circulars; not an NSE-issued raw security calendar file",
+    "security_data_boundary": "calendar observation presence does not prove stock bhavcopy or MII file availability"
+  },
+  "derived_session_spine": {
+    "path": "data/research/PART109_4_EXPLICIT_NSE_SESSION_SPINE_200_20260201_20261120.csv",
+    "bytes": 30832,
+    "sha256": "2def8cde7a3ddf356028fb46e262ce94a1f932ec1c2a1256e400568ccb5e697c"
+  },
+  "calendar_qa_json": {
+    "path": "qa/results/PART109_4_EXPLICIT_NSE_SESSION_SPINE_200_QA_20261226.json",
+    "bytes": 1276,
+    "sha256": "93827c0aae7a61d4127db4780563ab9423a85637edb3afcc2e9e50d1ac27358f"
+  },
+  "acceptance": {
+    "label_builder_regression": "PASS_18_OF_18_LOCAL_HARNESS",
+    "calendar_spine_structure": "PASS_200_UNIQUE_ASCENDING_EXPECTED_SESSIONS",
+    "github_actions_ci": "NOT_RUN",
+    "raw_security_bhavcopy_completeness": "NOT_ESTABLISHED",
+    "mii_variant_pit_isin": "BLOCKED_OR_UNKNOWN",
+    "matured_h1_h3_h5": "NOT_VALIDATED",
+    "fixed_rolling_backtest": "NOT_READY_BLOCKED",
+    "target_capture_2_to_20_percent": "NOT_VALIDATED",
+    "final_acceptance": "BLOCKED"
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "+1_PRESSURE_FADE": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "CORE_672": "UNCHANGED",
+    "GCR": "UNCHANGED",
+    "spend_inr": 0,
+    "synthetic_market_data": false,
+    "new_nse_acquisition": false
+  }
+}
