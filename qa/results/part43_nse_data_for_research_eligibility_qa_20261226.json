@@ -1,0 +1,89 @@
+{
+  "part": "109/43",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "preflight": {
+    "pre_part43_head": "8cdc1760f93bd0a81a6729a67bc3bbfc6cbeee0a",
+    "ledger_blob": "352944f3692695a9d48c0e4ef3d23d37042f4e3a",
+    "part42_report_blob": "9bc60d8f4a98d84c23598fb696500a1f90f280e3",
+    "part42_qa_blob": "953c794fa7024218ecff37906aefe6c841bc5079",
+    "read_back": true
+  },
+  "official_nse_data_for_research": {
+    "url": "https://www.nse.in/static/research/initiatives-data-for-research",
+    "page_title": "Data for Research",
+    "updated": "2026-11-04",
+    "academic_noncommercial_only": true,
+    "request_form_available": true,
+    "submission_route_described": true,
+    "status": "NEW_PASS"
+  },
+  "official_marketlens_disclaimer": {
+    "url": "https://marketlens.nseindia.in/disclaimer",
+    "research_data_restricted_to": [
+      "accredited academic institutions",
+      "recognized research organizations",
+      "think tanks"
+    ],
+    "possible_nda_and_periodic_reports": true,
+    "status": "NEW_PASS"
+  },
+  "project_eligibility": {
+    "institutional_eligibility_evidenced": false,
+    "project_approval_evidenced": false,
+    "relevant_agreement_evidenced": false,
+    "undertaking_evidenced": false,
+    "nda_evidenced": false,
+    "confidentiality_declaration_evidenced": false,
+    "status": "BLOCKED_NOT_ESTABLISHED"
+  },
+  "user_constraint": {
+    "institutional_application": false,
+    "outbound_contact": false,
+    "route_pursued": false
+  },
+  "minimum_cohort": {
+    "INE551C01044_19NOV": "PIT_BLOCKED",
+    "INE551C01044_20NOV": "SYMBOL_SERIES_CONCORDANCE_PASS_REUSED_NOT_PIT",
+    "INE467D01017": "EQ_BE_NOT_EQUIVALENT",
+    "PrtdToTrad_3": "OFFICIALLY_DOCUMENTED_BSE_LISTED_PASS_REUSED",
+    "PrtdToTrad_0_1_2": "UNKNOWN",
+    "MII_DelFlg": "UNKNOWN",
+    "four_file_population_receipts": "UNKNOWN_4_OF_4",
+    "accepted_pit_rows": 0,
+    "G0": "BLOCKED",
+    "backtest": "NOT_RUN"
+  },
+  "reused_integrity": {
+    "four_file_byte_metadata": "PASS_REUSED_PART40",
+    "four_file_sha256_gzip_schema_internal_isin": "PASS_REUSED_PART33"
+  },
+  "safeguards": {
+    "new_nse_download": false,
+    "scraping": false,
+    "automated_collection": false,
+    "endpoint_probing": false,
+    "raw_content_inspection": false,
+    "raw_content_reprocessing": false,
+    "rehash": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "production_edit": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "separate_gcr": "UNCHANGED"
+  },
+  "decision": "PART43_OFFICIAL_NSE_DATA_FOR_RESEARCH_ROUTE_CONFIRMED__ACCESS_LIMITED_TO_ACADEMIC_NONCOMMERCIAL_RESEARCH__PROJECT_ELIGIBILITY_NOT_ESTABLISHED__USER_EXCLUDED_INSTITUTIONAL_APPLICATION__PIT_G0_BLOCKED__NO_BACKTEST"
+}
