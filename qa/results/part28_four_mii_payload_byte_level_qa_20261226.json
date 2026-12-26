@@ -1,0 +1,149 @@
+{
+  "part": "109/28",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "decision": "PART28_FOUR_RETAINED_MII_BYTES_DIRECTLY_REHASHED__GZIP_SCHEMA_COMPOSITE_KEY_ISIN_QA_PASS_4_OF_4__BSE_EXCLUSIVE_SCREENSHOT_HASHES_MATCH_VARIANT02_BYTES__NSE_ONLY_VARIANT01_POPULATION_BINDING_NOT_OFFICIALLY_RECEIPTED__MINIMUM_COHORT_IDENTITY_PRESENCE_PASS__PIT_BLOCKED__NO_BACKTEST",
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "visibility": "public",
+    "branch": "main",
+    "latest_commit_before_part28": "3a5fb06b3029bfd642077c135a891d956388ea4c",
+    "ledger_blob_sha1_before_part28": "1fd1e2490247a3689f501572df2e2a48d2dcab98"
+  },
+  "source_objects": [
+    {
+      "date": "2026-11-19",
+      "variant": "01",
+      "path": "/PRECISION-WIRES/Raw NSE/Security Master/NSE_CM_Security_Master_2026-11-19_Variant-01.csv.gz",
+      "bytes": 1284829,
+      "sha256": "75fecd1c851bbfc6a742b0df8578ca80d5055588614338d064629a16ab5d5136",
+      "gzip": "PASS",
+      "decompressed_bytes": 11546979,
+      "rows": 38487,
+      "columns": 120,
+      "duplicate_composite_keys": 0,
+      "blank_isin": 0,
+      "unique_isin": 16949
+    },
+    {
+      "date": "2026-11-19",
+      "variant": "02",
+      "path": "/PRECISION-WIRES/Raw NSE/Security Master/NSE_CM_Security_Master_2026-11-19_Variant-02.csv.gz",
+      "bytes": 1563770,
+      "sha256": "d2506ad45a6026b854e44c6b934e3d7838082efcbcecd70b9119326c7c895def",
+      "gzip": "PASS",
+      "decompressed_bytes": 14284799,
+      "rows": 48144,
+      "columns": 120,
+      "duplicate_composite_keys": 0,
+      "blank_isin": 0,
+      "unique_isin": 19283
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "01",
+      "path": "/PRECISION-WIRES/Raw NSE/Security Master/NSE_CM_Security_Master_2026-11-20_Variant-01.csv.gz",
+      "bytes": 1284571,
+      "sha256": "1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d",
+      "gzip": "PASS",
+      "decompressed_bytes": 11549320,
+      "rows": 38495,
+      "columns": 120,
+      "duplicate_composite_keys": 0,
+      "blank_isin": 0,
+      "unique_isin": 16956
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "02",
+      "path": "/PRECISION-WIRES/Raw NSE/Security Master/NSE_CM_Security_Master_2026-11-20_Variant-02.csv.gz",
+      "bytes": 1564844,
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "gzip": "PASS",
+      "decompressed_bytes": 14287461,
+      "rows": 48153,
+      "columns": 120,
+      "duplicate_composite_keys": 0,
+      "blank_isin": 0,
+      "unique_isin": 19290
+    }
+  ],
+  "cohort": [
+    {
+      "symbol": "SHUKRAMED",
+      "isin": "INE551C01044",
+      "eq_isin_presence": "PASS_4_OF_4",
+      "series_all_files": [
+        "BE",
+        "BL",
+        "EQ",
+        "IQ",
+        "RL"
+      ],
+      "eq_prtdtotrad": "0",
+      "eq_delflg": "N",
+      "field_semantics": "UNKNOWN",
+      "pit": "BLOCKED"
+    },
+    {
+      "symbol": "BRAHMVIRAT",
+      "isin": "INE467D01017",
+      "eq_isin_presence": "PASS_4_OF_4",
+      "series_all_files": [
+        "BE",
+        "BL",
+        "EQ",
+        "IQ",
+        "RL"
+      ],
+      "eq_prtdtotrad": "1",
+      "eq_delflg": "N",
+      "field_semantics": "UNKNOWN",
+      "pit": "BLOCKED"
+    }
+  ],
+  "population_binding": {
+    "variant02": "BSE_EXCLUSIVE_SCREENSHOT_FILENAME_AND_DISPLAYED_SHA_MATCHES_RAW_BYTES_BOTH_DATES",
+    "variant01": "NSE_ONLY_SCREENSHOT_NAMES_EXIST_BUT_NO_SCREENSHOT_HASH_OR_NSE_RECEIPT_BINDS_RAW_BYTES",
+    "official_receipt_all_four": "UNKNOWN",
+    "do_not_infer_variant01_by_elimination": true
+  },
+  "gates": {
+    "four_raw_file_sha256": "PASS",
+    "four_gzip": "PASS",
+    "four_schema_120_columns": "PASS",
+    "four_composite_key_uniqueness": "PASS",
+    "four_nonblank_isin": "PASS",
+    "minimum_cohort_eq_isin_presence": "PASS_4_OF_4",
+    "per_file_official_population_receipt": "UNKNOWN",
+    "shukramed_cross_family_symbol_date": "UNKNOWN",
+    "brahmvirat_cross_family_series": "UNKNOWN",
+    "mii_prtdtotrad_semantics": "UNKNOWN",
+    "mii_delflg_semantics": "UNKNOWN",
+    "minimum_cohort_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_per_session_isin_accepted": 0,
+    "g0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "controls": {
+    "nse_download": false,
+    "raw_files_modified": false,
+    "raw_file_bytes_tested": true,
+    "scraping": false,
+    "endpoint_probing": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "simulation": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0,
+    "production_selector_unchanged": true,
+    "engines_a_to_e_unchanged": true,
+    "core_672_unchanged": true,
+    "gcr_separate": true,
+    "unknown_is_not_pass": true
+  }
+}
