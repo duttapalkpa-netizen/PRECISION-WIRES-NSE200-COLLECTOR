@@ -1,0 +1,50 @@
+{
+  "part": "Research Verification 109 / Part-1",
+  "date": "2026-12-26",
+  "preflight_ledger_blob_sha1": "2676e3da527b4c8d088d22f8a2ab5125b7ffd5d4",
+  "preflight_head": "c48b3ab81c067ce033d8f1fc3ea93dae88d3de1e",
+  "source_route_identification": {
+    "official_nse_ohlcv": "PASS_ROUTE_ONLY",
+    "official_cm_mii_security_file": "PASS_ROUTE_ONLY"
+  },
+  "eligibility": {
+    "individual_trading_oriented_use": "BLOCKED_NOT_ESTABLISHED",
+    "zero_cost_usable_historical_ohlcv_and_pit": "NOT_ESTABLISHED",
+    "automated_collection": "NOT_PERMITTED_ON_PUBLIC_WEBSITE_ROUTE",
+    "raw_data_redistribution": "NOT_PERMITTED_DO_NOT_UPLOAD",
+    "pit_status_semantics": "UNKNOWN"
+  },
+  "operations": {
+    "external_contact": false,
+    "application": false,
+    "nse_login": false,
+    "nse_download": false,
+    "endpoint_probe": false,
+    "raw_processing": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "acceptance": {
+    "ledger_preflight": "PASS",
+    "route_identification": "PASS_ROUTE_ONLY",
+    "source_eligibility": "BLOCKED_NOT_ESTABLISHED",
+    "raw_sha256": "NOT_RUN",
+    "pit_membership": "BLOCKED",
+    "sessionwise_isin": "BLOCKED",
+    "fixed_rolling_backtest": "NOT_VALIDATED",
+    "matured_h1_h3_h5": "NOT_VALIDATED",
+    "capture_2pct_to_20pct": "NOT_VALIDATED"
+  },
+  "invariants": {
+    "production_selector_unchanged": true,
+    "engines_a_to_e_unchanged": true,
+    "core_672_unchanged": true,
+    "ipo_plx_v2_unchanged": true,
+    "gcr_separate": true,
+    "unknown_is_pass": false
+  },
+  "decision": "PART109_1_PUBLIC_ROUTES_IDENTIFIED_BUT_INDIVIDUAL_TRADING_RESEARCH_USE_NOT_ESTABLISHED__NO_ACQUISITION"
+}
