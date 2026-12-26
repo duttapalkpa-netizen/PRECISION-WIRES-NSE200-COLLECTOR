@@ -1,0 +1,193 @@
+{
+  "part": "Research Verification 109 / Part-25",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "preflight": {
+    "visibility": "public",
+    "default_branch": "main",
+    "latest_commit_before_part25": "8876e5533a0b436c21958923573b003049fb81af",
+    "master_ledger_blob_sha1_before_part25": "5e25522dbf113d5e017d180e028d523c88b3d411"
+  },
+  "reused_artifacts": {
+    "part16_report_blob_sha1": "3a1a72ddf140210bbf2be9fc1f80002d4ae2b456",
+    "part16_qa_blob_sha1": "addaebf869039f4d3e8c0e5749c5ee270d91ec49",
+    "part22_report_blob_sha1": "c5f0caa6bb54e0318cb480a775694a63aca8a18b",
+    "part22_qa_blob_sha1": "1f63cc4d4d907a237453c2ec05bb606f95af5026",
+    "part23_report_blob_sha1": "c21f8f8c2824e378b5b99fdb19500e562153f079",
+    "part23_qa_blob_sha1": "c5d624526773f7e69c5ce24d7b47330ffa1cd579",
+    "part108_part24_report_blob_sha1": "043f809b66262aed89d643407fd627354a0d5fef",
+    "part108_part24_qa_blob_sha1": "e618e7e665c29acda60ad791719f4ff676660bc2"
+  },
+  "payloads": [
+    {
+      "date": "2026-11-19",
+      "variant": "smaller_empirical",
+      "bytes": 1284829,
+      "rows": 38487,
+      "sha256": "75fecd1c851bbfc6a742b0df8578ca80d5055588614338d064629a16ab5d5136",
+      "integrity": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-19",
+      "variant": "larger_empirical",
+      "bytes": 1563770,
+      "rows": 48144,
+      "sha256": "d2506ad45a6026b854e44c6b934e3d7838082efcbcecd70b9119326c7c895def",
+      "integrity": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "smaller_empirical",
+      "bytes": 1284571,
+      "rows": 38495,
+      "sha256": "1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d",
+      "integrity": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "larger_empirical",
+      "bytes": 1564844,
+      "rows": 48153,
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "integrity": "PASS_REUSED"
+    }
+  ],
+  "cohort": [
+    {
+      "symbol": "SHUKRAMED",
+      "isin": "INE551C01044",
+      "eq_isin_presence": "PASS_REUSED_4_OF_4",
+      "pit_admission": "BLOCKED"
+    },
+    {
+      "symbol": "BRAHMVIRAT",
+      "isin": "INE467D01017",
+      "eq_isin_presence": "PASS_REUSED_4_OF_4",
+      "pit_admission": "BLOCKED",
+      "be_eq_coercion": false
+    }
+  ],
+  "evidence_cells": [
+    {
+      "date": "2026-11-19",
+      "payload_variant": "smaller_empirical",
+      "symbol": "SHUKRAMED",
+      "isin": "INE551C01044",
+      "mii_eq_isin_presence": "PASS_REUSED",
+      "official_population_receipt": "UNKNOWN",
+      "date_series_crosswalk": "UNKNOWN_CM_SYMBOL_PRE_EFFECTIVE_SHUKRAPHAR",
+      "pit_admission": "BLOCKED"
+    },
+    {
+      "date": "2026-11-19",
+      "payload_variant": "smaller_empirical",
+      "symbol": "BRAHMVIRAT",
+      "isin": "INE467D01017",
+      "mii_eq_isin_presence": "PASS_REUSED",
+      "official_population_receipt": "UNKNOWN",
+      "date_series_crosswalk": "UNKNOWN_CM_SERIES_BE_VS_MII_EQ",
+      "pit_admission": "BLOCKED"
+    },
+    {
+      "date": "2026-11-19",
+      "payload_variant": "larger_empirical",
+      "symbol": "SHUKRAMED",
+      "isin": "INE551C01044",
+      "mii_eq_isin_presence": "PASS_REUSED",
+      "official_population_receipt": "UNKNOWN",
+      "date_series_crosswalk": "UNKNOWN_CM_SYMBOL_PRE_EFFECTIVE_SHUKRAPHAR",
+      "pit_admission": "BLOCKED"
+    },
+    {
+      "date": "2026-11-19",
+      "payload_variant": "larger_empirical",
+      "symbol": "BRAHMVIRAT",
+      "isin": "INE467D01017",
+      "mii_eq_isin_presence": "PASS_REUSED",
+      "official_population_receipt": "UNKNOWN",
+      "date_series_crosswalk": "UNKNOWN_CM_SERIES_BE_VS_MII_EQ",
+      "pit_admission": "BLOCKED"
+    },
+    {
+      "date": "2026-11-20",
+      "payload_variant": "smaller_empirical",
+      "symbol": "SHUKRAMED",
+      "isin": "INE551C01044",
+      "mii_eq_isin_presence": "PASS_REUSED",
+      "official_population_receipt": "UNKNOWN",
+      "date_series_crosswalk": "CM_EQ_ISIN_ANCHOR_PASS_POPULATION_UNRESOLVED",
+      "pit_admission": "BLOCKED"
+    },
+    {
+      "date": "2026-11-20",
+      "payload_variant": "smaller_empirical",
+      "symbol": "BRAHMVIRAT",
+      "isin": "INE467D01017",
+      "mii_eq_isin_presence": "PASS_REUSED",
+      "official_population_receipt": "UNKNOWN",
+      "date_series_crosswalk": "UNKNOWN_CM_SERIES_BE_VS_MII_EQ",
+      "pit_admission": "BLOCKED"
+    },
+    {
+      "date": "2026-11-20",
+      "payload_variant": "larger_empirical",
+      "symbol": "SHUKRAMED",
+      "isin": "INE551C01044",
+      "mii_eq_isin_presence": "PASS_REUSED",
+      "official_population_receipt": "UNKNOWN",
+      "date_series_crosswalk": "CM_EQ_ISIN_ANCHOR_PASS_POPULATION_UNRESOLVED",
+      "pit_admission": "BLOCKED"
+    },
+    {
+      "date": "2026-11-20",
+      "payload_variant": "larger_empirical",
+      "symbol": "BRAHMVIRAT",
+      "isin": "INE467D01017",
+      "mii_eq_isin_presence": "PASS_REUSED",
+      "official_population_receipt": "UNKNOWN",
+      "date_series_crosswalk": "UNKNOWN_CM_SERIES_BE_VS_MII_EQ",
+      "pit_admission": "BLOCKED"
+    }
+  ],
+  "gates": {
+    "ledger_preflight": "PASS",
+    "eight_cell_evidence_register": "PASS",
+    "prior_payload_sha256_integrity": "PASS_REUSED_NOT_RECOMPUTED",
+    "mii_eq_isin_tuple_presence": "PASS_REUSED_4_OF_4_PER_ANCHOR",
+    "official_population_receipts": "UNKNOWN",
+    "shukramed_2026_11_19_cross_family_symbol_reconciliation": "UNKNOWN",
+    "brahmvirat_mii_vs_cm_series": "UNKNOWN",
+    "mii_prtdtotrad_0_1": "UNKNOWN",
+    "mii_delflg_y_n": "UNKNOWN",
+    "minimum_cohort_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_per_session_isin_accepted": 0,
+    "g0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "controls": {
+    "raw_download": false,
+    "raw_reprocessing": false,
+    "rehash": false,
+    "scraping": false,
+    "automated_collection": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "simulation": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_edit": false,
+    "merge": false,
+    "spend_inr": 0,
+    "production_selector_unchanged": true,
+    "ranking_score_unchanged": true,
+    "pressure_fade_unchanged": true,
+    "engines_a_e_unchanged": true,
+    "core_672_56x12_unchanged": true,
+    "gcr_separate": true,
+    "unknown_is_not_pass": true
+  },
+  "decision": "PART25_MINIMUM_COHORT_EVIDENCE_LEDGER_CONSTRUCTED__FOUR_MII_PAYLOAD_HASHES_AND_EQ_IDENTITY_PRESENCE_REUSED_PASS__OFFICIAL_POPULATION_PROVENANCE_UNKNOWN__DATE_SERIES_CROSSWALK_UNRESOLVED__PIT_BLOCKED__NO_BACKTEST"
+}
