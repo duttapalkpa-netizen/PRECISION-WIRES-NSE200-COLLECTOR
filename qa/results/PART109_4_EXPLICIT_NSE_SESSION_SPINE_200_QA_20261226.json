@@ -54,13 +54,8 @@
   },
   "derived_session_spine": {
     "path": "data/research/PART109_4_EXPLICIT_NSE_SESSION_SPINE_200_20260201_20261120.csv",
-    "bytes": 30832,
-    "sha256": "2def8cde7a3ddf356028fb46e262ce94a1f932ec1c2a1256e400568ccb5e697c"
-  },
-  "calendar_qa_json": {
-    "path": "qa/results/PART109_4_EXPLICIT_NSE_SESSION_SPINE_200_QA_20261226.json",
-    "bytes": 1276,
-    "sha256": "93827c0aae7a61d4127db4780563ab9423a85637edb3afcc2e9e50d1ac27358f"
+    "bytes": 30631,
+    "sha256": "77046ef4ca93723f60d12713277776cd9c6391cc5fc84df67b8edec1e3e532ce"
   },
   "acceptance": {
     "label_builder_regression": "PASS_18_OF_18_LOCAL_HARNESS",
