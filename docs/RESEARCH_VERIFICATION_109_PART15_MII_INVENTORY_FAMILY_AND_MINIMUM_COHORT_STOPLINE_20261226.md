@@ -71,3 +71,13 @@ The prior record does not establish a project-specific lawful basis for downstre
 ₹0. No paid APIs, no external contact, no institutional-permission route, no synthetic data, no guessed mapping, no fabricated timestamps, no forward-fill, no look-ahead, no unsupported source promotion. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 
 **Final decision:** This part closes the inventory-family interpretation only. It does not accept new raw NSE data, PIT membership, ISIN continuity, backtest results or performance metrics.
+
+
+### Part-16 correction addendum — 19-Nov payload existence vs PIT admission (26-Dec-2026)
+- The earlier phrase “19-Nov-2026 remains missing” is superseded and must not be read as “no physical bytes exist.”
+- Part-91 already records four 19/20-Nov date-by-empirical-variant MII payloads with prior GZIP, 120-column schema, composite-key and identity QA PASS. Part-98 establishes that the exact NSE All Reports population label for each retained file is UNKNOWN because original per-file receipts/response metadata were not retained.
+- Correct 19-Nov disposition: raw payloads FOUND; integrity/schema QA PASS (reused); official population provenance UNKNOWN; date-by-population PIT admission BLOCKED.
+- Accordingly, the 145-date MII register should be described as 145 unresolved/unaccepted register dates. The evidence does not support the claim that all 145 are physically absent; 19-Nov is a confirmed counterexample.
+- Do not change the 52 + 3 + 145 register arithmetic, promote any PIT row, or assign smaller/larger variants to official report labels from size/row count/status distribution. The family/date/label crosswalk remains UNKNOWN.
+- Superseding report: `docs/RESEARCH_VERIFICATION_109_PART16_MII_PAYLOAD_EXISTENCE_VS_ADMISSION_RECONCILIATION_20261226.md`; commit `fdfeea000100d7a55a8b48b2d6018e301294fe25`.
+- Superseding QA: `qa/results/part16_mii_payload_existence_vs_admission_reconciliation_20261226.json`; commit `dd9313575fd43d448fe42ea20feab439384e5c2b`.
