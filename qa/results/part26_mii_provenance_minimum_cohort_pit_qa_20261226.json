@@ -1,0 +1,115 @@
+{
+  "part": "109/26",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "decision": "PART26_LEDGER_PREFLIGHT_PASS__PART91_RAW_PAYLOAD_EXISTENCE_RECONFIRMED__OFFICIAL_MII_DUAL_POPULATION_AND_COMPRESSED_DISSEMINATION_CHAIN_CONFIRMED__PER_FILE_RECEIPTS_AND_MII_FIELD_CODEBOOK_UNRESOLVED__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST",
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "visibility": "public",
+    "default_branch": "main",
+    "latest_main_commit_before_part26": "7086ab3f0d69726eeb0ed07c5276788ced784597",
+    "ledger_blob_sha1_before_part26": "84dc08c3292998dcd46c74e68afea24a35254b2b"
+  },
+  "reused_passes": [
+    "Part-91 four-payload gzip/schema/composite-key QA",
+    "Part-91 four payload SHA-256 values",
+    "Part-91 two anchor EQ+ISIN presence",
+    "Part-98 dual population labels",
+    "Part-109/16 physical-existence correction",
+    "Part-109/22 cross-family reconciliation"
+  ],
+  "payloads": [
+    {
+      "date": "2026-11-19",
+      "variant": "smaller_empirical",
+      "bytes": 1284829,
+      "rows": 38487,
+      "sha256": "75fecd1c851bbfc6a742b0df8578ca80d5055588614338d064629a16ab5d5136",
+      "status": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-19",
+      "variant": "larger_empirical",
+      "bytes": 1563770,
+      "rows": 48144,
+      "sha256": "d2506ad45a6026b854e44c6b934e3d7838082efcbcecd70b9119326c7c895def",
+      "status": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "smaller_empirical",
+      "bytes": 1284571,
+      "rows": 38495,
+      "sha256": "1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d",
+      "status": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "larger_empirical",
+      "bytes": 1564844,
+      "rows": 48153,
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "status": "PASS_REUSED"
+    }
+  ],
+  "register_correction": {
+    "19-Nov": "payload bytes found in Part-91; old NOT_DOWNLOADED statement superseded for physical existence; population receipt UNKNOWN",
+    "20-Nov": "prior direct hash evidence; receipt/variant unverified"
+  },
+  "official_source_findings": {
+    "MSD60315": "daily All Reports dissemination and generic compressed filename confirmed",
+    "MSD67344": "two distinct MII populations with same basename confirmed",
+    "MSD57416": "compressed MII naming confirmed; no complete field codebook",
+    "MSD55276_56654": "original attachments not recovered in bounded official-source search"
+  },
+  "cohort": [
+    {
+      "symbol": "SHUKRAMED",
+      "isin": "INE551C01044",
+      "mii_eq_isin": "PASS_REUSED_4_OF_4",
+      "cross_family": "UNKNOWN_19NOV_MII_SHUKRAMED_VS_CM_SHUKRAPHAR",
+      "population_receipt": "UNKNOWN",
+      "pit": "BLOCKED"
+    },
+    {
+      "symbol": "BRAHMVIRAT",
+      "isin": "INE467D01017",
+      "mii_eq_isin": "PASS_REUSED_4_OF_4",
+      "cross_family": "UNKNOWN_MII_SERIES_VS_CM_BE",
+      "population_receipt": "UNKNOWN",
+      "pit": "BLOCKED"
+    }
+  ],
+  "gates": {
+    "official_dissemination_route": "PASS_CONFIRMED",
+    "dual_population_labels": "PASS_CONFIRMED",
+    "per_payload_population_receipts": "UNKNOWN",
+    "prtdtotrad_0_1": "UNKNOWN",
+    "delflg_y_n": "UNKNOWN",
+    "minimum_cohort_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_per_session_isin_accepted": 0,
+    "g0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "controls": {
+    "nse_download": false,
+    "raw_processing": false,
+    "sha256_recomputed": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "simulation": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0,
+    "production_selector_unchanged": true,
+    "engines_a_to_e_unchanged": true,
+    "core_672_unchanged": true,
+    "gcr_separate": true,
+    "unknown_is_not_pass": true
+  }
+}
