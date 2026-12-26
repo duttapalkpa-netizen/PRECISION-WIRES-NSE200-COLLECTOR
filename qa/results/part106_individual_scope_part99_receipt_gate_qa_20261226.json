@@ -1,0 +1,111 @@
+{
+  "part": "Research Verification 108 Part-106",
+  "date": "2026-12-26",
+  "branch": "audit/part104-annexure-retrieval-boundary",
+  "base_commit": "f214b5bba7b2dfcb01307cb5a43bbfe930d9ce5f",
+  "base_ledger_blob_sha1": "83f34b4829e4824face28126980a917372bc2af8",
+  "preflight": {
+    "part105_read": true,
+    "part99_chain_reused": true,
+    "part98_dual_label_reused": true,
+    "part100_consolidated_circular_reused": true,
+    "part97_field17_reused": true,
+    "no_raw_payload_reparse": true,
+    "no_hash_recompute": true,
+    "no_identity_join": true
+  },
+  "checks": [
+    {
+      "check": "Part91_exact_download_receipts",
+      "status": "NOT_FOUND",
+      "evidence": "Library semantic search did not surface per-file browser/download receipts or response metadata."
+    },
+    {
+      "check": "Part91_payload_population_binding",
+      "status": "UNKNOWN",
+      "evidence": "Do not infer from shared basename, file size or row count."
+    },
+    {
+      "check": "MSD55276_MSD56654_original_annexures",
+      "status": "NOT_RECOVERED",
+      "evidence": "No original attachment bytes or MII Security Master codebook surfaced."
+    },
+    {
+      "check": "145_MII_missing_register",
+      "status": "BLOCKED_PERMISSION_NOT_ESTABLISHED",
+      "rows": 145,
+      "raw_bytes": 0,
+      "receipts": 0,
+      "hashes": 0,
+      "register_sha256": "b4b302d0d8d5bda48ce0f6f39b5564459f5d329778140ee5c0fe013ea08e92bf"
+    },
+    {
+      "check": "current_NSE_website_terms_simulation",
+      "status": "PROHIBITED_ABSENT_SEPARATE_APPLICABLE_AUTHORIZATION",
+      "source": "https://www.nseindia.in/static/nse-terms-of-use",
+      "updated": "2026-12-15"
+    },
+    {
+      "check": "NSE_Data_for_Research_individual_eligibility",
+      "status": "OUT_OF_SCOPE",
+      "source": "https://www.nse.in/static/research/initiatives-data-for-research",
+      "updated": "2026-11-04",
+      "reason": "Research access limited to individuals from accredited academic institutions, recognized research organizations and think tanks; user is an independent individual."
+    },
+    {
+      "check": "NSE_application_route",
+      "status": "REMOVED_FROM_PLAN",
+      "external_contact": false,
+      "application_sent": false
+    },
+    {
+      "check": "MII_DelFlg",
+      "status": "UNKNOWN"
+    },
+    {
+      "check": "MII_PrtdToTrad_0_1",
+      "status": "UNKNOWN"
+    },
+    {
+      "check": "MII_PrtdToTrad_2",
+      "status": "PASS_REUSED"
+    },
+    {
+      "check": "full_PIT",
+      "status": "BLOCKED_ZERO_ACCEPTED_ROWS"
+    },
+    {
+      "check": "historical_ISIN_continuity",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "check": "matured_H1_H3_H5",
+      "status": "NOT_VALIDATED"
+    },
+    {
+      "check": "fixed_rolling_backtest",
+      "status": "BLOCKED_NOT_READY"
+    },
+    {
+      "check": "stock_capture_2_to_20",
+      "status": "NOT_VALIDATED"
+    },
+    {
+      "check": "Final_Acceptance",
+      "status": "BLOCKED"
+    }
+  ],
+  "decision": "PART99_RECEIPT_EVIDENCE_NOT_FOUND__INDIVIDUAL_RESEARCH_DATA_ACCESS_ROUTE_OUT_OF_SCOPE__NSE_SIMULATION_USE_PROHIBITED_BY_CURRENT_WEBSITE_TERMS__PIT_AND_BACKTEST_BLOCKED",
+  "constraints": {
+    "spend_inr": 0,
+    "external_contact": false,
+    "application_sent": false,
+    "nse_download": false,
+    "scraping": false,
+    "synthetic_data": false,
+    "production_selector_changed": false,
+    "engines_a_to_e_changed": false,
+    "core672_changed": false,
+    "unknown_is_pass": false
+  }
+}
