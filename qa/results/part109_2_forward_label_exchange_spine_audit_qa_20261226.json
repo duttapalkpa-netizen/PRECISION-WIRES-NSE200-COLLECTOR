@@ -1,0 +1,40 @@
+{
+  "project": "PRECISION-WIRES V11.3",
+  "part": "109/2",
+  "date": "2026-12-26",
+  "priority": 100,
+  "decision": "PART109_2_LABEL_BUILDER_HAS_UNSAFE_PANEL_DERIVED_SESSION_SPINE__NO_METRICS_PROMOTED",
+  "source": {
+    "path": "research/part83_exact_session_forward_labels.py",
+    "blob_sha1": "4d07a7e6f27aa24ebdd6fad8aca2a4410d52f82b"
+  },
+  "tests": {
+    "path": "qa/test_part83_exact_session_forward_labels.py",
+    "blob_sha1": "9519af318f9776cf5874463a1099cac5ac330124",
+    "previously_recorded_pass_count": 9,
+    "rerun_this_part": false
+  },
+  "checks": {
+    "decimal_arithmetic_and_future_only_max": "PASS_SOURCE_REVIEW",
+    "duplicate_key_and_series_guards": "PASS_SOURCE_REVIEW",
+    "single_security_missing_middle_session_censoring": "COVERED_BY_EXISTING_TEST",
+    "whole_date_missing_from_panel_but_present_in_exchange_calendar": "DEFECT_IDENTIFIED_NOT_TESTED",
+    "session_spine_independent_of_panel": "FAIL",
+    "observed_future_sessions_field_semantics": "NEEDS_RENAME_OR_SPLIT",
+    "positive_future_high_validation": "MISSING"
+  },
+  "impact": "Potential false maturity and compressed H+1/H+3/H+5 horizons after a whole-date panel ingestion gap.",
+  "data_status": {
+    "PIT": "BLOCKED",
+    "ISIN_SESSION_CONTINUITY": "BLOCKED",
+    "fixed_rolling_backtest": "NOT_VALIDATED",
+    "matured_H1_H3_H5": "NOT_VALIDATED",
+    "target_capture_2_to_20_percent": "NOT_VALIDATED"
+  },
+  "production_changes": false,
+  "nse_access_or_download": false,
+  "workflow_dispatch": false,
+  "spend_inr": 0,
+  "invariants_unchanged": true,
+  "unknown_is_pass": false
+}
