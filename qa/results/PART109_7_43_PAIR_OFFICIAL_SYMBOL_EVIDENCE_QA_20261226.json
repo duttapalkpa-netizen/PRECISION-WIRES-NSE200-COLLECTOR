@@ -1,0 +1,87 @@
+{
+  "part": "109/7",
+  "date": "2026-12-26",
+  "scope": "offline exact overlap of Part-34 43 unmatched EQ symbol-series pairs with Part-36 retained official symbol-change evidence",
+  "input_gap_pairs": 43,
+  "part36_evidence_rows": 5,
+  "exact_old_symbol_eq_overlap": 5,
+  "direct_source_level_rows": 4,
+  "corroborative_only_rows": 1,
+  "remaining_unmatched_without_part36_record": 38,
+  "records": [
+    {
+      "old_symbol": "ABCOTS",
+      "new_symbol": "ABCIND",
+      "effective_date": "2026-11-02",
+      "source_class": "DIRECT_SOURCE_LEVEL_PASS_ONLY",
+      "current_symbol_isin_anchor": "INE08PH01015",
+      "historical_isin_continuity": "UNKNOWN",
+      "dated_active_membership": "UNKNOWN",
+      "decision": "NO_BACKFILL_NO_PIT_PROMOTION"
+    },
+    {
+      "old_symbol": "AKZOINDIA",
+      "new_symbol": "JSWDULUX",
+      "effective_date": "2026-04-15",
+      "source_class": "DIRECT_SOURCE_LEVEL_PASS_ONLY",
+      "current_symbol_isin_anchor": "INE133A01029",
+      "historical_isin_continuity": "UNKNOWN",
+      "dated_active_membership": "UNKNOWN",
+      "decision": "NO_BACKFILL_NO_PIT_PROMOTION"
+    },
+    {
+      "old_symbol": "ARISINFRA",
+      "new_symbol": "ARIS",
+      "effective_date": "2026-02-09",
+      "source_class": "DIRECT_SOURCE_LEVEL_PASS_ONLY",
+      "current_symbol_isin_anchor": "INE0H9P01028",
+      "historical_isin_continuity": "UNKNOWN",
+      "dated_active_membership": "UNKNOWN",
+      "decision": "NO_BACKFILL_NO_PIT_PROMOTION"
+    },
+    {
+      "old_symbol": "LTIM",
+      "new_symbol": "LTM",
+      "effective_date": "2026-02-27",
+      "source_class": "DIRECT_SOURCE_LEVEL_PASS_ONLY",
+      "current_symbol_isin_anchor": "INE214T01019",
+      "historical_isin_continuity": "UNKNOWN",
+      "dated_active_membership": "UNKNOWN",
+      "decision": "NO_BACKFILL_NO_PIT_PROMOTION"
+    },
+    {
+      "old_symbol": "INFIBEAM",
+      "new_symbol": "CCAVENUE",
+      "effective_date": "2026-02-03",
+      "source_class": "CORROBORATIVE_ONLY",
+      "current_symbol_isin_anchor": "INE483S01038",
+      "historical_isin_continuity": "UNKNOWN",
+      "dated_active_membership": "UNKNOWN",
+      "decision": "NO_BACKFILL_NO_PIT_PROMOTION"
+    }
+  ],
+  "acceptance": {
+    "cross_artifact_overlap": "PASS_5_OF_43_BOUNDED_REGISTER_RECONCILIATION",
+    "direct_source_classification": "PASS_4_ROWS_SOURCE_LEVEL_ONLY",
+    "corroborative_classification": "CORROBORATIVE_ONLY_1",
+    "remaining_38": "UNKNOWN_NOT_RESOLVED",
+    "pit_accepted_rows": 0,
+    "historical_sessionwise_isin_accepted_rows": 0,
+    "mii_variant_population_identity": "UNKNOWN_BLOCKED_52_VARIANTS",
+    "mii_covered_dates": 55,
+    "mii_missing_dates": 145,
+    "rolling_backtest": "NOT_READY_BLOCKED",
+    "matured_H1_H3_H5": "NOT_VALIDATED",
+    "capture_2_to_20_percent": "NOT_VALIDATED",
+    "final_acceptance": "BLOCKED"
+  },
+  "input_part36_csv_sha256": "8c6c1f6fcc56ec7a81cf130fbdaeb66095cf428b16ce538faa25976c4a13808b",
+  "input_part36_csv_bytes": 1711,
+  "constraints": {
+    "new_nse_acquisition": false,
+    "outbound_contact": false,
+    "paid_api": false,
+    "spend_inr": 0,
+    "production_changes": false
+  }
+}
