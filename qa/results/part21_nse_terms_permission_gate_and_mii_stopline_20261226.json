@@ -1,0 +1,76 @@
+{
+  "part": "109/21",
+  "date": "2026-12-26",
+  "preflight": {
+    "ledger_blob_sha1": "4f51b62ed5bb39e5bb8f5cc43ab3b3fce386805b",
+    "latest_commit": "42cb3256bb9a31f05949234c4b3037c792359817",
+    "status": "PASS"
+  },
+  "new_official_sources": [
+    {
+      "name": "NSE Terms of Use",
+      "url": "https://www.nseindia.in/static/nse-terms-of-use",
+      "updated": "2026-12-15",
+      "clauses": {
+        "8": "restrictions on copying/storage absent applicable permission; states website content/data not to be used for gaming, virtual trading or simulation",
+        "9": "prohibits systematic or automated data collection including scraping/data mining/extraction/harvesting"
+      }
+    },
+    {
+      "name": "NSE Data Sharing & Usage Policy",
+      "url": "https://www.nseindia.in/static/market-data/nse-data-policy",
+      "finding": "subscriber agreement governs permitted use/handling/dissemination"
+    },
+    {
+      "name": "NSE All Reports",
+      "url": "https://betanseapi.nseindia.com/all-reports",
+      "finding": "current page displays NSE Listed MII report; not historical receipt"
+    }
+  ],
+  "library_evidence": {
+    "register": "MISSING_MII_COLLECTION_REGISTER_145_20261225.csv",
+    "2026-11-19": "BLOCKED_PERMISSION_NOT_ESTABLISHED; NOT_DOWNLOADED; NOT_GENERATED; NOT_TESTED; NOT_VERIFIED; NO_DOWNLOAD_NO_RECEIPT_NO_RAW_BYTES",
+    "crosswalk": "PART90_ARTIFACT_FAMILY_DATE_CROSSWALK_200.csv",
+    "crosswalk_2026_11_19": "MII MISSING_NOT_COLLECTED; separate artifact families; no Bhavcopy substitution",
+    "crosswalk_2026_11_20": "prior direct hash noted, receipt missing/unverified, variant unverified"
+  },
+  "cohort": {
+    "BRAHMVIRAT": {
+      "isin": "INE467D01017",
+      "CM_series": "BE",
+      "dates": [
+        "2026-11-19",
+        "2026-11-20"
+      ],
+      "status": "OFFICIAL_CM_IDENTITY_CHAIN_PASS_REUSED",
+      "MII_binding": "UNKNOWN"
+    },
+    "SHUKRAMED": {
+      "isin": "INE551C01044",
+      "CM_series": "EQ",
+      "status": "PASS_REUSED_PART18_PART19"
+    }
+  },
+  "unresolved": {
+    "permission_for_systematic_collection_and_simulation": "BLOCKED_NOT_ESTABLISHED",
+    "MII_population_receipts": "UNKNOWN",
+    "MII_PrtdToTrad_0_1": "UNKNOWN",
+    "MII_DelFlg_Y_N": "UNKNOWN",
+    "MII_vs_CM_series": "UNKNOWN",
+    "minimum_cohort_PIT": "BLOCKED",
+    "full_universe_PIT_accepted_rows": 0,
+    "historical_per_session_ISIN_accepted": 0,
+    "PIT_Decision_Ledger": "BLOCKED_NOT_BUILT",
+    "G0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "CORE_672": "UNCHANGED",
+    "RANKING_SCORE": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "GCR": "UNCHANGED",
+    "spend_INR": 0
+  }
+}
