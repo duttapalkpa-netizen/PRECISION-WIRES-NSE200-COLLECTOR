@@ -1,0 +1,69 @@
+{
+  "part": "Research Verification 109 Part-23",
+  "date": "2026-12-26",
+  "preflight": {
+    "ledger_blob_sha1": "97c3a1804b4f752b6cade8e88d5ca35de5ebf6a0",
+    "branch": "main"
+  },
+  "sources": [
+    {
+      "url": "https://www.nseindia.in/static/market-data/nse-data-policy",
+      "verified_sections": [
+        "policy scope",
+        "subscriber Relevant Agreement",
+        "researcher pathway through Economic Policy Research Department",
+        "use limitations",
+        "interpretation with Relevant Agreement"
+      ]
+    },
+    {
+      "url": "https://www.nseindia.in/static/nse-terms-of-use",
+      "verified_sections": [
+        "terms scope",
+        "download exception",
+        "simulation prohibition",
+        "systematic/automated collection prohibition"
+      ]
+    }
+  ],
+  "gates": {
+    "policy_scope_review": "PASS",
+    "executed_relevant_agreement_evidenced": false,
+    "project_specific_written_permission": "BLOCKED_NOT_ESTABLISHED",
+    "systematic_mii_collection": "BLOCKED_NOT_ESTABLISHED",
+    "mii_simulation_backtest_use": "BLOCKED_NOT_ESTABLISHED",
+    "individual_public_download_non_simulation_scope": "NOT_ADJUDICATED",
+    "archive_variant_receipts": "UNKNOWN_52_OF_52",
+    "mii_population_receipts": "UNKNOWN",
+    "prtdtotrad_0_1": "UNKNOWN",
+    "delflg_y_n": "UNKNOWN",
+    "minimum_cohort_mii_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_per_session_isin_accepted": 0,
+    "pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "g0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "invariants": {
+    "download": false,
+    "scraping": false,
+    "automated_collection": false,
+    "archive_extraction": false,
+    "raw_mii_processing": false,
+    "rehash": false,
+    "simulation": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "outbound_contact": false,
+    "institutional_application": false,
+    "production_edit": false,
+    "merge": false,
+    "spend_inr": 0,
+    "production_selector_unchanged": true,
+    "engines_a_e_unchanged": true,
+    "core_672_unchanged": true,
+    "gcr_separate": true,
+    "unknown_is_not_pass": true
+  },
+  "decision": "PART23_OFFICIAL_NSE_POLICY_SCOPE_CONFIRMED__RESEARCHER_AGREEMENT_PATH_DOCUMENTED__NO_PROJECT_SPECIFIC_PERMISSION_EVIDENCED__SYSTEMATIC_COLLECTION_AND_SIMULATION_BLOCKED_NOT_ESTABLISHED__NO_OUTBOUND_CONTACT__NO_BACKTEST"
+}
