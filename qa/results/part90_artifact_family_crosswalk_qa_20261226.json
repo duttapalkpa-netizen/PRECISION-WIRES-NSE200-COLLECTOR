@@ -1,0 +1,64 @@
+{
+  "part": "Research Verification 108 Part-90",
+  "date": "2026-12-26",
+  "branch": "research/part89-nse-permission-response-adjudication-matrix-20261225",
+  "base_head": "6376246149de201f411a2d9924e5368695c01a13",
+  "input_hashes": {
+    "canonical_200_session_manifest_sha256": "ad31c8b18cb3261211e0a7809e558d57159fbae5a68f4eb5746e05a963e1723d",
+    "mii_archive_audit_sha256": "37889c857922aba245aa49a842d3000750e64e3f9fb2f3219de31f8ea9d0722c",
+    "mii_145_register_sha256": "b4b302d0d8d5bda48ce0f6f39b5564459f5d329778140ee5c0fe013ea08e92bf",
+    "part65_raw_recovery_report_sha256": "67cf77f70c67eb0d248132cfb02f74bebb999e8f29190e3fb0ac48e0eef853c3"
+  },
+  "counts": {
+    "canonical_dates": 200,
+    "security_bhavcopy_raw_integrity": "200/200",
+    "security_bhavcopy_provenance": {
+      "official_url_and_timestamp_retained": 188,
+      "embedded_archive_manifest_receipt_unknown": 10,
+      "user_supplied_bundle_receipt_unknown": 2
+    },
+    "mii_archive_member_dates": 52,
+    "mii_prior_direct_evidence_dates": 3,
+    "mii_missing_dates": 145,
+    "mii_evidence_union_dates": 200,
+    "accepted_full_universe_pit_rows": 0
+  },
+  "assertions": {
+    "canonical_200_dates_unique": true,
+    "mii_sets_pairwise_disjoint": true,
+    "mii_union_equals_canonical_200_dates": true,
+    "145_register_equals_145_missing_dates": true,
+    "one_crosswalk_row_per_canonical_date": true,
+    "security_bhavcopy_not_substituted_for_mii": true,
+    "mii_variant_not_inferred_from_basename": true,
+    "no_permission_application_pursued": true,
+    "g0_not_marked_pass": true,
+    "unknown_is_pass": false
+  },
+  "decision": "PART90_CROSSWALK_200_DATES_RECONCILED__SECURITY_BHAVCOPY_RAW_INTEGRITY_200_OF_200__MII_55_COVERED_145_MISSING__VARIANT_PROVENANCE_UNKNOWN",
+  "next_action": "Offline audit of existing 52 MII archive-member dates for retained original variant receipt/index metadata; no new acquisition or application.",
+  "performance_status": {
+    "pit": "BLOCKED",
+    "sessionwise_isin": "NOT_ESTABLISHED",
+    "matured_h1_h3_h5": "NOT_VALIDATED",
+    "fixed_rolling_backtest": "NOT_READY_BLOCKED",
+    "stock_capture_2pct_to_20pct": "NOT_VALIDATED",
+    "final_acceptance": "BLOCKED"
+  },
+  "invariants": {
+    "production_selector_changed": false,
+    "engines_A_E_changed": false,
+    "CORE_672_changed": false,
+    "ranking_score_changed": false,
+    "pressure_fade_changed": false,
+    "synthetic_data": false,
+    "guessed_mapping": false,
+    "fabricated_timestamps": false,
+    "external_contact": false,
+    "nse_download": false,
+    "backtest_run": false,
+    "spend_inr": 0
+  },
+  "crosswalk_csv_sha256": "c7b36354e30a687484ef582d3128defb3037456d20fad756ca75e18639146f3b",
+  "qa_json_sha256": "6d557c599824fa37d2279d04ae5cb9528798b872b85bae01e47cfc456c6e3c27"
+}
