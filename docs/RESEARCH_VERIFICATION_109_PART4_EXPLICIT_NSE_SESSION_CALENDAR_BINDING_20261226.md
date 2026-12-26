@@ -21,8 +21,8 @@
 - Both official special-weekend sessions are included: 2026-02-01 (Union Budget live trading; NSE/CMTR/72349) and 2026-11-08 (Diwali Muhurat; NSE/CMTR/76941).
 - All 12 official weekday holidays in this interval are excluded: 2026-03-03, 2026-03-26, 2026-03-31, 2026-04-03, 2026-04-14, 2026-05-01, 2026-05-28, 2026-06-26, 2026-09-14, 2026-10-02, 2026-10-20, 2026-11-10.
 - Official circular references retained in Research Verification 122: NSE/CMTR/71775 (12-Dec-2025), NSE/CMTR/72349 (16-Jan-2026), and NSE/CMTR/76941 (19-Oct-2026). The holiday schedule and special-session notices are the primary exchange evidence; the NIFTY50 calendar reconciliation is a retained secondary index-observation cross-check, not an NSE-issued raw security calendar file.
-- Created a research-only 200-session spine CSV from the retained calendar rows. CSV SHA-256 `2def8cde7a3ddf356028fb46e262ce94a1f932ec1c2a1256e400568ccb5e697c`, 30,832 bytes.
-- Calendar QA JSON SHA-256 `93827c0aae7a61d4127db4780563ab9423a85637edb3afcc2e9e50d1ac27358f`, 1,276 bytes.
+- Created a research-only 200-session spine CSV from the retained calendar rows. CSV SHA-256 `77046ef4ca93723f60d12713277776cd9c6391cc5fc84df67b8edec1e3e532ce`, 30,631 bytes.
+- Combined Part-109/4 QA JSON SHA-256 `20a9add97c2e9bc887b5f1630f88812a92f2b56cce856f9572a30d54d830bf7d`, 2956 bytes.
 - The explicit 200-date spine is now available as the builder's expected exchange-session calendar input for research label logic. This is a calendar-spine PASS only; it is not evidence that all 200 security-EOD files exist.
 
 ## Critical separation: expected sessions vs observed security data
