@@ -6238,3 +6238,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Part-15 correction addendum commit: `422e5c0827495599ed0e8283c4dbf18b1b59ff93`.
 - Decision: `PART16_FOUR_MII_PAYLOADS_AND_TWO_SYMBOL_IDENTITY_ROWS_REUSED_PASS__REPORT_LABEL_PROVENANCE_UNKNOWN__PIT_ADMISSION_BLOCKED__PART15_MISSING_BYTES_WORDING_CORRECTED`.
 - No download, raw processing, external contact, member-extranet access, backtest, workflow dispatch, production change, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 109 — Part-17 (26-Dec-2026): Minimum-cohort provenance and PIT admission stopline
+- Mandatory preflight: main Master Ledger blob SHA-1 `2f577a2b6b00220183f1ed3165ea88aefa68ee67`; latest preflight commit `47b3fc9e04f6b500169a9cab65ca52c2f45992ea`. Part-16 PASS work reused; no raw reprocessing or rehash.
+- Bounded Library search for original NSE All Reports per-payload download receipts, response metadata and an official MII field codebook returned no matching original receipt/codebook. This is NOT_FOUND_IN_BOUNDED_SEARCH, not proof that evidence does not exist elsewhere.
+- Minimum cohort reused from Part-91: SHUKRAMED / INE551C01044 / EQ and BRAHMVIRAT / INE467D01017 / EQ identity presence PASS_REUSED in 4/4 payloads. BRAHMVIRAT BE remains distinct; no coercion. Four 19/20-Nov payload SHA-256, byte counts and row counts are reused from Part-91, not recomputed.
+- Official NSE dual MII population labels share the date-based basename. Exact per-payload population remains UNKNOWN without the contemporaneous receipt/response binding; empirical smaller/larger file size is not a population identifier.
+- `PrtdToTrad=0/1` and MII `DelFlg=Y/N` semantics remain UNKNOWN. Minimum-cohort date-by-population PIT admission BLOCKED; full-universe PIT accepted rows 0; historical per-session ISIN accepted 0; full PIT Decision Ledger BLOCKED/NOT_BUILT; G0 BLOCKED_NOT_ESTABLISHED.
+- Report: `docs/RESEARCH_VERIFICATION_109_PART17_MINIMUM_COHORT_PROVENANCE_AND_PIT_STOPLINE_20261226.md`; commit `ec44a0ab8b40569ebc9d4aadbc0696d3390e12e6`.
+- QA: `qa/results/part17_minimum_cohort_provenance_and_pit_stopline_20261226.json`; commit `5015a8ec8f37a0e0e7feaedf5bbc20371e3f3fda`.
+- Decision: `PART17_LEDGER_PREFLIGHT_PASS__NO_ORIGINAL_RECEIPTS_FOUND_IN_LIBRARY_SEARCH__TWO_ANCHOR_IDENTITY_PRESENCE_PASS_REUSED__OFFICIAL_POPULATION_PROVENANCE_UNKNOWN__PIT_BLOCKED__NO_BACKTEST`.
+- No download, raw processing, SHA recomputation, external contact, member-extranet access, backtest, workflow dispatch, production change, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and GCR unchanged. UNKNOWN is neither PASS nor FAIL.
