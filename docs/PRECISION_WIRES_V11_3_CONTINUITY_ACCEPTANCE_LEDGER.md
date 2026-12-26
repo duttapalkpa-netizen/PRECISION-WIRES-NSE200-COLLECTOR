@@ -6591,3 +6591,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part44_nse_free_research_data_simulation_scope_qa_20261226.json; commit e4d4bae2d002d607c34dbe505bd836a591324318; read-back blob 2fadc9c5270d6d45e7c13128bd035b76aed91234 in this entry.
 - Decision: PART44_NSE_FREE_RESEARCH_DATA_THRESHOLD_CONFIRMED__INSTITUTIONAL_AND_PURPOSE_LIMITS_RETAINED__TEST_SIM_FACILITY_NOT_RETAIL_BACKTEST_AUTHORIZATION__EOD_HISTORICAL_PRODUCTS_IDENTIFIED__NO_NEW_DATA_COLLECTION_OR_BACKTEST.
 - ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged.
+
+
+## Research Verification 109 — Part-45 (26-Dec-2026): SEBI 30-day educational price-data scope
+- Mandatory preflight: main HEAD ba1c224cf2df6edb9e8272b01603b5107fbb7366; Master Ledger blob aaa9c9362cf07d539a7a18e9e3425a349f4f4568; Part-44 report blob a57f29513857391d786770260d4fd0e209ad17f1; Part-44 QA blob 2fadc9c5270d6d45e7c13128bd035b76aed91234; all fetched/read back.
+- NEW OFFICIAL PASS: SEBI Circular HO/47/17/12(11)2025-MRD-POD3/I/11107/2026 (08-May-2026), effective 01-Jul-2026, specifies 30-day lag for sharing and usage of market price data for investor education/awareness without monetary incentives. NISM receives a scoped one-day-lag exception only for its simulation lab, with appropriate legal agreement; due diligence and audit-trail provisions apply.
+- Scope adjudication: V11.3 is short-horizon swing-momentum trading research (1–5 sessions), not evidenced as an investor education/awareness programme. No NISM affiliation/lab access/agreement evidenced. Neither educational 30-day exception nor NISM one-day exception is invoked. This is a conservative operational decision, not a legal opinion.
+- PASS_REUSED: NSE Terms of Use Sections 8–9, NSE Data Sharing & Usage Policy, Part-44 product scope, retained MII integrity and MSD/67344 field/population evidence.
+- No NSE/BSE price-data collection, scraping, bulk download, raw reprocessing, backtest, institutional application/contact, paid route, or permission-register change. ₹0.
+- Report: docs/RESEARCH_VERIFICATION_109_PART45_SEBI_30DAY_EDUCATIONAL_PRICE_DATA_SCOPE_20261226.md; commit 9d69e0d6fe5dcc13eeed017ddf7dccfa36161043; read-back pending.
+- QA: qa/results/part45_sebi_30day_price_data_scope_qa_20261226.json; commit 9d36ce997cc3f58833859fb44ec5e57d489ad40c; read-back pending.
+- Decision: PART45_SEBI_30DAY_EDUCATIONAL_PRICE_DATA_RULE_CONFIRMED__NISM_ONE_DAY_EXCEPTION_SCOPED_TO_NISM_SIMULATION_LAB__NOT_APPLIED_TO_V11_3_SWING_RESEARCH__NO_DATA_COLLECTION_OR_BACKTEST.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged.
