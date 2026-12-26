@@ -1,0 +1,59 @@
+{
+  "part": "109/45",
+  "date": "2026-12-26",
+  "priority": 100,
+  "preflight": {
+    "head": "ba1c224cf2df6edb9e8272b01603b5107fbb7366",
+    "ledger_blob": "aaa9c9362cf07d539a7a18e9e3425a349f4f4568",
+    "part44_report_blob": "a57f29513857391d786770260d4fd0e209ad17f1",
+    "part44_qa_blob": "2fadc9c5270d6d45e7c13128bd035b76aed91234",
+    "verified": true
+  },
+  "source": {
+    "owner": "SEBI",
+    "circular": "HO/47/17/12(11)2025-MRD-POD3/I/11107/2026",
+    "date": "2026-05-08",
+    "effective": "2026-07-01",
+    "url": "https://www.sebi.gov.in/legal/circulars/may-2026/norms-for-sharing-and-usage-of-price-data-for-educational-purposes_101293.html",
+    "pdf": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/1778242522289.pdf",
+    "educational_lag_days": 30,
+    "nism_simulation_lab_lag_days": 1,
+    "nism_exception_requires_legal_agreement": true,
+    "audit_trail_required": true,
+    "status": "NEW_OFFICIAL_PASS"
+  },
+  "scope": {
+    "project_objective": "1-5 session NSE swing-momentum trading research",
+    "educational_programme_evidenced": false,
+    "nism_affiliation_evidenced": false,
+    "nism_lab_access_evidenced": false,
+    "apply_30day_exception": false,
+    "apply_nism_one_day_exception": false,
+    "legal_conclusion": false
+  },
+  "controls": {
+    "permission_gate_unchanged": true,
+    "permission_json_unchanged": true,
+    "data_collection": false,
+    "backtest": false,
+    "institutional_contact": false,
+    "paid_route": false,
+    "spend_inr": 0
+  },
+  "reused": {
+    "nse_terms_sections_8_9": "PASS_REUSED",
+    "nse_data_policy": "PASS_REUSED",
+    "four_mii_integrity": "PASS_REUSED",
+    "msd67344_semantics": "PASS_REUSED"
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  },
+  "decision": "PART45_SEBI_30DAY_EDUCATIONAL_PRICE_DATA_RULE_CONFIRMED__NISM_ONE_DAY_EXCEPTION_SCOPED_TO_NISM_SIMULATION_LAB__NOT_APPLIED_TO_V11_3_SWING_RESEARCH__NO_DATA_COLLECTION_OR_BACKTEST"
+}
