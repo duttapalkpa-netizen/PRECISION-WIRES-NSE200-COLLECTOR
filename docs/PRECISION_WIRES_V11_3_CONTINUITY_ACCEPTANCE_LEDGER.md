@@ -6512,3 +6512,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part38_mii_iso_update_value_semantics_qa_20261226.json; commit d1e54e58d830fb61efb62b3450183607e821f010.
 - Decision: PART38_OFFICIAL_CIRCULAR_CHAIN_REVIEWED__56654_SECONDARY_COPY_DISCOVERY_ONLY__NO_FIELD_VALUE_CODEBOOK_ESTABLISHED__MII_PRDTTOTRAD_AND_DELFLG_UNKNOWN__FOUR_RECEIPTS_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST.
 - No NSE download, scraping, endpoint probing, raw-file reprocessing, rehash, external contact, institutional application, workflow dispatch, backtest, production edit, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 109 — Part-39 (26-Dec-2026): primary annexure retrieval boundary and minimum-cohort PIT gate
+- Mandatory preflight: main HEAD before Part-39 7f83966fa223eda5dafbdf7e64a647a85095a8e6; Master Ledger blob 508939518ad639b83d488909e618e6b0596daabd; Part-38 report blob f91bf8f45356eb6fd2a95dfa836d59e72a15dfcc; Part-38 QA blob 61e5f672f5980b45987350770ababaca8f32c332; all fetched/read back. Existing raw PASS work reused, not repeated.
+- Official NSE/MSD/57416 circular-chain/compressed-file facts and NSE/MSD/60315 public daily MII route reused PASS. Direct primary URL retrieval attempted for https://archives.nseindia.com/content/circulars/MSD55276.pdf and https://archives.nseindia.com/content/circulars/MSD56654.pdf; both returned internal access errors through the available retrieval surface. Status is NOT_RETRIEVED in this attempt, not evidence that the circulars do not exist.
+- Secondary-hosted copies/search summaries were not admitted as primary field-value evidence. No MII status mapping was inferred.
+- Four retained MII raw SHA-256/gzip/120-column schema/internal ISIN PASS checks reused. Four dated file-to-population receipts UNKNOWN 4/4; MII PrtdToTrad 0/1/2 UNKNOWN/NOT_ESTABLISHED; MII DelFlg Y/N UNKNOWN; per-file cutoff/availability UNKNOWN.
+- Minimum cohort reused: INE551C01044 19-Nov PIT BLOCKED; 20-Nov symbol+series concordance PASS_REUSED only, not PIT admission, and CM file lacks ISIN. INE467D01017 MII EQ vs CM BE NOT_EQUIVALENT. Accepted PIT rows 0; minimum-cohort PIT/G0 BLOCKED; backtest NOT_RUN.
+- Report: docs/RESEARCH_VERIFICATION_109_PART39_PRIMARY_ANNEXURE_RETRIEVAL_AND_MINIMUM_COHORT_GATE_20261226.md; commit 229f8a027bff2b8389c5035c799ca2c975336e3c.
+- QA: qa/results/part39_primary_annexure_minimum_cohort_qa_20261226.json; commit e6b20cc8ec27be6ca4131d96122cb5051555577b.
+- Decision: PART39_LEDGER_PREFLIGHT_PASS__PRIOR_PASS_REUSED__PRIMARY_55276_56654_NOT_RETRIEVED__MII_CODEBOOK_AND_FOUR_RECEIPTS_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST.
+- No NSE download, scraping, endpoint probing, raw-file reprocessing, rehash, external contact, institutional application, workflow dispatch, backtest, production edit, merge or spend. INR 0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
