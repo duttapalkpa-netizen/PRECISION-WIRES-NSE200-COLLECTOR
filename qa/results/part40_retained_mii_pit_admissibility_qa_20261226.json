@@ -1,0 +1,106 @@
+{
+  "part": "109/40",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "preflight": {
+    "head": "a9f371f4c5060e1d5068e5cbab8a6cc21ca61430",
+    "ledger_blob": "8657e9990bf18dcfce9b289cd451e79793929211",
+    "part39_report_blob": "24bf142188e6a7599defcef7693e53d10d77f95a",
+    "part39_qa_blob": "1de0f2345351a62c19509b20092780331a0c7631",
+    "read_back": true
+  },
+  "retained_mii_files": [
+    {
+      "date": "2026-11-19",
+      "variant_label": "Variant-01",
+      "bytes": 1284829,
+      "sha256": "75fecd1c851bbfc6a742b0df8578ca80d5055588614338d064629a16ab5d5136",
+      "sha_status": "PASS_REUSED_PART33"
+    },
+    {
+      "date": "2026-11-19",
+      "variant_label": "Variant-02",
+      "bytes": 1563770,
+      "sha256": "d2506ad45a6026b854e44c6b934e3d7838082efcbcecd70b9119326c7c895def",
+      "sha_status": "PASS_REUSED_PART33"
+    },
+    {
+      "date": "2026-11-20",
+      "variant_label": "Variant-01",
+      "bytes": 1284571,
+      "sha256": "1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d",
+      "sha_status": "PASS_REUSED_PART33"
+    },
+    {
+      "date": "2026-11-20",
+      "variant_label": "Variant-02",
+      "bytes": 1564844,
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "sha_status": "PASS_REUSED_PART33"
+    }
+  ],
+  "new_checks": {
+    "library_presence": "PASS_4_OF_4",
+    "materialization": "PASS_4_OF_4",
+    "byte_size_matches_library_metadata": "PASS_4_OF_4"
+  },
+  "reused_checks": {
+    "raw_sha256": "PASS_REUSED_PART33",
+    "gzip_integrity": "PASS_REUSED_PART33",
+    "schema_120_columns": "PASS_REUSED_PART33",
+    "internal_isin_anchors": "PASS_REUSED_PART33"
+  },
+  "provenance": {
+    "dated_all_reports_receipt": "UNKNOWN_4_OF_4",
+    "exact_population_binding": "UNKNOWN_4_OF_4",
+    "variant01_variant02_names_are_not_receipts": true
+  },
+  "official_sources": {
+    "NSE_MSD_60315": "DAILY_ALL_REPORTS_ROUTE_AND_FILENAME_PASS_REUSED",
+    "NSE_MSD_67344": "DUAL_POPULATION_LABELS_PASS_REUSED",
+    "NSE_MSD_57416": "CIRCULAR_CHAIN_AND_COMPRESSED_FILENAME_PASS_REUSED",
+    "NSE_MSD_55276": "PRIMARY_NOT_RETRIEVED",
+    "NSE_MSD_56654": "PRIMARY_NOT_RETRIEVED",
+    "NSE_TERMS_OF_USE": "USE_POLICY_REVIEWED; AUTOMATED_COLLECTION_PROHIBITED; PERMISSION_GATE_NOT_ESTABLISHED"
+  },
+  "gates": {
+    "INE551C01044_19NOV": "PIT_BLOCKED",
+    "INE551C01044_20NOV": "SYMBOL_SERIES_CONCORDANCE_PASS_REUSED_NOT_PIT",
+    "INE467D01017": "EQ_BE_NOT_EQUIVALENT",
+    "PrtdToTrad": "UNKNOWN_NOT_ESTABLISHED",
+    "MII_DelFlg": "UNKNOWN",
+    "snapshot_cutoff_availability": "UNKNOWN",
+    "four_population_receipts": "UNKNOWN_4_OF_4",
+    "accepted_pit_rows": 0,
+    "minimum_cohort_pit": "BLOCKED",
+    "G0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "safeguards": {
+    "new_nse_download": false,
+    "scraping": false,
+    "automated_collection": false,
+    "endpoint_probing": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "raw_reprocessing": false,
+    "rehash": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "production_edit": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "separate_gcr": "UNCHANGED"
+  },
+  "decision": "PART40_LEDGER_PREFLIGHT_PASS__FOUR_RETAINED_MII_FILES_FOUND_AND_BYTE_METADATA_MATCH_PASS__PRIOR_RAW_SHA_GZIP_SCHEMA_ISIN_PASS_REUSED__PRIMARY_55276_56654_NOT_RETRIEVED__FOUR_DATED_POPULATION_RECEIPTS_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST"
+}
