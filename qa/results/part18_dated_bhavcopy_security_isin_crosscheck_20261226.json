@@ -1,0 +1,150 @@
+{
+  "part": "Research Verification 109 / Part-18",
+  "date": "2026-12-26",
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "priority_score": 100,
+  "preflight": {
+    "master_ledger_blob_sha1": "ab75478b2d90e94071c04e3d6a3a9d8f49407842",
+    "latest_preflight_commit": "b1b368e66764305ee29584057340a894a4a98a4e",
+    "part17_report_reread": true,
+    "part17_qa_reread": true,
+    "prior_mii_payload_qa_reused": true
+  },
+  "files": [
+    {
+      "date": "2026-11-19",
+      "name": "Security_File_2026-11-19.csv",
+      "bytes": 401960,
+      "sha256": "b56c51aed13becb823543dafb6aa3d4b2bc7f0f67d7bec9dd38b95bdeb5201b4",
+      "rows": 3555,
+      "columns": 15,
+      "date1_exact": true,
+      "eq_rows": 2762,
+      "duplicate_symbol_series": 0
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Security_File_2026-11-20.csv",
+      "bytes": 405548,
+      "sha256": "ec8f1f246ad97ec2b4b57fd06a81084257d45c82b51af5072edbf586a9faaaa3",
+      "rows": 3583,
+      "columns": 15,
+      "date1_exact": true,
+      "eq_rows": 2760,
+      "duplicate_symbol_series": 0
+    },
+    {
+      "date": "2026-11-19",
+      "name": "Bhavcopy_NSE_CM_2026-11-19.csv.zip",
+      "bytes": 207935,
+      "sha256": "d05c39d1e6510cc2539141e57f3e548617b2892354f5cd765258faccffedaa4d",
+      "zip_integrity": "PASS",
+      "member": "BhavCopy_NSE_CM_0_0_0_20261119_F_0000.csv",
+      "member_rows": 3719,
+      "member_columns": 34,
+      "trad_date": "2026-11-19",
+      "biz_date": "2026-11-19",
+      "segment": "CM",
+      "source": "NSE",
+      "instrument_type": "STK",
+      "eq_rows": 2762,
+      "blank_isin": 0,
+      "duplicate_composite_key": 0
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Bhavcopy_NSE_CM_2026-11-20.csv.zip",
+      "bytes": 209665,
+      "sha256": "627df3757f5c6d1aa5ba8f3ad8db623fb5334f9620d64f1cf1a1533835de2ac3",
+      "zip_integrity": "PASS",
+      "member": "BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv",
+      "member_rows": 3742,
+      "member_columns": 34,
+      "trad_date": "2026-11-20",
+      "biz_date": "2026-11-20",
+      "segment": "CM",
+      "source": "NSE",
+      "instrument_type": "STK",
+      "eq_rows": 2760,
+      "blank_isin": 0,
+      "duplicate_composite_key": 0
+    }
+  ],
+  "minimum_cohort": {
+    "INE551C01044": {
+      "2026-11-19": {
+        "symbol": "SHUKRAPHAR",
+        "series": "EQ",
+        "security_file_present": true,
+        "bhavcopy_present": true
+      },
+      "2026-11-20": {
+        "symbol": "SHUKRAMED",
+        "series": "EQ",
+        "security_file_present": true,
+        "bhavcopy_present": true
+      },
+      "decision": "PASS_TWO_SESSION_ISIN_EQ_CONTINUITY_WITH_SYMBOL_CHANGE"
+    },
+    "INE467D01017": {
+      "2026-11-19": {
+        "symbol": "BRAHMVIRAT",
+        "series": "BE",
+        "security_file_present": true,
+        "bhavcopy_present": true,
+        "eq_rows": 0
+      },
+      "2026-11-20": {
+        "symbol": "BRAHMVIRAT",
+        "series": "BE",
+        "security_file_present": true,
+        "bhavcopy_present": true,
+        "eq_rows": 0
+      },
+      "decision": "PASS_BE_IDENTITY_ONLY__NOT_EQ__MII_SERIES_RECONCILIATION_UNKNOWN"
+    }
+  },
+  "search_boundary": {
+    "original_per_payload_all_reports_receipts": "NOT_FOUND_IN_BOUNDED_LIBRARY_SEARCH",
+    "mii_specific_prtdtotrad_0_1_codebook": "NOT_FOUND_IN_BOUNDED_LIBRARY_SEARCH",
+    "mii_specific_delflg_y_n_codebook": "NOT_FOUND_IN_BOUNDED_LIBRARY_SEARCH",
+    "legacy_security_txt_delflg_definition": "NOT_TRANSFERABLE_TO_MII_CSV"
+  },
+  "decisions": {
+    "ledger_preflight": "PASS",
+    "four_file_raw_sha256": "PASS",
+    "zip_integrity": "PASS",
+    "dated_security_file_schema": "PASS",
+    "dated_bhavcopy_schema_and_isin_integrity": "PASS",
+    "isin_INE551C01044_two_session_eq_continuity": "PASS",
+    "isin_INE467D01017_two_session_be_presence": "PASS_BE_ONLY",
+    "brahmvirat_mii_vs_bhavcopy_series": "UNKNOWN_BLOCKED",
+    "exact_mii_population_provenance": "UNKNOWN",
+    "mii_prtdtotrad_0_1": "UNKNOWN",
+    "mii_delflg_y_n": "UNKNOWN",
+    "minimum_cohort_mii_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_sessionwise_isin_accepted": 0,
+    "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "G0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "no_backtest": true,
+  "no_download": true,
+  "no_external_contact": true,
+  "no_member_extranet": true,
+  "no_workflow_dispatch": true,
+  "no_production_change": true,
+  "spend_inr": 0,
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "GCR"
+  ],
+  "decision": "PART18_LEDGER_PREFLIGHT_PASS__FOUR_DATED_NSE_BHAVCOPY_SECURITY_FILES_SHA256_AND_SCHEMA_PASS__SHUKRAMED_ISIN_TWO_SESSION_EQ_CONTINUITY_PASS__BRAHMVIRAT_BE_ONLY_CROSS_SOURCE_CONFLICT_RECORDED__MII_POPULATION_AND_FIELD_SEMANTICS_UNKNOWN__PIT_BLOCKED__NO_BACKTEST"
+}
