@@ -1,0 +1,45 @@
+{
+  "part": "109/32",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "branch": "main",
+    "head": "f81e06753ae0472079a8696a9fe9a45eb8ea2f8c",
+    "ledger_blob_sha1": "28e965d48491af23ef2a2adc7685315643040722",
+    "read_back": true
+  },
+  "reused_pass": {
+    "four_payload_integrity_schema": "PASS_REUSED",
+    "structural_population_signature": "PASS_REUSED_4_OF_4",
+    "official_daily_distribution_route": "PASS_REUSED",
+    "symbol_effective_dates": "PASS_REUSED"
+  },
+  "unresolved": {
+    "historical_per_file_receipt_and_population_label": "UNKNOWN_4_OF_4",
+    "brahmvirat_eq_be_series_crosswalk": "UNKNOWN",
+    "shukramed_mii_snapshot_cutoff_and_availability": "UNKNOWN",
+    "mii_prtdtotrad_0_1_semantics": "UNKNOWN",
+    "mii_delflg_y_n_semantics": "UNKNOWN"
+  },
+  "gates": {
+    "minimum_cohort_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_per_session_isin_continuity_accepted": 0,
+    "g0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "safeguards": {
+    "new_nse_download": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "raw_payload_processing": false,
+    "rehash": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_edit": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "decision": "PART32_OFFICIAL_DAILY_ROUTE_AND_SYMBOL_EFFECTIVE_DATES_REUSED_PASS__FOUR_MII_STRUCTURAL_POPULATION_SIGNATURES_REUSED_PASS__HISTORICAL_PER_FILE_RECEIPTS_UNKNOWN__BRAHMVIRAT_EQ_BE_CROSSWALK_UNKNOWN__SHUKRAMED_MII_CUTOFF_UNKNOWN__MII_FIELD_0_1_AND_DELFLG_SEMANTICS_UNKNOWN__PIT_BLOCKED__NO_BACKTEST"
+}
