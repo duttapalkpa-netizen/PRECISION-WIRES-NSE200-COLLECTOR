@@ -1,0 +1,110 @@
+{
+  "part": "109/30",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "decision": "PART30_OFFICIAL_NSE_SYMBOL_CHANGE_EFFECTIVE_DATES_PASS_2_OF_2__SHUKRAMED_19NOV_MII_EARLY_SYMBOL_OBSERVATION_EXPLAINED_BY_20NOV_EFFECTIVE_DATE__BRAHMVIRAT_SYMBOL_CHANGE_19NOV_CONFIRMED__BRAHMVIRAT_EQ_BE_SERIES_MISMATCH_UNKNOWN__MII_FIELD_0_1_AND_DELFLG_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST",
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "visibility": "public",
+    "branch": "main",
+    "latest_commit_before_part30": "e7e31d9a0fbf3918f0cfe21effcd0c419442c96a",
+    "ledger_blob_sha1_before_part30": "2b2b4c49d92785023ac3efde13d4df7d3ab8956d"
+  },
+  "official_sources": [
+    {
+      "id": "NSE/CML/77446",
+      "circular_ref": "2061/2026",
+      "date": "2026-11-16",
+      "effective_date": "2026-11-20",
+      "old_symbol": "SHUKRAPHAR",
+      "new_symbol": "SHUKRAMED",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML77446.pdf"
+    },
+    {
+      "id": "Issuer Regulation 30 disclosure",
+      "date": "2026-11-16",
+      "isin": "INE551C01044",
+      "effective_date": "2026-11-20",
+      "old_symbol": "SHUKRAPHAR",
+      "new_symbol": "SHUKRAMED",
+      "url": "https://nsearchives.nseindia.com/corporate/SHUKRA_16112026190531_Reg_30_change_of_name_shukra_sw.pdf"
+    },
+    {
+      "id": "NSE/CML/77472",
+      "circular_ref": "2075/2026",
+      "date": "2026-11-17",
+      "effective_date": "2026-11-19",
+      "old_symbol": "VIRAT",
+      "new_symbol": "BRAHMVIRAT",
+      "nse_category": "Permitted to Trade",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML77472.pdf"
+    }
+  ],
+  "symbol_history_file": {
+    "name": "NSE_Symbol_Change_History.csv",
+    "bytes": 70585,
+    "lines_including_header": 1092,
+    "sha256": "ddb7e00772fe21b32cdbc8595b85f8b7dcac749b92b45cf3217d2bfaee462a32",
+    "materialized_from_library_version": "1",
+    "relevant_rows": [
+      "VIRAT,BRAHMVIRAT,19-NOV-2026",
+      "SHUKRAPHAR,SHUKRAMED,20-NOV-2026"
+    ],
+    "file_wide_provenance": "not assumed solely from filename; both target rows corroborated by direct NSE circulars"
+  },
+  "cohort": [
+    {
+      "company": "Shukra Medtech Limited",
+      "isin": "INE551C01044",
+      "symbol_change": "SHUKRAPHAR -> SHUKRAMED",
+      "effective_date": "2026-11-20",
+      "mii": "SHUKRAMED EQ in 19/20-Nov payloads",
+      "cm": "19-Nov SHUKRAPHAR EQ; 20-Nov SHUKRAMED EQ",
+      "symbol_mapping": "PASS",
+      "pit": "BLOCKED for 19-Nov MII row pending snapshot availability/cutoff timestamp; do not rewrite 19-Nov traded symbol"
+    },
+    {
+      "company": "Brahm Virat Industries Corporation Limited",
+      "isin": "INE467D01017",
+      "symbol_change": "VIRAT -> BRAHMVIRAT",
+      "effective_date": "2026-11-19",
+      "nse_circular_category": "Permitted to Trade",
+      "mii": "BRAHMVIRAT EQ in 19/20-Nov payloads",
+      "cm": "BRAHMVIRAT BE in 19/20-Nov files",
+      "symbol_mapping": "PASS",
+      "series_equivalence": "UNKNOWN",
+      "pit": "BLOCKED"
+    }
+  ],
+  "gates": {
+    "symbol_change_effective_date_pass": "2_OF_2",
+    "shukra_19nov_mii_snapshot_timing": "UNKNOWN",
+    "brahmvirat_eq_be_series_crosswalk": "UNKNOWN",
+    "historical_per_file_nse_receipt": "UNKNOWN",
+    "mii_prtdtotrad_0_1_semantics": "UNKNOWN",
+    "mii_delflg_y_n_semantics": "UNKNOWN",
+    "minimum_cohort_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_per_session_isin_continuity_accepted": 0,
+    "g0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "controls": {
+    "new_nse_download": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "simulation": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0,
+    "production_selector_unchanged": true,
+    "engines_a_to_e_unchanged": true,
+    "core_672_unchanged": true,
+    "gcr_separate": true,
+    "unknown_is_not_pass": true
+  }
+}
