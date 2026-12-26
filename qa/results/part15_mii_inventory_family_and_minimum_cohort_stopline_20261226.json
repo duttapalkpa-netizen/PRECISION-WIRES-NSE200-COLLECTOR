@@ -1,0 +1,60 @@
+{
+  "part": "Research Verification 109 / Part-15",
+  "date": "2026-12-26",
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "preflight_latest_commit": "c48b3ab81c067ce033d8f1fc3ea93dae88d3de1e",
+  "preflight_master_ledger_blob_sha1": "2676e3da527b4c8d088d22f8a2ab5125b7ffd5d4",
+  "checks": {
+    "ledger_readback": "PASS",
+    "mii_inventory_arithmetic": {
+      "archive_member_dates": 52,
+      "prior_direct_dates": 3,
+      "missing_dates": 145,
+      "total": 200,
+      "status": "PASS_WITHIN_MII_SCOPE_ONLY"
+    },
+    "broader_raw_session_inventory": {
+      "covered": 198,
+      "total": 200,
+      "missing": [
+        "2026-02-01",
+        "2026-11-08"
+      ],
+      "status": "PRIOR_RECORDED"
+    },
+    "artifact_family_date_crosswalk": "NOT_FOUND_UNKNOWN",
+    "global_raw_session_completeness": "UNKNOWN",
+    "mii_variant_receipts_for_archive_dates": "INCOMPLETE",
+    "missing_mii_raw_bytes": 0,
+    "missing_mii_sha256": 0,
+    "missing_mii_receipts": 0,
+    "nov19_mii": "BLOCKED_NOT_LOCATED",
+    "nov20_raw_rehash": "NOT_DONE",
+    "shukramed_isin_anchor": "INE551C01044",
+    "brahmvirat_isin_anchor": "INE467D01017",
+    "dated_pit_rows_for_minimum_cohort": "UNKNOWN",
+    "pit_accepted_rows": 0,
+    "historical_sessionwise_isin_accepted": 0,
+    "g0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN",
+    "matured_h1_h3_h5": "NOT_VALIDATED"
+  },
+  "no_external_contact": true,
+  "no_nse_download": true,
+  "no_raw_processing": true,
+  "no_backtest": true,
+  "no_workflow_dispatch": true,
+  "no_production_changes": true,
+  "spend_inr": 0,
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "GCR"
+  ],
+  "decision": "PART15_LEDGER_PREFLIGHT_PASS__MII_INVENTORY_ARITHMETIC_PASS_WITHIN_SCOPE__RAW_SESSION_FAMILY_CROSSWALK_UNKNOWN__PIT_ISIN_G0_BLOCKED__NO_BACKTEST"
+}
