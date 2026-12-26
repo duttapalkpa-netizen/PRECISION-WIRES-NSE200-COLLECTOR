@@ -1,0 +1,112 @@
+{
+  "part": "109/33",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "branch": "main",
+    "pre_part33_head": "568afd1586827c15d6c33328984de4bdc3249b99",
+    "ledger_blob_sha1": "6c9ff7b8d7bae3b9b61042f36043edc234ed9671",
+    "ledger_read_back": true,
+    "part32_report_qa_read": true
+  },
+  "raw_inputs": [
+    {
+      "name": "NSE_CM_Security_Master_2026-11-19_Variant-01.csv.gz",
+      "bytes": 1284829,
+      "sha256": "75fecd1c851bbfc6a742b0df8578ca80d5055588614338d064629a16ab5d5136",
+      "status": "PASS"
+    },
+    {
+      "name": "NSE_CM_Security_Master_2026-11-19_Variant-02.csv.gz",
+      "bytes": 1563770,
+      "sha256": "d2506ad45a6026b854e44c6b934e3d7838082efcbcecd70b9119326c7c895def",
+      "status": "PASS"
+    },
+    {
+      "name": "NSE_CM_Security_Master_2026-11-20_Variant-01.csv.gz",
+      "bytes": 1284571,
+      "sha256": "1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d",
+      "status": "PASS"
+    },
+    {
+      "name": "NSE_CM_Security_Master_2026-11-20_Variant-02.csv.gz",
+      "bytes": 1564844,
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "status": "PASS"
+    },
+    {
+      "name": "Security_File_2026-11-19.csv",
+      "bytes": 401960,
+      "sha256": "b56c51aed13becb823543dafb6aa3d4b2bc7f0f67d7bec9dd38b95bdeb5201b4",
+      "status": "PASS"
+    },
+    {
+      "name": "Security_File_2026-11-20.csv",
+      "bytes": 405548,
+      "sha256": "ec8f1f246ad97ec2b4b57fd06a81084257d45c82b51af5072edbf586a9faaaa3",
+      "status": "PASS"
+    }
+  ],
+  "cohort": {
+    "INE551C01044": {
+      "2026-11-19": {
+        "mii": "SHUKRAMED/EQ PrtdToTrad=0 DelFlg=N",
+        "cm": "SHUKRAPHAR/EQ",
+        "decision": "PIT_BLOCKED_SYMBOL_PRE_EFFECTIVE_MII_CUTOFF_UNKNOWN"
+      },
+      "2026-11-20": {
+        "mii": "SHUKRAMED/EQ PrtdToTrad=0 DelFlg=N",
+        "cm": "SHUKRAMED/EQ",
+        "decision": "SYMBOL_SERIES_CONCORDANCE_PASS_DIRECT_ISIN_JOIN_UNKNOWN"
+      }
+    },
+    "INE467D01017": {
+      "2026-11-19": {
+        "mii": "BRAHMVIRAT/EQ PrtdToTrad=1 DelFlg=N",
+        "cm": "BRAHMVIRAT/BE",
+        "decision": "EQ_BE_NOT_EQUIVALENT"
+      },
+      "2026-11-20": {
+        "mii": "BRAHMVIRAT/EQ PrtdToTrad=1 DelFlg=N",
+        "cm": "BRAHMVIRAT/BE",
+        "decision": "EQ_BE_NOT_EQUIVALENT"
+      }
+    }
+  },
+  "gates": {
+    "six_raw_objects_sha256": "PASS",
+    "mii_120_column_and_cm_15_column_schema": "PASS",
+    "mii_internal_isin_anchors": "PASS_2_OF_2_ACROSS_4_PAYLOADS",
+    "shukramed_20nov_symbol_series": "PASS",
+    "shukramed_19nov_pit": "BLOCKED",
+    "brahmvirat_eq_be": "NOT_EQUIVALENT",
+    "direct_cm_mii_isin_join": "UNKNOWN",
+    "historical_mii_receipt_cutoff": "UNKNOWN_4_OF_4",
+    "mii_prtdtotrad_0_1": "UNKNOWN",
+    "mii_delflg_y_n": "UNKNOWN",
+    "minimum_cohort_pit": "BLOCKED",
+    "accepted_pit_rows": 0,
+    "historical_per_session_isin_continuity_accepted": 0,
+    "g0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "safeguards": {
+    "new_nse_download": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "external_contact": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_edit": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "separate_gcr": "UNCHANGED"
+  },
+  "decision": "PART33_TWO_ISIN_TWO_SESSION_RAW_HASH_AND_SCHEMA_PASS__MII_INTERNAL_ISIN_ANCHORS_PASS__SHUKRAMED_20NOV_SYMBOL_SERIES_CONCORDANCE_PASS_BUT_DIRECT_ISIN_JOIN_UNKNOWN__SHUKRAMED_19NOV_PIT_BLOCKED__BRAHMVIRAT_EQ_BE_NOT_EQUIVALENT__MII_RECEIPT_CUTOFF_AND_FIELD_SEMANTICS_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST"
+}
