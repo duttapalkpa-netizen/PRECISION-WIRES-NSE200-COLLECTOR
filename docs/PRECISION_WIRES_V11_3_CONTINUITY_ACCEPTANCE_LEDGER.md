@@ -6328,3 +6328,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part23_official_nse_data_policy_scope_qa_20261226.json; commit e1d3b0279886a6077ab46446a63b51039161bb9c.
 - Decision: PART23_OFFICIAL_NSE_POLICY_SCOPE_CONFIRMED__RESEARCHER_AGREEMENT_PATH_DOCUMENTED__NO_PROJECT_SPECIFIC_PERMISSION_EVIDENCED__SYSTEMATIC_COLLECTION_AND_SIMULATION_BLOCKED_NOT_ESTABLISHED__NO_OUTBOUND_CONTACT__NO_BACKTEST.
 - INR 0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 109 — Part-25 (26-Dec-2026): minimum-cohort PIT Decision Ledger construction
+- Mandatory preflight: repository PUBLIC, branch main; latest commit before Part-25 `8876e5533a0b436c21958923573b003049fb81af`; Master Ledger blob SHA-1 `5e25522dbf113d5e017d180e028d523c88b3d411`.
+- Reused Part-109/16 four MII payload integrity and EQ+ISIN identity evidence; Part-109/22 minimum-cohort reconciliation; Part-109/23 official NSE policy stopline; and Part-108/24 official MII dissemination/field-boundary evidence. No raw-file download, rehash, decompression or reparse.
+- Constructed an eight-cell evidence-only register crossing four retained 19/20-Nov-2026 empirical MII payloads with SHUKRAMED / INE551C01044 and BRAHMVIRAT / INE467D01017. Prior payload SHA-256, byte counts, row counts and PASS states are reused verbatim from Part-109/16; no new SHA-256 computation is claimed.
+- SHUKRAMED EQ+ISIN tuple presence: PASS_REUSED 4/4. BRAHMVIRAT EQ+ISIN tuple presence: PASS_REUSED 4/4; no BE→EQ coercion. These are identity-presence results only, not active/eligible membership, report-population provenance, tradability or PIT admission.
+- 19-Nov SHUKRAMED MII symbol vs CM SHUKRAPHAR before 20-Nov effective symbol change: cross-family date reconciliation UNKNOWN. BRAHMVIRAT MII EQ vs dated CM BE series: UNKNOWN. Each of the four payloads' exact official NSE MII report population receipt remains UNKNOWN; size/row count/status distribution not used to infer population.
+- MII PrtdToTrad 0/1 semantics UNKNOWN; MII DelFlg Y/N UNKNOWN; effective-date/status codebook completeness UNKNOWN. Official PrtdToTrad=2 BSE-exclusive meaning reused only within its documented narrow scope.
+- Minimum-cohort PIT admission BLOCKED; full-universe PIT accepted rows 0; historical per-session ISIN accepted 0; G0 BLOCKED_NOT_ESTABLISHED; backtest NOT_RUN.
+- Report: `docs/RESEARCH_VERIFICATION_109_PART25_MINIMUM_COHORT_PIT_DECISION_LEDGER_20261226.md`; commit `a625ec002d597fae8d5ae72b1d11f45472f17db2`.
+- QA: `qa/results/part25_minimum_cohort_pit_decision_ledger_qa_20261226.json`; commit `b4e2be83ab99af8a5b557b470be316d2abc9b076`.
+- Decision: `PART25_MINIMUM_COHORT_EVIDENCE_LEDGER_CONSTRUCTED__FOUR_MII_PAYLOAD_HASHES_AND_EQ_IDENTITY_PRESENCE_REUSED_PASS__OFFICIAL_POPULATION_PROVENANCE_UNKNOWN__DATE_SERIES_CROSSWALK_UNRESOLVED__PIT_BLOCKED__NO_BACKTEST`.
+- No download, scraping, automated collection, raw processing, rehash, external contact, institutional application, simulation, backtest, workflow dispatch, production edit, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
