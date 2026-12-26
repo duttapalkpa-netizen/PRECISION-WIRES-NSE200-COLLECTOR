@@ -1,0 +1,69 @@
+{
+  "part": "Research Verification 109 Part-22",
+  "date": "2026-12-26",
+  "preflight": {
+    "ledger_blob_sha1": "220dbd52f8b0b0f190f243ceec060eb3b11a6d50",
+    "branch": "main"
+  },
+  "reused_evidence": {
+    "part18_cm_and_security_hashes_reused": true,
+    "part19_20_official_identity_chain_reused": true,
+    "part91_16_mii_payload_byte_schema_composite_key_qa_reused": true,
+    "no_rehash_or_raw_reprocessing": true
+  },
+  "cohort": [
+    {
+      "symbol": "SHUKRAMED",
+      "isin": "INE551C01044",
+      "cm_series_transition": "SHUKRAPHAR/EQ on 2026-11-19 to SHUKRAMED/EQ on 2026-11-20",
+      "cm_identity": "PASS_REUSED",
+      "mii_presence": "PASS_REUSED_REPORTED",
+      "mii_variant_receipt": "UNKNOWN",
+      "pit_admission": "BLOCKED"
+    },
+    {
+      "symbol": "BRAHMVIRAT",
+      "isin": "INE467D01017",
+      "cm_series": "BE on 2026-11-19 and 2026-11-20",
+      "cm_identity": "PASS_REUSED",
+      "mii_presence": "PASS_REUSED_REPORTED",
+      "mii_series_binding": "UNKNOWN_CONFLICT_NOT_RESOLVED",
+      "mii_variant_receipt": "UNKNOWN",
+      "pit_admission": "BLOCKED"
+    }
+  ],
+  "gates": {
+    "ledger_preflight": "PASS",
+    "prior_cm_sha256_and_identity": "PASS_REUSED_WITHIN_SCOPE",
+    "mii_payload_raw_qa": "PASS_REUSED_NOT_REPEATED",
+    "mii_population_receipts": "UNKNOWN",
+    "mii_prtdtotrad_0_1_semantics": "UNKNOWN",
+    "mii_delflg_y_n_semantics": "UNKNOWN",
+    "minimum_cohort_date_by_population_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_per_session_isin_accepted": 0,
+    "full_pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "g0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "invariants": {
+    "nse_download": false,
+    "automated_collection": false,
+    "raw_mii_reprocessing": false,
+    "rehash": false,
+    "simulation": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0,
+    "production_selector_unchanged": true,
+    "engines_a_e_unchanged": true,
+    "core_672_unchanged": true,
+    "gcr_separate": true,
+    "unknown_is_not_pass": true
+  },
+  "decision": "PART22_CM_IDENTITY_EVIDENCE_REUSED__MII_PAYLOAD_QA_REUSED_NOT_REPEATED__BRAHMVIRAT_MII_SERIES_CONFLICT_UNKNOWN__MII_VARIANT_AND_FIELD_SEMANTICS_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST"
+}
