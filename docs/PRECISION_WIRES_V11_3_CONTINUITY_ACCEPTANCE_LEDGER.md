@@ -6315,3 +6315,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: `qa/results/part22_minimum_cohort_cross_family_pit_admission_20261226.json`; commit `3f5b834fb445f21f7c3338d869c698b421c539ba`.
 - Decision: `PART22_CM_IDENTITY_EVIDENCE_REUSED__MII_PAYLOAD_QA_REUSED_NOT_REPEATED__BRAHMVIRAT_MII_SERIES_CONFLICT_UNKNOWN__MII_VARIANT_AND_FIELD_SEMANTICS_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST`.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+
+
+## Research Verification 109 — Part-23 (26-Dec-2026): official NSE data policy scope and research/simulation gate
+- Mandatory preflight: main Master Ledger blob SHA-1 97c3a1804b4f752b6cade8e88d5ca35de5ebf6a0; Part-21/22 and Part-109/1 evidence reused; no repeated raw-byte QA, archive extraction or MII parsing.
+- Reviewed official NSE Data Sharing & Usage Policy: https://www.nseindia.in/static/market-data/nse-data-policy. Subscriber access is documented through Relevant Agreement; researcher/research-institution requests are routed through Economic Policy Research Department; limitations and confidentiality are documented in underlying agreement; interpretation is read with Relevant Agreement.
+- Reviewed official Website/Mobile App Terms: https://www.nseindia.in/static/nse-terms-of-use. Clause 8 contains a download-availability exception but separately prohibits website/app data use for simulation; clause 9 prohibits systematic/automated data collection on/in relation to the Website/Mobile Application.
+- No executed Relevant Agreement, written permission or file-specific permission record for this project's systematic historical research/backtest purpose is evidenced. Systematic collection and simulation/backtest remain BLOCKED_NOT_ESTABLISHED. Individual public-download non-simulation scope was not adjudicated; no blanket claim that every downloadable report is prohibited or permitted.
+- User excludes institutional applications/outbound contact as prerequisite; none initiated. No legal conclusion beyond policy text.
+- Existing 52-date archive variant states remain UNKNOWN_RECEIPT_NOT_RETAINED; MII population receipts UNKNOWN; PrtdToTrad 0/1 and DelFlg Y/N UNKNOWN; minimum-cohort MII PIT BLOCKED; full-universe PIT accepted rows 0; historical per-session ISIN accepted 0; PIT Decision Ledger BLOCKED/NOT_BUILT; G0 BLOCKED_NOT_ESTABLISHED; backtest NOT RUN.
+- Report: docs/RESEARCH_VERIFICATION_109_PART23_OFFICIAL_NSE_DATA_POLICY_SCOPE_AND_RESEARCH_SIMULATION_GATE_20261226.md; commit 91455182639ace0053a3dd39bf07c70a23e98d1e.
+- QA: qa/results/part23_official_nse_data_policy_scope_qa_20261226.json; commit e1d3b0279886a6077ab46446a63b51039161bb9c.
+- Decision: PART23_OFFICIAL_NSE_POLICY_SCOPE_CONFIRMED__RESEARCHER_AGREEMENT_PATH_DOCUMENTED__NO_PROJECT_SPECIFIC_PERMISSION_EVIDENCED__SYSTEMATIC_COLLECTION_AND_SIMULATION_BLOCKED_NOT_ESTABLISHED__NO_OUTBOUND_CONTACT__NO_BACKTEST.
+- INR 0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
