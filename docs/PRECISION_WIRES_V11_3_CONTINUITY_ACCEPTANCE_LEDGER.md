@@ -6587,7 +6587,7 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - PASS_RECONFIRMED: current NSE Terms of Use sections 8–9 retain simulation and automated collection restrictions. Operational gate remains closed for new NSE collection and historical simulation; no legal opinion offered.
 - User's no-institutional-application/contact constraint retained. No subscription inquiry, external contact, new NSE data collection, raw-file inspection/reprocessing, rehash, workflow dispatch or backtest.
 - Four retained MII integrity PASS results and MSD/67344 dual-population/PrtdToTrad=3 definition reused, not rerun. Minimum cohort unchanged: SHUKRAMED 20-Nov symbol/series concordance is not PIT; 19-Nov PIT not established and CM lacks ISIN; BRAHMVIRAT EQ/BE non-equivalent; no new PIT rows; no backtest.
-- Report: docs/RESEARCH_VERIFICATION_109_PART44_NSE_FREE_RESEARCH_DATA_AND_SIMULATION_SCOPE_20261226.md; commit da6ee240959dabfce24f371c6a565247f38cc56d; read-back pending in this entry.
-- QA: qa/results/part44_nse_free_research_data_simulation_scope_qa_20261226.json; commit e4d4bae2d002d607c34dbe505bd836a591324318; read-back pending in this entry.
+- Report: docs/RESEARCH_VERIFICATION_109_PART44_NSE_FREE_RESEARCH_DATA_AND_SIMULATION_SCOPE_20261226.md; commit da6ee240959dabfce24f371c6a565247f38cc56d; read-back blob a57f29513857391d786770260d4fd0e209ad17f1 in this entry.
+- QA: qa/results/part44_nse_free_research_data_simulation_scope_qa_20261226.json; commit e4d4bae2d002d607c34dbe505bd836a591324318; read-back blob 2fadc9c5270d6d45e7c13128bd035b76aed91234 in this entry.
 - Decision: PART44_NSE_FREE_RESEARCH_DATA_THRESHOLD_CONFIRMED__INSTITUTIONAL_AND_PURPOSE_LIMITS_RETAINED__TEST_SIM_FACILITY_NOT_RETAIL_BACKTEST_AUTHORIZATION__EOD_HISTORICAL_PRODUCTS_IDENTIFIED__NO_NEW_DATA_COLLECTION_OR_BACKTEST.
 - ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged.
