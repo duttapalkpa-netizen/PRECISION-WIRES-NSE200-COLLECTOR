@@ -1,0 +1,88 @@
+{
+  "part": "Research Verification 109 / Part-16",
+  "date": "2026-12-26",
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "main",
+  "preflight_master_ledger_blob_sha1": "07c5dec6447e22faaf724151a8595d82229cd5fe",
+  "reused_evidence": {
+    "part91_report_blob_sha1": "7a4d992ecdbb224d236c7a72b7d708b5d3c371dc",
+    "part91_qa_blob_sha1": "6e7ef62ce977168750dc81a1baa5beea6aea2dc8",
+    "part98_report_blob_sha1": "164535322ed39cfab1e21df60f631d6e968643ba"
+  },
+  "payloads": [
+    {
+      "date": "2026-11-19",
+      "variant": "smaller_empirical",
+      "bytes": 1284829,
+      "rows": 38487,
+      "sha256": "75fecd1c851bbfc6a742b0df8578ca80d5055588614338d064629a16ab5d5136",
+      "prior_integrity": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-19",
+      "variant": "larger_empirical",
+      "bytes": 1563770,
+      "rows": 48144,
+      "sha256": "d2506ad45a6026b854e44c6b934e3d7838082efcbcecd70b9119326c7c895def",
+      "prior_integrity": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "smaller_empirical",
+      "bytes": 1284571,
+      "rows": 38495,
+      "sha256": "1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d",
+      "prior_integrity": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "larger_empirical",
+      "bytes": 1564844,
+      "rows": 48153,
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "prior_integrity": "PASS_REUSED"
+    }
+  ],
+  "duplicate_renamed_copies": 2,
+  "minimum_cohort": {
+    "SHUKRAMED": {
+      "isin": "INE551C01044",
+      "EQ_present": "PASS_REUSED_4_OF_4"
+    },
+    "BRAHMVIRAT": {
+      "isin": "INE467D01017",
+      "EQ_present": "PASS_REUSED_4_OF_4",
+      "BE_EQ_coercion": false
+    }
+  },
+  "decisions": {
+    "raw_payload_existence_19nov": "PASS",
+    "exact_official_report_population_provenance": "UNKNOWN",
+    "date_by_population_pit_admission": "BLOCKED",
+    "mii_register_145_dates": "UNRESOLVED_UNACCEPTED_DATES_NOT_PROVEN_PHYSICALLY_ABSENT",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_sessionwise_isin_accepted": 0,
+    "mii_prtdtotrad_0_1": "UNKNOWN",
+    "mii_delflg_y_n": "UNKNOWN",
+    "G0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "correction_to_part15": "19-Nov payload bytes exist in Part-91; their population receipt is missing. Replace 'raw file missing' interpretation with 'payload present, provenance unknown, PIT admission blocked'.",
+  "no_raw_reprocessing": true,
+  "no_download": true,
+  "no_external_contact": true,
+  "no_backtest": true,
+  "no_workflow_dispatch": true,
+  "no_production_change": true,
+  "spend_inr": 0,
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "GCR"
+  ],
+  "decision": "PART16_FOUR_MII_PAYLOADS_AND_TWO_SYMBOL_IDENTITY_ROWS_REUSED_PASS__REPORT_LABEL_PROVENANCE_UNKNOWN__PIT_ADMISSION_BLOCKED__PART15_MISSING_BYTES_WORDING_CORRECTED"
+}
