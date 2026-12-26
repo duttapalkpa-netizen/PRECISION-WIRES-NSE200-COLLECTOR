@@ -1,0 +1,38 @@
+{
+  "part": "109/12",
+  "date": "2026-12-26",
+  "preflight_ledger_blob_sha1": "74ecdf2e26b295625d962fbe42c41f2e595e6ca3",
+  "evidence_scope": "retained Library records only",
+  "source_audit_rows": 43,
+  "cohort": {
+    "dual_anchor_equity_candidates": 20,
+    "etf_mii_only_candidates": 17,
+    "unresolved_or_unmapped": 6
+  },
+  "mii": {
+    "covered_dates": 55,
+    "total_dates": 200,
+    "coverage_pct": 27.5,
+    "missing_dates": 145,
+    "variant_states_unknown": 52,
+    "variant_states_total": 52,
+    "new_variants_accepted": 0
+  },
+  "raw_security_bhavcopy": {
+    "prior_acceptance": "PASS_200_OF_200_REUSED_NOT_REPEATED",
+    "substitution_for_mii_or_pit": false
+  },
+  "historical_isin_accepted_rows": 0,
+  "pit_accepted_rows": 0,
+  "rolling_backtest": "NOT_READY_BLOCKED_NOT_RUN",
+  "matured_outcomes": {
+    "H1": "NOT_VALIDATED",
+    "H3": "NOT_VALIDATED",
+    "H5": "NOT_VALIDATED"
+  },
+  "target_capture_2_to_20_pct": "NOT_VALIDATED",
+  "final_acceptance": "BLOCKED",
+  "overall_project_completion_pct": "NOT_COMPUTABLE_NO_WEIGHTED_DENOMINATOR",
+  "invariants_unchanged": true,
+  "unknown_is_pass": false
+}
