@@ -1,0 +1,56 @@
+{
+  "project": "PRECISION-WIRES V11.3",
+  "part": "109/3",
+  "date": "2026-12-26",
+  "priority": 100,
+  "decision": "PART109_3_EXPLICIT_SESSION_SPINE_IMPLEMENTED__TARGETED_REGRESSION_PASS__REAL_MARKET_CALENDAR_NOT_YET_BOUND",
+  "branch": "research/part109-3-explicit-session-spine-fix-20261226",
+  "artifacts": {
+    "builder": {
+      "path": "research/part109_3_exact_session_forward_labels.py",
+      "commit": "8fa7e21fd8c8dbb26a17e70fcaa0ee3632a27f2a"
+    },
+    "tests": {
+      "path": "qa/test_part109_3_exact_session_forward_labels.py",
+      "commit": "61b6528473108773cff0778e43d63b74c76c3cd2"
+    }
+  },
+  "regression": {
+    "cases_added": 13,
+    "targeted_harness": "PASS",
+    "targeted_paths": [
+      "future-only exact max",
+      "whole-date missing across all symbols censored",
+      "single-security missing date censored",
+      "non-positive future high rejected",
+      "non-positive cutoff close rejected"
+    ],
+    "full_unittest_suite": "NOT_YET_RUN",
+    "github_actions_ci": "NOT_YET_RUN"
+  },
+  "controls": {
+    "explicit_exchange_session_input": "IMPLEMENTED",
+    "panel_date_outside_spine": "REJECTED",
+    "whole_date_gap_compression": "PREVENTED_BY_EXPLICIT_SPINE",
+    "count_semantics": "SPLIT_INTO_EXPECTED_SESSIONS_SECURITY_ROWS_NON_NULL_HIGHS",
+    "decimal_arithmetic": "RETAINED",
+    "production_changes": false,
+    "nse_access_or_download": false,
+    "raw_mii_processing": false,
+    "pit_join": false,
+    "rolling_backtest": false,
+    "workflow_dispatch": false,
+    "spend_inr": 0,
+    "invariants_unchanged": true,
+    "unknown_is_pass": false
+  },
+  "real_market_status": {
+    "authoritative_exchange_calendar_bound": "NOT_ESTABLISHED",
+    "official_mii_variant_identity": "UNCHANGED_PRIOR_UNKNOWN",
+    "pit": "UNCHANGED_PRIOR_BLOCKED",
+    "historical_isin_continuity": "UNCHANGED_PRIOR_BLOCKED",
+    "matured_h1_h3_h5": "NOT_VALIDATED",
+    "target_capture_2_to_20_percent": "NOT_VALIDATED",
+    "final_acceptance": "NOT_CERTIFIED"
+  }
+}
