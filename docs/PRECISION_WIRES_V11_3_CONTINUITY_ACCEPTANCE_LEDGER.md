@@ -6603,3 +6603,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part45_sebi_30day_price_data_scope_qa_20261226.json; commit 9d36ce997cc3f58833859fb44ec5e57d489ad40c; read-back blob 4948a9f447ccc01184248f36a28270b6870b0d62.
 - Decision: PART45_SEBI_30DAY_EDUCATIONAL_PRICE_DATA_RULE_CONFIRMED__NISM_ONE_DAY_EXCEPTION_SCOPED_TO_NISM_SIMULATION_LAB__NOT_APPLIED_TO_V11_3_SWING_RESEARCH__NO_DATA_COLLECTION_OR_BACKTEST.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged.
+
+
+## Research Verification 109 — Part-46 (27-Dec-2026): official NSE research-data baskets and minimum-cohort inventory
+- Mandatory preflight: main HEAD a646834d787b278be95263b9e34647655cc79976; Ledger blob dab3459970bd76ccae3b61bed5453311598cf692; Part-45 report blob 34834e8f2a5adbccda236b0938b43ac371da63db; Part-45 QA blob 4948a9f447ccc01184248f36a28270b6870b0d62; all read back.
+- NEW OFFICIAL PASS: NSE “Data List Under The NSE Data Sharing Policy for Research and Analysis” classifies historical reports, securities available for trading, daily security-wise OHLC/turnover and Bhavcopy archives under its first freely-available research-data basket; a separate >2GB chargeable voluminous basket lists historical EOD data and historical securities/contracts master. This distinction does not establish that the four retained MII Security Master payloads are in the free daily-report family or grant blanket systematic-archive/simulation permission.
+- NEW PASS: current tracked config/universe.csv was read back; it is 7 bytes and contains only the header SYMBOL. It is not a 3,027-stock universe file. No complete 3,027-stock universe CSV was found in the tracked-tree inventory; this does not rule out copies outside the repository.
+- PASS_REUSED: Part-28/33 four MII raw SHA-256/gzip/schema/composite-key/ISIN checks; Part-18/33 CM raw SHA/schema checks; SHUKRAMED two-date CM EQ identity; Part-28 Variant-02 screenshot linkage to “NSE Listed and BSE Exclusive” filenames/hashes (user screenshot linkage only, not NSE-origin receipt).
+- Variant-01 official NSE-only population receipt remains unproven; do not infer by elimination. All four dated official per-file population/cutoff receipts remain unresolved.
+- Minimum cohort unchanged: SHUKRAMED/INE551C01044 20-Nov symbol/series concordance PASS_REUSED only, 19-Nov date conflict means no PIT admission; BRAHMVIRAT/INE467D01017 CM BE vs MII EQ is not equivalent; CM schema has no ISIN for direct join; MII PrtdToTrad 0/1 and DelFlg Y/N semantics unresolved; accepted PIT rows 0; G0 not established; no backtest.
+- No new NSE/BSE collection, raw reprocessing, rehash, endpoint probing, scraping, backtest, simulation, workflow dispatch, institutional contact/application, paid route, production edit or spend. ₹0.
+- Report: docs/RESEARCH_VERIFICATION_109_PART46_OFFICIAL_NSE_RESEARCH_DATA_BASKET_AND_MINIMUM_COHORT_INVENTORY_20261227.md; commit fc7e3c286b2b9faa9d7ba3cd0dc40f783d69ca95.
+- QA: qa/results/part46_official_nse_data_basket_minimum_cohort_qa_20261227.json; commit 6b9aa952094cca9f6134066a21d7f8b48e386a78.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged.
+- Decision: PART46_OFFICIAL_NSE_RESEARCH_DATA_BASKETS_CLASSIFIED__DAILY_REPORT_DISCOVERY_DISTINGUISHED_FROM_CHARGEABLE_HISTORICAL_MASTER__TRACKED_UNIVERSE_FILE_CONFIRMED_HEADER_ONLY__MINIMUM_COHORT_EVIDENCE_REUSED__PIT_NOT_PROMOTED__NO_BACKTEST.
