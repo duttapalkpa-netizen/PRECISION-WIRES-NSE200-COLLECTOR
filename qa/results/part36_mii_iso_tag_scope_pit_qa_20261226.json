@@ -1,0 +1,63 @@
+{
+  "part": "109/36",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "branch": "main",
+    "pre_part36_ledger_commit": "d44439fcd54f91bff9daf459064a11cdce3327b5",
+    "pre_part36_ledger_blob": "ccd7d8e6d84f69f2731cdb8b88d71e7ee8e7aac8",
+    "part35_report_blob": "418fb36b178176195b6ba353c717462243f327f7",
+    "part35_qa_blob": "509c5decaef125848320e42d6e71e96034f81b69",
+    "read_back": true
+  },
+  "official_sources": {
+    "NSE_MSD_52596": "STANDARDIZED_MII_FORMATS_AND_SEPARATE_ISO_TAGS_CONFIRMED",
+    "NSE_MSD_54422": "ISO_TAGS_AS_HEADERS_SEPARATE_PUBLICATION_CONFIRMED",
+    "NSE_MSD_57416": "CIRCULAR_CHAIN_54422_55276_56654_AND_COMPRESSED_FILENAME_CONFIRMED",
+    "value_codebook": "NOT_IN_REVIEWED_TEXT"
+  },
+  "retrieval": {
+    "NSE_MSD_55276": "NOT_RETRIEVED",
+    "NSE_MSD_56654": "NOT_RETRIEVED",
+    "official_pdf_open": "INTERNAL_ACCESS_ERROR",
+    "third_party_summaries_accepted": false
+  },
+  "gates": {
+    "PrtdToTrad_0_1_2": "UNKNOWN_NOT_ESTABLISHED",
+    "DelFlg_Y_N": "UNKNOWN",
+    "four_file_population_receipts": "UNKNOWN_4_OF_4",
+    "INE551C01044_19NOV": "PIT_BLOCKED",
+    "INE551C01044_20NOV": "SYMBOL_SERIES_CONCORDANCE_PASS_REUSED_NOT_PIT",
+    "INE467D01017": "EQ_BE_NOT_EQUIVALENT",
+    "accepted_pit_rows": 0,
+    "minimum_cohort_pit": "BLOCKED",
+    "backtest": "NOT_RUN"
+  },
+  "reused": {
+    "four_mii_sha256_gzip_schema_isin": "PASS_REUSED",
+    "rehash": false
+  },
+  "safeguards": {
+    "new_nse_download": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "raw_file_reprocessing": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "production_edit": false,
+    "spend_inr": 0
+  },
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "separate_gcr": "UNCHANGED"
+  },
+  "decision": "PART36_OFFICIAL_MII_ISO_TAG_SCOPE_CLARIFIED__ISO_HEADER_TAGS_NOT_VALUE_CODEBOOK__55276_56654_PRIMARY_ANNEXURES_NOT_RETRIEVED__MII_PRDTTOTRAD_AND_DELFLG_UNKNOWN__FOUR_FILE_RECEIPTS_UNKNOWN__MINIMUM_COHORT_PIT_BLOCKED__NO_BACKTEST"
+}
