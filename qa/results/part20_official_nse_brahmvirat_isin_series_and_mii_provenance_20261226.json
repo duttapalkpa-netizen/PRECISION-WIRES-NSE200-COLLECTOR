@@ -1,0 +1,80 @@
+{
+  "part": "109/20",
+  "date": "2026-12-26",
+  "preflight": {
+    "ledger_blob_sha1": "a79ff45f32e9f675e4d614c2c7185ec905f29201",
+    "latest_commit": "03f9ffa81d0ecc89e99fe7c9f912cdda542f57e5",
+    "status": "PASS"
+  },
+  "cohort": {
+    "SHUKRAMED": {
+      "isin": "INE551C01044",
+      "series": "EQ",
+      "status": "PASS_REUSED_FROM_PART19_PART18"
+    },
+    "BRAHMVIRAT": {
+      "isin": "INE467D01017",
+      "series": "BE",
+      "dates": [
+        "2026-11-19",
+        "2026-11-20"
+      ],
+      "status": "OFFICIAL_CM_IDENTITY_CHAIN_PASS",
+      "mii_series_binding": "UNKNOWN"
+    }
+  },
+  "source_evidence": [
+    {
+      "source": "NSE/CML/75748",
+      "date": "2026-08-14",
+      "effective": "2026-08-17",
+      "finding": "VIRAT / EQ / INE467D01017",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML75748.pdf"
+    },
+    {
+      "source": "NSE/CML/77472",
+      "date": "2026-11-17",
+      "effective": "2026-11-19",
+      "finding": "VIRAT -> BRAHMVIRAT; Permitted to Trade category; circular omits ISIN and new series",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML77472.pdf"
+    },
+    {
+      "source": "NSE/MSD/67344",
+      "date": "2025-03-28",
+      "finding": "Two distinct MII report populations; field 17 PrtdToTrad value 2 = BSE listed; no generic 0/1 definition located",
+      "url": "https://nsearchives.nseindia.com/content/circulars/MSD67344.pdf"
+    },
+    {
+      "source": "NSE official quote",
+      "date": "current snapshot",
+      "finding": "BRAHMVIRAT / INE467D01017 / BE ESM-1 / Permitted to trade; not historical PIT proof",
+      "url": "https://www.nse.in/get-quote/equity/BRAHMVIRAT/BRAHM-VIRAT-INDUSTRIES-CORPORATION-LIMITED"
+    }
+  ],
+  "reused_bhavcopy_sha256": {
+    "2026-11-19": "d05c39d1e6510cc2539141e57f3e548617b2892354f5cd765258faccffedaa4d",
+    "2026-11-20": "627df3757f5c6d1aa5ba8f3ad8db623fb5334f9620d64f1cf1a1533835de2ac3"
+  },
+  "unresolved": {
+    "mii_population": "UNKNOWN",
+    "mii_prtdtotrad_0_1": "UNKNOWN",
+    "mii_delflg_y_n": "UNKNOWN",
+    "mii_vs_bhavcopy_series": "UNKNOWN",
+    "minimum_cohort_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_per_session_isin_accepted": 0,
+    "pit_decision_ledger": "BLOCKED_NOT_BUILT",
+    "G0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "library_search": "NOT_FOUND_IN_BOUNDED_LIBRARY_SEARCH for 19/20-Nov per-payload All Reports receipts and directly applicable MII CSV codebook; not proof of non-existence",
+  "invariants": {
+    "production_selector": "UNCHANGED",
+    "engines_A_to_E": "UNCHANGED",
+    "CORE_672": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "GCR": "UNCHANGED",
+    "spend_inr": 0
+  }
+}
