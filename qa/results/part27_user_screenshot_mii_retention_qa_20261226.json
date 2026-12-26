@@ -1,0 +1,129 @@
+{
+  "part": "109/27",
+  "date": "2026-12-26",
+  "priority_score": 100,
+  "decision": "PART27_USER_SCREENSHOT_EVIDENCE_CAPTURED__FOUR_DATED_POPULATION_NAMING_CLAIMS_RECORDED__BSE_EXCLUSIVE_PRIOR_HASH_LINKAGE_REPORTED_NOT_INDEPENDENTLY_REHASHED__NSE_ONLY_HASH_AND_GZIP_UNVERIFIED__OFFICIAL_PER_FILE_RECEIPT_UNKNOWN__PIT_BLOCKED__NO_BACKTEST",
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "visibility": "public",
+    "branch": "main",
+    "latest_commit_before_part27": "890e21f472270102e70115f4bf5f775b574919be",
+    "ledger_blob_sha1_before_part27": "89953dd829f3d99e209626655edef7c11d49f4f0"
+  },
+  "screenshots": [
+    {
+      "evidence": "Screenshot A: NSE-listed-only Library-save confirmation",
+      "sha256": "a3d91f87cb7b2aa110cfeb5bb28a9635fd6d98843ed7ae441f8f8ea7c43e68d8",
+      "format_detected": "WebP payload with .jpg filename",
+      "claims": [
+        "19-Nov-2026 NSE listed only filename saved",
+        "20-Nov-2026 NSE listed only filename saved"
+      ],
+      "explicit_caveat": "SHA-256, gzip integrity and NSE population verification not separately checked",
+      "classification": "USER_SCREENSHOT_REPORTED"
+    },
+    {
+      "evidence": "Screenshot B: NSE-listed plus BSE-exclusive Library-save confirmation",
+      "sha256": "6ce5850e321c6b3f0c5e33404a9a8748c13103179b5e4e45b2a97eaa0823c34c",
+      "format_detected": "WebP payload with .jpg filename",
+      "claims": [
+        "19-Nov-2026 NSE listed and BSE exclusive filename saved",
+        "20-Nov-2026 NSE listed and BSE exclusive filename saved",
+        "gzip integrity PASS reported",
+        "Library upload 2/2 PASS reported"
+      ],
+      "displayed_payload_hashes": [
+        "d2506ad45a6026b854e44c6b934e3d7838082efcbcecd70b9119326c7c895def",
+        "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d"
+      ],
+      "hash_linkage": "MATCHES_PRIOR_PART91_HASHES; not independently rehashed in Part-27",
+      "classification": "USER_SCREENSHOT_REPORTED"
+    }
+  ],
+  "four_file_matrix": [
+    {
+      "date": "2026-11-19",
+      "population": "NSE_LISTED_ONLY",
+      "save": "USER_SCREENSHOT_REPORTED",
+      "payload_sha256": "UNKNOWN",
+      "gzip": "UNKNOWN",
+      "official_receipt": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-20",
+      "population": "NSE_LISTED_ONLY",
+      "save": "USER_SCREENSHOT_REPORTED",
+      "payload_sha256": "UNKNOWN",
+      "gzip": "UNKNOWN",
+      "official_receipt": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-19",
+      "population": "NSE_LISTED_AND_BSE_EXCLUSIVE",
+      "save": "USER_SCREENSHOT_REPORTED",
+      "payload_sha256": "MATCHES_PRIOR_HASH_SCREENSHOT_REPORTED",
+      "gzip": "USER_SCREENSHOT_REPORTED_PASS",
+      "official_receipt": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-20",
+      "population": "NSE_LISTED_AND_BSE_EXCLUSIVE",
+      "save": "USER_SCREENSHOT_REPORTED",
+      "payload_sha256": "MATCHES_PRIOR_HASH_SCREENSHOT_REPORTED",
+      "gzip": "USER_SCREENSHOT_REPORTED_PASS",
+      "official_receipt": "UNKNOWN"
+    }
+  ],
+  "library_search": "Four exact population-labelled gzip objects not surfaced by semantic Library search in this part; no direct file-byte verification claimed.",
+  "cohort": [
+    {
+      "symbol": "SHUKRAMED",
+      "isin": "INE551C01044",
+      "mii_eq_isin_presence": "PASS_REUSED_4_OF_4",
+      "cross_family": "UNKNOWN",
+      "pit": "BLOCKED"
+    },
+    {
+      "symbol": "BRAHMVIRAT",
+      "isin": "INE467D01017",
+      "mii_eq_isin_presence": "PASS_REUSED_4_OF_4",
+      "cross_family": "UNKNOWN",
+      "pit": "BLOCKED"
+    }
+  ],
+  "gates": {
+    "four_filename_population_labels": "USER_SCREENSHOT_REPORTED",
+    "nse_only_payload_hash_and_gzip": "UNKNOWN",
+    "bse_exclusive_payload_hash_linkage": "MATCHES_PRIOR_HASH_SCREENSHOT_REPORTED",
+    "bse_exclusive_gzip": "USER_SCREENSHOT_REPORTED_PASS",
+    "official_per_file_receipt": "UNKNOWN",
+    "mii_prtdtotrad_0_1": "UNKNOWN",
+    "mii_delflg_y_n": "UNKNOWN",
+    "minimum_cohort_pit": "BLOCKED",
+    "full_universe_pit_accepted_rows": 0,
+    "historical_per_session_isin_accepted": 0,
+    "g0": "BLOCKED_NOT_ESTABLISHED",
+    "backtest": "NOT_RUN"
+  },
+  "controls": {
+    "nse_download": false,
+    "raw_payload_processing": false,
+    "payload_sha256_recomputed": false,
+    "screenshot_sha256_computed": true,
+    "scraping": false,
+    "endpoint_probing": false,
+    "external_contact": false,
+    "institutional_application": false,
+    "simulation": false,
+    "backtest": false,
+    "workflow_dispatch": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0,
+    "production_selector_unchanged": true,
+    "engines_a_to_e_unchanged": true,
+    "core_672_unchanged": true,
+    "gcr_separate": true,
+    "unknown_is_not_pass": true
+  }
+}
