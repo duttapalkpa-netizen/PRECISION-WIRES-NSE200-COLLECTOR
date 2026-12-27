@@ -6888,3 +6888,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part66_permission_response_trust_verifier_audit_20261227.json; commit 4b3253244538fe794f1ca7a60f01b47ef7f44b88.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART66_PERMISSION_RESPONSE_NOT_SUBMITTED__NSE_RESPONSE_ABSENT__PRODUCTION_TRUST_VERIFIER_REQUIRED__G0_BLOCKED__PIT_BLOCKED__NO_CONTACT_NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
+
+
+## Research 109 / Part-67 — Permission operation-scope and offline-test boundary audit (2026-12-27)
+- Preflight: Master Continuity Ledger blob 6d28dd4c6d445e1c064c766c18d3e4d4cd37cca5 at base commit 5f529df28565236f498d3602a53efc227c810695; Part-64/65/66 PASS reused.
+- New static PASS: offline permission workflow has contents:read, 10-minute timeout, standard-library tests only; no retrieval/backtest steps. Workflow supports workflow_dispatch; no dispatch.
+- New static PASS: 22 test cases use TEST-ONLY fixture, temporary register and in-memory verifier; collector subprocess checks expect exit 77 before output directory creation. Tests not executed.
+- New high-impact design gap: request.operation is required but never matched to an authorized operation scope; permission schema has no operations list. Live register remains BLOCKED and production trust verifier absent, so current production path still DENYs. Do not patch without issuer instrument and agreed operation vocabulary.
+- Minimum cohort SHUKRAPHAR -> SHUKRAMED / INE551C01044 / EQ unchanged; dated UDiFF Bhavcopy payload/row/receipt/SHA and MII cutoff UNKNOWN; date-aligned PIT BLOCKED; accepted PIT rows 0; historical ISIN continuity BLOCKED; G0 BLOCKED.
+- No runtime tests, CI dispatch, contact/submission, download, endpoint probe, scraping, simulation, backtest, production edit, merge or spend. ₹0. Backtest NOT_RUN_NO_AUTHORIZATION.
+- Report: docs/RESEARCH_VERIFICATION_109_PART67_OPERATION_SCOPE_GATE_AUDIT_20261227.md; QA: qa/results/part67_operation_scope_gate_audit_20261227.json.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A-E, CORE-672 (56x12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART67_OFFLINE_WORKFLOW_STATIC_PASS__TEST_ISOLATION_STATIC_PASS__OPERATION_SCOPE_NOT_ENFORCED_DESIGN_GAP__G0_BLOCKED__PIT_BLOCKED__NO_DISPATCH_NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
