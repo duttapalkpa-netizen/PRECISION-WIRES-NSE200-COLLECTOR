@@ -1,0 +1,67 @@
+{
+  "part": "109/69",
+  "date": "2026-12-27",
+  "mode": "HIGH-IMPACT EVIDENCE-FIRST",
+  "preflight": {
+    "ledger_commit": "ceff4454a6d8d35d071113fdb5c9c29c3d823faf",
+    "ledger_blob": "b5b3b77cad84b60d5aab041c05fa57421cf9e1a3",
+    "status": "PASS_READ_FIRST"
+  },
+  "source_reads": [
+    {
+      "path": "config/permissions/nse_research_permission.json",
+      "blob": "ef9df10bd657a27adca5735e6e30a6572a2a5881",
+      "finding": "BLOCKED; scope fields unset; provenance UNVERIFIED"
+    },
+    {
+      "path": "collector/permission_gate.py",
+      "blob": "bda0de29fe6f2b7f46179b107ce29ac2a41d8e92",
+      "finding": "operation required but not checked against authorized operations; absent production verifier DENYs"
+    }
+  ],
+  "new_pass": [
+    "Design-only operation-scope remediation blueprint documented",
+    "Stage-to-entrypoint gate matrix and negative acceptance criteria documented"
+  ],
+  "blocked": [
+    "G0 permission",
+    "PIT membership",
+    "historical per-session ISIN continuity",
+    "live per-entrypoint gate coverage",
+    "separate backtest authorization"
+  ],
+  "unknown": [
+    "dated UDiFF CM Bhavcopy payload/receipt/SHA/populated cohort row",
+    "MII cutoff semantics",
+    "same-session activity"
+  ],
+  "cohort": {
+    "old_symbol": "SHUKRAPHAR",
+    "new_symbol": "SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "effective_date": "2026-11-20",
+    "accepted_pit_rows": 0
+  },
+  "not_done": [
+    "implementation",
+    "runtime tests",
+    "CI/workflow dispatch",
+    "issuer contact/submission",
+    "raw acquisition",
+    "cohort admission",
+    "backtest"
+  ],
+  "backtest": "NOT_RUN_NO_AUTHORIZATION",
+  "spend_inr": 0,
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "separate GCR"
+  ],
+  "decision": "PART69_DESIGN_ONLY_OPERATION_SCOPE_BLUEPRINT_RECORDED__NO_AUTHORIZATION_CREATED__G0_BLOCKED__PIT_BLOCKED__NO_IMPLEMENTATION_NO_TESTS_NO_DOWNLOAD_NO_BACKTEST_NO_SPEND"
+}
