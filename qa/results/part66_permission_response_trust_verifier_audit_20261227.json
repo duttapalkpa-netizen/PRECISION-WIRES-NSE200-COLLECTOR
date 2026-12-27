@@ -1,0 +1,88 @@
+{
+  "part": "109/66",
+  "date": "2026-12-27",
+  "branch": "research/part109-66-permission-response-and-gate-verifier-audit-20261227",
+  "base_commit": "f0abbb709e607a1fd5b1dbcee78a1257e0fe732c",
+  "preflight": {
+    "master_ledger_blob": "c60a32522c02add3becf3dbf2fb18f8338effba9",
+    "part65_report_qa_readback": "PASS",
+    "pass_work_reused": true
+  },
+  "new_pass": [
+    "permission_response_lineage_crosscheck",
+    "static_production_fail_closed_verifier_design_audit"
+  ],
+  "evidence": {
+    "part23": {
+      "submission_state": "NOT_SUBMITTED",
+      "external_contact": false,
+      "user_approval": "NOT_RECORDED"
+    },
+    "part89": {
+      "explicit_send_authorization": "NOT_GRANTED",
+      "email_submission": "NOT_SUBMITTED",
+      "nse_response": "NOT_PRESENT",
+      "external_contact": false,
+      "g0": "BLOCKED_NOT_ESTABLISHED"
+    },
+    "permission_register": {
+      "decision": "BLOCKED",
+      "approval_provenance": "UNVERIFIED"
+    },
+    "gate_code": {
+      "path": "collector/permission_gate.py",
+      "production_verifier_configured": false,
+      "missing_verifier_behavior": "DENY",
+      "test_only_injection": true
+    },
+    "test_source": {
+      "path": "tests/test_permission_gate.py",
+      "test_case_count": 22,
+      "execution_status": "NOT_RUN_NO_CI_DISPATCH"
+    }
+  },
+  "cohort": {
+    "prior_symbol": "SHUKRAPHAR",
+    "current_symbol": "SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "effective_date": "2026-11-20",
+    "accepted_pit_rows": 0
+  },
+  "blocked": [
+    "G0_PERMISSION_ISSUER_RESPONSE",
+    "DATE_ALIGNED_PIT",
+    "HISTORICAL_PER_SESSION_ISIN_CONTINUITY"
+  ],
+  "unknown": [
+    "DATED_UDIFF_BHAVCOPY_PAYLOAD_ROW_RECEIPT_SHA256",
+    "MII_SNAPSHOT_CUTOFF",
+    "SAME_SESSION_ACTIVITY"
+  ],
+  "not_done": [
+    "external_submission",
+    "external_contact",
+    "runtime_tests",
+    "CI_dispatch",
+    "raw_data_acquisition",
+    "cohort_admission",
+    "backtest"
+  ],
+  "backtest": "NOT_RUN_NO_AUTHORIZATION",
+  "spend_inr": 0,
+  "no_download": true,
+  "no_contact": true,
+  "no_endpoint_probe": true,
+  "no_workflow_dispatch": true,
+  "no_production_code_change": true,
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "separate GCR"
+  ],
+  "decision": "PART66_PERMISSION_RESPONSE_NOT_SUBMITTED__NSE_RESPONSE_ABSENT__PRODUCTION_TRUST_VERIFIER_REQUIRED__G0_BLOCKED__PIT_BLOCKED__NO_CONTACT_NO_DOWNLOAD_NO_BACKTEST_NO_SPEND"
+}
