@@ -1,0 +1,74 @@
+{
+  "part": "109/51",
+  "date": "2026-12-27",
+  "priority": 100,
+  "mode": "HIGH_IMPACT_EVIDENCE_FIRST_RETAINED_EVIDENCE_ONLY",
+  "preflight": {
+    "ledger_blob": "0b8568a62f3eb7e57d88dffa418123a8ae3d75c6",
+    "latest_part50_ledger_commit": "f0dce1d22b14ed2bda1b7bdadc306c83d6964640",
+    "verified": true
+  },
+  "reused": {
+    "pit_archive_sha256": "941f5c46fc6d6c9c505a152a747bb025134f789265893cfa86e52ef332f32d59",
+    "pit_gzip_sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+    "pit_decompressed_sha256": "63ec4c552e1332aebe3792b8c438185dc645c226aaf7bf2191a0acdabd4de0ad",
+    "pit_rows": 48153,
+    "pit_columns": 120,
+    "panel_eq_sha256": "3346bda8a9cd8c937a6ebc94c16419a018fa4615fc1dfdbde411c0d04bfa641d",
+    "panel_eq_rows": 502866,
+    "panel_dates": 200,
+    "identity_pairs": 3001,
+    "exact_pair_matches": 2958,
+    "unmatched_pairs": 43
+  },
+  "source_admissibility": {
+    "nov20_master": "SECURITY_IDENTITY_MASTER_NOT_DATED_ACTIVE_ELIGIBLE_MEMBERSHIP",
+    "historical_panel_isin": "NOT_PRESENT",
+    "nov08_nov09_mii": "USER_PROVIDED_HASH_RECORDS_BYTES_AND_CONTEMPORANEOUS_RECEIPTS_NOT_RETAINED",
+    "four_nov19_20_receipts": "UNKNOWN_4_OF_4"
+  },
+  "cohort": {
+    "minimum_eq_candidate": "SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "content_concordance": "PASS_CONTENT_LEVEL_REUSED",
+    "PIT_membership": "BLOCKED",
+    "accepted_pit_rows": 0,
+    "G0": "BLOCKED",
+    "BRAHMVIRAT": "BE_NOT_EQ; EXCLUDED_FROM_EQ_COHORT",
+    "ISIN_conflicts": [
+      "INTERARCH",
+      "SPAL",
+      "VGL"
+    ],
+    "authoritative_adjudication": "BLOCKED"
+  },
+  "new_pass": "PIT_GATE_SEMANTICS_AND_SOURCE_ADMISSIBILITY_BOUNDARY_CLARIFIED_FROM_RETAINED_QA",
+  "statuses": {
+    "master_integrity": "PASS_REUSED_PRIOR_QA",
+    "master_schema_pair_uniqueness": "PASS_REUSED_PRIOR_QA",
+    "dated_active_membership": "NOT_PROVEN_BLOCKED",
+    "historical_isin_continuity": "UNKNOWN",
+    "official_mii_receipts": "UNKNOWN_4_OF_4",
+    "backtest": "NOT_RUN_NO_AUTHORIZATION"
+  },
+  "controls": {
+    "new_collection": false,
+    "endpoint_probing": false,
+    "institutional_contact": false,
+    "paid_route": false,
+    "workflow_dispatch": false,
+    "simulation": false,
+    "backtest": false,
+    "production_edit": false,
+    "spend_inr": 0,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  },
+  "decision": "PART51_MINIMUM_EQ_COHORT_SHUKRAMED_ONLY_CONTENT_LEVEL__20NOV_SECURITY_MASTER_IDENTITY_ANCHOR_NOT_DATED_ACTIVE_PIT_MEMBERSHIP__HISTORICAL_ISIN_CONTINUITY_UNKNOWN__OFFICIAL_MII_RECEIPTS_UNKNOWN_4_OF_4__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST"
+}
