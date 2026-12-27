@@ -1,0 +1,97 @@
+{
+  "part": "109/47",
+  "date": "2026-12-27",
+  "priority": 100,
+  "preflight": {
+    "main_head": "6c4c0f3cdf5e23590cd3d47f1c48677a578c26ed",
+    "ledger_blob_pre_part47": "aff4755a6e378298bf80e9ad53aedcc462a4cb70",
+    "part46_report_blob": "225cd3b51904b6194fbc6d01231a730b7657e390",
+    "part46_qa_blob": "721ae0022cb4992447963efb5c0bef898777e68a",
+    "verified": true
+  },
+  "run498": {
+    "run_id": 49834373981,
+    "artifact_id": 17017842403,
+    "artifact_zip_sha256": "6da4f120ff24a0a8742830d32625a7ec73f98b4aca3f38a9db9790b5c8b2af99",
+    "candidate_rows": 3027,
+    "latest_eod_date": "2026-12-16",
+    "per_file_official_source_receipts": false,
+    "live_feed": "BLOCKED_SOURCE_ACCESS_403"
+  },
+  "library_input": {
+    "file": "part98_18dec_identity_source_reconciliation.csv",
+    "bytes": 278142,
+    "sha256": "e43ca88790d788f4b8bfae883d705fbac83d706f53c85ac0ca48c823b948b3c3",
+    "rows": 2803,
+    "columns": 14,
+    "date_values": [
+      "18-Dec-2026"
+    ],
+    "series_values": [
+      "EQ"
+    ],
+    "unique_symbols": 2803,
+    "duplicate_symbol_series": 0,
+    "blank_symbol": 0,
+    "blank_series": 0,
+    "source_receipt": "UNKNOWN",
+    "raw_input_manifest": "UNKNOWN",
+    "derivation_provenance": "UNKNOWN"
+  },
+  "identity_status": {
+    "BOTH_SOURCES_ISIN_MATCH": 2409,
+    "PART34_ONLY": 355,
+    "RUN614_ONLY_NOT_IN_20NOV_PIT_CROSSWALK": 26,
+    "NEITHER_SOURCE_HAS_ISIN": 10,
+    "BOTH_SOURCES_ISIN_CONFLICT": 3,
+    "total": 2803
+  },
+  "conflicts": [
+    "INTERARCH",
+    "SPAL",
+    "VGL"
+  ],
+  "blanks": {
+    "PART34_ISIN": 36,
+    "RUN614_ISIN": 365,
+    "security_master_fields_all_5": 36
+  },
+  "observed_fields": {
+    "SctyTpFlg": {
+      "0": 2412,
+      "4": 355,
+      "blank": 36
+    },
+    "PrtdToTrad": {
+      "0": 2556,
+      "1": 211,
+      "blank": 36
+    }
+  },
+  "acceptance": {
+    "library_bytes_and_structure": "PASS_BOUNDED_OFFLINE_INVENTORY",
+    "dual_source_isin_match": "2409_IDENTITY_CONCORDANCE_ONLY_NOT_PIT",
+    "nonmatch_or_conflict_rows": 394,
+    "canonical_3027_master": "UNKNOWN_NOT_FOUND_IN_TRACKED_TREE_PER_PART46",
+    "pit_g0": "BLOCKED",
+    "backtest": "NOT_RUN"
+  },
+  "controls": {
+    "new_exchange_collection": false,
+    "raw_mii_reprocessing": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "simulation": false,
+    "institutional_contact": false,
+    "paid_route": false,
+    "spend_inr": 0,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  },
+  "decision": "PART47_LIBRARY_STOCK_LEVEL_RECONCILIATION_INVENTORIED_2803_ROWS__2409_WITHIN_FILE_ISIN_MATCHES__394_UNRESOLVED__3027_CANONICAL_MASTER_NOT_FOUND_IN_TRACKED_TREE__SOURCE_PROVENANCE_UNKNOWN__PIT_G0_BLOCKED__NO_BACKTEST"
+}
