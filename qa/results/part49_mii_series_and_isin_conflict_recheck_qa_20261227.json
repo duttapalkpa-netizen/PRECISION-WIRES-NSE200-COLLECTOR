@@ -1,0 +1,163 @@
+{
+  "part": "109/49",
+  "date": "2026-12-27",
+  "priority": 100,
+  "preflight": {
+    "ledger_blob_pre_part49": "647810bea1c0dc3255e51fe51fbaf0f40f5d51a0",
+    "latest_part48_ledger_commit": "601bc8af6b27df54e8e7adec55503d2e3d5e4bec",
+    "part48_report_blob": "03cb62e091fc6a8d565ba8e35f419d820b41e162",
+    "part48_qa_blob": "85cb5e80e6dee8c28b00d9b636c433ebe06815e9",
+    "verified": true
+  },
+  "cm_daily_files": {
+    "2026-11-19": {
+      "bytes": 401960,
+      "sha256": "b56c51aed13becb823543dafb6aa3d4b2bc7f0f67d7bec9dd38b95bdeb5201b4",
+      "rows": 3555,
+      "columns": 15,
+      "unique_symbol_series": 3555,
+      "duplicate_keys": 0,
+      "blank_symbol": 0,
+      "blank_series": 0,
+      "target_rows": {
+        "SHUKRAMED": null,
+        "BRAHMVIRAT": "BE",
+        "INTERARCH": "EQ",
+        "SPAL": "EQ",
+        "VGL": "EQ"
+      }
+    },
+    "2026-11-20": {
+      "bytes": 405548,
+      "sha256": "ec8f1f246ad97ec2b4b57fd06a81084257d45c82b51af5072edbf586a9faaaa3",
+      "rows": 3583,
+      "columns": 15,
+      "unique_symbol_series": 3583,
+      "duplicate_keys": 0,
+      "blank_symbol": 0,
+      "blank_series": 0,
+      "target_rows": {
+        "SHUKRAMED": "EQ",
+        "BRAHMVIRAT": "BE",
+        "INTERARCH": "EQ",
+        "SPAL": "EQ",
+        "VGL": "EQ"
+      }
+    }
+  },
+  "mii_payloads": {
+    "nse_only_2026-11-19": {
+      "bytes": 1284829,
+      "hash_integrity": "PASS_REUSED_NOT_REHASHED"
+    },
+    "nse_only_2026-11-20": {
+      "bytes": 1284571,
+      "hash_integrity": "PASS_REUSED_NOT_REHASHED"
+    },
+    "nse_and_bse_exclusive_2026-11-19": {
+      "bytes": 1563770,
+      "hash_integrity": "PASS_REUSED_NOT_REHASHED"
+    },
+    "nse_and_bse_exclusive_2026-11-20": {
+      "bytes": 1564844,
+      "hash_integrity": "PASS_REUSED_NOT_REHASHED"
+    },
+    "official_per_file_receipts": "UNKNOWN_4_OF_4",
+    "screenshot_linkage": "USER_SCREENSHOT_LINKAGE_NOT_NSE_ORIGIN_RECEIPT"
+  },
+  "targeted_rows": {
+    "SHUKRAMED": {
+      "isin": "INE551C01044",
+      "series": "EQ",
+      "mii_presence": [
+        "nse19",
+        "nse20",
+        "all19",
+        "all20"
+      ],
+      "cm_daily_19": "NO_ROW",
+      "cm_daily_20": "EQ",
+      "raw_mii_fields": {
+        "PrtdToTrad": "0",
+        "SctyStsNrmlMkt": "6",
+        "ElgbltyNrmlMkt": "1",
+        "DelFlg": "N"
+      },
+      "identity": "PASS_CONTENT_LEVEL",
+      "pit": "BLOCKED"
+    },
+    "BRAHMVIRAT": {
+      "isin": "INE467D01017",
+      "mii_be_presence": [
+        "nse19",
+        "nse20",
+        "all19",
+        "all20"
+      ],
+      "cm_daily_19": "BE",
+      "cm_daily_20": "BE",
+      "mii_be_fields": {
+        "PrtdToTrad": "1",
+        "SctyStsNrmlMkt": "6",
+        "ElgbltyNrmlMkt": "1",
+        "DelFlg": "N"
+      },
+      "mii_eq_row_also_present": true,
+      "be_to_be": "PASS_CONTENT_LEVEL",
+      "eq_membership": "NOT_ESTABLISHED",
+      "pit": "BLOCKED"
+    },
+    "INTERARCH": {
+      "part34": "INE00M901018",
+      "run614": "INE00M901026",
+      "mii_eq_all4": "INE00M901018",
+      "finding": "MII_MATCHES_PART34",
+      "authoritative_resolution": "BLOCKED"
+    },
+    "SPAL": {
+      "part34": "INE212I01016",
+      "run614": "INE212I01024",
+      "mii_eq_all4": "INE212I01016",
+      "finding": "MII_MATCHES_PART34",
+      "authoritative_resolution": "BLOCKED"
+    },
+    "VGL": {
+      "part34": "INE273D01027",
+      "run614": "INE273D01035",
+      "mii_eq_all4": "INE273D01027",
+      "finding": "MII_MATCHES_PART34",
+      "authoritative_resolution": "BLOCKED"
+    }
+  },
+  "acceptance": {
+    "cm_daily_19": "PASS",
+    "cm_daily_20": "PASS",
+    "SHUKRAMED_mii_eq_consistency": "PASS_CONTENT_LEVEL",
+    "SHUKRAMED_20nov_cm_eq": "PASS_CONTENT_LEVEL",
+    "BRAHMVIRAT_be_to_be": "PASS_CONTENT_LEVEL",
+    "three_mii_isin_cross_snapshot_consistency": "PASS_CONTENT_LEVEL_MII_MATCHES_PART34",
+    "three_conflict_authoritative_adjudication": "BLOCKED",
+    "mii_receipts": "UNKNOWN_4_OF_4",
+    "accepted_pit_rows": 0,
+    "g0": "BLOCKED",
+    "backtest": "NOT_RUN_NO_AUTHORIZATION"
+  },
+  "controls": {
+    "new_exchange_collection": false,
+    "raw_mii_rehash": false,
+    "workflow_dispatch": false,
+    "institutional_contact": false,
+    "paid_route": false,
+    "simulation": false,
+    "backtest": false,
+    "production_edit": false,
+    "spend_inr": 0,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  },
+  "decision": "PART49_SHUKRAMED_MII_EQ_PRESENCE_CONFIRMED_AND_19NOV_TRADING_ABSENCE_NOT_DELISTING__BRAHMVIRAT_BE_TO_BE_MATCH_FOUND__3_MII_ISIN_CONFLICTS_SUPPORT_PART34_BUT_OFFICIAL_RECEIPTS_UNKNOWN__PIT_G0_BLOCKED__NO_BACKTEST"
+}
