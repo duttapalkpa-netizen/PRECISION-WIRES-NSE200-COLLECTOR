@@ -1,0 +1,81 @@
+{
+  "part": "109/62",
+  "date": "2026-12-27",
+  "priority": 100,
+  "mode": "HIGH_IMPACT_EVIDENCE_FIRST_UDIFF_BHAVCOPY_SCHEMA_ZERO_COST_GATE",
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "branch": "main",
+    "visibility": "public",
+    "ledger_path": "docs/PRECISION_WIRES_V11_3_CONTINUITY_ACCEPTANCE_LEDGER.md",
+    "ledger_blob_before": "0033a97989754246c1b5b78ea3a5ba812ca3546f",
+    "verified": true,
+    "part61_report_readback": true,
+    "part61_qa_readback": true,
+    "part54_to_part61_pass_reused": true
+  },
+  "official_nse": {
+    "forms_formats_page_updated": "2026-12-18",
+    "trade_format_url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-06/UDiFF_trade_and_Bhavcopy_file_formats_20260630115803.xlsx",
+    "bhavcopy_format_url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-06/UDiFF_trade_and_Bhavcopy_file_formats_20260630115803.xlsx",
+    "trade_test_url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-12/Bhavcopy_20261218154925.zip",
+    "bhavcopy_test_url": "https://nsearchives.nseindia.in/web/mediaattachment/2026-12/Bhavcopy_20261218154925.zip",
+    "format_bytes_retrieved": false,
+    "test_bytes_retrieved": false,
+    "access_result": "INTERNAL_ERROR",
+    "sha256_computed": false,
+    "bhavcopy_isin_field": "UNKNOWN",
+    "trade_and_bhavcopy_separate": true,
+    "all_reports_distinct_entries": [
+      "Bhavcopy File (DAT)",
+      "CM-UDiFF Common Bhavcopy Final (zip)",
+      "CM - MII - Security File (NSE Listed securities)",
+      "CM - MII - Security File (NSE Listed and BSE Exclusive securities)"
+    ],
+    "historical_trade_data_access": "SUBSCRIPTION_PRODUCT_ZERO_COST_ENTITLEMENT_NOT_PRESUMED",
+    "dat_schema": "LEGACY_101_BYTE_NO_ISIN_REUSED"
+  },
+  "minimum_cohort": {
+    "symbol_bridge": "SHUKRAPHAR->SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "dated_udiff_bhavcopy_row": "NOT_CAPTURED",
+    "official_receipt": "UNKNOWN",
+    "raw_sha256": "NOT_COMPUTED"
+  },
+  "gates": {
+    "official_bhavcopy_format_and_test_resource_urls": "PASS",
+    "actual_bhavcopy_schema_bytes_inspected": "UNKNOWN",
+    "bhavcopy_isin_field": "UNKNOWN",
+    "trade_bhavcopy_distinct": "PASS",
+    "historical_trade_subscription_boundary": "PASS",
+    "mii_raw_sha_gzip_schema_keys": "PASS_REUSED_PART54",
+    "official_mii_receipt_origin_variant_population_cutoff": "UNKNOWN_4_OF_4",
+    "dated_active_eligible_pit": "BLOCKED",
+    "same_session_activity": "UNKNOWN",
+    "accepted_pit_rows": 0,
+    "historical_per_session_isin_continuity": "UNKNOWN",
+    "G0": "BLOCKED",
+    "backtest": "NOT_RUN_NO_AUTHORIZATION"
+  },
+  "controls": {
+    "data_download": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "paid_subscription": false,
+    "institutional_contact": false,
+    "workflow_dispatch": false,
+    "simulation": false,
+    "backtest": false,
+    "production_edit": false,
+    "spend_inr": 0,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  },
+  "decision": "PART62_OFFICIAL_UDIFF_BHAVCOPY_FORMAT_AND_TEST_RESOURCE_URLS_IDENTIFIED_PASS__ACTUAL_SCHEMA_BYTES_INACCESSIBLE_UNKNOWN__BHAVCOPY_ISIN_UNKNOWN__TRADE_BHAVCOPY_DISTINCT_PASS__HISTORICAL_TRADE_DATA_SUBSCRIPTION_BOUNDARY_PASS__MII_RECEIPTS_UNKNOWN_4_OF_4__DATED_PIT_BLOCKED__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST_NO_SPEND"
+}
