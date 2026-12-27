@@ -1,0 +1,79 @@
+{
+  "part": "109/50",
+  "date": "2026-12-27",
+  "priority": 100,
+  "mode": "HIGH_IMPACT_EVIDENCE_FIRST_RETAINED_EVIDENCE_ONLY",
+  "preflight": {
+    "ledger_blob": "9b73b1e0ce4391ec9bdc199bb18d61473a0c2669",
+    "latest_part49_ledger_commit": "aeb103566fd7236ec7e7cd11d12082756fff3d35",
+    "part49_report_blob": "6351fc7d75e6f26c4753b6815485c1f21f32810f",
+    "part49_qa_blob": "819b3e2bd82b11a6e40701445bf8bbe17973222d",
+    "verified": true
+  },
+  "evidence_search": {
+    "surfaces": [
+      "library",
+      "conversation"
+    ],
+    "targets": [
+      "NSE MII 19/20-Nov per-file receipt",
+      "All Reports variant/category binding",
+      "download response metadata"
+    ],
+    "completed": true,
+    "official_per_file_receipt_found": 0,
+    "missing_receipts": "UNKNOWN_4_OF_4",
+    "new_collection": false
+  },
+  "archive_audit_20261225": {
+    "nov20": {
+      "filename": "NSE_CM_security_20112026.csv.gz",
+      "variant": "NSE_ONLY",
+      "bytes": null,
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "integrity": "PASS_REUSED_PART34_MANIFEST_NOT_REHASHED"
+    },
+    "nov19": "NO_DIRECT_ENTRY_IN_INSPECTED_AUDIT_NOT_PROOF_OF_NONPUBLICATION"
+  },
+  "cohort": {
+    "SHUKRAMED": {
+      "identity": "PASS_CONTENT_LEVEL_REUSED",
+      "PIT": "BLOCKED"
+    },
+    "BRAHMVIRAT": {
+      "BE_to_BE": "PASS_CONTENT_LEVEL_REUSED",
+      "EQ_membership": "NOT_ESTABLISHED",
+      "PIT": "BLOCKED"
+    },
+    "INTERARCH": "MII_MATCHES_PART34_CONTENT_LEVEL; AUTHORITATIVE_ADJUDICATION_BLOCKED",
+    "SPAL": "MII_MATCHES_PART34_CONTENT_LEVEL; AUTHORITATIVE_ADJUDICATION_BLOCKED",
+    "VGL": "MII_MATCHES_PART34_CONTENT_LEVEL; AUTHORITATIVE_ADJUDICATION_BLOCKED",
+    "accepted_pit_rows": 0,
+    "G0": "BLOCKED"
+  },
+  "acceptance": {
+    "new_pass": "RETAINED_EVIDENCE_INVENTORY_COMPLETED_ONLY",
+    "new_pit_pass": 0,
+    "official_mii_receipts": "UNKNOWN_4_OF_4",
+    "backtest": "NOT_RUN_NO_AUTHORIZATION"
+  },
+  "controls": {
+    "new_collection": false,
+    "endpoint_probing": false,
+    "institutional_contact": false,
+    "paid_route": false,
+    "workflow_dispatch": false,
+    "simulation": false,
+    "backtest": false,
+    "production_edit": false,
+    "spend_inr": 0,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  },
+  "decision": "PART50_RETAINED_EVIDENCE_SEARCH_COMPLETED__OFFICIAL_VARIANT_RECEIPTS_UNKNOWN_4_OF_4__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST"
+}
