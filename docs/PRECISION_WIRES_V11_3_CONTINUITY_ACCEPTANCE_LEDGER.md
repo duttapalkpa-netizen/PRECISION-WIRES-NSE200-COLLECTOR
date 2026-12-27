@@ -6851,3 +6851,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: docs/RESEARCH_VERIFICATION_109_PART63_RETAINED_UDIFF_BHAVCOPY_SCHEMA_ISIN_20261227.md; QA: qa/results/part63_retained_udiff_bhavcopy_schema_isin_qa_20261227.json. Research branch: research/part109-63-udiff-bhavcopy-schema-isin-20261227.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART63_RETAINED_UDIFF_BHAVCOPY_SCHEMA_AND_CM_ISIN_FIELD_PASS__DATED_PAYLOAD_AND_ROW_UNKNOWN__PIT_BLOCKED__ACCEPTED_PIT_0__G0_BLOCKED__NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
+
+
+## Research 109 / Part-64 — Minimum-cohort dated UDiFF Bhavcopy and PIT gate (2026-12-27)
+- Preflight re-read the Part-63 branch/report/QA and continuity ledger; reused Part-63 retained workbook schema PASS and four MII raw byte-count/SHA-256 PASS anchors without repeating them.
+- Retained cohort remains SHUKRAPHAR → SHUKRAMED / ISIN INE551C01044 / EQ. Official symbol change effective 2026-11-20 is recorded; 2026-11-19 MII cutoff and snapshot semantics remain UNKNOWN.
+- Bounded Library/current-conversation searches for dated CM UDiFF Bhavcopy files on 2026-11-19/20, exact filename family and SHUKRAMED/ISIN row found no dated raw CM UDiFF payload or per-file receipt. Legacy sec_bhavdata_full, DAT/legacy feed, Trade and MII artifacts are not substitutes.
+- Static research-validator audit found the schema's ISIN and SctySrs are Required-Conditional while strict_validate.py currently enforces both unconditionally; exact applicability rule UNKNOWN. Fail-closed behavior retained; no code/test change.
+- PASS reused: Part-63 CM Bhavcopy schema field identification; four MII payload integrity anchors. New work COMPLETED: retained-payload availability search and validator contract review.
+- Dated payload SHA/header/TradDt/BizDt/actual SHUKRAMED ISIN+EQ row/same-session activity UNKNOWN; MII cutoff UNKNOWN; PIT membership BLOCKED; accepted PIT rows 0; historical per-session ISIN continuity BLOCKED; G0 BLOCKED; backtest NOT_RUN_NO_AUTHORIZATION.
+- Report: docs/RESEARCH_VERIFICATION_109_PART64_MINIMUM_COHORT_PAYLOAD_PIT_GATE_20261227.md (blob SHA 05c2a365fc406ac20445c368575894d0a6e47528; commit a3826e93a980640fbbab9d233d056d5a8bffc2f2).
+- QA: qa/results/part64_minimum_cohort_payload_pit_gate_qa_20261227.json (blob SHA b6fb2c08849768b91c91dbbd93254e5e1bf35311; commit 0cc17887da2898b04801582504d4a59c41088b2e).
+- No download, endpoint probing, scraping, subscription, contact/application, workflow dispatch, simulation, backtest, production edit, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and GCR unchanged; UNKNOWN is neither PASS nor FAIL.
