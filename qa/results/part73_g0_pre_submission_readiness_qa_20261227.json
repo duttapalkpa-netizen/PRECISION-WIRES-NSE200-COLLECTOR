@@ -1,0 +1,127 @@
+{
+  "part": "109/73",
+  "date": "2026-12-27",
+  "priority": 100,
+  "mode": "HIGH_IMPACT_EVIDENCE_FIRST",
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "research/part109-70-protected-entrypoint-inventory-20261227",
+  "preflight": {
+    "ledger_blob": "1b8c3b74dd9cfd9d409ebbf085cf9b9365cbe7e1",
+    "ledger_lines": 6978,
+    "part72_report_blob": "90de755ecb8dc36899cf5a014c3845a7dd259eac",
+    "part72_qa_blob": "62968c5d995379198cc2aaac7193e5e8a281a8a4",
+    "status": "PASS_READBACK"
+  },
+  "live_permission_register": {
+    "path": "config/permissions/nse_research_permission.json",
+    "blob": "ef9df10bd657a27adca5735e6e30a6572a2a5881",
+    "decision": "BLOCKED",
+    "permission_record_id": "NSE-RESEARCH-PERMISSION-UNESTABLISHED",
+    "issuer": null,
+    "instrument": null,
+    "authorized_entity": null,
+    "effective_at": null,
+    "expires_at": null,
+    "datasets": [],
+    "purposes": [],
+    "retrieval_modes": [],
+    "workflow_refs": [],
+    "checkout_refs": [],
+    "entrypoints": [],
+    "storage": null,
+    "outputs": null,
+    "approval_provenance": "UNVERIFIED"
+  },
+  "prior_package": {
+    "part23_blob": "3ea0d8292fcfabe7acf381507074a74f5bfa7e55",
+    "status": "NOT_SUBMITTED",
+    "review_ready": true,
+    "submit_ready": false,
+    "applicant_fields": "PLACEHOLDERS",
+    "honest_purpose_disclosed": true
+  },
+  "part89_qa": {
+    "blob": "daa32125b9c83a056a3e60d3db619a72276ba4f2",
+    "applicant_details": "NOT_PROVIDED",
+    "explicit_send_authorization": "NOT_GRANTED",
+    "email_submission": "NOT_SUBMITTED",
+    "nse_response": "NOT_PRESENT",
+    "external_contact": false,
+    "nse_data_access": false,
+    "raw_processing": false,
+    "backtest": false,
+    "offline_matrix": "PASS_PREPARED"
+  },
+  "new_pass": "Cross-document pre-submission readiness consistency audit only",
+  "blocked": [
+    "G0 issuer permission",
+    "NSE response adjudication",
+    "date-aligned PIT",
+    "historical per-session ISIN continuity",
+    "data acquisition/use",
+    "backtest"
+  ],
+  "unknown": [
+    "individual eligibility",
+    "trading-oriented purpose eligibility",
+    "backtest permission",
+    "zero-fee access",
+    "private retention",
+    "automated retrieval",
+    "derived outputs",
+    "public redistribution",
+    "issuer-specific dataset/date/scope/expiry terms"
+  ],
+  "required_user_gate": [
+    "exact applicant legal name",
+    "sender email",
+    "country and truthful institution status",
+    "explicit approval to submit the clarification request"
+  ],
+  "cohort": {
+    "old_symbol": "SHUKRAPHAR",
+    "new_symbol": "SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "effective_date": "2026-11-20",
+    "accepted_pit_rows": 0,
+    "mii_variant_receipts": "UNKNOWN_4_OF_4",
+    "mii_cutoff": "UNKNOWN",
+    "udiff_payload": "UNKNOWN",
+    "pit": "BLOCKED"
+  },
+  "technical_gates": {
+    "security_master_direct_gate": "BLOCKED",
+    "live_1m_direct_gate": "BLOCKED",
+    "context_data_nse_direct_gate": "BLOCKED",
+    "operation_allow_list": "BLOCKED",
+    "separate_backtest_gate": "BLOCKED"
+  },
+  "execution": {
+    "email": false,
+    "form_submission": false,
+    "external_contact": false,
+    "nse_data_access": false,
+    "download": false,
+    "endpoint_probe": false,
+    "scrape": false,
+    "raw_processing": false,
+    "workflow_dispatch": false,
+    "runtime_tests": false,
+    "simulation": false,
+    "backtest": false,
+    "production_edit": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "separate GCR"
+  ],
+  "decision": "PART73_PRE_SUBMISSION_READINESS_CROSSCHECK_PASS__APPLICANT_DETAILS_NOT_PROVIDED__EXPLICIT_SEND_AUTHORIZATION_NOT_GRANTED__EMAIL_NOT_SUBMITTED__NSE_RESPONSE_ABSENT__G0_BLOCKED__NO_DATA_ACCESS_NO_BACKTEST_NO_SPEND"
+}
