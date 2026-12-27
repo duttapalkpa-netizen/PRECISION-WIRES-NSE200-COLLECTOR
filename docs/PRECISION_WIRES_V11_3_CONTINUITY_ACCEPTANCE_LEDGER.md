@@ -6809,3 +6809,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part60_nse_dat_isin_field_limit_udiff_candidate_qa_20261227.json; commit 3b7e0fd688411f56cfcadae91d6c12bc62016f9d.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART60_OFFICIAL_NSE_DAT_SCHEMA_OMITS_ISIN_PASS__DAT_SYMBOL_SERIES_ACTIVITY_FIELDS_METHOD_PASS__UDIFF_ISIN_SCHEMA_CANDIDATE_IDENTIFIED_SCHEMA_UNINSPECTED_UNKNOWN__MII_RECEIPTS_UNKNOWN_4_OF_4__DATED_PIT_BLOCKED__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST_NO_SPEND
+
+
+## Research Verification 109 — Part-61 (27-Dec-2026): NSE UDiFF Trade schema versus Bhavcopy boundary
+- Mandatory preflight: current Master Continuity Ledger fetched first at correct path; pre-Part-61 blob c4e6726a5d5904949830f27b153548e948e75d00. Part-60 report and QA read-back; Part-54 to Part-60 PASS findings reused, not repeated.
+- NEW official NSE PASS: NSE Circular NSE/MSD/62142 dated 22-May-2024 / Annexure C UDiFF Exchange Trade schema documents CM fields TradDt, ISIN (VarChar(12), CM populated), TckrSymb, SctySrs (CM populated) and TradQty (actual traded quantity). This provides a schema-level path for date-aligned ISIN+symbol+series+quantity validation if a provenance-verified dated Trade file is lawfully available.
+- Strict boundary: the field table is headed “Field Name in Trade file”; it is not the CM Bhavcopy field table. Trade schema must not be treated as Bhavcopy schema. NSE Forms & Formats lists separate CM Bhavcopy format and test-file resources, but the actual CM Bhavcopy workbook/test-file field table was not retrieved or inspected; CM Bhavcopy ISIN remains UNKNOWN.
+- Minimum cohort remains SHUKRAPHAR -> SHUKRAMED / INE551C01044 / EQ. No dated cohort Trade file row, receipt, raw bytes or SHA-256 captured; no same-session activity or PIT row admitted.
+- Four retained MII raw SHA/gzip/schema/unique-key PASS reused from Part-54; official MII receipt/origin/variant/population/cutoff UNKNOWN 4/4; 19-Nov pre-effective content conflict unresolved; dated active/eligible PIT BLOCKED; same-session activity UNKNOWN; accepted PIT rows 0; historical per-session ISIN continuity UNKNOWN; G0 BLOCKED.
+- Report: docs/RESEARCH_VERIFICATION_109_PART61_NSE_UDIFF_TRADE_SCHEMA_BOUNDARY_20261227.md; commit cb010ffd4d2faa50a6471ea70ed3308959e4c538.
+- QA: qa/results/part61_nse_udiff_trade_schema_boundary_qa_20261227.json; commit f6c1128fb7c4bd1dee80e3b2f24dbea7dce1b476.
+- No NSE/BSE download, scraping, endpoint probing, institutional contact/application, workflow dispatch, simulation, backtest, production edit or spend. ₹0. Backtest NOT_RUN_NO_AUTHORIZATION.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART61_OFFICIAL_NSE_UDIFF_TRADE_SCHEMA_CM_ISIN_SYMBOL_SERIES_DATE_QTY_PASS__TRADE_SCHEMA_NOT_BHAVCOPY_FAIL_GUARD__CM_BHAVCOPY_SCHEMA_ISIN_UNKNOWN__NO_DATE_SPECIFIC_COHORT_TRADE_ROW__MII_RECEIPTS_UNKNOWN_4_OF_4__DATED_PIT_BLOCKED__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST_NO_SPEND
