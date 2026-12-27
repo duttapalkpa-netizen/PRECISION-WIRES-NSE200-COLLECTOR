@@ -1,0 +1,139 @@
+{
+  "part": "109/48",
+  "date": "2026-12-27",
+  "priority": 100,
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "branch": "main",
+    "ledger_blob_pre_part48": "cc24aef93cf817ef7476e5b930fd67c109716069",
+    "latest_part47_ledger_commit": "191f51b9bc7198b069af80d0ebe30f01ea7d2137",
+    "part47_report_blob": "902b173927739d658e138619527e2a3b26ef5ebe",
+    "part47_qa_blob": "1ffa0bc900bd9d7d57f890a73a06bc8e061828a9",
+    "part46_report_blob": "225cd3b51904b6194fbc6d01231a730b7657e390",
+    "part46_qa_blob": "721ae0022cb4992447963efb5c0bef898777e68a",
+    "verified": true
+  },
+  "run498": {
+    "run_id": 49834373981,
+    "artifact_id": 17017842403,
+    "zip_bytes": 63663858,
+    "zip_sha256": "6da4f120ff24a0a8742830d32625a7ec73f98b4aca3f38a9db9790b5c8b2af99",
+    "ranked_candidates_all": {
+      "rows": 3027,
+      "unique_symbols": 3027,
+      "duplicates": 0,
+      "sha256": "9ef02abbaa28754d40e4b2006f4b18115214095749cac51347189ef6d11f0ac6"
+    },
+    "v11_3_candidates": {
+      "rows": 3027,
+      "unique_symbols": 3027,
+      "sha256": "c0546d6624335f890e5552e18d5e21e1bcde4242c1976700ceb09826f1c88b9f"
+    },
+    "symbol_session_coverage": {
+      "rows": 3027,
+      "unique_symbols": 3027,
+      "sha256": "1ff5374d75ef316046ffac620cd107cfd9c9c86c339b8f324d664a5a212c4dfa"
+    },
+    "security_master": {
+      "rows": 2654,
+      "unique_symbols": 2654,
+      "sha256": "09a3ee0b45e1c4265218f66e7f460ed8c26893e9ca13d3019f86e7043af9fa2b"
+    },
+    "selection_state": "PROVISIONAL_ONLY_FINAL_SELECTION_BLOCKED",
+    "live_feed_blocker": "LIVE_INTRADAY_1M_FEED_MISSING",
+    "listing_date_source": "FIRST_OBSERVED_SESSION_PROXY"
+  },
+  "library_input": {
+    "file": "part98_18dec_identity_source_reconciliation.csv",
+    "bytes": 278142,
+    "sha256": "e43ca88790d788f4b8bfae883d705fbac83d706f53c85ac0ca48c823b948b3c3",
+    "rows": 2803,
+    "unique_symbols": 2803,
+    "series": [
+      "EQ"
+    ],
+    "date": "18-Dec-2026",
+    "source_receipt": "UNKNOWN",
+    "raw_input_manifest": "UNKNOWN",
+    "derivation_provenance": "UNKNOWN"
+  },
+  "symbol_join": {
+    "candidate_unique": 3027,
+    "inventory_unique": 2803,
+    "intersection": 2798,
+    "candidate_only": 229,
+    "inventory_only": 5,
+    "inventory_only_symbols": [
+      "ATOMBERG",
+      "FIBE",
+      "KRISHNAGVK",
+      "LALBABA",
+      "PRISMOYO"
+    ]
+  },
+  "isin_join": {
+    "both_sources_match": 2409,
+    "run614_only_in_intersection": 21,
+    "part34_only": 355,
+    "neither_source_has_isin": 10,
+    "both_sources_conflict": 3,
+    "conflicts": [
+      "INTERARCH",
+      "SPAL",
+      "VGL"
+    ],
+    "candidate_coverage_isin_matches_either_source": 2433,
+    "candidate_coverage_isin_blank_in_intersection": 365,
+    "conflict_adjudication": "BLOCKED"
+  },
+  "minimum_cohort": {
+    "SHUKRAMED": {
+      "isin": "INE551C01044",
+      "available_sessions": 19,
+      "first_observed": "2026-11-20",
+      "last_observed": "2026-12-16",
+      "listing_date_source": "FIRST_OBSERVED_SESSION_PROXY",
+      "nov20_cm_eq_concordance": "PASS_REUSED_NOT_PIT",
+      "nov19_date_conflict": "BLOCKED",
+      "pit": "BLOCKED"
+    },
+    "BRAHMVIRAT": {
+      "isin": "INE467D01017",
+      "cm_series": "BE",
+      "mii_series": "EQ",
+      "equivalence": "NOT_EQUIVALENT",
+      "pit": "BLOCKED"
+    },
+    "accepted_pit_rows": 0,
+    "g0": "BLOCKED"
+  },
+  "acceptance": {
+    "zip_integrity": "PASS",
+    "candidate_row_and_symbol_count": "PASS",
+    "symbol_set_reconciliation": "PASS",
+    "cross_file_isin_concordance": "PASS_IDENTITY_ONLY",
+    "source_provenance": "UNKNOWN",
+    "official_mii_population_receipts": "UNKNOWN_4_OF_4",
+    "three_isin_conflicts": "BLOCKED",
+    "pit_g0": "BLOCKED",
+    "backtest": "NOT_RUN_NO_AUTHORIZATION"
+  },
+  "controls": {
+    "new_exchange_collection": false,
+    "raw_mii_reprocessing": false,
+    "raw_file_rehash": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "simulation": false,
+    "institutional_contact": false,
+    "paid_route": false,
+    "spend_inr": 0,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  },
+  "decision": "PART48_RUN498_3027_ROW_EXPORT_RETRIEVED_AND_SYMBOL_JOIN_COMPLETED__2433_ISIN_IDENTITY_CONCORDANCES__394_IDENTITY_EXCEPTIONS_OR_SOURCE_GAPS__PIT_G0_BLOCKED__NO_BACKTEST"
+}
