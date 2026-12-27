@@ -1,0 +1,71 @@
+{
+  "part": "109/70",
+  "date": "2026-12-27",
+  "preflight": {
+    "ledger_commit": "dca25d3f5c0b27375ecf2f4fe107f28d739549a0",
+    "ledger_blob": "91c26a9a3d9a0994426f00fed6e4e869f96a1cbf",
+    "status": "PASS_READ_FIRST"
+  },
+  "bounded_search": {
+    "query": "enforce_permission",
+    "indexed_results": [
+      "collector/permission_gate.py",
+      "collector/nse_download.py"
+    ],
+    "status": "PASS_BOUNDED_INVENTORY_ONLY",
+    "limitations": "GitHub code search default-branch/indexed result; not exhaustive or branch-pinned"
+  },
+  "prior_verified_boundary": {
+    "security_master_direct_gate": "MISSING_PER_PART68_STATIC_AUDIT",
+    "workflow_single_gate_precedes_backtest": "PER_PART68",
+    "operation_scope_membership_check": "MISSING_PER_PART67"
+  },
+  "new_pass": [
+    "Bounded code-search call-site inventory recorded"
+  ],
+  "blocked": [
+    "G0 permission",
+    "PIT membership",
+    "historical ISIN continuity",
+    "Security Master direct-entrypoint gate",
+    "operation-scope enforcement",
+    "separate backtest gate"
+  ],
+  "unknown": [
+    "dated UDiFF CM Bhavcopy payload/receipt/SHA/populated cohort row",
+    "MII cutoff semantics",
+    "same-session activity"
+  ],
+  "not_proven": [
+    "exhaustive all-branch/all-entrypoint inventory"
+  ],
+  "cohort": {
+    "old_symbol": "SHUKRAPHAR",
+    "new_symbol": "SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "effective_date": "2026-11-20",
+    "accepted_pit_rows": 0
+  },
+  "not_done": [
+    "code changes",
+    "runtime tests",
+    "CI/workflow dispatch",
+    "external contact/submission",
+    "raw acquisition",
+    "cohort admission",
+    "backtest"
+  ],
+  "backtest": "NOT_RUN_NO_AUTHORIZATION",
+  "spend_inr": 0,
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "separate GCR"
+  ],
+  "decision": "PART70_BOUNDED_PERMISSION_CALLSITE_SEARCH_PASS__EXHAUSTIVE_ENTRYPOINT_INVENTORY_NOT_PROVEN__SECURITY_MASTER_DIRECT_GATE_BLOCKED__OPERATION_SCOPE_BLOCKED__G0_BLOCKED__PIT_BLOCKED__NO_DOWNLOAD_NO_BACKTEST_NO_SPEND"
+}
