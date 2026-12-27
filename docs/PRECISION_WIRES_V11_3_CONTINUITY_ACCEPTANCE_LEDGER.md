@@ -6782,3 +6782,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part58_nse_master_trade_activity_guard_qa_20261227.json; commit de4e0f536f95b3ea7383fc57813073af2aca1993.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART58_OFFICIAL_NSE_FEED_SPEC_MASTER_VS_INTERVAL_TRADE_ACTIVITY_PASS__NO_TRADE_LTP_CARRY_FORWARD_GUARD_PASS__MII_RECEIPTS_UNKNOWN_4_OF_4__DATED_PIT_BLOCKED__SAME_SESSION_ACTIVITY_UNKNOWN__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST_NO_SPEND
+
+
+## Research Verification 109 — Part-59 (27-Dec-2026): official NSE Bhavcopy source-lineage and format cutoff guard
+- Mandatory preflight: fetched Master Continuity Ledger first; pre-Part-59 blob 0cf005717454116acf37241010b45a327481649a. Part-58 report/QA read-back; Part-54 through Part-58 PASS findings reused, not rerun.
+- NEW official NSE PASS: Circular NSE/MSD/74764 (Circular 48/2026, 18-Jun-2026) identifies CM website EOD “Bhavcopy File (DAT)” with filename FCM_INTRM_BCDDMYYYY.DAT at All Reports and Extranet path /cmftp/common/bhavcopy (https://nsearchives.nseindia.com/content/circulars/MSD74764.pdf).
+- NEW official cutoff PASS: same circular discontinues the listed .MS/.MD Extranet formats and specified NNF API bhavcopy broadcasts effective 12-Oct-2026; it says other existing dissemination modes/formats remain unchanged. Current project date 27-Dec-2026 is after that cutoff. This is a source-governance control, not a statement that every other route is user-accessible.
+- Official All Reports catalogue observation: distinct entries include Bhavcopy File (DAT), CM-UDiFF Common Bhavcopy Final (zip), and CM - Market Activity Report; legacy CM Bhavcopy(csv) and CM Common Bhavcopy(csv) are marked discontinued from 08-Jul-2024 (https://www.nseindia.com/all-reports). No file was downloaded.
+- Minimum cohort remains SHUKRAPHAR→SHUKRAMED / INE551C01044 / EQ. This part adds only current format/path lineage. It does not establish per-file receipt, historical availability, payload schema, session membership, ISIN content, or byte hash for the four retained MII files.
+- Four retained MII raw SHA/gzip/schema/unique-key PASS reused from Part-54; official origin/receipt/variant/population/cutoff UNKNOWN 4/4; dated active/eligible PIT BLOCKED; same-session activity UNKNOWN; accepted PIT rows 0; historical per-session ISIN continuity UNKNOWN; G0 BLOCKED.
+- No download, scraping, endpoint probing, institutional contact/application, workflow dispatch, simulation, backtest, production edit or spend. ₹0. Backtest NOT_RUN_NO_AUTHORIZATION.
+- Report: docs/RESEARCH_VERIFICATION_109_PART59_NSE_BHAVCOPY_FORMAT_CUTOFF_AND_SOURCE_GUARD_20261227.md; commit 5b5ea48de7d6379b64639d48a9380663eb0fbe5e.
+- QA: qa/results/part59_nse_bhavcopy_format_cutoff_source_guard_qa_20261227.json; commit 2e43fbbae8f8378bf7ba097c59c3da841bf41dbf.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART59_OFFICIAL_NSE_BHAVCOPY_DAT_WEBSITE_SOURCE_AND_PATH_PASS__LEGACY_MS_MD_AND_LISTED_BROADCAST_CUTOFF_2026_10_12_PASS__RETAINED_MII_RECEIPTS_UNKNOWN_4_OF_4__DATED_PIT_BLOCKED__SAME_SESSION_ACTIVITY_UNKNOWN__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST_NO_SPEND
