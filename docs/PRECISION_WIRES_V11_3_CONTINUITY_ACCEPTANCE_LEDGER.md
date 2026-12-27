@@ -6769,3 +6769,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part57_mii_field_semantics_pit_guard_qa_20261227.json; commit 20df4a13e3f243eeec906b7edbcb28f54edc9e13.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART57_OFFICIAL_NSE_MII_DAILY_DISSEMINATION_PASS__BSE_EXCLUSIVE_PRTRDTOTRADE_2_AND_INVOCATION_GATE_PASS__RETAINED_SHUKRAMED_PRTRDTOTRADE_0_CONTENT_ONLY_REUSED__OFFICIAL_RECEIPTS_UNKNOWN_4_OF_4__DATED_PIT_BLOCKED__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST_NO_SPEND
+
+
+## Research Verification 109 — Part-58 (27-Dec-2026): NSE security master versus same-session trade activity guard
+- Mandatory preflight: fetched current Master Continuity Ledger first; pre-Part-58 blob d2f4a361fb12af972f4f274853258f3585a3abab. Part-57 report/QA and Part-54/55/56/57 PASS findings reused, not rerun.
+- NEW official NSE specification PASS: NSE Data & Analytics “Market Feed — CM (Real Time Snapshot Data)” Version 1.33 dated 11-May-2026 (https://nsearchives.nseindia.com/web/mediaattachment/2026-05/Snapshot_MDR_RT_CM_v1.33.pdf) distinguishes once-daily EOD Security Information from fixed-interval Market Information records for securities traded in that interval. It states LTP may carry previous-day LTP/base price if no trade occurs; EOD bhavcopy contains values for securities traded that day. This is methodology/specification only, not acquired historical data or proof of user's subscription/access.
+- New acceptance guard: a daily MII/security-master row or carried-forward LTP cannot establish same-session trading activity. Positive same-session traded quantity/transaction evidence is a separate gate. No such new session-level evidence acquired.
+- Minimum cohort remains SHUKRAPHAR→SHUKRAMED / INE551C01044 / EQ. Part-54 four retained payload raw SHA/gzip/schema/unique-key PASS reused; Part-57 MII methodology PASS reused. No reprocessing or new raw acquisition.
+- Official MII receipt/origin/variant/population/cutoff UNKNOWN 4/4; 19-Nov pre-effective content conflict unresolved; dated active/eligible PIT BLOCKED; same-session activity UNKNOWN; accepted PIT rows 0; historical per-session ISIN continuity UNKNOWN; G0 BLOCKED.
+- No NSE/BSE download, scraping, endpoint probing, subscription purchase, institutional contact/application, workflow dispatch, simulation, backtest, production edit or spend. ₹0. Backtest NOT_RUN_NO_AUTHORIZATION.
+- Report: docs/RESEARCH_VERIFICATION_109_PART58_NSE_SECURITY_MASTER_VS_TRADE_ACTIVITY_GUARD_20261227.md; commit ff773dd442d06650eb381943791158ec0a2ddb6e.
+- QA: qa/results/part58_nse_master_trade_activity_guard_qa_20261227.json; commit de4e0f536f95b3ea7383fc57813073af2aca1993.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART58_OFFICIAL_NSE_FEED_SPEC_MASTER_VS_INTERVAL_TRADE_ACTIVITY_PASS__NO_TRADE_LTP_CARRY_FORWARD_GUARD_PASS__MII_RECEIPTS_UNKNOWN_4_OF_4__DATED_PIT_BLOCKED__SAME_SESSION_ACTIVITY_UNKNOWN__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST_NO_SPEND
