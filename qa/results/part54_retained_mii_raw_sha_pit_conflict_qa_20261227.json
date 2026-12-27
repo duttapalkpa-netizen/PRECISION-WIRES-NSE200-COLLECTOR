@@ -1,0 +1,107 @@
+{
+  "part": "109/54",
+  "date": "2026-12-27",
+  "priority": 100,
+  "mode": "HIGH_IMPACT_EVIDENCE_FIRST_RETAINED_RAW_BYTE_AUDIT",
+  "preflight": {
+    "branch": "main",
+    "ledger_blob": "d8f29a5505a348e7ef9c19c4871dceb79739565e",
+    "part53_report_blob": "56ec0cd9b109bef10a4a899b6cb17a05fd28d482",
+    "part53_qa_blob": "50100be96c3fb7ad0ffe5b6545a36113a2ce6e44",
+    "verified": true,
+    "prior_pass_reused": true
+  },
+  "inputs": [
+    {
+      "file": "CM - MII- Security File(NSE listed Securities) - 2026-11-19.csv.gz",
+      "bytes": 1284829,
+      "raw_sha256": "75fecd1c851bbfc6a742b0df8578ca80d5055588614338d064629a16ab5d5136",
+      "gzip": "PASS",
+      "decompressed_bytes": 11546979,
+      "csv_sha256": "6477fd0b966f774dfb1bea5651e18c1e81d68de033d96ccd3d976c5965311b73",
+      "rows": 38487,
+      "columns": 120,
+      "duplicate_composite_keys": 0,
+      "blank_identity_fields": 0
+    },
+    {
+      "file": "CM - MII- Security File(NSE listed Securities) - 2026-11-20.csv.gz",
+      "bytes": 1284571,
+      "raw_sha256": "1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d",
+      "gzip": "PASS",
+      "decompressed_bytes": 11549320,
+      "csv_sha256": "7dd299bdae87d1f924dc6738f7ab9f545db364097cf65960c03eea5e7a350946",
+      "rows": 38495,
+      "columns": 120,
+      "duplicate_composite_keys": 0,
+      "blank_identity_fields": 0
+    },
+    {
+      "file": "CM - MII- Security File(NSE listed and BSE EXCLUSIVE Securities) - 2026-11-19.csv.gz",
+      "bytes": 1563770,
+      "raw_sha256": "d2506ad45a6026b854e44c6b934e3d7838082efcbcecd70b9119326c7c895def",
+      "gzip": "PASS",
+      "decompressed_bytes": 14284799,
+      "csv_sha256": "1083d8a4ab0267395e02c6caf87fa676477c681b1819bf9a6791db678cf7eb3e",
+      "rows": 48144,
+      "columns": 120,
+      "duplicate_composite_keys": 0,
+      "blank_identity_fields": 0
+    },
+    {
+      "file": "CM - MII- Security File(NSE listed and BSE EXCLUSIVE Securities) - 2026-11-20.csv.gz",
+      "bytes": 1564844,
+      "raw_sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "gzip": "PASS",
+      "decompressed_bytes": 14287461,
+      "csv_sha256": "63ec4c552e1332aebe3792b8c438185dc645c226aaf7bf2191a0acdabd4de0ad",
+      "rows": 48153,
+      "columns": 120,
+      "duplicate_composite_keys": 0,
+      "blank_identity_fields": 0
+    }
+  ],
+  "cohort": {
+    "symbol": "SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "fin_instrm_id": "764537",
+    "row_present_in_all_four_payloads": true,
+    "raw_fields": {
+      "PrtdToTrad": "0",
+      "SctyStsNrmlMkt": "6",
+      "ElgbltyNrmlMkt": "1",
+      "DelFlg": "N"
+    },
+    "content_pass": "PASS_RETAINED_CONTENT_ONLY",
+    "pre_effective_date_19nov_content_conflict": "VERIFIED_CONTENT_CAUSE_UNKNOWN"
+  },
+  "gates": {
+    "official_nse_origin_receipts": "UNKNOWN_4_OF_4",
+    "variant_population_cutoff_binding": "UNKNOWN_4_OF_4",
+    "dated_active_eligible_pit_membership": "BLOCKED",
+    "historical_per_session_isin_continuity": "UNKNOWN",
+    "accepted_pit_rows": 0,
+    "G0": "BLOCKED",
+    "backtest": "NOT_RUN_NO_AUTHORIZATION"
+  },
+  "controls": {
+    "new_raw_download": false,
+    "endpoint_probing": false,
+    "scraping": false,
+    "workflow_dispatch": false,
+    "simulation": false,
+    "backtest": false,
+    "production_edit": false,
+    "spend_inr": 0,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  },
+  "decision": "PART54_FOUR_RETAINED_MII_PAYLOADS_RAW_SHA_GZIP_SCHEMA_PASS__SHUKRAMED_EQ_ISIN_CONTENT_PASS_4_OF_4__19NOV_PRE_EFFECTIVE_DATE_CONTENT_CONFLICT_VERIFIED__OFFICIAL_RECEIPTS_AND_VARIANT_CUTOFF_UNKNOWN_4_OF_4__DATED_PIT_BLOCKED__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST",
+  "report_commit": "5d6dac8650ce65e215cbfbbf17a992904806696a"
+}
