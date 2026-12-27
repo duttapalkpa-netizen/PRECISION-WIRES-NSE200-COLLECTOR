@@ -1,0 +1,164 @@
+{
+  "part": "109/72",
+  "date": "2026-12-27",
+  "priority": 100,
+  "mode": "HIGH_IMPACT_EVIDENCE_FIRST",
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "research/part109-70-protected-entrypoint-inventory-20261227",
+  "preflight": {
+    "ledger_blob": "fdd460897f0800f2e4fd161ca8ec28cf68f3c2ee",
+    "ledger_lines": 6959,
+    "part71_report_blob": "977949b069bf2aab3a97f891b5937c14e62c0940",
+    "part71_qa_blob": "0636d4d99d27f38428e16d14b93bc072ce3017dc",
+    "status": "PASS_READBACK"
+  },
+  "cohort": {
+    "old_symbol": "SHUKRAPHAR",
+    "new_symbol": "SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "effective_date": "2026-11-20"
+  },
+  "official_identity_evidence": [
+    {
+      "source": "NSE Listing Circular NSE/CML/77446, Circular Ref 2061/2026",
+      "date": "2026-11-16",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML77446.pdf",
+      "result": "PASS_REUSED_PART53",
+      "binary_sha256": "NOT_COMPUTED"
+    },
+    {
+      "source": "NSE-hosted issuer disclosure",
+      "date": "2026-11-16",
+      "url": "https://nsearchives.nseindia.com/corporate/SHUKRA_16112026190531_Reg_30_change_of_name_shukra_sw.pdf",
+      "result": "PASS_REUSED_PART53",
+      "binary_sha256": "NOT_COMPUTED"
+    },
+    {
+      "source": "NSE Press Release No.1",
+      "date": "2026-08-12",
+      "url": "https://nsearchives.nseindia.com/web/pressrelease/2026-08/PR_LIST_12082026_20260812181801.pdf",
+      "result": "PASS_REUSED_PART53",
+      "binary_sha256": "NOT_COMPUTED"
+    }
+  ],
+  "mii_payloads": [
+    {
+      "date": "2026-11-19",
+      "label": "V01",
+      "bytes": 1284829,
+      "sha256": "75fecd1c851bbfc6a742b0df8578ca80d5055588614338d064629a16ab5d5136",
+      "integrity": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-19",
+      "label": "V02",
+      "bytes": 1563770,
+      "sha256": "d2506ad45a6026b854e44c6b934e3d7838082efcbcecd70b9119326c7c895def",
+      "integrity": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-20",
+      "label": "V01",
+      "bytes": 1284571,
+      "sha256": "1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d",
+      "integrity": "PASS_REUSED"
+    },
+    {
+      "date": "2026-11-20",
+      "label": "V02",
+      "bytes": 1564844,
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "integrity": "PASS_REUSED"
+    }
+  ],
+  "mii_content": {
+    "cohort_row_in_four_payloads": "PASS_REUSED_PART57",
+    "prtdtotrade": "0",
+    "interpretation": "content_only; not BSE-exclusive marker 2; not PIT membership",
+    "variant_receipts": "UNKNOWN_4_OF_4",
+    "snapshot_cutoff": "UNKNOWN",
+    "pre_effective_2026_11_19_conflict": "UNRESOLVED"
+  },
+  "legacy_bhavcopy": [
+    {
+      "date": "2026-11-19",
+      "file": "sec_bhavdata_full_19112026.csv",
+      "bytes": 401960,
+      "sha256": "b56c51aed13becb823543dafb6aa3d4b2bc7f0f67d7bec9dd38b95bdeb5201b4",
+      "embedded_DATE1": "2026-11-19",
+      "result": "PASS_REUSED_LEGACY_ONLY"
+    },
+    {
+      "date": "2026-11-20",
+      "file": "sec_bhavdata_full_20112026.csv",
+      "bytes": 405548,
+      "sha256": "ec8f1f246ad97ec2b4b57fd06a81084257d45c82b51af5072edbf586a9faaaa3",
+      "embedded_DATE1": "2026-11-20",
+      "result": "PASS_REUSED_LEGACY_ONLY"
+    }
+  ],
+  "legacy_archive": {
+    "name": "run398_raw_session_archive.zip",
+    "sha256": "212a84103f2a9f47681865c7e165fe0247001b02d9563a5cef578636fb0b1898",
+    "receipt_detail": "acquisition_manifest.json referenced but exact URL/timestamp not re-read"
+  },
+  "udiff": {
+    "dated_payload": "NOT_FOUND_IN_RETAINED_SEARCH",
+    "receipt": "UNKNOWN",
+    "bytes": "UNKNOWN",
+    "sha256": "UNKNOWN",
+    "zip_integrity": "UNKNOWN",
+    "header_TradDt_BizDt": "UNKNOWN",
+    "cohort_row": "UNKNOWN"
+  },
+  "row_search": {
+    "legacy_security_file_2026_11_19": "NO_MATCH_RETURNED",
+    "legacy_security_file_2026_11_20": "NO_MATCH_RETURNED",
+    "accepted_as_nonactivity_proof": false
+  },
+  "gates": {
+    "official_identity": "PASS_REUSED_PART53",
+    "mii_integrity": "PASS_REUSED_PART54_57_64",
+    "mii_variant_receipt": "UNKNOWN_4_OF_4",
+    "mii_cutoff": "UNKNOWN",
+    "pit_membership": "BLOCKED",
+    "accepted_pit_rows": 0,
+    "historical_isin_continuity": "BLOCKED_UNKNOWN",
+    "g0": "BLOCKED",
+    "backtest": "NOT_RUN_NO_AUTHORIZATION"
+  },
+  "technical_blockers_reused": [
+    "collector/security_master.py direct guard missing",
+    "collector/live_1m.py direct guard missing",
+    "collector/context_data.py NSE subpath direct guard missing",
+    "operation allow-list enforcement missing",
+    "separate backtest gate missing"
+  ],
+  "execution": {
+    "endpoint_probe": false,
+    "download": false,
+    "scrape": false,
+    "external_contact": false,
+    "submission": false,
+    "subscription": false,
+    "workflow_dispatch": false,
+    "tests": false,
+    "simulation": false,
+    "backtest": false,
+    "code_edit": false,
+    "production_edit": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "separate GCR"
+  ],
+  "decision": "PART72_OFFICIAL_RENAME_ISIN_BRIDGE_PASS_REUSED__FOUR_RETAINED_MII_INTEGRITY_PASS_REUSED__LEGACY_BHAVCOPY_DATE_SHA_PASS_REUSED_NOT_UDIFF__MII_VARIANT_CUTOFF_UNKNOWN__PRE_EFFECTIVE_MII_CONFLICT_UNRESOLVED__UDIFF_ROW_UNKNOWN__PIT_BLOCKED_ACCEPTED_0__G0_BLOCKED__NO_DOWNLOAD_NO_TEST_NO_BACKTEST_NO_SPEND"
+}
