@@ -6993,3 +6993,5 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - NOT_DONE: applicant identity confirmation, external send authorization, email/form submission, NSE response, issuer instrument verification, data access, PIT admission, code remediation/tests, workflow dispatch, backtest.
 - No email/contact/download/endpoint probe/raw processing/test/dispatch/simulation/backtest/production edit/merge/spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART73_PRE_SUBMISSION_READINESS_CROSSCHECK_PASS__APPLICANT_DETAILS_NOT_PROVIDED__EXPLICIT_SEND_AUTHORIZATION_NOT_GRANTED__EMAIL_NOT_SUBMITTED__NSE_RESPONSE_ABSENT__G0_BLOCKED__NO_DATA_ACCESS_NO_BACKTEST_NO_SPEND
+
+- Part-73 artifact read-back: report blob 19b72637fff5489d111d5b98f837f4362d0d7464; QA blob 5374926f9c17185e7e45e8e97af16bb80c0406bf; ledger read-back blob after Part-73 append b0601d716092fd3c6d9bde850d07c639ecee4bee (6,996 lines).
