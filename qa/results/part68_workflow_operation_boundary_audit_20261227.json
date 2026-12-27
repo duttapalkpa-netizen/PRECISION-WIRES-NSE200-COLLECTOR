@@ -1,0 +1,96 @@
+{
+  "part": "109/68",
+  "date": "2026-12-27",
+  "branch": "research/part109-68-workflow-operation-boundary-audit-20261227",
+  "base_commit": "32bfa38ae09b299afd498ac9826f3e6759aa437e",
+  "preflight": {
+    "ledger_blob": "6ce93320c3e14dd41c5dd6049620dbab1a75c34f",
+    "parts64to67_pass_reused": true
+  },
+  "evidence": {
+    "workflow": {
+      "path": ".github/workflows/nse_collector.yml",
+      "blob": "9dc0adfc160752eda8e1e896c72d25bd885428f7",
+      "gate_operation": "historical_collection",
+      "gate_dataset": "nse_cm_bhavcopy",
+      "contains_200_session_download": true,
+      "contains_security_master": true,
+      "contains_100_session_walk_forward_backtest": true,
+      "workflow_executed": false
+    },
+    "downloader": {
+      "path": "collector/nse_download.py",
+      "blob": "21f826f4ee5ff401112b3c58f5f5a9216bf7d82f",
+      "direct_gate_before_output_and_network": true
+    },
+    "security_master": {
+      "path": "collector/security_master.py",
+      "blob": "044e39ceef4dbb05f9e7942514f59aa724efdf9a",
+      "local_permission_gate": false,
+      "network_and_file_write": true
+    },
+    "backfill": {
+      "path": ".github/workflows/nse_57_backfill.yml",
+      "blob": "e8356ecd1fe43e858e1968a13443085c25d04d40",
+      "registration_only": true,
+      "job_if_false": true
+    }
+  },
+  "new_pass": [
+    "nse_collector_workflow_sequence_static_audit",
+    "direct_downloader_gate_boundary_static_audit",
+    "backfill_registration_stub_confirmation"
+  ],
+  "design_gaps": [
+    "security_master direct entrypoint has no local permission gate",
+    "single historical_collection workflow gate precedes a walk-forward backtest; no separate backtest operation gate",
+    "Part-67 operation field not matched against authorized operation scope"
+  ],
+  "blocked": [
+    "G0_permission",
+    "date_aligned_PIT",
+    "historical_per_session_ISIN_continuity",
+    "separate_backtest_operation_authorization",
+    "per_entrypoint_gate_coverage"
+  ],
+  "unknown": [
+    "dated_UDiFF_Bhavcopy_payload_row_receipt_SHA256",
+    "MII_snapshot_cutoff",
+    "same_session_activity"
+  ],
+  "not_done": [
+    "runtime_tests",
+    "CI",
+    "workflow_dispatch",
+    "external_contact_submission",
+    "raw_data_acquisition",
+    "cohort_admission",
+    "backtest"
+  ],
+  "cohort": {
+    "prior_symbol": "SHUKRAPHAR",
+    "current_symbol": "SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "effective_date": "2026-11-20",
+    "accepted_pit_rows": 0
+  },
+  "backtest": "NOT_RUN_NO_AUTHORIZATION",
+  "spend_inr": 0,
+  "download": false,
+  "endpoint_probe": false,
+  "external_contact": false,
+  "workflow_dispatch": false,
+  "production_code_change": false,
+  "merge": false,
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "separate GCR"
+  ],
+  "decision": "PART68_WORKFLOW_SCOPE_AUDIT_PASS__SECURITY_MASTER_DIRECT_GATE_GAP__BACKTEST_LACKS_SEPARATE_OPERATION_GATE__G0_BLOCKED__PIT_BLOCKED__NO_DISPATCH_NO_DOWNLOAD_NO_BACKTEST_NO_SPEND"
+}
