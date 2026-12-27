@@ -6839,3 +6839,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - No data download, scraping, endpoint probing, paid subscription, institutional contact/application, workflow dispatch, simulation, backtest, production edit or spend. ₹0. Backtest NOT_RUN_NO_AUTHORIZATION.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART62_OFFICIAL_UDIFF_BHAVCOPY_FORMAT_AND_TEST_RESOURCE_URLS_IDENTIFIED_PASS__ACTUAL_SCHEMA_BYTES_INACCESSIBLE_UNKNOWN__BHAVCOPY_ISIN_UNKNOWN__TRADE_BHAVCOPY_DISTINCT_PASS__HISTORICAL_TRADE_DATA_SUBSCRIPTION_BOUNDARY_PASS__MII_RECEIPTS_UNKNOWN_4_OF_4__DATED_PIT_BLOCKED__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST_NO_SPEND
+
+
+## Research Verification 109 — Part-63 (27-Dec-2026): retained UDiFF CM Bhavcopy schema and ISIN field verification
+- Mandatory preflight: Master Continuity Ledger read at base commit ba0bf3776ff62745f9c23e379c3f72647dbf541f; Part-62 PASS work reused, not repeated.
+- Retained Library workbook `UDiFF Trade and Bhavcopy File Formats - 30 Jun 2026.xlsx` (35,556 bytes) was opened and independently inspected. SHA-256: `b9f2fa369af20381374cdb40c3ebc96c43029401e057225599cfe63b288ba3e8`.
+- Distinct `Bhavcopy File Format` sheet explicitly lists CM ISIN = `ISIN`, VarChar(12), Required-Conditional, CM=Yes; plus TradDt, BizDt, TckrSymb, SctySrs, ClsPric and TtlTradgVol. This is Bhavcopy-sheet evidence, not Trade-schema substitution. Workbook sheets: File Nomenclature, Trade File Format, Bhavcopy File Format, Standard Value List_latest.
+- PASS: retained workbook integrity/open; CM Bhavcopy schema inspection; CM ISIN field presence/applicability. UNKNOWN: dated raw payload conformance and actual populated ISIN row. No dated UDiFF CM Bhavcopy sample was present in the retained-file search.
+- Minimum cohort remains SHUKRAPHAR → SHUKRAMED / INE551C01044 / EQ. Date-aligned PIT remains BLOCKED; same-session activity UNKNOWN; accepted PIT rows 0; historical ISIN continuity UNKNOWN; G0 BLOCKED.
+- No NSE download, scraping, endpoint probing, subscription/contact, workflow dispatch, simulation, backtest, production edit or spend. ₹0. Backtest NOT_RUN_NO_AUTHORIZATION.
+- Report: docs/RESEARCH_VERIFICATION_109_PART63_RETAINED_UDIFF_BHAVCOPY_SCHEMA_ISIN_20261227.md; QA: qa/results/part63_retained_udiff_bhavcopy_schema_isin_qa_20261227.json. Research branch: research/part109-63-udiff-bhavcopy-schema-isin-20261227.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART63_RETAINED_UDIFF_BHAVCOPY_SCHEMA_AND_CM_ISIN_FIELD_PASS__DATED_PAYLOAD_AND_ROW_UNKNOWN__PIT_BLOCKED__ACCEPTED_PIT_0__G0_BLOCKED__NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
