@@ -1,0 +1,96 @@
+{
+  "part": "109/53",
+  "date": "2026-12-27",
+  "priority": 100,
+  "mode": "HIGH_IMPACT_EVIDENCE_FIRST_OFFICIAL_PUBLIC_NSE_EVIDENCE",
+  "preflight": {
+    "branch": "main",
+    "ledger_blob": "83c2a9669b2430b12b8c5c0e18606ef640697d39",
+    "prior_ledger_commit": "da88769ceb6f2ef655a56782236a4f4dce02f35f",
+    "part52_report_blob": "a2c05f7adc4839a27a39008eda5ed0611376849e",
+    "part52_qa_blob": "775df3505a4972a5da088a42254dfa511ee6e14f",
+    "verified": true
+  },
+  "official_evidence": [
+    {
+      "type": "NSE_LISTING_CIRCULAR",
+      "ref": "NSE/CML/77446",
+      "circular": "2061/2026",
+      "date": "2026-11-16",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML77446.pdf",
+      "claim": "SHUKRAPHAR to SHUKRAMED effective 2026-11-20",
+      "web_ref": "turn274146view0",
+      "pdf_sha256": "NOT_COMPUTED_NO_BINARY_BYTES"
+    },
+    {
+      "type": "NSE_HOSTED_ISSUER_DISCLOSURE",
+      "date": "2026-11-16",
+      "url": "https://nsearchives.nseindia.com/corporate/SHUKRA_16112026190531_Reg_30_change_of_name_shukra_sw.pdf",
+      "isin": "INE551C01044",
+      "old_symbol": "SHUKRAPHAR",
+      "new_symbol": "SHUKRAMED",
+      "nse_approval_ref": "NSE/LIST/418",
+      "effective_date": "2026-11-20",
+      "web_ref": "turn274146view1",
+      "pdf_sha256": "NOT_COMPUTED_NO_BINARY_BYTES"
+    },
+    {
+      "type": "NSE_PRESS_RELEASE",
+      "date": "2026-08-12",
+      "listing_effective_date": "2026-08-14",
+      "symbol": "SHUKRAPHAR",
+      "isin": "INE551C01044",
+      "series": "EQ",
+      "url": "https://nsearchives.nseindia.com/web/pressrelease/2026-08/PR_LIST_12082026_20260812181801.pdf",
+      "web_ref": "turn274146view2",
+      "pdf_sha256": "NOT_COMPUTED_NO_BINARY_BYTES"
+    }
+  ],
+  "new_pass": "OFFICIAL_NSE_EVENT_LEVEL_SYMBOL_ISIN_BRIDGE_SHUKRAPHAR_TO_SHUKRAMED_INE551C01044_EFFECTIVE_2026_11_20",
+  "sha256": {
+    "official_pdf_files": "NOT_COMPUTED_NO_BINARY_BYTES_DOWNLOAD_FAILED",
+    "no_digest_invented": true
+  },
+  "cohort": {
+    "symbol": "SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "event_identity_bridge": "PASS",
+    "dated_active_eligible_pit_membership": "BLOCKED",
+    "mii_variant_population_cutoff_receipts": "UNKNOWN_4_OF_4",
+    "historical_per_session_isin_continuity": "UNKNOWN",
+    "accepted_pit_rows": 0,
+    "G0": "BLOCKED"
+  },
+  "discrepancy": "Retained MII content audit records SHUKRAMED in 19-Nov as well as 20-Nov variants, but official NSE circular effective date is 20-Nov; original payload receipts/variant/cutoff required, no date override.",
+  "statuses": {
+    "nse_rename_mapping": "PASS",
+    "old_symbol_isin_eq_anchor": "PASS",
+    "same_isin_issuer_disclosure": "PASS",
+    "event_level_identity_bridge": "PASS",
+    "active_membership": "BLOCKED",
+    "official_mii_receipts": "UNKNOWN_4_OF_4",
+    "full_session_isin_continuity": "UNKNOWN",
+    "accepted_pit_rows": 0,
+    "G0": "BLOCKED",
+    "backtest": "NOT_RUN_NO_AUTHORIZATION"
+  },
+  "controls": {
+    "new_raw_download": false,
+    "endpoint_probing": false,
+    "scraping": false,
+    "workflow_dispatch": false,
+    "simulation": false,
+    "backtest": false,
+    "production_edit": false,
+    "spend_inr": 0,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  },
+  "decision": "PART53_OFFICIAL_NSE_RENAME_EVENT_PASS__SHUKRAPHAR_TO_SHUKRAMED__ISIN_INE551C01044__EFFECTIVE_2026_11_20__PDF_SHA256_NOT_COMPUTED_NO_BINARY_BYTES__DATED_ACTIVE_PIT_BLOCKED__MII_RECEIPTS_UNKNOWN_4_OF_4__FULL_SESSION_ISIN_CONTINUITY_UNKNOWN__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST"
+}
