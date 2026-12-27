@@ -1,0 +1,94 @@
+{
+  "part": "109/64",
+  "date": "2026-12-27",
+  "priority_score": 100,
+  "scope": "minimum_cohort_retained_payload_availability_and_validator_contract_audit",
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "research/part109-64-minimum-cohort-payload-pit-gate-20261227",
+  "preflight": {
+    "part63_head": "14e106bd59533ec218cabf471c62cfea2af9bfcf",
+    "part63_report_blob": "62706ea19fd50fd1bdc422cc23cf4e43b184be76",
+    "part63_qa_blob": "ed5fda8d084f5501817c20ba9e2ebc1e1137c2ed",
+    "prior_pass_reused": true
+  },
+  "cohort": {
+    "symbol_transition": "SHUKRAPHAR -> SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "mii_cutoff": "UNKNOWN",
+    "pit": "BLOCKED"
+  },
+  "mii_payloads": [
+    {
+      "date": "2026-11-19",
+      "variant": "V01",
+      "bytes": 1284829,
+      "sha256": "75fecd1c851bbfc6a742b0df8578ca80d5055588614338d064629a16ab5d5136",
+      "status": "PRIOR_PASS_REUSED"
+    },
+    {
+      "date": "2026-11-19",
+      "variant": "V02",
+      "bytes": 1563770,
+      "sha256": "d2506ad45a6026b854e44c6b934e3d7838082efcbcecd70b9119326c7c895def",
+      "status": "PRIOR_PASS_REUSED"
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "V01",
+      "bytes": 1284571,
+      "sha256": "1de55f0d611b0aeaa2edb272c65d7ab764fe4a1bfc6fb785379494bd0b78a40d",
+      "status": "PRIOR_PASS_REUSED"
+    },
+    {
+      "date": "2026-11-20",
+      "variant": "V02",
+      "bytes": 1564844,
+      "sha256": "110d174b344044b1b7f63a3c7ecc943c68dd786d1487483307d5a2f5224fa97d",
+      "status": "PRIOR_PASS_REUSED"
+    }
+  ],
+  "bhavcopy_search": {
+    "library_and_conversation_search_completed": true,
+    "dated_cm_udiff_payload_found": false,
+    "per_file_receipt_found": false,
+    "substitute_artifacts_rejected": [
+      "sec_bhavdata_full",
+      "DAT/legacy feed",
+      "Trade file",
+      "MII file"
+    ]
+  },
+  "validator": {
+    "isin_schema": "Required-Conditional",
+    "series_schema": "Required-Conditional",
+    "current_code_enforces_both_unconditionally": true,
+    "conditional_rule": "UNKNOWN",
+    "code_changed": false,
+    "decision": "FAIL_CLOSED__NO_RULE_WEAKENING"
+  },
+  "checks": {
+    "retained_schema": "PASS_REUSED",
+    "mii_integrity": "PASS_REUSED",
+    "payload_search": "COMPLETED_NO_PAYLOAD_FOUND",
+    "dated_payload_sha256": "UNKNOWN",
+    "dated_isin_row": "UNKNOWN",
+    "same_session_activity": "UNKNOWN",
+    "mii_cutoff": "UNKNOWN",
+    "pit_membership": "BLOCKED",
+    "accepted_pit_rows": 0,
+    "historical_isin_continuity": "BLOCKED",
+    "g0": "BLOCKED",
+    "backtest": "NOT_RUN_NO_AUTHORIZATION"
+  },
+  "authorization": {
+    "nse_download": false,
+    "endpoint_probing": false,
+    "workflow_dispatch": false,
+    "simulation": false,
+    "backtest": false,
+    "production_change": false,
+    "spend_inr": 0
+  },
+  "decision": "PART64_MINIMUM_COHORT_RETAINED_PAYLOAD_SEARCH_COMPLETED_NO_DATED_CM_UDIFF_PAYLOAD__MII_PASS_REUSED__PIT_BLOCKED__ACCEPTED_PIT_0__G0_BLOCKED__NO_DOWNLOAD_NO_BACKTEST_NO_SPEND"
+}
