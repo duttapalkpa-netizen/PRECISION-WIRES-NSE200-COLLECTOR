@@ -1,0 +1,64 @@
+{
+  "part": "109/56",
+  "date": "2026-12-27",
+  "priority": 100,
+  "mode": "HIGH_IMPACT_EVIDENCE_FIRST_MINIMUM_EQ_COHORT",
+  "preflight": {
+    "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+    "branch": "main",
+    "visibility": "public",
+    "ledger_blob_before": "354380cf0de0ad4c2b8ae08e6715253b25c50fd6",
+    "verified": true,
+    "part55_readback": true,
+    "part54_pass_reused": true
+  },
+  "new_official_evidence": {
+    "nse_issuer_filing_2026_11_04": {
+      "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_209916_04112026210544_iXBRL_WEB.html",
+      "symbol": "SHUKRAPHAR",
+      "isin": "INE551C01044",
+      "series": "EQ",
+      "company_name": "Shukra Medtech Limited",
+      "status": "PASS_IDENTITY_ANCHOR_ONLY"
+    },
+    "nse_issuer_filing_standalone_consolidated": {
+      "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_209919_04112026210639_iXBRL_WEB.html",
+      "status": "CORROBORATING_PASS"
+    },
+    "rename_circular": {
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML77446.pdf",
+      "effective_date": "2026-11-20",
+      "status": "PASS_REUSED"
+    },
+    "binary_sha256": "NOT_COMPUTED_NO_ORIGINAL_BINARY_BYTES"
+  },
+  "gates": {
+    "four_retained_mii_raw_integrity_schema_keys": "PASS_REUSED_PART54",
+    "mii_content_presence": "PASS_CONTENT_ONLY_REUSED",
+    "pre_effective_19nov_content_conflict": "VERIFIED_CONTENT_CONFLICT",
+    "official_receipt_variant_population_cutoff": "UNKNOWN_4_OF_4",
+    "dated_active_eligible_pit": "BLOCKED",
+    "accepted_pit_rows": 0,
+    "historical_per_session_isin_continuity": "UNKNOWN",
+    "G0": "BLOCKED",
+    "backtest": "NOT_RUN_NO_AUTHORIZATION"
+  },
+  "controls": {
+    "new_download": false,
+    "scraping": false,
+    "endpoint_probing": false,
+    "workflow_dispatch": false,
+    "simulation": false,
+    "backtest": false,
+    "production_edit": false,
+    "spend_inr": 0,
+    "production_selector": "UNCHANGED",
+    "ranking_score": "UNCHANGED",
+    "pressure_fade": "UNCHANGED",
+    "engines_A_E": "UNCHANGED",
+    "core_672": "UNCHANGED",
+    "ipo_plx_v2": "UNCHANGED",
+    "gcr": "UNCHANGED"
+  },
+  "decision": "PART56_OFFICIAL_NSE_04NOV_PRE_EFFECTIVE_SHUKRAPHAR_ISIN_EQ_ISSUER_ANCHOR_PASS__20NOV_RENAME_EFFECTIVE_PASS_REUSED__19NOV_MII_CONTENT_CONFLICT_REMAINS_UNEXPLAINED__OFFICIAL_RECEIPTS_UNKNOWN_4_OF_4__DATED_PIT_BLOCKED__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST_NO_SPEND"
+}
