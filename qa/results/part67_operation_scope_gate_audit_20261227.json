@@ -1,0 +1,95 @@
+{
+  "part": "109/67",
+  "date": "2026-12-27",
+  "branch": "research/part109-67-operation-scope-gate-audit-20261227",
+  "base_commit": "5f529df28565236f498d3602a53efc227c810695",
+  "preflight": {
+    "master_ledger_blob": "6d28dd4c6d445e1c064c766c18d3e4d4cd37cca5",
+    "part64_65_66_pass_reused": true
+  },
+  "inspected": {
+    "workflow": {
+      "path": ".github/workflows/permission_gate_offline_tests.yml",
+      "blob": "015010193c983344deeb984d97ba9bed2c21c069",
+      "contents_read_only": true,
+      "timeout_minutes": 10,
+      "steps": [
+        "checkout",
+        "setup-python-3.12",
+        "unittest test_permission_gate.py"
+      ],
+      "dispatch_supported": true,
+      "dispatch_executed": false
+    },
+    "tests": {
+      "path": "tests/test_permission_gate.py",
+      "blob": "d0b032afb2c009ff49367d95fbe95d7feeb07bb1",
+      "case_count": 22,
+      "fixture": "TEST-ONLY",
+      "temporary_register": true,
+      "in_memory_verifier": true,
+      "collector_denial_subprocess_checks": true,
+      "executed": false
+    },
+    "gate": {
+      "path": "collector/permission_gate.py",
+      "blob": "bda0de29fe6f2b7f46179b107ce29ac2a41d8e92",
+      "operation_required": true,
+      "operation_scope_compared": false,
+      "production_verifier_configured": false,
+      "live_register_decision": "BLOCKED"
+    }
+  },
+  "new_pass": [
+    "offline_workflow_declared_scope_static_review",
+    "test_fixture_isolation_static_review"
+  ],
+  "design_gap": [
+    "request.operation is required but not checked against an authorized operation scope; schema has no operations list"
+  ],
+  "blocked": [
+    "G0_issuer_permission",
+    "date_aligned_PIT",
+    "historical_per_session_ISIN_continuity",
+    "operation_scope_authorization_contract"
+  ],
+  "unknown": [
+    "dated_UDiFF_Bhavcopy_payload_row_receipt_SHA256",
+    "MII_snapshot_cutoff",
+    "same_session_activity"
+  ],
+  "not_done": [
+    "runtime_tests",
+    "CI_dispatch",
+    "issuer_contact_submission",
+    "raw_data_acquisition",
+    "cohort_admission",
+    "backtest"
+  ],
+  "cohort": {
+    "prior_symbol": "SHUKRAPHAR",
+    "current_symbol": "SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "effective_date": "2026-11-20",
+    "accepted_pit_rows": 0
+  },
+  "backtest": "NOT_RUN_NO_AUTHORIZATION",
+  "spend_inr": 0,
+  "external_contact": false,
+  "download": false,
+  "endpoint_probe": false,
+  "workflow_dispatch": false,
+  "production_code_change": false,
+  "merge": false,
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "separate GCR"
+  ],
+  "decision": "PART67_OFFLINE_WORKFLOW_STATIC_PASS__TEST_ISOLATION_STATIC_PASS__OPERATION_SCOPE_NOT_ENFORCED_DESIGN_GAP__G0_BLOCKED__PIT_BLOCKED__NO_DISPATCH_NO_DOWNLOAD_NO_BACKTEST_NO_SPEND"
+}
