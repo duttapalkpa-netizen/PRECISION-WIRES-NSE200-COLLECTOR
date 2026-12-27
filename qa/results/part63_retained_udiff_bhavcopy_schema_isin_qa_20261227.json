@@ -1,0 +1,74 @@
+{
+  "part": "109/63",
+  "date": "2026-12-27",
+  "scope": "retained_workbook_schema_inspection_only",
+  "workbook": {
+    "name": "UDiFF Trade and Bhavcopy File Formats - 30 Jun 2026.xlsx",
+    "bytes": 35556,
+    "sha256": "b9f2fa369af20381374cdb40c3ebc96c43029401e057225599cfe63b288ba3e8",
+    "opens": true,
+    "sheets": [
+      "File Nomenclature",
+      "Trade File Format",
+      "Bhavcopy File Format",
+      "Standard Value List_latest"
+    ]
+  },
+  "cm_bhavcopy_fields": {
+    "TradDt": {
+      "type": "Varchar(10)",
+      "required": "Required",
+      "cm": "Yes"
+    },
+    "BizDt": {
+      "type": "Varchar(10)",
+      "required": "Required",
+      "cm": "Yes"
+    },
+    "ISIN": {
+      "type": "VarChar(12)",
+      "required": "Required-Conditional",
+      "cm": "Yes"
+    },
+    "TckrSymb": {
+      "type": "Varchar(12)",
+      "required": "Required",
+      "cm": "Yes"
+    },
+    "SctySrs": {
+      "type": "Varchar(4)",
+      "required": "Required-Conditional",
+      "cm": "Yes"
+    },
+    "ClsPric": {
+      "type": "NUMERIC(25,6)",
+      "required": "Required",
+      "cm": "Yes"
+    },
+    "TtlTradgVol": {
+      "type": "Numeric(25)",
+      "required": "Required",
+      "cm": "Yes"
+    }
+  },
+  "checks": {
+    "workbook_sha256": "PASS",
+    "distinct_bhavcopy_sheet_inspected": "PASS",
+    "cm_isin_schema_present": "PASS",
+    "dated_payload_conformance": "UNKNOWN",
+    "dated_isin_row": "UNKNOWN",
+    "date_aligned_pit": "BLOCKED",
+    "same_session_activity": "UNKNOWN",
+    "accepted_pit_rows": 0,
+    "historical_isin_continuity": "UNKNOWN",
+    "g0": "BLOCKED"
+  },
+  "authorization": {
+    "nse_download": false,
+    "workflow_dispatch": false,
+    "backtest": false,
+    "production_change": false,
+    "spend_inr": 0
+  },
+  "decision": "PART63_RETAINED_UDIFF_BHAVCOPY_SCHEMA_AND_CM_ISIN_FIELD_PASS__DATED_PAYLOAD_AND_ROW_UNKNOWN__PIT_BLOCKED__ACCEPTED_PIT_0__G0_BLOCKED__NO_DOWNLOAD_NO_BACKTEST_NO_SPEND"
+}
