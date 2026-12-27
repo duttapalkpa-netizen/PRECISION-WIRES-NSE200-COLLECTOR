@@ -6875,3 +6875,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - QA: qa/results/part65_nse_permission_g0_minimum_cohort_gate_qa_20261227.json; commit 8fe0a701fc1e309989639d463a3b7fbc585402eb.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART65_G0_PERMISSION_BLOCKED__MINIMUM_COHORT_PIT_BLOCKED__DATED_BHAVCOPY_UNKNOWN__NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
+
+
+## Research 109 / Part-66 — Permission-response lineage and production trust-verifier audit (2026-12-27)
+- Preflight read Part-65 branch HEAD and Master Continuity Ledger first; Part-65 report/QA and PASS evidence reused without repetition.
+- New evidence cross-check: Part-23 clarification package remains NOT_SUBMITTED; Part-89 records explicit_send_authorization=NOT_GRANTED, email_submission=NOT_SUBMITTED, nse_response=NOT_PRESENT, external_contact=false and G0=BLOCKED_NOT_ESTABLISHED. No user-approved external contact or issuer response exists; no contact/submission performed.
+- Static production gate audit: collector/permission_gate.py validates canonical record SHA-256, APPROVED state, source document identity/hash, verified provenance, effective/expiry, exact actor/dataset/purpose/retrieval/workflow/checkout/entrypoint scope, retention/deletion and output/sharing scope. Production caller supplies no approval_verifier; evaluator explicitly DENYs when verifier is absent, even for an APPROVED-looking record. Test-only verifier injection is isolated to offline tests.
+- tests/test_permission_gate.py contains 22 cases, but Part-66 did NOT execute tests or dispatch CI; no runtime PASS claimed. No code change or bypass.
+- Smallest cohort remains SHUKRAPHAR -> SHUKRAMED / INE551C01044 / EQ; dated UDiFF Bhavcopy row/receipt/raw SHA UNKNOWN; MII cutoff UNKNOWN; PIT BLOCKED; accepted PIT rows 0; same-session activity UNKNOWN; historical per-session ISIN continuity BLOCKED; G0 BLOCKED.
+- Backtest NOT_RUN_NO_AUTHORIZATION. No download, endpoint probe, scraping, external contact/submission, workflow dispatch, simulation, production code change, merge or spend. ₹0.
+- Report: docs/RESEARCH_VERIFICATION_109_PART66_PERMISSION_RESPONSE_AND_TRUST_VERIFIER_AUDIT_20261227.md; commit b5fe6545a4e4ca67f8f3232deaed6ff51272f8fd.
+- QA: qa/results/part66_permission_response_trust_verifier_audit_20261227.json; commit 4b3253244538fe794f1ca7a60f01b47ef7f44b88.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART66_PERMISSION_RESPONSE_NOT_SUBMITTED__NSE_RESPONSE_ABSENT__PRODUCTION_TRUST_VERIFIER_REQUIRED__G0_BLOCKED__PIT_BLOCKED__NO_CONTACT_NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
