@@ -6863,3 +6863,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: docs/RESEARCH_VERIFICATION_109_PART64_MINIMUM_COHORT_PAYLOAD_PIT_GATE_20261227.md (blob SHA 05c2a365fc406ac20445c368575894d0a6e47528; commit a3826e93a980640fbbab9d233d056d5a8bffc2f2).
 - QA: qa/results/part64_minimum_cohort_payload_pit_gate_qa_20261227.json (blob SHA b6fb2c08849768b91c91dbbd93254e5e1bf35311; commit 0cc17887da2898b04801582504d4a59c41088b2e).
 - No download, endpoint probing, scraping, subscription, contact/application, workflow dispatch, simulation, backtest, production edit, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and GCR unchanged; UNKNOWN is neither PASS nor FAIL.
+
+
+## Research 109 / Part-65 — NSE permission G0 and minimum-cohort release gate (2026-12-27)
+- Preflight: Part-64 branch HEAD and Master Continuity Ledger read first; Part-64 report/QA and previous PASS evidence reused, not repeated.
+- New permission audit: config/permissions/nse_research_permission.json remains decision=BLOCKED, permission_record_id=NSE-RESEARCH-PERMISSION-UNESTABLISHED; issuer, instrument, authorized entity, dates, datasets, purposes, retrieval modes, storage/retention and approval provenance are unset/UNVERIFIED. Config record-integrity SHA-256: cae7454b476f482f601e044074fb4a600985deedecc4a8607e1dc0742d3f9807.
+- Independent Library evidence: MII_145_COLLECTION_PERMISSION_GATE_DECISION_20261225(1).json records 145/145 expected dates BLOCKED_PERMISSION_NOT_ESTABLISHED, with zero raw downloads/receipts/byte counts/SHA/gzip tests; written permission must explicitly cover speculative research/backtesting purpose, date-wise retrieval, local retention, processing, hashing and intended sharing.
+- Smallest cohort remains SHUKRAPHAR -> SHUKRAMED / INE551C01044 / EQ; effective 2026-11-20. Part-63 retained Bhavcopy schema ISIN field PASS reused. Actual dated UDiFF Bhavcopy payload/row/receipt/raw SHA UNKNOWN; MII cutoff UNKNOWN; date-aligned PIT BLOCKED; accepted PIT rows 0; same-session activity UNKNOWN; historical per-session ISIN continuity BLOCKED; G0 BLOCKED.
+- No download, scraping, endpoint probing, subscription, institutional contact/application, workflow dispatch, simulation, backtest, production edit, merge or spend. ₹0. Backtest NOT_RUN_NO_AUTHORIZATION.
+- Report: docs/RESEARCH_VERIFICATION_109_PART65_NSE_PERMISSION_G0_MINIMUM_COHORT_GATE_20261227.md; commit b1fac632fba945c8b3c369faab9cf0d07afbda35.
+- QA: qa/results/part65_nse_permission_g0_minimum_cohort_gate_qa_20261227.json; commit 8fe0a701fc1e309989639d463a3b7fbc585402eb.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART65_G0_PERMISSION_BLOCKED__MINIMUM_COHORT_PIT_BLOCKED__DATED_BHAVCOPY_UNKNOWN__NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
