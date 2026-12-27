@@ -6927,3 +6927,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - NOT_DONE: implementation, runtime tests, CI/workflow dispatch, issuer contact/submission, raw acquisition, cohort admission, backtest. Backtest NOT_RUN_NO_AUTHORIZATION. No endpoint probe/download/contact/tests/dispatch/simulation/backtest/production edit/merge/spend. ₹0.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART69_DESIGN_ONLY_OPERATION_SCOPE_BLUEPRINT_RECORDED__NO_AUTHORIZATION_CREATED__G0_BLOCKED__PIT_BLOCKED__NO_IMPLEMENTATION_NO_TESTS_NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
+
+
+## Research 109 / Part-70 — Protected entrypoint inventory (27-Dec-2026)
+- Mandatory preflight: Master Continuity Ledger fetched first at Part-69 commit dca25d3f5c0b27375ecf2f4fe107f28d739549a0; blob 91c26a9a3d9a0994426f00fed6e4e869f96a1cbf. Part-64–69 PASS work reused.
+- NEW PASS: bounded GitHub code-search for `enforce_permission` returned two indexed/default-branch code matches: collector/permission_gate.py and collector/nse_download.py. This is limited search evidence, not exhaustive branch-wide coverage.
+- Part-68 static source evidence reused: collector/security_master.py has no local gate and performs HTTP/file writes; nse_collector.yml has a single workflow gate before Security Master and backtest stages. Part-67/69 evidence reused: request.operation is not checked against an authorized operation list; absent production verifier => DENY.
+- Search limitations: results may be stale/default-branch indexed; no exhaustive inventory of alternate wrappers, indirect calls, all branches, shell/JS or workflow paths claimed. Exhaustive inventory NOT_PROVEN.
+- G0 BLOCKED; per-entrypoint enforcement BLOCKED; operation scope BLOCKED; separate backtest gate BLOCKED. PIT BLOCKED; accepted PIT rows 0; historical ISIN continuity BLOCKED.
+- Cohort remains SHUKRAPHAR -> SHUKRAMED / INE551C01044 / EQ, effective 2026-11-20. Dated UDiFF CM Bhavcopy payload/receipt/SHA/populated row, MII cutoff and same-session activity UNKNOWN. Prior Bhavcopy schema PASS and four MII byte/SHA PASS anchors reused.
+- Report: docs/RESEARCH_VERIFICATION_109_PART70_PROTECTED_ENTRYPOINT_INVENTORY_20261227.md; commit 8dff8caefd37a75cf79e2e9e4b313f3046e07c04.
+- QA: qa/results/part70_protected_entrypoint_inventory_qa_20261227.json; commit 34e0147f90c34b84769c53d19f526b88393a9acd.
+- NOT_DONE: exhaustive branch-pinned inventory, code changes, runtime tests, CI/workflow dispatch, contact/submission, raw acquisition, cohort admission, backtest. Backtest NOT_RUN_NO_AUTHORIZATION. No endpoint probe/download/contact/tests/dispatch/simulation/backtest/production edit/merge/spend. ₹0.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART70_BOUNDED_PERMISSION_CALLSITE_SEARCH_PASS__EXHAUSTIVE_ENTRYPOINT_INVENTORY_NOT_PROVEN__SECURITY_MASTER_DIRECT_GATE_BLOCKED__OPERATION_SCOPE_BLOCKED__G0_BLOCKED__PIT_BLOCKED__NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
