@@ -6619,3 +6619,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Decision: PART46_OFFICIAL_NSE_RESEARCH_DATA_BASKETS_CLASSIFIED__DAILY_REPORT_DISCOVERY_DISTINGUISHED_FROM_CHARGEABLE_HISTORICAL_MASTER__TRACKED_UNIVERSE_FILE_CONFIRMED_HEADER_ONLY__MINIMUM_COHORT_EVIDENCE_REUSED__PIT_NOT_PROMOTED__NO_BACKTEST.
 
 - Part-46 read-back verification: report blob SHA-1 225cd3b51904b6194fbc6d01231a730b7657e390; QA blob SHA-1 721ae0022cb4992447963efb5c0bef898777e68a. Both artifacts fetched from main after commit; content and key preflight/evidence fields confirmed.
+
+
+## Research Verification 109 — Part-47 (27-Dec-2026): existing stock-level evidence inventory
+- Mandatory preflight: main HEAD before Part-47 6c4c0f3cdf5e23590cd3d47f1c48677a578c26ed; pre-Part-47 Master Ledger blob aff4755a6e378298bf80e9ad53aedcc462a4cb70; Part-46 report blob 225cd3b51904b6194fbc6d01231a730b7657e390; Part-46 QA blob 721ae0022cb4992447963efb5c0bef898777e68a; all fetched/read back. Prior PASS work reused.
+- Reused Run #498 / artifact #17017842403 / 3,027 candidate-row record; no replay. Located existing Library `part98_18dec_identity_source_reconciliation.csv`: 278,142 bytes; SHA-256 e43ca88790d788f4b8bfae883d705fbac83d706f53c85ac0ca48c823b948b3c3; 2,803 rows × 14 columns; 18-Dec-2026 EQ only; 2,803 unique symbols; 0 duplicate SYMBOL+SERIES keys.
+- Within-file identity results: 2,409 BOTH_SOURCES_ISIN_MATCH; 355 PART34_ONLY; 26 RUN614_ONLY_NOT_IN_20NOV_PIT_CROSSWALK; 10 NEITHER_SOURCE_HAS_ISIN; 3 BOTH_SOURCES_ISIN_CONFLICT (INTERARCH, SPAL, VGL). PART34_ISIN blank 36; RUN614_ISIN blank 365. No ISIN backfill or conflict correction.
+- The Part-98 CSV's original official source receipt/raw-input manifest/derivation provenance were not located in the inspected Library search; its provenance remains UNKNOWN. The 2,803-row snapshot is not a canonical 3,027-row universe master; no 224-row missing-member inference is permitted. 2,409 concordances are not PIT admission.
+- PIT G0 remains BLOCKED; no backtest. No NSE/BSE collection, scraping, endpoint probing, MII reprocessing, workflow dispatch, simulation, institutional contact/application, paid route, production edit or spend. ₹0.
+- Report: docs/RESEARCH_VERIFICATION_109_PART47_EXISTING_STOCK_LEVEL_EVIDENCE_INVENTORY_20261227.md; commit 6e4298384e8cead48f3d53a8884132ddf8ba13ef; read-back blob 902b173927739d658e138619527e2a3b26ef5ebe.
+- QA: qa/results/part47_existing_stock_level_evidence_inventory_qa_20261227.json; commit cc0b50247e93d266ecc63d777cef4f6281aeeab9; read-back blob 1ffa0bc900bd9d7d57f890a73a06bc8e061828a9.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2, and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART47_LIBRARY_STOCK_LEVEL_RECONCILIATION_INVENTORIED_2803_ROWS__2409_WITHIN_FILE_ISIN_MATCHES__394_UNRESOLVED__3027_CANONICAL_MASTER_NOT_FOUND_IN_TRACKED_TREE__SOURCE_PROVENANCE_UNKNOWN__PIT_G0_BLOCKED__NO_BACKTEST.
