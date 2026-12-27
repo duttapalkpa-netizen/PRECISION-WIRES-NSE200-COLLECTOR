@@ -1,0 +1,128 @@
+{
+  "part": "109/71",
+  "date": "2026-12-27",
+  "priority_score": 100,
+  "repository": "duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR",
+  "branch": "research/part109-70-protected-entrypoint-inventory-20261227",
+  "preflight": {
+    "ledger_commit": "152029733851127a98d611e5125582dba941a470",
+    "ledger_blob": "b9bad20ebd6b141f3364900586f16b3848b86108",
+    "status": "PASS_READ_FIRST"
+  },
+  "workflow_surfaces": [
+    {
+      "ref": "main",
+      "path": ".github/workflows/nse_collector.yml",
+      "blob": "9dc0adfc160752eda8e1e896c72d25bd885428f7",
+      "gate": "PRESENT_BEFORE_COLLECTION",
+      "separate_backtest_gate": "MISSING"
+    },
+    {
+      "ref": "main",
+      "path": ".github/workflows/prospective_watchlist_tracking.yml",
+      "blob": "01c738873881e49a2701e5c2d0417cb37cf44d40",
+      "gate": "PRESENT_BEFORE_ACQUISITION"
+    },
+    {
+      "ref": "audit/prospective-selector-tracking",
+      "path": ".github/workflows/prospective_watchlist_tracking.yml",
+      "blob": "2b841ac3939503ae726de5b694d956ee4f0e0f06",
+      "gate": "PRESENT_BEFORE_ACQUISITION"
+    },
+    {
+      "ref": "research/nse-57-session-backfill",
+      "path": ".github/workflows/nse_57_backfill.yml",
+      "blob": "0f627b2d67cd9d20fa7446923b3807dc708c8e95",
+      "gate": "PRESENT_BEFORE_BACKFILL"
+    }
+  ],
+  "direct_entrypoints": [
+    {
+      "path": "collector/nse_download.py",
+      "blob": "21f826f4ee5ff401112b3c58f5f5a9216bf7d82f",
+      "guard": "PRESENT_BEFORE_NETWORK"
+    },
+    {
+      "path": "collector/nse_backfill_57.py",
+      "ref": "research/nse-57-session-backfill",
+      "blob": "4de22858cdff24e8d5a3a4c870911d017944c98f",
+      "guard": "PRESENT_BEFORE_NETWORK"
+    },
+    {
+      "path": "collector/security_master.py",
+      "blob": "044e39ceef4dbb05f9e7942514f59aa724efdf9a",
+      "guard": "MISSING"
+    },
+    {
+      "path": "collector/live_1m.py",
+      "blob": "bec7bdce7debca60815fd9669b4ba5f1391c55c4",
+      "guard": "MISSING"
+    },
+    {
+      "path": "collector/context_data.py",
+      "blob": "f38e17979774d1439eea79e4dc7728ba92a790d1",
+      "guard": "MISSING_FOR_NSE_SUBPATH"
+    }
+  ],
+  "local_only": {
+    "build_200_sessions_blob": "a5677a5f3d8a32f20e2e97a6593269f1127eb1d8",
+    "walk_forward_backtest_blob": "d085f7a2d35a88b4c4eaba65144a429a06961b09",
+    "separate_backtest_gate": "MISSING"
+  },
+  "permission_gate": {
+    "blob": "bda0de29fe6f2b7f46179b107ce29ac2a41d8e92",
+    "register_blob": "ef9df10bd657a27adca5735e6e30a6572a2a5881",
+    "register_decision": "BLOCKED",
+    "production_approval_verifier": "NOT_CONFIGURED",
+    "operation_allowlist_check": "MISSING"
+  },
+  "pass": [
+    "Four known operational workflow surfaces and five direct NSE-related collector entrypoints statically inspected at exact refs; source blobs recorded."
+  ],
+  "blocked": [
+    "G0 issuer permission",
+    "Security Master direct gate",
+    "live feed direct gate",
+    "NSE context-data direct gate",
+    "operation allow-list enforcement",
+    "separate backtest gate",
+    "PIT membership",
+    "historical ISIN continuity"
+  ],
+  "unknown": [
+    "Repository-wide exhaustive all-branch coverage",
+    "all indirect aliases/wrappers and shell/JS/scheduled invocation routes"
+  ],
+  "cohort": {
+    "old_symbol": "SHUKRAPHAR",
+    "new_symbol": "SHUKRAMED",
+    "isin": "INE551C01044",
+    "series": "EQ",
+    "effective_date": "2026-11-20",
+    "accepted_pit_rows": 0
+  },
+  "execution": {
+    "source_edits": false,
+    "tests": false,
+    "ci": false,
+    "workflow_dispatch": false,
+    "endpoint_probes": false,
+    "external_contact": false,
+    "downloads": false,
+    "simulation": false,
+    "backtest": "NOT_RUN_NO_AUTHORIZATION",
+    "production_edits": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "invariants_unchanged": [
+    "Production Selector",
+    "RANKING_SCORE",
+    "+1 PRESSURE_FADE",
+    "Engines A-E",
+    "CORE-672 56x12",
+    "IPO-PLX V2",
+    "separate GCR"
+  ],
+  "decision": "PART71_KNOWN_NSE_EXECUTION_SURFACES_STATIC_INVENTORY_PASS__DIRECT_SECURITY_MASTER_LIVE_AND_CONTEXT_GATES_MISSING__OPERATION_SCOPE_AND_BACKTEST_GATE_BLOCKED__REPO_WIDE_ALL_BRANCH_EXHAUSTIVENESS_NOT_PROVEN__NO_RUNTIME_ACTION"
+}
