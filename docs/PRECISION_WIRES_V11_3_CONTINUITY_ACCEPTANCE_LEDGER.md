@@ -6900,3 +6900,16 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: docs/RESEARCH_VERIFICATION_109_PART67_OPERATION_SCOPE_GATE_AUDIT_20261227.md; QA: qa/results/part67_operation_scope_gate_audit_20261227.json.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A-E, CORE-672 (56x12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART67_OFFLINE_WORKFLOW_STATIC_PASS__TEST_ISOLATION_STATIC_PASS__OPERATION_SCOPE_NOT_ENFORCED_DESIGN_GAP__G0_BLOCKED__PIT_BLOCKED__NO_DISPATCH_NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
+
+
+## Research 109 / Part-68 — NSE workflow operation and authorization-boundary audit (2026-12-27)
+- Preflight: Master Continuity Ledger blob 6ce93320c3e14dd41c5dd6049620dbab1a75c34f at base commit 32bfa38ae09b299afd498ac9826f3e6759aa437e; Part-64 to Part-67 PASS evidence reused.
+- New static PASS: nse_collector.yml sequence reviewed; one historical_collection gate precedes 200-session download, Security Master, QA, 100-session walk-forward backtest and subsequent engines. Workflow not executed.
+- Direct nse_download.py entrypoint gates before output/network; security_master.py has no local gate and directly performs network/file write. Backfill workflow is registration-only (`if:false`).
+- High-impact design gap: the collector workflow's single collection gate precedes backtest with no separate backtest operation gate; operation field remains unchecked per Part-67. Current permission register BLOCKED and production trust verifier absent, so workflow currently DENYs at first gate. No run occurred.
+- Remediation: keep permission BLOCKED; require issuer-defined operation scopes and per-entrypoint fail-closed gates before any permission promotion. No code patch without issuer instrument.
+- Cohort SHUKRAPHAR -> SHUKRAMED / INE551C01044 / EQ unchanged; dated UDiFF Bhavcopy payload/row/receipt/SHA and MII cutoff UNKNOWN; PIT BLOCKED; accepted PIT rows 0; historical ISIN continuity BLOCKED; G0 BLOCKED.
+- No workflow dispatch, download, endpoint probe, contact/submission, runtime test, simulation, backtest, production edit, merge or spend. ₹0. Backtest NOT_RUN_NO_AUTHORIZATION.
+- Report: docs/RESEARCH_VERIFICATION_109_PART68_WORKFLOW_OPERATION_BOUNDARY_AUDIT_20261227.md; QA: qa/results/part68_workflow_operation_boundary_audit_20261227.json.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A-E, CORE-672 (56x12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART68_WORKFLOW_SCOPE_AUDIT_PASS__SECURITY_MASTER_DIRECT_GATE_GAP__BACKTEST_LACKS_SEPARATE_OPERATION_GATE__G0_BLOCKED__PIT_BLOCKED__NO_DISPATCH_NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
