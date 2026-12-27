@@ -6913,3 +6913,17 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Report: docs/RESEARCH_VERIFICATION_109_PART68_WORKFLOW_OPERATION_BOUNDARY_AUDIT_20261227.md; QA: qa/results/part68_workflow_operation_boundary_audit_20261227.json.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A-E, CORE-672 (56x12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART68_WORKFLOW_SCOPE_AUDIT_PASS__SECURITY_MASTER_DIRECT_GATE_GAP__BACKTEST_LACKS_SEPARATE_OPERATION_GATE__G0_BLOCKED__PIT_BLOCKED__NO_DISPATCH_NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
+
+
+## Research 109 / Part-69 — Issuer-bounded operation-scope remediation blueprint (27-Dec-2026)
+- Mandatory preflight: Master Continuity Ledger read first at base commit ceff4454a6d8d35d071113fdb5c9c29c3d823faf, blob b5b3b77cad84b60d5aab041c05fa57421cf9e1a3. Part-64–68 PASS work reused; no repetition.
+- Re-read live permission register (blob ef9df10bd657a27adca5735e6e30a6572a2a5881): decision=BLOCKED; issuer/instrument/authorized entity/dates/scope/storage/outputs unset; provenance UNVERIFIED. Re-read permission_gate.py (blob bda0de29fe6f2b7f46179b107ce29ac2a41d8e92): operation is required but not checked against an authorized operation list; production verifier absent => DENY.
+- NEW PASS (design artifact only): recorded issuer-bounded candidate operation vocabulary, authorization tuple, stage/entrypoint gate matrix, fail-closed contract and negative acceptance tests. No scope is represented as granted; no live permission or code changed.
+- Candidate distinct scopes for issuer review only: manual retrieval, automated retrieval, Security Master acquisition, local retention, validation/hashing, derived research, backtest/simulation, export/sharing. Actual issuer instrument must control exact wording and scope; no inferred or wildcard permission.
+- Proposed gates: nse_download.py before output/network; security_master.py before HTTP/write; validation before protected data/artifact access; separate gate before every workflow stage; direct invocation gates; separate backtest gate before load/replay; separate export/share gate default DENY.
+- Minimum cohort remains SHUKRAPHAR -> SHUKRAMED / INE551C01044 / EQ, effective 2026-11-20. Reused Bhavcopy schema PASS and four MII byte/SHA PASS anchors. Dated Bhavcopy payload/receipt/SHA/populated row, MII cutoff and same-session activity UNKNOWN; PIT and historical ISIN continuity BLOCKED; accepted PIT rows 0; G0 BLOCKED.
+- Report: docs/RESEARCH_VERIFICATION_109_PART69_OPERATION_SCOPE_REMEDIATION_BLUEPRINT_20261227.md; commit 55307171c9e1ed4550c30fe79a5784a6df5495e3.
+- QA: qa/results/part69_operation_scope_remediation_blueprint_qa_20261227.json; commit f428d1cf2ec7c6bb2d8ab1be01b29b28fe4b9b29.
+- NOT_DONE: implementation, runtime tests, CI/workflow dispatch, issuer contact/submission, raw acquisition, cohort admission, backtest. Backtest NOT_RUN_NO_AUTHORIZATION. No endpoint probe/download/contact/tests/dispatch/simulation/backtest/production edit/merge/spend. ₹0.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
+- Decision: PART69_DESIGN_ONLY_OPERATION_SCOPE_BLUEPRINT_RECORDED__NO_AUTHORIZATION_CREATED__G0_BLOCKED__PIT_BLOCKED__NO_IMPLEMENTATION_NO_TESTS_NO_DOWNLOAD_NO_BACKTEST_NO_SPEND
