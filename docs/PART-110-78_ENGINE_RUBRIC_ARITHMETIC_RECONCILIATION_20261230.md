@@ -18,12 +18,12 @@ The PART-110/46 table lists 12 gate weights per Engine:
 - G12 = 5
 
 Arithmetic:
-- Per Engine: 5 + (8 × 10) + 5 + 10 + 5 = **105**? No. The detailed table has G2–G9 = 8 gates, G10 = 5, G11 = 10, G12 = 5; sum = 5 + 80 + 5 + 10 + 5 = **105**.
+- Per Engine: 5 + (8 × 10) + 5 + 10 + 5 = **105**.
 
 Correction: The PART-110/46 table's listed weights do in fact sum to **105**, not 100. Its prose declaration of 100 per Engine, 500 total, and 25/500 = 5.0% is arithmetically inconsistent with the listed gate weights. The previous summary that the weights sum to 100 was incorrect.
 
 ### 3. Consequence for accepted score
-- G1 is explicitly 5 points per Engine; G2–G12 are 95 points only if the declared 100-point denominator is used, but the listed G2–G12 weights sum to 100.
+- G1 is explicitly 5 points per Engine; the listed G2–G12 weights sum to 100 points. Therefore the detailed table totals 105 points per Engine, and the prose's 100-point declaration conflicts with the table.
 - Five Engines × listed table total = **525 listed points**.
 - Five Engines × G1 = **25 accepted specification points**.
 - Using the detailed table as written, the consistent ratio is **25/525 = 4.7619%**, specification-rubric points only.
