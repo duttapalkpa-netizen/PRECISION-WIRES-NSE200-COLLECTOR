@@ -1,0 +1,48 @@
+{
+  "part": "PART-111/24",
+  "date": "2026-12-31",
+  "task": "Official NSE research-access and usage-boundary gate review; no new data acquisition",
+  "preflight": {
+    "main_ledger_last_reconciled": "2026-12-20",
+    "main_ledger_sha1": "5e877839892968a1bc45bb8e153ed35563fa5511",
+    "part111_23_library_report_and_register": "READ_BACK",
+    "part111_23_github_qa": "READ_BACK",
+    "g0_decision": "BLOCKED",
+    "g0_approval_provenance": "UNVERIFIED"
+  },
+  "new_official_evidence": {
+    "nse_research_initiatives_url": "https://www.nseindia.com/static/research/research-initiatives",
+    "nse_research_initiatives_observation": "Research data access is expressly limited to academic and non-commercial use; Data Seeking Request Form is routed to nseri@nse.co.in.",
+    "nse_raw_data_portal_url": "https://data.nseindia.com/raw-data",
+    "nse_raw_data_portal_observation": "Portal describes end-of-day raw datasets for academic and market research, prepared as CSV, subject to exchange regulations; this page alone does not establish project-specific permission or eligibility.",
+    "nse_data_list_pdf_url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Data%20list%20under%20NSE%20Data%20Sharing%20Policy%20for%20Research%20and%20Analysis_20250728.pdf",
+    "nse_data_list_observation": "Public historical reports and daily Bhavcopy archives are listed; bulk historical/raw-data entitlement is not established by this list alone.",
+    "policy_implication": "A public portal or publicly visible daily report does not by itself establish authorization for this trading-oriented research workflow. Written project-specific scope, permitted purpose, datasets, retrieval mode, storage/retention and output-sharing terms remain unverified."
+  },
+  "library_inventory_delta": {
+    "checked_paths": [
+      "/Full Bhavcopy and Security Deliverable data",
+      "/PRECISION-WIRES/NSE/CM",
+      "/PRECISION-WIRES/Raw_NSE_Market_Data",
+      "/PRECISION-WIRES/Market-Data/NSE-Bhavcopy",
+      "/PRECISION-WIRES/Raw NSE/Security Master"
+    ],
+    "date_specific_identity_files_found": ["2026-11-19", "2026-11-20"],
+    "date_specific_volume_bhavcopy_files_found_in_these_scoped_paths": ["2026-11-20", "2026-12-17"],
+    "note": "The 19-Nov/20-Nov UDiFF and prior accepted volume findings remain reused PASS; this inventory does not claim exhaustive absence across every Library folder."
+  },
+  "acceptance": {
+    "official_research_purpose_boundary": "VERIFIED_ACADEMIC_NONCOMMERCIAL_ONLY",
+    "project_specific_approval": "UNVERIFIED",
+    "g0": "BLOCKED",
+    "new_nse_download_or_endpoint_probe": "NOT_PERFORMED",
+    "backtest_or_replay": "NOT_AUTHORIZED_NOT_RUN",
+    "pit_accepted_rows": 0,
+    "vol_x20": "HOLD_INSUFFICIENT_DATE_MATCHED_INPUTS",
+    "current_stock_alert": "NOT_RELEASED",
+    "production_changes": false,
+    "spend_inr": 0
+  },
+  "accuracy_and_process_improvement": "Fail-closed permission rule strengthened: do not infer authorization from portal availability or public report existence; require written project-specific permission evidence before retrieval. No predictive accuracy or profitability lift is claimed.",
+  "invariants_unchanged": true
+}
