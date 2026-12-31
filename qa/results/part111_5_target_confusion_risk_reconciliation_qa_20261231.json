@@ -1,0 +1,192 @@
+{
+  "part": "PART-111/5",
+  "chapter": 111,
+  "date": "2026-12-31",
+  "record_class": "SANITIZED_QA_CONTINUITY",
+  "task": "Target-wise TP FP FN TN and adverse-risk denominator reconciliation across H+1 H+3 H+5",
+  "impact": 88,
+  "status": "PASS_DESCRIPTIVE",
+  "source": {
+    "filename": "PART-110-98_FORWARD_OBSERVATIONS.csv",
+    "bytes": 307742,
+    "sha256": "2ce3b875451ff529dc30fee6d8dbc601b59b62a97cb1bd971843e695d3522b43"
+  },
+  "acceptance": {
+    "main_and_research_ledgers_read": true,
+    "prior_part111_4_qa_readback": true,
+    "library_sources_and_reports_inspected": true,
+    "frozen_thresholds_reused_without_refit": true,
+    "complete_rows_only": true,
+    "duplicate_signal_date_symbol_horizon_keys": 0,
+    "signal_dates": 5,
+    "tp_fp_fn_tn_reconciled_all_targets": true,
+    "high_touch_separated_from_close_capture": true,
+    "adverse_excursion_reconciled": true,
+    "raw_nse_provenance_verified": false,
+    "pit_isin_admission_verified": false,
+    "independent_oos_maturity_established": false,
+    "backtest_authorized": false
+  },
+  "completed_rows": {
+    "H1": "422/423",
+    "H3": "414/423",
+    "H5": "407/423"
+  },
+  "target_close_capture": {
+    "H1": {
+      "n": 422,
+      "triad": 95,
+      "other": 327,
+      "plus2": {
+        "TP": 29,
+        "FP": 66,
+        "FN": 57,
+        "TN": 270
+      },
+      "plus5": {
+        "TP": 12,
+        "FP": 83,
+        "FN": 12,
+        "TN": 315
+      },
+      "plus10": {
+        "TP": 4,
+        "FP": 91,
+        "FN": 1,
+        "TN": 326
+      },
+      "plus15": {
+        "TP": 1,
+        "FP": 94,
+        "FN": 0,
+        "TN": 327
+      },
+      "plus20": {
+        "TP": 0,
+        "FP": 95,
+        "FN": 0,
+        "TN": 327
+      }
+    },
+    "H3": {
+      "n": 414,
+      "triad": 90,
+      "other": 324,
+      "plus2": {
+        "TP": 37,
+        "FP": 53,
+        "FN": 79,
+        "TN": 245
+      },
+      "plus5": {
+        "TP": 19,
+        "FP": 71,
+        "FN": 38,
+        "TN": 286
+      },
+      "plus10": {
+        "TP": 11,
+        "FP": 79,
+        "FN": 10,
+        "TN": 314
+      },
+      "plus15": {
+        "TP": 3,
+        "FP": 87,
+        "FN": 3,
+        "TN": 321
+      },
+      "plus20": {
+        "TP": 2,
+        "FP": 88,
+        "FN": 2,
+        "TN": 322
+      }
+    },
+    "H5": {
+      "n": 407,
+      "triad": 87,
+      "other": 320,
+      "plus2": {
+        "TP": 36,
+        "FP": 51,
+        "FN": 92,
+        "TN": 228
+      },
+      "plus5": {
+        "TP": 24,
+        "FP": 63,
+        "FN": 51,
+        "TN": 269
+      },
+      "plus10": {
+        "TP": 9,
+        "FP": 78,
+        "FN": 19,
+        "TN": 301
+      },
+      "plus15": {
+        "TP": 6,
+        "FP": 81,
+        "FN": 3,
+        "TN": 317
+      },
+      "plus20": {
+        "TP": 3,
+        "FP": 84,
+        "FN": 3,
+        "TN": 317
+      }
+    }
+  },
+  "risk_summary": {
+    "H1": {
+      "triad_median_adverse": -2.135099,
+      "other_median_adverse": -1.611539,
+      "triad_le_minus3": "32/95",
+      "other_le_minus3": "70/327",
+      "triad_le_minus5": "11/95",
+      "other_le_minus5": "22/327"
+    },
+    "H3": {
+      "triad_median_adverse": -3.530694,
+      "other_median_adverse": -2.673562,
+      "triad_le_minus3": "50/90",
+      "other_le_minus3": "142/324",
+      "triad_le_minus5": "26/90",
+      "other_le_minus5": "56/324"
+    },
+    "H5": {
+      "triad_median_adverse": -4.162265,
+      "other_median_adverse": -3.159906,
+      "triad_le_minus3": "56/87",
+      "other_le_minus3": "170/320",
+      "triad_le_minus5": "32/87",
+      "other_le_minus5": "98/320"
+    }
+  },
+  "artifacts": [
+    {
+      "filename": "PART-111-5_EVIDENCE_REPORT.md",
+      "bytes": 4767,
+      "sha256": "01c48e02fcc34a9781029b05be60699d2130a3b7bc1dcf84fe052654b65c88a5"
+    },
+    {
+      "filename": "PART-111-5_TARGET_CONFUSION_RECONCILIATION.csv",
+      "bytes": 2326,
+      "sha256": "75abde31ff7f0e0de7862930e09c910bdcd780890a145560b5585855db0fa1f2"
+    },
+    {
+      "filename": "PART-111-5_ADVERSE_RISK_RECONCILIATION.csv",
+      "bytes": 426,
+      "sha256": "e06d01b1359947a1dd6311f22ff44850c5e8627c1fefd0264975e44096239214"
+    }
+  ],
+  "unresolved": [
+    "G0_PERMISSION_BLOCKED",
+    "PIT_ISIN_CONTINUITY_UNKNOWN_OR_BLOCKED",
+    "INDEPENDENT_OOS_VALIDATION_NOT_ESTABLISHED",
+    "BACKTEST_NOT_AUTHORIZED"
+  ],
+  "invariants": "Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56x12), Engines A-E, IPO-PLX V2.0 and separate GCR unchanged"
+}
