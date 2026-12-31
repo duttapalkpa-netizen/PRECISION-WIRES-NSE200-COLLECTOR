@@ -1,0 +1,46 @@
+{
+  "part": "PART-111/2",
+  "chapter": 111,
+  "date": "2026-12-31",
+  "record_class": "SANITIZED_QA_CONTINUITY",
+  "task": "Chronological holdout validation of retained forward-observation feature analysis",
+  "status": "PASS_DESCRIPTIVE",
+  "scope": "Offline descriptive analysis only; no production, backtest, replay, or permission change",
+  "source": {
+    "filename": "PART-110-98_FORWARD_OBSERVATIONS.csv",
+    "bytes": 307742,
+    "sha256": "2ce3b875451ff529dc30fee6d8dbc601b59b62a97cb1bd971843e695d3522b43"
+  },
+  "acceptance": {
+    "chronological_split_applied": true,
+    "thresholds_fitted_on_training_period_only": true,
+    "complete_h5_rows_only": true,
+    "duplicate_signal_date_symbol_keys": 0,
+    "holdout_signal_dates": 2,
+    "unseen_symbol_sensitivity_checked": true,
+    "target_capture_separated_from_adverse_excursion": true,
+    "raw_nse_provenance_verified": false,
+    "pit_isin_admission_verified": false,
+    "predictive_maturity_established": false
+  },
+  "detailed_results": "RETAINED_IN_PRIVATE_LIBRARY_ONLY",
+  "artifacts": [
+    {
+      "filename": "PART-111-2_EVIDENCE_REPORT.md",
+      "bytes": 5011,
+      "sha256": "c78b0159f56757e4962311d4124eeceaea3d9b17ed59460dfe1f15fa8ce7e590"
+    },
+    {
+      "filename": "PART-111-2_CHRONO_HOLDOUT_RESULTS.csv",
+      "bytes": 3182,
+      "sha256": "223c2fbfebeea3f197a10e930300ad1702b1389cacf1eb7c8b7fb9d7ccfa039a"
+    }
+  ],
+  "unresolved_gates": [
+    "G0_PERMISSION_BLOCKED",
+    "PIT_ISIN_CONTINUITY_UNKNOWN_OR_BLOCKED",
+    "BROAD_INDEPENDENT_DATE_VALIDATION_NOT_ESTABLISHED",
+    "BACKTEST_NOT_AUTHORIZED"
+  ],
+  "invariants": "Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A-E, IPO-PLX V2.0 and GCR unchanged"
+}
