@@ -1,0 +1,57 @@
+{
+  "part": "PART-110/97",
+  "date": "2026-12-31",
+  "workstream": "multi-date historical volume-price-breakout cohort audit",
+  "source_artifact": "NSE_master_bhavcopy_merged_full-1.csv",
+  "source_bytes": 64718029,
+  "source_sha256": "e65146b4d466eec988d0d3b92a31d6f3b7acd316c45535ef283eafa2183781ce",
+  "signal_date_count": 8,
+  "generated_artifacts": [
+    {
+      "name": "PART-110-97_MULTI_DATE_FORWARD_OBSERVATIONS.csv",
+      "bytes": 386486,
+      "sha256": "d3b4e6fa8ca2251ba6241ffe10cadb94237bf3d59ae6b85d15ce3ec56b528c92"
+    },
+    {
+      "name": "PART-110-97_MULTI_DATE_TARGET_SUMMARY.csv",
+      "bytes": 3164,
+      "sha256": "ddddb2f1a7c6723aafe4494fe72cfae9a30411abb8b72ae632ded6df91b12360"
+    },
+    {
+      "name": "PART-110-97_EARLY_COHORT_BY_DATE.csv",
+      "bytes": 242,
+      "sha256": "29bd3232cf7ff79acf2c403c288d49125996525a333a6932eefda1fc4af3c10f"
+    },
+    {
+      "name": "PART-110-97_RESEARCH_QA.json",
+      "bytes": 22380,
+      "sha256": "bf6378c939c676c3db99bb6016f694af85afaecaa70467b5166821233ebef973"
+    },
+    {
+      "name": "PART-110-97_EVIDENCE_REPORT.md",
+      "bytes": 5291,
+      "sha256": "41f79158742d4fa5bddaad2ff601fb29bf9a6f237babc0fdda8038eb6425cf64"
+    }
+  ],
+  "acceptance": {
+    "retained_source_integrity": "PASS_LIMITED",
+    "feature_calculation": "PASS_EXPLORATORY",
+    "multi_date_forward_observation": "PASS_DESCRIPTIVE",
+    "pit_isin_admission": "BLOCKED",
+    "g0_permission": "BLOCKED",
+    "predictive_validation": "NOT_VALIDATED",
+    "v113_replay": "NOT_AUTHORIZED_NOT_RUN",
+    "ledger_sync": "BLOCKED_DIVERGED"
+  },
+  "scope": "Sanitized metadata and artifact provenance only; excludes symbols, prices, proprietary formulas, detailed cohort outcomes and strategy results.",
+  "controls": {
+    "no_download": true,
+    "no_endpoint_probe": true,
+    "no_backtest": true,
+    "no_code_change": true,
+    "no_production_change": true,
+    "no_workflow_dispatch": true,
+    "no_merge": true,
+    "spend_inr": 0
+  }
+}
