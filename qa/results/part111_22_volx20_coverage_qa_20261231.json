@@ -1,0 +1,42 @@
+{
+  "part": "PART-111/22",
+  "date": "2026-12-31",
+  "task": "Retained-source VOL_X20 coverage and raw quantity reconciliation",
+  "impact": 100,
+  "source_integrity": {
+    "dec17_bytes": 403428,
+    "dec17_sha256": "0c2e574dd74e833b28dff49faea05664358cd9191cb99c5f4ea8847c36992b14",
+    "dec18_bytes": 405026,
+    "dec18_sha256": "f483a67f0bff49c691be457e2910642993dd1d942a0584563191ac7b1f146ed2",
+    "candidate_source_bytes": 2915,
+    "candidate_source_sha256": "af8ae2cd6366837158608e15cc08999870fcd8f1319b178297fe38c8f1107ffd",
+    "merged_history_bytes": 64718029,
+    "merged_history_sha256": "e65146b4d466eec988d0d3b92a31d6f3b7acd316c45535ef283eafa2183781ce",
+    "merged_history_rows": 666867,
+    "merged_history_distinct_dates": 208,
+    "merged_history_first_date": "2025-12-01",
+    "merged_history_last_date": "2026-10-05",
+    "merged_history_has_isin": false
+  },
+  "new_output": {
+    "candidate_rows": 18,
+    "raw_join_17dec": 18,
+    "raw_join_18dec": 18,
+    "one_day_ratio_reconciliation": "18/18",
+    "max_abs_ratio_difference": 4.440892098500626e-16,
+    "duplicate_symbol_series_date_17dec": 0,
+    "duplicate_symbol_series_date_18dec": 0
+  },
+  "acceptance": {
+    "one_day_raw_quantity_crosscheck": "PASS",
+    "VOL_X20": "HOLD_MISSING_DATE_MATCHED_20_SESSION_INPUTS",
+    "G0": "BLOCKED",
+    "PIT_accepted_rows": 0,
+    "backtest": "NOT_AUTHORIZED_NOT_RUN",
+    "current_alert": "NOT_RELEASED",
+    "production_changes": false,
+    "spend_inr": 0
+  },
+  "invariants_unchanged": true,
+  "public_detail_policy": "Aggregate QA and hashes only; no stock symbols, ISINs, proprietary thresholds, row-level values or candidate rankings."
+}
