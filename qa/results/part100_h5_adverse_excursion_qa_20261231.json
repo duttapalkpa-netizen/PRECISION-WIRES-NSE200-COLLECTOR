@@ -1,0 +1,43 @@
+{
+  "part": "PART-110/100",
+  "date": "2026-12-31",
+  "workstream": "H+5 adverse-excursion risk audit",
+  "source_artifact": "PART-110-98_FORWARD_OBSERVATIONS.csv",
+  "source_sha256": "2ce3b875451ff529dc30fee6d8dbc601b59b62a97cb1bd971843e695d3522b43",
+  "population": {
+    "complete_h5_pairs": 49,
+    "unique_symbols": 45,
+    "close_capture_2pct_pairs": 8,
+    "high_touch_2pct_pairs": 25
+  },
+  "captured": {
+    "pairs": 8,
+    "unique_symbols": 7,
+    "median_min_low_return_pct": -1.3153905021935086,
+    "worst_min_low_return_pct": -5.118268074301746,
+    "pairs_min_low_le_minus_3pct": 2,
+    "pairs_min_low_le_minus_5pct": 1
+  },
+  "not_captured": {
+    "pairs": 41,
+    "unique_symbols": 38,
+    "median_min_low_return_pct": -2.227291023748812,
+    "worst_min_low_return_pct": -9.627665983853472,
+    "pairs_min_low_le_minus_3pct": 17,
+    "pairs_min_low_le_minus_5pct": 10
+  },
+  "acceptance": {
+    "risk_descriptive_audit": "PASS_DESCRIPTIVE",
+    "PIT_ISIN": "BLOCKED",
+    "G0": "BLOCKED",
+    "predictive_validation": "NOT_VALIDATED",
+    "V11_3_replay": "NOT_AUTHORIZED"
+  },
+  "controls": {
+    "backtest": false,
+    "production_change": false,
+    "NSE_download": false,
+    "spend_inr": 0
+  },
+  "disclosure": "Sanitized metadata only; no stock names, prices, proprietary formulas or detailed row outcomes. Minimum-low excursion is not a stop-loss replay."
+}
