@@ -1,0 +1,82 @@
+{
+  "part": "PART-111/3",
+  "chapter": 111,
+  "date": "2026-12-31",
+  "record_class": "SANITIZED_QA_CONTINUITY",
+  "task": "Frozen-threshold holdout repeated-symbol and date-cluster sensitivity",
+  "impact": 82,
+  "status": "PASS_DESCRIPTIVE",
+  "source": {
+    "filename": "PART-110-98_FORWARD_OBSERVATIONS.csv",
+    "bytes": 307742,
+    "sha256": "2ce3b875451ff529dc30fee6d8dbc601b59b62a97cb1bd971843e695d3522b43"
+  },
+  "acceptance": {
+    "frozen_training_thresholds_reused": true,
+    "complete_h5_only": true,
+    "one_earliest_holdout_row_per_symbol_checked": true,
+    "date_slices_checked": true,
+    "exact_denominators_recorded": true,
+    "adverse_excursion_separated": true,
+    "only_two_holdout_dates": true,
+    "date_cluster_generalization_established": false,
+    "raw_nse_provenance_verified": false,
+    "pit_isin_admission_verified": false,
+    "predictive_maturity_established": false
+  },
+  "holdout_summary": {
+    "pooled_triads": {
+      "n": 54,
+      "unique_symbols": 53,
+      "close_capture_2pct": "21/54",
+      "close_capture_5pct": "12/54"
+    },
+    "pooled_other": {
+      "n": 172,
+      "unique_symbols": 167,
+      "close_capture_2pct": "33/172",
+      "close_capture_5pct": "20/172"
+    },
+    "dedup_triads": {
+      "n": 53,
+      "close_capture_2pct": "20/53",
+      "close_capture_5pct": "12/53"
+    },
+    "dedup_other": {
+      "n": 166,
+      "close_capture_2pct": "30/166",
+      "close_capture_5pct": "18/166"
+    },
+    "date_20260622": {
+      "triad_2pct": "12/36",
+      "other_2pct": "17/131",
+      "triad_5pct": "6/36",
+      "other_5pct": "10/131"
+    },
+    "date_20260629": {
+      "triad_2pct": "9/18",
+      "other_2pct": "16/41",
+      "triad_5pct": "6/18",
+      "other_5pct": "10/41"
+    }
+  },
+  "artifacts": [
+    {
+      "filename": "PART-111-3_EVIDENCE_REPORT.md",
+      "bytes": 4689,
+      "sha256": "b45e0dcf9155c1369e89425c67f48170e4087b649238f62d4e07a9e400b77791"
+    },
+    {
+      "filename": "PART-111-3_DATE_AND_SYMBOL_SENSITIVITY.csv",
+      "bytes": 764,
+      "sha256": "2718403686d4e728ff17287f059df9caab78bbbd580bcde9059515b65066675d"
+    }
+  ],
+  "unresolved": [
+    "G0_PERMISSION_BLOCKED",
+    "PIT_ISIN_CONTINUITY_UNKNOWN_OR_BLOCKED",
+    "MULTI_DATE_GENERALIZATION_NOT_ESTABLISHED",
+    "BACKTEST_NOT_AUTHORIZED"
+  ],
+  "invariants": "Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A-E, IPO-PLX V2.0 and GCR unchanged"
+}
