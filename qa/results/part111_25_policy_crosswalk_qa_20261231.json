@@ -1,0 +1,36 @@
+{
+  "part": "PART-111/25",
+  "date": "2026-12-31",
+  "task": "Official NSE policy crosswalk: applicant eligibility and trading-purpose compatibility",
+  "preflight": {
+    "main_ledger_sha1": "5e877839892968a1bc45bb8e153ed35563fa5511",
+    "main_ledger_last_reconciled": "2026-12-20",
+    "part111_24_qa_readback_sha": "f1130d097678922762170e7ec3c862e20180e3e6",
+    "g0_permission_record_sha": "ef9df10bd657a27adca5735e6e30a6572a2a5881",
+    "g0": "BLOCKED",
+    "approval_provenance": "UNVERIFIED"
+  },
+  "official_policy": {
+    "disclaimer_institutional_eligibility": "VERIFIED",
+    "nda_and_periodic_reporting_may_be_required": "VERIFIED",
+    "research_activity_excludes_trading_or_profit_purpose": "VERIFIED",
+    "research_data_strictly_academic_noncommercial": "VERIFIED",
+    "application_route": "nseri@nse.co.in",
+    "individual_without_institution_eligibility": "UNKNOWN",
+    "trading_oriented_project_compatibility": "UNRESOLVED_DO_NOT_PRESUME_ELIGIBLE"
+  },
+  "new_accuracy_control": "G0 requires written confirmation of both applicant eligibility and purpose compatibility, plus dataset/retrieval/storage terms; public portal or form submission alone is insufficient.",
+  "acceptance": {
+    "g0": "BLOCKED",
+    "pit_accepted_rows": 0,
+    "vol_x20": "HOLD_INSUFFICIENT_DATE_MATCHED_INPUTS",
+    "backtest": "NOT_AUTHORIZED_NOT_RUN",
+    "current_alert": "NOT_RELEASED",
+    "production_changes": false,
+    "external_contact_sent": false,
+    "data_downloaded": false,
+    "endpoint_probed": false,
+    "spend_inr": 0,
+    "invariants_unchanged": true
+  }
+}
