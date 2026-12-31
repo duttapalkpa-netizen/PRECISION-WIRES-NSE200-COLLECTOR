@@ -1,0 +1,44 @@
+{
+  "part": "PART-110/95",
+  "date": "2026-12-31",
+  "workstream": "descriptive outcome-label quality audit",
+  "source_artifact": "PART-110/84_Candidate_Outcome_Observations.csv",
+  "source_sha256": "9fee5e6b224e478278a922330b962bd6d0ea3b4e5f20b5c2884ee4635ecb9905",
+  "generated_artifacts": [
+    {
+      "name": "PART-110-95_CLOSE_CONFIRMED_LABEL_AUDIT.csv",
+      "sha256": "469821cda5409810db367749a4a5f3b5caff7752c394b72c8621d8c31445afb7"
+    },
+    {
+      "name": "PART-110-95_HIGH_ONLY_FALSE_POSITIVE_DETAIL.csv",
+      "sha256": "c7cae24a1dcfffaef60b53e2ca9152474ed4bfcc7c847947a06ad5963d19763a"
+    },
+    {
+      "name": "PART-110-95_CLOSE_CONFIRMED_LABEL_AUDIT_QA.json",
+      "sha256": "1fa30777c219a5e211a16acdcc6a0ebca1662858198259746839c77f594b590f"
+    },
+    {
+      "name": "PART-110-95_EVIDENCE_REPORT.md",
+      "sha256": "7b30d4fdb0c298484f0174af645b63ffa72be3bd844345b8c5e21d1ac373aa0a"
+    }
+  ],
+  "acceptance": {
+    "derived_arithmetic": "PASS",
+    "label_semantic_separation": "PASS",
+    "pit_isin_admission": "BLOCKED",
+    "g0_permission": "BLOCKED",
+    "ledger_sync": "BLOCKED_DIVERGED",
+    "predictive_validation": "NOT_VALIDATED",
+    "replay": "NOT_AUTHORIZED_NOT_RUN"
+  },
+  "scope": "Sanitized metadata/provenance only; no symbols, prices, proprietary rules, or detailed research results.",
+  "controls": {
+    "no_backtest": true,
+    "no_code_change": true,
+    "no_production_change": true,
+    "no_download": true,
+    "no_workflow_dispatch": true,
+    "no_merge": true,
+    "spend_inr": 0
+  }
+}
