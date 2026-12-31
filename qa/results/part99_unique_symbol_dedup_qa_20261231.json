@@ -1,0 +1,41 @@
+{
+  "part": "PART-110/99",
+  "date": "2026-12-31",
+  "workstream": "symbol-level deduplication and denominator sensitivity audit",
+  "source_artifact": "PART-110-98_FORWARD_OBSERVATIONS.csv",
+  "source_sha256": "2ce3b875451ff529dc30fee6d8dbc601b59b62a97cb1bd971843e695d3522b43",
+  "population": {
+    "H5_complete_symbol_date_pairs": 49,
+    "unique_symbols": 45,
+    "symbols_with_multiple_signal_dates": 3
+  },
+  "pair_level": {
+    "high_touch_2pct": 25,
+    "close_capture_2pct": 8,
+    "denominator": 49
+  },
+  "unique_symbol_level": {
+    "any_high_touch_2pct": 24,
+    "any_close_capture_2pct": 7,
+    "denominator": 45
+  },
+  "rates": {
+    "pair_close_capture": 0.16326530612244897,
+    "unique_symbol_close_capture": 0.15555555555555556,
+    "pair_high_touch": 0.5102040816326531,
+    "unique_symbol_high_touch": 0.5333333333333333
+  },
+  "acceptance": {
+    "dedup_arithmetic": "PASS_DESCRIPTIVE",
+    "PIT_ISIN": "BLOCKED",
+    "G0": "BLOCKED",
+    "predictive_validation": "NOT_VALIDATED"
+  },
+  "controls": {
+    "backtest": false,
+    "production_change": false,
+    "NSE_download": false,
+    "spend_inr": 0
+  },
+  "disclosure": "Sanitized metadata only; no stock names, prices, proprietary formulas or detailed outcomes."
+}
