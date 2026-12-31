@@ -1,0 +1,35 @@
+{
+  "part": "PART-111/16",
+  "date": "2026-12-31",
+  "record_class": "SANITIZED_QA_CONTINUITY",
+  "task_class": "offline historical two-session early-breakout screen and UDiFF Bhavcopy schema correction",
+  "acceptance": {
+    "input_bytes_rehashed": true,
+    "duplicate_key_checks": true,
+    "prior_close_continuity_checked": true,
+    "same_date_identity_bridge_parity_checked": true,
+    "official_format_workbook_bhavcopy_sheet_inspected": true,
+    "historical_candidate_artifacts_retained_privately": true
+  },
+  "public_disclosure_boundary": {
+    "raw_market_data_included": false,
+    "stock_candidates_included": false,
+    "proprietary_thresholds_or_scoring_included": false,
+    "derived_performance_rates_included": false
+  },
+  "gates": {
+    "G0_permission": "BLOCKED",
+    "PIT_accepted_rows": 0,
+    "current_31_december_alert": "NOT_RELEASED_STALE_SOURCE_DATE",
+    "20_session_volume_baseline": "NOT_ESTABLISHED_IN_THIS_PART",
+    "backtest": "NOT_AUTHORIZED_NOT_RUN",
+    "production_changes": false,
+    "spend_inr": 0
+  },
+  "private_artifact_integrity": {
+    "evidence_report_sha256": "d3a33507afdf5407da021b92984ad9567a4308b30caf9e18a0883cc4e9ec8c7f",
+    "candidate_csv_sha256": "af8ae2cd6366837158608e15cc08999870fcd8f1319b178297fe38c8f1107ffd",
+    "private_qa_json_sha256": "7efea495afc01f1fd33b88e732ef34d1ed4728fd82393f850f15e27f8652a0fa"
+  },
+  "invariants": "Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A-E, CORE-672 (56x12), IPO-PLX V2.0 and separate GCR unchanged."
+}
