@@ -1,0 +1,37 @@
+{
+  "part": "PART-111/15",
+  "date": "2026-12-31",
+  "record_class": "SANITIZED_QA_CONTINUITY",
+  "task_class": "offline date-stratified robustness sensitivity",
+  "acceptance": {
+    "source_integrity_rechecked": true,
+    "complete_observation_filter": true,
+    "frozen_configuration_reused_without_refit": true,
+    "date_strata": 15,
+    "sensitivity_recalculations": 90,
+    "target_and_adverse_outcomes_separated": true,
+    "reproducibility_artifacts_retained_privately": true
+  },
+  "public_disclosure_boundary": {
+    "raw_market_data_included": false,
+    "proprietary_feature_definitions_included": false,
+    "thresholds_or_scoring_logic_included": false,
+    "derived_performance_rates_included": false,
+    "stock_candidates_included": false
+  },
+  "gates": {
+    "G0_permission": "BLOCKED",
+    "PIT_accepted_rows": 0,
+    "formal_state_calibration": "HOLD",
+    "backtest": "NOT_AUTHORIZED_NOT_RUN",
+    "production_changes": false,
+    "spend_inr": 0
+  },
+  "private_artifact_integrity": {
+    "evidence_report_sha256": "82338ce1954bd6dd2bf0cc5b8d849f528b1bcea75ded4fece4e179db08da364e",
+    "per_date_csv_sha256": "0ab0ab4c3b712ba53637d6aa57e7fd3f1f2948dc5e463131a687a44996807446",
+    "leave_one_date_out_csv_sha256": "9f63fc9182db20cb45ec0270344b70eb99c24dd5575163b97c568e559749afd5",
+    "private_qa_json_sha256": "RETAINED_IN_PRIVATE_LIBRARY"
+  },
+  "invariants": "Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A-E, CORE-672 (56x12), IPO-PLX V2.0, and separate GCR unchanged."
+}
