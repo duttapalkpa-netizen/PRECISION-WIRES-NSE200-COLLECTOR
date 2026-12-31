@@ -1,0 +1,45 @@
+{
+  "part": "PART-110/98",
+  "date": "2026-12-31",
+  "workstream": "June 2026 temporal replication of frozen exploratory volume-price-breakout research",
+  "source_file": "NSE_master_bhavcopy_merged_full-1.csv",
+  "source_bytes": 64718029,
+  "source_sha256": "e65146b4d466eec988d0d3b92a31d6f3b7acd316c45535ef283eafa2183781ce",
+  "signal_date_count": 5,
+  "signal_pair_count": 423,
+  "cohort_counts": {
+    "early_including_strict": 49,
+    "strict_subset": 15,
+    "other_breakouts": 374
+  },
+  "horizon_rule": "exact next 1/3/5 global trading dates; missing symbol rows incomplete; no skipping or forward-fill",
+  "label_quality_summary": {
+    "H5_plus2_high_touch_count": 25,
+    "H5_plus2_close_confirmed_count": 8,
+    "high_only_non_capture_count": 17,
+    "high_only_non_capture_rate": 0.68
+  },
+  "temporal_comparison": {
+    "June_2026_H5_plus2_close_capture": "8/49 = 16.33%",
+    "Aug_Sep_2026_H5_plus2_close_capture": "14/83 = 16.87%"
+  },
+  "provenance_boundary": "retained merged file; original per-session NSE receipts, retrieval timestamps, source URLs and project use entitlement not evidenced; not PIT admitted",
+  "acceptance": {
+    "feature_calculation": "PASS_EXPLORATORY",
+    "forward_observation": "PASS_DESCRIPTIVE",
+    "PIT_ISIN": "BLOCKED",
+    "G0": "BLOCKED",
+    "predictive_validation": "NOT_VALIDATED",
+    "V11_3_replay": "NOT_AUTHORIZED_NOT_RUN",
+    "ledger_sync": "BLOCKED_DIVERGED"
+  },
+  "controls": {
+    "backtest": false,
+    "NSE_download": false,
+    "endpoint_probe": false,
+    "production_change": false,
+    "merge": false,
+    "spend_inr": 0
+  },
+  "disclosure": "Sanitized metadata only; excludes symbols, prices, proprietary scoring logic and detailed candidate outcomes."
+}
