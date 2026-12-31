@@ -1,0 +1,58 @@
+{
+  "part": "PART-111/6",
+  "chapter": 111,
+  "date": "2026-12-31",
+  "record_class": "SANITIZED_QA_CONTINUITY",
+  "task": "Official G0 permission policy and PIT admission gate reconciliation",
+  "impact": 95,
+  "status": "PASS_POLICY_CLASSIFICATION",
+  "source_records": {
+    "main_ledger_blob": "5e877839892968a1bc45bb8e153ed35563fa5511",
+    "research_ledger_blob": "6f2f52e9c446418ab9a79e4e41757ca768bfd305",
+    "part111_5_qa_blob": "a1def51680f6a48dbccecc570d483fd7ff23ab18"
+  },
+  "official_sources": [
+    "https://www.nse.in/static/research/initiatives-data-for-research",
+    "https://www.nseindia.in/static/market-data/nse-data-policy",
+    "https://marketlens.nseindia.in/disclaimer",
+    "https://www.nseindia.in/all-reports",
+    "https://www.nseindia.in/static/products-services/equity-market-data-reports-download"
+  ],
+  "findings": {
+    "research_data_use": "ACADEMIC_NON_COMMERCIAL_ONLY",
+    "research_access_restriction": "ACCREDITED_ACADEMIC_INSTITUTIONS_RECOGNIZED_RESEARCH_ORGANIZATIONS_AND_THINK_TANKS",
+    "trading_oriented_purpose_eligibility": "NOT_ESTABLISHED",
+    "public_report_catalogue_presence": "PASS_CATALOGUE_ONLY",
+    "unrestricted_automated_bulk_use": "NOT_ESTABLISHED",
+    "pit_accepted_rows": 0,
+    "mii_receipts_unknown": "4/4",
+    "same_session_activity": "UNKNOWN",
+    "historical_isin_continuity": "UNKNOWN"
+  },
+  "gates": {
+    "G0": "BLOCKED",
+    "PIT": "BLOCKED",
+    "backtest": "NOT_AUTHORIZED"
+  },
+  "actions": {
+    "external_contact": false,
+    "submission": false,
+    "download": false,
+    "backtest": false,
+    "production_edit": false,
+    "spend_inr": 0
+  },
+  "artifacts": [
+    {
+      "filename": "PART-111-6_G0_PIT_POLICY_AUDIT.md",
+      "bytes": 3082,
+      "sha256": "c51fbfda7975acaba513170f9196a8f9c7859a2c03a1b3d2cdcee62df97da870"
+    },
+    {
+      "filename": "part111_6_g0_pit_policy_qa.json",
+      "bytes": 1859,
+      "sha256": "4b796807fefc08bd3a71edba0079e34fd8e79738bfbf6cccf1c61063547daa4a"
+    }
+  ],
+  "invariants": "Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56x12), Engines A-E, IPO-PLX V2.0 and separate GCR unchanged"
+}
