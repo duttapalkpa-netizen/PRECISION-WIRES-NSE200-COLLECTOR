@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "part_id": "PART-111/20",
+  "date": "2026-12-31",
+  "task": "date-stratified frozen-feature error and stability audit",
+  "priority_impact": 90,
+  "repository_visibility": "PUBLIC_UNCHANGED",
+  "source_integrity": {
+    "retained_source_sha256": "4d1bf32c77f3ac0bac9a581430350534f23f3674090bef55ebe350fe211b5387",
+    "raw_header_fields": 29,
+    "parsed_rows": 2103,
+    "complete_rows": 2060,
+    "incomplete_rows_excluded": 43,
+    "duplicate_signal_symbol_horizon_keys": 0
+  },
+  "new_artifacts": {
+    "datewise_audit_sha256": "33a30fb7880dd28b5430320bdd72732a6ddbdc08d20db5ecc46c89cec868e75e",
+    "stability_summary_sha256": "76f39dcfecba6ee10e81576c2aa15fa222a1b69c10787b9b0dc3a7e478a67ca9",
+    "evidence_report_sha256": "79c182a131027174287766b0bd307c1503597339a7d921f1b3075ed3e3b37a6b"
+  },
+  "acceptance": {
+    "datewise_error_audit": "PASS_DESCRIPTIVE",
+    "datewise_stability_summary": "PASS_DESCRIPTIVE",
+    "schema_29_vs_30_reconciliation": "HOLD",
+    "G0_permission": "BLOCKED",
+    "PIT_ISIN_admission": "BLOCKED_0_ACCEPTED_ROWS",
+    "prospective_validation": "NOT_DONE",
+    "cost_aware_replay": "NOT_AUTHORIZED_NOT_RUN"
+  },
+  "gates": {
+    "main_research_ledger_sync": "HOLD",
+    "production_changes": false,
+    "workflow_dispatch": false,
+    "external_submission": false,
+    "spend_inr": 0
+  },
+  "invariants_unchanged": true,
+  "detail_policy": "No raw data, stock-level rows, proprietary thresholds, feature definitions, strategy logic, or performance figures included."
+}
