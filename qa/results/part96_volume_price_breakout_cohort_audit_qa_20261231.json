@@ -1,0 +1,51 @@
+{
+  "part": "PART-110/96",
+  "date": "2026-12-31",
+  "workstream": "historical volume-price-breakout cohort outcome audit",
+  "source_artifact": "NSE_master_bhavcopy_merged_full-1.csv",
+  "source_bytes": 64718029,
+  "source_sha256": "e65146b4d466eec988d0d3b92a31d6f3b7acd316c45535ef283eafa2183781ce",
+  "generated_artifacts": [
+    {
+      "name": "PART-110-96_EARLY_BREAKOUT_FORWARD_OBSERVATIONS.csv",
+      "sha256": "4514a47064e67beafac612dfa33b62494097a477d7db945883c961d7553d26c9"
+    },
+    {
+      "name": "PART-110-96_COHORT_TARGET_SUMMARY.csv",
+      "sha256": "803c7e08653f5f29af6d970217f9594e5085a87c05b65621a833334709a907dd"
+    },
+    {
+      "name": "PART-110-96_EARLY_CANDIDATE_FEATURES.csv",
+      "sha256": "bf97dc9c7e59b6152470f376accc546045c26b15cd91681d331b33e00231f529"
+    },
+    {
+      "name": "PART-110-96_RESEARCH_QA.json",
+      "sha256": "2edd6bb0cf595f0c623f4f2db51a9eb27e6edb56c241128155cad7f0ed37947b"
+    },
+    {
+      "name": "PART-110-96_EVIDENCE_REPORT.md",
+      "sha256": "873c43a8e87038deb89d6b5a37da757e6be8b1c7ea35d4b78043e8c5510e3a1e"
+    }
+  ],
+  "acceptance": {
+    "retained_file_integrity": "PASS_LIMITED_TO_BYTES_HASH_SCHEMA_AND_KEY_CHECKS",
+    "feature_calculation": "PASS_EXPLORATORY",
+    "forward_observation": "PASS_DESCRIPTIVE_ONLY",
+    "pit_isin_admission": "BLOCKED",
+    "g0_permission": "BLOCKED",
+    "predictive_validation": "NOT_VALIDATED",
+    "v113_replay": "NOT_AUTHORIZED_NOT_RUN",
+    "ledger_sync": "BLOCKED_DIVERGED"
+  },
+  "scope": "Sanitized metadata and artifact provenance only; excludes symbols, prices, proprietary formulas, detailed cohort outcomes and strategy results.",
+  "controls": {
+    "no_download": true,
+    "no_endpoint_probe": true,
+    "no_backtest": true,
+    "no_code_change": true,
+    "no_production_change": true,
+    "no_workflow_dispatch": true,
+    "no_merge": true,
+    "spend_inr": 0
+  }
+}
