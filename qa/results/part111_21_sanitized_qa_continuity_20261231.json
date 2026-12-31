@@ -2,14 +2,19 @@
   "part": "PART-111/21",
   "date": "2026-12-31",
   "task": "Historical early-breakout candidate confluence audit",
-  "source_rows": 18,
+  "source": {
+    "name": "PART-111-16_TWO_SESSION_EARLY_BREAKOUT_CANDIDATES.csv",
+    "bytes": 2915,
+    "sha256": "af8ae2cd6366837158608e15cc08999870fcd8f1319b178297fe38c8f1107ffd",
+    "rows": 18
+  },
   "new_output": {
     "close_location_recalc_exact_rows": 18,
-    "volume_ge_2x_count": 7,
-    "close_loc_ge_085_count": 9,
-    "delivery_ge_60_count": 10,
-    "two_of_three_count": 11,
-    "three_way_confluence_count": 3,
+    "volume_ge_2x": 8,
+    "close_loc_ge_085": 11,
+    "delivery_ge_60": 10,
+    "two_of_three": 11,
+    "three_way_confluence": 3,
     "max_abs_close_location_difference": 0
   },
   "gates": {
@@ -22,8 +27,16 @@
     "spend_inr": 0
   },
   "outputs": {
-    "audit_csv_sha256": "471d275f89ee6d977d6773503f2d41326e73f52c2c10915d2334aafa671fda70",
-    "evidence_report_sha256": "309b9842374583eb5d9200730480206e6ecaff5b4c1a5bb243569003e635d25d"
+    "audit_csv": {
+      "name": "PART-111-21_EARLY_BREAKOUT_CONFLUENCE_AUDIT.csv",
+      "bytes": 3277,
+      "sha256": "471d275f89ee6d977d6773503f2d41326e73f52c2c10915d2334aafa671fda70"
+    },
+    "evidence_report": {
+      "name": "PART-111-21_EVIDENCE_REPORT.md",
+      "bytes": 4768,
+      "sha256": "309b9842374583eb5d9200730480206e6ecaff5b4c1a5bb243569003e635d25d"
+    }
   },
   "invariants_unchanged": true,
   "detail_policy": "Public QA metadata only; no symbols, ISINs, proprietary thresholds or row-level feature values."
