@@ -1,0 +1,38 @@
+{
+  "part": "PART-111/17",
+  "date": "2026-12-31",
+  "record_class": "SANITIZED_QA_CONTINUITY",
+  "task_class": "offline MII population discriminator and same-date Bhavcopy ISIN parity audit",
+  "acceptance": {
+    "four_retained_mii_payloads_rehashed": true,
+    "gzip_integrity_all_four": "PASS",
+    "variant_population_signature": "PASS_CONTENT_SIGNATURE",
+    "bse_exclusive_prtd_to_trade_guard": "PASS_SEMANTIC",
+    "20nov_bhavcopy_zip_integrity_and_embedded_date": "PASS",
+    "20nov_traded_eq_isin_parity_each_variant": "2760_OF_2760",
+    "recent_20_session_raw_coverage": "HOLD_NOT_PRESENT_IN_INSPECTED_FOLDERS"
+  },
+  "public_disclosure_boundary": {
+    "raw_market_data_included": false,
+    "stock_names_or_row_level_security_records_included": false,
+    "proprietary_thresholds_or_scoring_included": false,
+    "performance_results_included": false
+  },
+  "gates": {
+    "G0_permission": "BLOCKED",
+    "approval_provenance": "UNVERIFIED",
+    "PIT_accepted_rows": 0,
+    "raw_data_portal_detailed_terms": "UNKNOWN",
+    "current_31_december_stock_alert": "NOT_RELEASED",
+    "backtest": "NOT_AUTHORIZED_NOT_RUN",
+    "production_changes": false,
+    "main_research_ledger_sync": "HOLD",
+    "spend_inr": 0
+  },
+  "private_artifact_integrity": {
+    "evidence_report_sha256": "6ec3a53538d7de9a61a096d5047c2af41edcb8afee08d894ded7971e3fc274cf",
+    "variant_reconciliation_csv_sha256": "b4b266f83e80f3b5e6f43c11e5089e09568df79cb391b6aaa869c67b328a478e",
+    "private_qa_json_sha256": "049c32c62e3dc77b6ed2309f0fac09e8c87c8a8486017fc3e499a3c00f53028a"
+  },
+  "invariants": "Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A-E, CORE-672 (56x12), IPO-PLX V2.0 and separate GCR unchanged."
+}
