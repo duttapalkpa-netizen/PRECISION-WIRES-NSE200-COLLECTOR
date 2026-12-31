@@ -6,11 +6,12 @@
   "source_bytes": 64718029,
   "source_sha256": "e65146b4d466eec988d0d3b92a31d6f3b7acd316c45535ef283eafa2183781ce",
   "signal_date_count": 8,
+  "horizon_rule": "exact next 1/3/5 global trading dates; missing symbol rows incomplete; no skipping or forward-fill",
   "generated_artifacts": [
     {
       "name": "PART-110-97_MULTI_DATE_FORWARD_OBSERVATIONS.csv",
-      "bytes": 386486,
-      "sha256": "d3b4e6fa8ca2251ba6241ffe10cadb94237bf3d59ae6b85d15ce3ec56b528c92"
+      "bytes": 530670,
+      "sha256": "4d1bf32c77f3ac0bac9a581430350534f23f3674090bef55ebe350fe211b5387"
     },
     {
       "name": "PART-110-97_MULTI_DATE_TARGET_SUMMARY.csv",
@@ -19,24 +20,24 @@
     },
     {
       "name": "PART-110-97_EARLY_COHORT_BY_DATE.csv",
-      "bytes": 242,
-      "sha256": "29bd3232cf7ff79acf2c403c288d49125996525a333a6932eefda1fc4af3c10f"
+      "bytes": 270,
+      "sha256": "964d625d5dda44c5997411391918740b953ff2f9558259dce820228321676161"
     },
     {
       "name": "PART-110-97_RESEARCH_QA.json",
-      "bytes": 22380,
-      "sha256": "bf6378c939c676c3db99bb6016f694af85afaecaa70467b5166821233ebef973"
+      "bytes": 22736,
+      "sha256": "2c1b4e50ce578737ba0a9c10798ce01ccdf280cabb1e2f1ae9aea91a7a84c7c1"
     },
     {
       "name": "PART-110-97_EVIDENCE_REPORT.md",
-      "bytes": 5291,
-      "sha256": "41f79158742d4fa5bddaad2ff601fb29bf9a6f237babc0fdda8038eb6425cf64"
+      "bytes": 5688,
+      "sha256": "5b5b7728aca9a0f4e1bbe6ec64f3bc2e0f77174cbc94a0b4f660de4def916e00"
     }
   ],
   "acceptance": {
     "retained_source_integrity": "PASS_LIMITED",
     "feature_calculation": "PASS_EXPLORATORY",
-    "multi_date_forward_observation": "PASS_DESCRIPTIVE",
+    "multi_date_forward_observation": "PASS_DESCRIPTIVE_EXACT_GLOBAL_SESSION_HORIZONS",
     "pit_isin_admission": "BLOCKED",
     "g0_permission": "BLOCKED",
     "predictive_validation": "NOT_VALIDATED",
