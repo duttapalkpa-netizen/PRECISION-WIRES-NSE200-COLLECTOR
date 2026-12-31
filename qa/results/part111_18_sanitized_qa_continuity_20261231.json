@@ -1,0 +1,28 @@
+{
+  "part": "PART-111/18",
+  "date": "2026-12-31",
+  "task": "Fresh multi-date descriptive validation using retained derived observations",
+  "research_output": "PASS_DESCRIPTIVE",
+  "source_integrity": "PASS_SHA256_AND_BYTE_COUNT",
+  "source_rows": 2103,
+  "complete_observations": 2060,
+  "incomplete_excluded": 43,
+  "signal_dates": 8,
+  "output_artifacts": {
+    "report_sha256": "d01a68935d3461f2c1df2a947841f9d9811991764425fda667d4f5a8c2c0e2bb",
+    "summary_csv_sha256": "22c8457edb0a927c839843da02b1a64851f7d148be84616ba9dabd65294303e9",
+    "datewise_csv_sha256": "75001e48dd6917b1925cd83fa20f299091ef57e97f8379e058d166de65948230",
+    "completeness_csv_sha256": "590f687a698584c86c3a61ed7b7a24bc408d9d47a346e25ccf416fd58abeaa63"
+  },
+  "gates": {
+    "G0": "BLOCKED",
+    "PIT_accepted_rows": 0,
+    "current_alert": "NOT_RELEASED",
+    "backtest": "NOT_AUTHORIZED_NOT_RUN",
+    "main_research_ledger_sync": "HOLD",
+    "production_changes": false,
+    "spend_inr": 0
+  },
+  "invariants_unchanged": true,
+  "detail_policy": "No raw data, stock-level rows, proprietary thresholds, strategy logic, or performance results included."
+}
