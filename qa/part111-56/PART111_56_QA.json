@@ -1,0 +1,169 @@
+{
+  "acceptance": {
+    "G0": "BLOCKED",
+    "PIT_ISIN": "NOT_ESTABLISHED",
+    "accuracy_improvement": "NOT_PROVEN",
+    "backtest_or_replay": false,
+    "candidate_level_error_attribution": "PASS",
+    "cost_inr": 0,
+    "independent_reproduction": "PASS",
+    "new_collection": false,
+    "production_acceptance": "NOT_ACCEPTED",
+    "production_edit": false
+  },
+  "artifacts": {
+    "PART111_56_CANDIDATE_ERROR_REGISTER.csv": {
+      "bytes": 87353752,
+      "sha256": "b8f8fb5a6282fff7a963699fa205e82e7e53d9625dbcb70759312ea90e9735a6"
+    },
+    "PART111_56_CANDIDATE_ERROR_REGISTER.csv.gz": {
+      "bytes": 28165501,
+      "sha256": "608f40ea79aa7ec9ecfc3df63bc43856b87ccd82cddf91ed2c8f64c523dce779"
+    },
+    "PART111_56_EVIDENCE_REPORT.md": {
+      "bytes": 3572,
+      "sha256": "ab3d050ce70299f04512310a0c0024d4d749e4d20ac69c047e9c1fc747526847"
+    },
+    "PART111_56_FULL_UNIVERSE_ERROR_SUMMARY.csv": {
+      "bytes": 654,
+      "sha256": "54b6e0fc18f6de1d55b1d737e8b45979bdadf263e20922b7a63175ec0e08a52a"
+    },
+    "PART111_56_QA.json": {
+      "bytes": 4252,
+      "sha256": "cc01925703c4d741480080e56b9c8eb44bc1dcb64f61238462d97fa8f63505b2"
+    },
+    "PART111_56_REPRODUCE.py": {
+      "bytes": 2835,
+      "sha256": "3d3b7c737fd8179ba2d6c49607bcb86fc7f7ab447ca697a7b6aa61ba3180fecb"
+    }
+  },
+  "candidate_error_register_rows": 1037852,
+  "class_counts": {
+    "FN": 1010396,
+    "FP": 5806,
+    "TP": 21194,
+    "UNKNOWN": 456
+  },
+  "cutoffs": 100,
+  "duplicate_prediction_keys": 0,
+  "duplicate_universe_keys": 0,
+  "part": "PART-111/56",
+  "prediction_rows": 3000,
+  "reproduction": "two independent runs byte-identical",
+  "selected_keys_outside_universe": 0,
+  "selected_per_cutoff": 30,
+  "source_zip": "Run #553 artifact #17138800063 / workflow run 50098090645",
+  "source_zip_bytes": 63733200,
+  "source_zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "summary": [
+    {
+      "FN": 102757,
+      "FP": 1057,
+      "TN": 153417,
+      "TP": 1943,
+      "horizon": "H+1",
+      "precision": 0.6476666667,
+      "recall": 0.0185577841,
+      "target_pct": 2,
+      "unknown_labels": 152,
+      "valid_universe_n": 259174
+    },
+    {
+      "FN": 179967,
+      "FP": 65,
+      "TN": 76359,
+      "TP": 2935,
+      "horizon": "H+3",
+      "precision": 0.9783333333,
+      "recall": 0.0160468448,
+      "target_pct": 2,
+      "unknown_labels": 0,
+      "valid_universe_n": 259326
+    },
+    {
+      "FN": 205465,
+      "FP": 26,
+      "TN": 50861,
+      "TP": 2974,
+      "horizon": "H+5",
+      "precision": 0.9913333333,
+      "recall": 0.0142679633,
+      "target_pct": 2,
+      "unknown_labels": 0,
+      "valid_universe_n": 259326
+    },
+    {
+      "FN": 60662,
+      "FP": 1509,
+      "TN": 195512,
+      "TP": 1491,
+      "horizon": "H+1",
+      "precision": 0.497,
+      "recall": 0.023989188,
+      "target_pct": 3,
+      "unknown_labels": 152,
+      "valid_universe_n": 259174
+    },
+    {
+      "FN": 126869,
+      "FP": 133,
+      "TN": 129457,
+      "TP": 2867,
+      "horizon": "H+3",
+      "precision": 0.9556666667,
+      "recall": 0.0220987236,
+      "target_pct": 3,
+      "unknown_labels": 0,
+      "valid_universe_n": 259326
+    },
+    {
+      "FN": 163064,
+      "FP": 49,
+      "TN": 93262,
+      "TP": 2951,
+      "horizon": "H+5",
+      "precision": 0.9836666667,
+      "recall": 0.0177755022,
+      "target_pct": 3,
+      "unknown_labels": 0,
+      "valid_universe_n": 259326
+    },
+    {
+      "FN": 22614,
+      "FP": 2307,
+      "TN": 233560,
+      "TP": 693,
+      "horizon": "H+1",
+      "precision": 0.231,
+      "recall": 0.0297335564,
+      "target_pct": 5,
+      "unknown_labels": 152,
+      "valid_universe_n": 259174
+    },
+    {
+      "FN": 57048,
+      "FP": 477,
+      "TN": 199278,
+      "TP": 2523,
+      "horizon": "H+3",
+      "precision": 0.841,
+      "recall": 0.0423528227,
+      "target_pct": 5,
+      "unknown_labels": 0,
+      "valid_universe_n": 259326
+    },
+    {
+      "FN": 91950,
+      "FP": 183,
+      "TN": 164376,
+      "TP": 2817,
+      "horizon": "H+5",
+      "precision": 0.939,
+      "recall": 0.0297255374,
+      "target_pct": 5,
+      "unknown_labels": 0,
+      "valid_universe_n": 259326
+    }
+  ],
+  "universe_rows": 259326
+}
