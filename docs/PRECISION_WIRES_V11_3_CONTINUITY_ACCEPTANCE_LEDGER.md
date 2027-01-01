@@ -1,5 +1,5 @@
 # PRECISION-WIRES V11.3 — Continuity & Acceptance Ledger
-Last reconciled: 2026-12-20 (Asia/Kolkata)
+Last reconciled: 2027-01-01 (Asia/Kolkata)
 Repository: https://github.com/duttapalkpa-netizen/PRECISION-WIRES-NSE200-COLLECTOR
 
 ## 1. Non-negotiable project invariants
@@ -6839,3 +6839,28 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - No data download, scraping, endpoint probing, paid subscription, institutional contact/application, workflow dispatch, simulation, backtest, production edit or spend. ₹0. Backtest NOT_RUN_NO_AUTHORIZATION.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, Engines A–E, CORE-672 (56×12), IPO-PLX V2 and separate GCR unchanged. UNKNOWN is neither PASS nor FAIL.
 - Decision: PART62_OFFICIAL_UDIFF_BHAVCOPY_FORMAT_AND_TEST_RESOURCE_URLS_IDENTIFIED_PASS__ACTUAL_SCHEMA_BYTES_INACCESSIBLE_UNKNOWN__BHAVCOPY_ISIN_UNKNOWN__TRADE_BHAVCOPY_DISTINCT_PASS__HISTORICAL_TRADE_DATA_SUBSCRIPTION_BOUNDARY_PASS__MII_RECEIPTS_UNKNOWN_4_OF_4__DATED_PIT_BLOCKED__ACCEPTED_PIT_0__G0_BLOCKED__NO_BACKTEST_NO_SPEND
+
+
+## 2027-01-01 — PART-111/38 and PART-111/39 append-only continuation
+
+### PART-111/38 — retained 18-Dec identity/confluence audit
+- Report: `docs/PART111_38_18DEC_CONFLUENCE_IDENTITY_AUDIT_20270101.md`; commit `46998a5b845a8a5d583dddb3608740e4ad7a6d7c`.
+- Candidate audit CSV SHA-256: `b1348d51f64bde07bb44ae04b3b20454f6461957174d79cda5ea33541c0e734c`; summary CSV SHA-256: `f4e9c79fa6e91133cd6d03f91c919220444a7bcb1c28554bcb6d73977b2b1b86`.
+- Date-matched bhavcopy and two-source identity: 18/18 exact candidate joins, close/delivery agreement and ISIN agreement. Two-of-three confluence 11/18; three-way 3/18 (MARICO, NTPC, BIOCON). Raw MII codes retained uninterpreted.
+- Descriptive identity/field audit PASS only. No forward-outcome or selector-accuracy claim.
+
+### PART-111/39 — independent matured cohort outcome validation
+- Source `PART-110-98_FORWARD_OBSERVATIONS.csv`: 307,742 bytes; SHA-256 `2ce3b875451ff529dc30fee6d8dbc601b59b62a97cb1bd971843e695d3522b43`; 1,269 rows; 423 signal-date/symbol pairs; 383 symbols.
+- Independent numeric re-derivation of 2%, 3%, 5% high-touch and close-capture outcomes by H+1/H+3/H+5 and three existing breakout cohorts; 95% Wilson intervals added. Complete rows only: H+1 422, H+3 414, H+5 407. Duplicate signal-horizon keys 0.
+- Ten legacy 2/5/10/15/20% threshold flags have zero mismatches among complete rows. Whole-file comparisons show 26 apparent differences per flag, all confined to 26 incomplete/censored rows; these rows are excluded and not imputed. 3% is derived from numeric returns.
+- Artifacts: `docs/PART111_39_INDEPENDENT_COHORT_MATURED_OUTCOME_VALIDATION_20270101.md` commit `14cbc1cd9348dd5a16e2ba52ce964f0de7e95c4b`; `qa/results/part111_39_cohort_matured_metrics_20270101.csv` commit `c6c15f283b67e0024585599681d09717d95090e7`; `qa/results/part111_39_independent_outcome_qa_20270101.json` commit `56677477126ec50fc1532b0d77ca4d7b479237b3`.
+- Decision: descriptive cohort outcome validation PASS; no conventional FP/FN, selector precision/recall, or missed-winner rate because frozen selector predictions and the complete PIT eligible universe are absent. Selected cohort non-capture is not relabelled as FP.
+- G0 remains BLOCKED; approval provenance UNVERIFIED; no new collection, replay, backtest, workflow dispatch, production edit or spend. Fixed Rolling Backtest remains BLOCKED / NOT RUN.
+
+### Current controlling gates (unchanged)
+- Main Ledger history above is append-only; previous records and PASS evidence remain preserved.
+- PIT active/eligible membership accepted: 0; historical per-session ISIN continuity accepted: 0.
+- G0: BLOCKED. No NSE collection or simulation/backtest while permission remains unestablished.
+- No frozen selector prediction snapshot + full dated eligible-universe denominator: conventional TP/FP/FN/TN, precision, recall and missed-winner rate NOT_COMPUTABLE.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2 and separate GCR unchanged.
+- ₹0 spend. UNKNOWN is neither PASS nor FAIL.
