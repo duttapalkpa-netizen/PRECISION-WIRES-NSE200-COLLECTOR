@@ -1,0 +1,90 @@
+{
+  "part": "PART-111/51",
+  "date": "2027-01-01",
+  "source": {
+    "workflow_run_id": 50098090645,
+    "artifact_id": 17138800063,
+    "zip_bytes": 63733200,
+    "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+    "zip_integrity": "PASS",
+    "universe_rows": 259326,
+    "historical_rows": 510916,
+    "historical_sessions": 200,
+    "symbols": 3030
+  },
+  "method": {
+    "volume_expansion": "current TTL_TRD_QNTY / mean of previous 20 observed sessions >= 1.5",
+    "price_structure": "positive 5-session and 20-session close returns AND each return exceeds same-cutoff universe median",
+    "breakout_confirmed": "current CLOSE_PRICE >= maximum HIGH_PRICE of previous 20 observed sessions",
+    "near_breakout": "current close is 0% to 2% below prior 20-session maximum high",
+    "labels": "FUT1_HIGH_PCT >= target for H+1; FUT3_HIGH_PCT for H+3; FUT5_HIGH_PCT for H+5",
+    "no_lookahead": "features use shift(1) historical windows only; future-high columns used only as outcome labels",
+    "no_imputation": true,
+    "no_forward_fill": true
+  },
+  "coverage": {
+    "universe_cutoff_symbol_rows": 259326,
+    "rows_without_20_session_volume_or_high_history": 332,
+    "valid_h1_rows": 258842,
+    "h1_unknown_label_rows": 152,
+    "valid_h3_h5_rows": 258994,
+    "top30_prediction_rows": 3000,
+    "top30_key_membership_reconciled": 3000
+  },
+  "key_result": {
+    "plus5_h1_base_rate_pct": 8.985791,
+    "plus5_h1_volume_expansion": {
+      "precision_pct": 14.08776,
+      "recall_pct": 24.652823,
+      "lift": 1.567782,
+      "missed_winner_feature_rate_pct": 22.671275
+    },
+    "plus5_h1_price_structure": {
+      "precision_pct": 10.461151,
+      "recall_pct": 27.172277,
+      "lift": 1.164188,
+      "missed_winner_feature_rate_pct": 27.975716
+    },
+    "plus5_h1_confirmed_triple_confluence": {
+      "n": 5850,
+      "TP": 1149,
+      "FP": 4701,
+      "precision_pct": 19.641026,
+      "recall_pct": 4.940023,
+      "lift": 2.185787,
+      "FN_share_pct": 95.059977,
+      "missed_winner_feature_rate_pct": 5.091731
+    },
+    "plus3_h1_triple_confluence": {
+      "precision_pct": 36.478632,
+      "recall_pct": 3.439273,
+      "lift": 1.521758
+    },
+    "plus2_h1_triple_confluence": {
+      "precision_pct": 52.08547,
+      "recall_pct": 2.914228,
+      "lift": 1.289444
+    }
+  },
+  "reproducibility": {
+    "script_sha256": "7f7079e4c631fed63abab5176a7f3ee3e12a8c19f77a4a6fff294ca68d4dc798",
+    "metrics_csv_sha256": "de49f0315c87021fe4ee0133c6b1f63027dab61f5d3b7e482c37bc82d2a812ac",
+    "core_summary_csv_sha256": "3172f91fb2742944208df3eb52b5b986223107acfaf75909448c13cb14510a16",
+    "script_rerun_exit_code": 0,
+    "script_rerun_stdout": "rows 54 universe 259326 feature_missing 332",
+    "metrics_reproduced_byte_identical": true
+  },
+  "acceptance": {
+    "new_reproducible_feature_calculation": "PASS",
+    "independent_script_rerun": "PASS",
+    "accuracy_improvement": "NOT_PROVEN",
+    "V11_3_production_acceptance": "NOT_ACCEPTED",
+    "PIT_ISIN_acceptance": "NOT_ESTABLISHED",
+    "G0": "BLOCKED",
+    "approval_provenance": "UNVERIFIED",
+    "new_collection": false,
+    "backtest_or_replay": false,
+    "production_edit": false,
+    "cost_inr": 0
+  }
+}
