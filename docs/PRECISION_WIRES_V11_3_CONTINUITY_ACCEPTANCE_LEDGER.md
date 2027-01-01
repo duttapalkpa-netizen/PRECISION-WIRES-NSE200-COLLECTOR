@@ -6875,3 +6875,11 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Scope: V11.4 Historical Winner Separation Engine Top-30 diagnostic only, not V11.3 Production Selector. Underlying source panel retains known 188-unique-session / 12 holiday-duplicate defect; PIT admission remains unaccepted. These counts are descriptive, not deployable V11.3 precision/recall or trade performance.
 - G0 remains BLOCKED / approval provenance UNVERIFIED. No new NSE collection, source probing, workflow dispatch, new backtest, replay, production edit, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2 and separate GCR unchanged.
 - Decision: `PASS_DESCRIPTIVE_ONLY__2_3_5_H1_H3_H5_FULL_UNIVERSE_DIAGNOSTIC__V11_4_ONLY__PIT_NOT_ACCEPTED__G0_BLOCKED__INR0`.
+
+
+#### PART-111/40 — final persistence / read-back addendum (2027-01-01)
+- GitHub report: `docs/PART111_40_FULL_UNIVERSE_2_3_5_RECONCILIATION_20270101.md`; commit `f548ff6dd151e03f9f961f8ec3e39b6b1aceca84`; blob `fb09c19fd82fb1ae1a8a0df3e0905f989f91aada`; exact read-back matched; SHA-256 `1cc24bcefa5cd1365d6d71cc3480865eea6a25e07f14b7d2d41fbefc9ce3b7a6`.
+- GitHub metrics CSV: `qa/results/part111_40_full_universe_2_3_5_metrics_20270101.csv`; commit `ed9e6a24772a8005091444cf13ec2ab2206748a1`; blob `101c5457fec39079eb172ffcb3506a7170674172`; exact read-back matched; SHA-256 `ca6057492ed6f3bf08de4d3a454d971e98ae350087c55ccce751a9e16fb9e093`.
+- GitHub QA JSON: `qa/results/part111_40_full_universe_qa_20270101.json`; commit `8fbffffe9e398acd6f9ee6d2c3746d2d808bcef4`; blob `6e5ccabc35a71c43c63e281c42729e44bd57e2ca`; exact read-back matched; SHA-256 `598c579d391a70fa247e1b5356a8751774ca6f0277131a5895b0ace510c66a50`.
+- Library persistence: `/PRECISION-WIRES/PART111_40_EVIDENCE_REPORT.md`, `/PRECISION-WIRES/PART111_40_FULL_UNIVERSE_2_3_5_METRICS.csv`, and `/PRECISION-WIRES/PART111_40_QA.json`; all uploaded, materialized and SHA-256 rechecked against the values above.
+- Main Ledger PART-111/40 append commit `d17a788149f9fe0f308c80d286a19702576177f2`; blob `e5b25f03aa17f394334654287e2fdb3963ff1f06`; full content read-back matched exactly. This addendum is append-only.
