@@ -1,0 +1,307 @@
+{
+  "part": "PART-111/41",
+  "date": "2027-01-01 Asia/Kolkata",
+  "method": "independent Python standard-library CSV + Decimal implementation; no production imports; no network",
+  "universe_rows": 259326,
+  "selected_rows": 3000,
+  "cutoffs": 100,
+  "cutoff_min": "2026-07-24",
+  "cutoff_max": "2026-12-10",
+  "duplicate_universe_keys": 0,
+  "duplicate_selected_keys": 0,
+  "selected_outside_universe": 0,
+  "selected_outcome_text_mismatches": 0,
+  "per_cutoff_selected_rows": {
+    "30": 100
+  },
+  "top30_by_RANKING_SCORE_membership_match_rows": 3000,
+  "top30_membership_total": 3000,
+  "ranking_score_top30_match_pct": 100.0,
+  "universe_missing_ranking_score_rows": 332,
+  "selected_missing_ranking_score_rows": 0,
+  "score_null_cluster_companion_field_missing_counts": {
+    "RECOVERY_SCORE": 332,
+    "SEPARATION_SCORE": 332,
+    "RARE20_SPECIALIST_SCORE": 332,
+    "LATENT_WINNER_EVIDENCE": 332
+  },
+  "score_null_cluster_matured_winners": [
+    {
+      "target_pct": 2,
+      "horizon": "H+1",
+      "missing_score_rows": 332,
+      "matured_positive_rows_with_missing_score": 144,
+      "share_of_all_FN_pct": 0.140136
+    },
+    {
+      "target_pct": 3,
+      "horizon": "H+1",
+      "missing_score_rows": 332,
+      "matured_positive_rows_with_missing_score": 105,
+      "share_of_all_FN_pct": 0.17309
+    },
+    {
+      "target_pct": 5,
+      "horizon": "H+1",
+      "missing_score_rows": 332,
+      "matured_positive_rows_with_missing_score": 48,
+      "share_of_all_FN_pct": 0.212258
+    },
+    {
+      "target_pct": 2,
+      "horizon": "H+3",
+      "missing_score_rows": 332,
+      "matured_positive_rows_with_missing_score": 250,
+      "share_of_all_FN_pct": 0.138914
+    },
+    {
+      "target_pct": 3,
+      "horizon": "H+3",
+      "missing_score_rows": 332,
+      "matured_positive_rows_with_missing_score": 202,
+      "share_of_all_FN_pct": 0.159219
+    },
+    {
+      "target_pct": 5,
+      "horizon": "H+3",
+      "missing_score_rows": 332,
+      "matured_positive_rows_with_missing_score": 114,
+      "share_of_all_FN_pct": 0.199832
+    },
+    {
+      "target_pct": 2,
+      "horizon": "H+5",
+      "missing_score_rows": 332,
+      "matured_positive_rows_with_missing_score": 282,
+      "share_of_all_FN_pct": 0.13725
+    },
+    {
+      "target_pct": 3,
+      "horizon": "H+5",
+      "missing_score_rows": 332,
+      "matured_positive_rows_with_missing_score": 246,
+      "share_of_all_FN_pct": 0.150861
+    },
+    {
+      "target_pct": 5,
+      "horizon": "H+5",
+      "missing_score_rows": 332,
+      "matured_positive_rows_with_missing_score": 167,
+      "share_of_all_FN_pct": 0.18162
+    }
+  ],
+  "metrics": [
+    {
+      "target_pct": 2,
+      "horizon": "H+1",
+      "universe_rows": 259326,
+      "valid_labels": 259174,
+      "censored": 152,
+      "universe_positives": 104700,
+      "selected_rows": 3000,
+      "TP": 1943,
+      "FP": 1057,
+      "FN_missed_winners": 102757,
+      "TN": 153417,
+      "precision_pct": 64.766667,
+      "recall_pct": 1.855778,
+      "base_rate_pct": 40.397571
+    },
+    {
+      "target_pct": 3,
+      "horizon": "H+1",
+      "universe_rows": 259326,
+      "valid_labels": 259174,
+      "censored": 152,
+      "universe_positives": 62153,
+      "selected_rows": 3000,
+      "TP": 1491,
+      "FP": 1509,
+      "FN_missed_winners": 60662,
+      "TN": 195512,
+      "precision_pct": 49.7,
+      "recall_pct": 2.398919,
+      "base_rate_pct": 23.981186
+    },
+    {
+      "target_pct": 5,
+      "horizon": "H+1",
+      "universe_rows": 259326,
+      "valid_labels": 259174,
+      "censored": 152,
+      "universe_positives": 23307,
+      "selected_rows": 3000,
+      "TP": 693,
+      "FP": 2307,
+      "FN_missed_winners": 22614,
+      "TN": 233560,
+      "precision_pct": 23.1,
+      "recall_pct": 2.973356,
+      "base_rate_pct": 8.9928
+    },
+    {
+      "target_pct": 2,
+      "horizon": "H+3",
+      "universe_rows": 259326,
+      "valid_labels": 259326,
+      "censored": 0,
+      "universe_positives": 182902,
+      "selected_rows": 3000,
+      "TP": 2935,
+      "FP": 65,
+      "FN_missed_winners": 179967,
+      "TN": 76359,
+      "precision_pct": 97.833333,
+      "recall_pct": 1.604684,
+      "base_rate_pct": 70.529758
+    },
+    {
+      "target_pct": 3,
+      "horizon": "H+3",
+      "universe_rows": 259326,
+      "valid_labels": 259326,
+      "censored": 0,
+      "universe_positives": 129736,
+      "selected_rows": 3000,
+      "TP": 2867,
+      "FP": 133,
+      "FN_missed_winners": 126869,
+      "TN": 129457,
+      "precision_pct": 95.566667,
+      "recall_pct": 2.209872,
+      "base_rate_pct": 50.02815
+    },
+    {
+      "target_pct": 5,
+      "horizon": "H+3",
+      "universe_rows": 259326,
+      "valid_labels": 259326,
+      "censored": 0,
+      "universe_positives": 59571,
+      "selected_rows": 3000,
+      "TP": 2523,
+      "FP": 477,
+      "FN_missed_winners": 57048,
+      "TN": 199278,
+      "precision_pct": 84.1,
+      "recall_pct": 4.235282,
+      "base_rate_pct": 22.971472
+    },
+    {
+      "target_pct": 2,
+      "horizon": "H+5",
+      "universe_rows": 259326,
+      "valid_labels": 259326,
+      "censored": 0,
+      "universe_positives": 208439,
+      "selected_rows": 3000,
+      "TP": 2974,
+      "FP": 26,
+      "FN_missed_winners": 205465,
+      "TN": 50861,
+      "precision_pct": 99.133333,
+      "recall_pct": 1.426796,
+      "base_rate_pct": 80.377209
+    },
+    {
+      "target_pct": 3,
+      "horizon": "H+5",
+      "universe_rows": 259326,
+      "valid_labels": 259326,
+      "censored": 0,
+      "universe_positives": 166015,
+      "selected_rows": 3000,
+      "TP": 2951,
+      "FP": 49,
+      "FN_missed_winners": 163064,
+      "TN": 93262,
+      "precision_pct": 98.366667,
+      "recall_pct": 1.77755,
+      "base_rate_pct": 64.017877
+    },
+    {
+      "target_pct": 5,
+      "horizon": "H+5",
+      "universe_rows": 259326,
+      "valid_labels": 259326,
+      "censored": 0,
+      "universe_positives": 94767,
+      "selected_rows": 3000,
+      "TP": 2817,
+      "FP": 183,
+      "FN_missed_winners": 91950,
+      "TN": 164376,
+      "precision_pct": 93.9,
+      "recall_pct": 2.972554,
+      "base_rate_pct": 36.543578
+    }
+  ],
+  "parser_boundary_audit": [
+    {
+      "target_pct": 2,
+      "horizon": "H+1",
+      "near_threshold_rows_abs_delta_lt_1e_12": 111,
+      "exact_decimal_vs_float_row_mismatches": 0
+    },
+    {
+      "target_pct": 3,
+      "horizon": "H+1",
+      "near_threshold_rows_abs_delta_lt_1e_12": 16,
+      "exact_decimal_vs_float_row_mismatches": 0
+    },
+    {
+      "target_pct": 5,
+      "horizon": "H+1",
+      "near_threshold_rows_abs_delta_lt_1e_12": 190,
+      "exact_decimal_vs_float_row_mismatches": 0
+    },
+    {
+      "target_pct": 2,
+      "horizon": "H+3",
+      "near_threshold_rows_abs_delta_lt_1e_12": 86,
+      "exact_decimal_vs_float_row_mismatches": 0
+    },
+    {
+      "target_pct": 3,
+      "horizon": "H+3",
+      "near_threshold_rows_abs_delta_lt_1e_12": 25,
+      "exact_decimal_vs_float_row_mismatches": 0
+    },
+    {
+      "target_pct": 5,
+      "horizon": "H+3",
+      "near_threshold_rows_abs_delta_lt_1e_12": 176,
+      "exact_decimal_vs_float_row_mismatches": 0
+    },
+    {
+      "target_pct": 2,
+      "horizon": "H+5",
+      "near_threshold_rows_abs_delta_lt_1e_12": 51,
+      "exact_decimal_vs_float_row_mismatches": 0
+    },
+    {
+      "target_pct": 3,
+      "horizon": "H+5",
+      "near_threshold_rows_abs_delta_lt_1e_12": 23,
+      "exact_decimal_vs_float_row_mismatches": 0
+    },
+    {
+      "target_pct": 5,
+      "horizon": "H+5",
+      "near_threshold_rows_abs_delta_lt_1e_12": 155,
+      "exact_decimal_vs_float_row_mismatches": 0
+    }
+  ],
+  "prior_part40_integer_metrics_match": true,
+  "limitations": [
+    "Retained V11.4 walk-forward diagnostic, not V11.3 Production Selector",
+    "underlying 200-label / 188-unique-session / 12 holiday-duplicate panel defect remains",
+    "PIT membership and per-session ISIN continuity remain unaccepted",
+    "G0 remains BLOCKED; no new collection or backtest"
+  ],
+  "source_sha256": {
+    "walk_forward_universe_probabilities.csv": "4b7938401e0c0fc53276525f1dcc8e8e862f9dabc33f1131b05d21695d2fc0af",
+    "walk_forward_predictions.csv": "5866d5ab9357e2b3deb845138b5d3d4fdc725846d681b31469cc8637834e6227",
+    "PART111_40_FULL_UNIVERSE_2_3_5_METRICS.csv": "ca6057492ed6f3bf08de4d3a454d971e98ae350087c55ccce751a9e16fb9e093"
+  }
+}
