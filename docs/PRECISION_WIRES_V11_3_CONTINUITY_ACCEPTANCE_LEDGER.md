@@ -7053,3 +7053,6 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - GitHub QA branch `qa/part111-55-horizon-label-integrity-20270101`; artifact commits recorded in QA branch.
 - New reproducible integrity diagnostic PASS. Predictive accuracy improvement NOT PROVEN; no before/after test. Production acceptance NOT ACCEPTED; PIT/ISIN NOT ESTABLISHED; G0 BLOCKED. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2 and separate GCR unchanged. Cost INR 0.
 - Decision: `PART111_55_CONFUSION_ACCOUNTING_7200_OF_7200_PASS__LABEL_MONOTONICITY_300_OF_300_CUTOFFS_PASS__NO_ACCURACY_IMPROVEMENT_PROOF__G0_BLOCKED__INR0`.
+
+
+- PART-111/55 GitHub QA branch commit read-back: report `3686067a7668f93ed207d1eba04ff36e310f642f`; QA `f17f287675171580d54c3a35434bbbdc746c8f5b`; reproduction script `f8192bec8eaed2798daf8f273a39c31618762e32`; pooled metrics CSV `f424547f6f4e500c06fc58613cafe085cd55c5e3`. Read-back blobs: report `4759926aba2ac7a24b2d3e204def9348a4944bf9`; QA `0a184436e37a76da7ed5d0ee37cbc5ad1fff98a2`; script `db5e4212d9c675b6363de5fb48452b6ac3396cd5`; CSV `224fe589096461468cfcdafbb16d1a2473b7551e`.
