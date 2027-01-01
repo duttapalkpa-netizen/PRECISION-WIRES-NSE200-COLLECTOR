@@ -1,0 +1,31 @@
+{
+  "part": "PART-111/44",
+  "date": "2027-01-01 Asia/Kolkata",
+  "branch": "qa/part111-44-offline-denominator-20270101",
+  "source": {
+    "run_number": 553,
+    "artifact_id": 17138800063,
+    "zip_bytes": 63733200,
+    "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd"
+  },
+  "result": {
+    "offline_regression": "PASS",
+    "score_null_rows": 332,
+    "exact_matches": 332,
+    "history_depth_20_rows": 332,
+    "universe_denominator_before": 259326,
+    "universe_denominator_after_sensitivity": 258994,
+    "denominator_reduction_pct": 0.128024,
+    "accuracy_improvement": "NOT_PROVEN",
+    "G0": "BLOCKED",
+    "backtest": "NOT_AUTHORIZED_NOT_RUN",
+    "production_change": false,
+    "spend_inr": 0
+  },
+  "library_artifacts": {
+    "report_sha256": "48aaefaee9ed28fb2b4927c1377a3bacb3cdda2dea7091fe94259c54ea0a366f",
+    "qa_json_sha256": "d3b921b4c40e3ba30f66f4618e18f60b87de4276ac29dd5c5037fbef4eee64aa",
+    "denominator_csv_sha256": "d62d45e636b9bd54463482a4168c4a490b213df3f7a98f16494d68bb131045c2"
+  },
+  "note": "Diagnostic eligibility sensitivity only; no revised performance metrics or predictive lift claimed."
+}
