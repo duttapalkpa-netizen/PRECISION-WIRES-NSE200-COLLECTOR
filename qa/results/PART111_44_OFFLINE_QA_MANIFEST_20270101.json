@@ -27,5 +27,23 @@
     "qa_json_sha256": "d3b921b4c40e3ba30f66f4618e18f60b87de4276ac29dd5c5037fbef4eee64aa",
     "denominator_csv_sha256": "d62d45e636b9bd54463482a4168c4a490b213df3f7a98f16494d68bb131045c2"
   },
-  "note": "Diagnostic eligibility sensitivity only; no revised performance metrics or predictive lift claimed."
+  "note": "Diagnostic eligibility sensitivity only; no revised performance metrics or predictive lift claimed.",
+  "github_artifacts": {
+    "report": {
+      "path": "docs/PART111_44_OFFLINE_QA_REGRESSION_20270101.md",
+      "commit": "2e2cb92418e7aa0cd87475543ea509fc71012e96",
+      "blob": "45afdbd58cb2fba63e418aa3a43b5b67987ac7f6"
+    },
+    "denominator_csv": {
+      "path": "qa/results/PART111_44_DENOMINATOR_IMPACT_20270101.csv",
+      "commit": "49680f6c57753cdb8023adbb685824c6e7af4e13",
+      "blob": "35ac2d26e4626ba61a5995bac81760cc7823054e"
+    },
+    "qa_json": {
+      "path": "qa/results/PART111_44_OFFLINE_QA_20270101.json",
+      "commit": "6db0155da665d5724c40dad22901fd2835f123b8",
+      "blob": "9baf0e1f1a9e576885731d0c3aecdf2c5432ab7f"
+    }
+  },
+  "persistence_status": "All three artifact files independently fetched from the QA branch after creation; exact content read-back confirmed."
 }
