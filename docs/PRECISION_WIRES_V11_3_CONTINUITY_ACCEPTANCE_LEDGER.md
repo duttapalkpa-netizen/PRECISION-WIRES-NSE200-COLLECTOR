@@ -6907,3 +6907,15 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - Reproduction script SHA-256 edf5a4360c0fc9a1632c33dd013fb008bbd25d31a22081d758cc71f33abf6b18; GitHub script commit a3aa4eccb23b6ca2acfdba8622b661f3f33c91b1; blob 2db27bb75da02202f1b456ce4669a6771d80b289. Script uses Python standard library, asserts 332 exact matches, all depth 20, and 82 cutoffs.
 - Acceptance: PASS root-cause attribution 332/332 and reproducible feature-window diagnosis; HOLD denominator-impact correction / comparative outcome test; G0 BLOCKED; backtest NOT AUTHORIZED / NOT RUN; production unchanged; ₹0.
 - Decision: PASS_ROOT_CAUSE_VERIFIED_332_OF_332__HISTORY_DEPTH_20_VS_PCT_CHANGE_20_NEEDS_21_ROWS__FAIL_CLOSED_CORRECTION_SPECIFIED__NO_SCORE_REWRITE__NO_ACCURACY_LIFT_CLAIM__G0_BLOCKED__INR0
+
+
+### PART-111/44 — offline feature-window regression and denominator sensitivity (2027-01-01)
+- Reused retained Run #553 / artifact #17138800063 only; ZIP 63,733,200 bytes; SHA-256 `b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd`; ZIP integrity PASS.
+- Independently re-derived within-symbol history depth and exact CUT_OFF+SYMBOL joins: 332/332 blank-RANKING_SCORE rows matched; 0 unmatched; all 332 at history depth 20; 0 of these rows in selected Top-30. Regression PASS.
+- The previously verified mechanism remains: RET20 pct_change(20) requires 21 observations while eligibility admits depth >=20. Fail-closed handling is specified; no imputation, pct_change(19), score rewrite or production change.
+- Descriptive denominator sensitivity: 259,326 -> 258,994 (332 excluded; 0.128024%). Excluded positive labels for +2/+3/+5: H+1 144/105/48; H+3 250/202/114; H+5 282/246/167. Full positive/negative label counts retained in CSV. This is not a revised performance report; no accuracy improvement claimed.
+- Library artifacts: `/PRECISION-WIRES/PART111_44_EVIDENCE_REPORT.md` SHA-256 `48aaefaee9ed28fb2b4927c1377a3bacb3cdda2dea7091fe94259c54ea0a366f`; `/PRECISION-WIRES/PART111_44_OFFLINE_QA.json` SHA-256 `d3b921b4c40e3ba30f66f4618e18f60b87de4276ac29dd5c5037fbef4eee64aa`; `/PRECISION-WIRES/PART111_44_DENOMINATOR_IMPACT.csv` SHA-256 `d62d45e636b9bd54463482a4168c4a490b213df3f7a98f16494d68bb131045c2`.
+- GitHub QA branch `qa/part111-44-offline-denominator-20270101`: report commit `2e2cb92418e7aa0cd87475543ea509fc71012e96`, CSV commit `49680f6c57753cdb8023adbb685824c6e7af4e13`, QA JSON commit `6db0155da665d5724c40dad22901fd2835f123b8`, manifest read-back update commit `6259d04630e5fa56992dc752831dfae03a33659c`. All three artifact files were fetched from the branch after creation and exact content read-back confirmed.
+- G0 remains BLOCKED / approval provenance UNVERIFIED; PIT/ISIN acceptance NOT ESTABLISHED; backtest/replay NOT AUTHORIZED / NOT RUN; predictive accuracy improvement NOT PROVEN; spend ₹0.
+- Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E and separate GCR unchanged.
+- Decision: `PART111_44_OFFLINE_FEATURE_WINDOW_REGRESSION_PASS__332_OF_332_DEPTH20_UNSCORABLE__DENOMINATOR_SENSITIVITY_QUANTIFIED__NO_ACCURACY_LIFT_CLAIM__G0_BLOCKED__NO_PRODUCTION_CHANGE__INR0`.
