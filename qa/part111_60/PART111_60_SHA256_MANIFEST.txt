@@ -1,0 +1,10 @@
+PRECISION-WIRES V11.3 — PART-111/60 SHA-256 manifest
+Source Run #553 ZIP (63,733,200 bytes): b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd
+Evidence report: 19ff2dab71c1659928b417bcb55a09d71a8b64e75679cff9d083ac52efa8e0f7
+Reproduction script: 32c1fcd548451f97325459d1a98796580896c3a070c3cf5d586f90bcd826b3bf
+Fixed-30 ranking metrics CSV: 87cdfee717e9d99304430ac2cd720c20b0d357a522ab0385714c0aa43323b95b
+Paired cutoff deltas CSV: 7291b6949dbb1701e454461b92e58f1fc996dcc7dfc426d0ade0da1ab80c64c1
+Selection churn CSV: 5fca90b795c8a07093f7bf2d8145d2a2f7bd942d6d04f99fca6050b2b29b4e91
+Alternative pattern composition CSV: c658794bbe62f42876f29542f443d3e9593fb735bd6499e2d53f08a110c2a60b
+QA JSON: de20b73c499dce04f026786dc85ffe7e8fc34cb68bd26a3965204101ca41078d
+Full raw CSV artifacts are retained in Library under /PRECISION-WIRES/. This GitHub branch retains report, script, QA, compact pattern composition, and this hash manifest. Spreadsheet-extracted CSV renderings were removed to avoid treating altered/truncated copies as raw evidence.
