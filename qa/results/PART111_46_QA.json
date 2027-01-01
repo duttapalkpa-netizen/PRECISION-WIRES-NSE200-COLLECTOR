@@ -1,0 +1,24 @@
+{
+  "part": "PART-111/46",
+  "source": {
+    "run": 553,
+    "artifact_id": 17138800063,
+    "zip_bytes": 63733200,
+    "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+    "universe_rows": 259326,
+    "selected_rows": 3000
+  },
+  "keys": {
+    "duplicate_universe": 0,
+    "duplicate_selected": 0,
+    "selected_outside_universe": 0,
+    "selected_label_mismatches": 0,
+    "score_null_rows": 332,
+    "score_null_selected": 0
+  },
+  "G0": "BLOCKED",
+  "accuracy_improvement": "NOT_PROVEN",
+  "V11_3_metrics": "NOT_ACCEPTED_V11_4_DIAGNOSTIC_ONLY",
+  "backtest": "NOT_AUTHORIZED_NOT_RUN",
+  "spend_inr": 0
+}
