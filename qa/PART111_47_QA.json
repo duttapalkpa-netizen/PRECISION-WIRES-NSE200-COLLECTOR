@@ -1,0 +1,28 @@
+{
+  "part": "PART-111/47",
+  "date": "2027-01-01",
+  "source_basis": "PART-111/46 exact-key and matured-label reconciliation, retained Run #553 diagnostic universe",
+  "formula": "score_null_positive_labels / universe_positive_labels * 100",
+  "rows": 9,
+  "results": [
+    {"target_pct":2,"horizon":"H+1","universe_positive_labels":104700,"score_null_positive_labels":144,"missed_winner_share_pct":0.13753582,"scoreable_positive_labels":104556},
+    {"target_pct":3,"horizon":"H+1","universe_positive_labels":62153,"score_null_positive_labels":105,"missed_winner_share_pct":0.16893794,"scoreable_positive_labels":62048},
+    {"target_pct":5,"horizon":"H+1","universe_positive_labels":23307,"score_null_positive_labels":48,"missed_winner_share_pct":0.20594671,"scoreable_positive_labels":23259},
+    {"target_pct":2,"horizon":"H+3","universe_positive_labels":182902,"score_null_positive_labels":250,"missed_winner_share_pct":0.13668522,"scoreable_positive_labels":182652},
+    {"target_pct":3,"horizon":"H+3","universe_positive_labels":129736,"score_null_positive_labels":202,"missed_winner_share_pct":0.15570081,"scoreable_positive_labels":129534},
+    {"target_pct":5,"horizon":"H+3","universe_positive_labels":59571,"score_null_positive_labels":114,"missed_winner_share_pct":0.19136828,"scoreable_positive_labels":59457},
+    {"target_pct":2,"horizon":"H+5","universe_positive_labels":208439,"score_null_positive_labels":282,"missed_winner_share_pct":0.13529138,"scoreable_positive_labels":208157},
+    {"target_pct":3,"horizon":"H+5","universe_positive_labels":166015,"score_null_positive_labels":246,"missed_winner_share_pct":0.14817938,"scoreable_positive_labels":165769},
+    {"target_pct":5,"horizon":"H+5","universe_positive_labels":94767,"score_null_positive_labels":167,"missed_winner_share_pct":0.17622168,"scoreable_positive_labels":94600}
+  ],
+  "root_cause":"HISTORY_DEPTH_AT_T=20 admitted while pct_change(20) requires 21 observations",
+  "safe_correction":"preserve 20-period semantics; score only at history depth >=21; no imputation or period shortening",
+  "accuracy_improvement":"NOT_PROVEN",
+  "scope":"V11.4 historical diagnostic only; not V11.3 production acceptance",
+  "G0":"BLOCKED",
+  "approval_provenance":"UNVERIFIED",
+  "new_collection":false,
+  "backtest_or_replay":false,
+  "production_changes":false,
+  "cost_inr":0
+}
