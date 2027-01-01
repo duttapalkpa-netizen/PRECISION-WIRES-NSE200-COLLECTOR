@@ -46,3 +46,12 @@ The cohort-stratified CSV contains exact counts, percentages, Wilson 95% interva
 
 ## 6. Invariants
 Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2 and separate GCR unchanged. No data collection, simulation, replay, backtest, code/production modification, or spend. ₹0.
+
+## 7. Artifact integrity
+| Artifact | SHA-256 |
+|---|---|
+| `PART111_39_EVIDENCE_REPORT.md` | `f11314fee4a6ddba8d1f06a315c2284a6d5995ce3e93ec8dee1cfec89aebdcc1` |
+| `PART111_39_QA.json` | `22a8808363d294629a67afec6fedfc31d03091b9b60b785341846f0425a336ab` |
+| `PART111_39_COHORT_MATURED_METRICS.csv` | `180826f012e23e0920f530fe7d1a1f1764a6acbb0dd3248bd5ef32822a5d03ac` |
+
+GitHub read-back was verified for the report, metrics CSV and QA JSON. The master ledger append-only update was also read back from `main`.
