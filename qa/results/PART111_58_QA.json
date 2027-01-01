@@ -1,0 +1,28 @@
+{
+  "part": "PART-111/58",
+  "acceptance": {
+    "new_diagnostic": "PASS",
+    "confusion_and_metric_reconciliation": "PASS 54/54",
+    "independent_reproduction": "PASS",
+    "accuracy_improvement": "NOT_PROVEN",
+    "G0": "BLOCKED",
+    "PIT_ISIN": "NOT_ESTABLISHED",
+    "production_acceptance": "NOT_ACCEPTED",
+    "new_collection": false,
+    "backtest_or_replay": false,
+    "production_edit": false,
+    "cost_inr": 0
+  },
+  "source_rows": 54,
+  "target_horizon_cells": 9,
+  "pareto_efficient_cells": 22,
+  "dominated_cells": 32,
+  "max_metric_delta": 4.925656575949233e-7,
+  "source_sha256": "de49f0315c87021fe4ee0133c6b1f63027dab61f5d3b7e482c37bc82d2a812ac",
+  "artifacts": {
+    "script_sha256": "e96e43ca5686ab2fc5035bbde79699f69e216f6e06285140684c7009564266d4",
+    "frontier_sha256": "6251d94afc108838c08c1771d5f10fdc463ff094feeb34b46e6e32e4de9bbc6c",
+    "efficient_only_sha256": "48b17bfdeb48738742f12e93fec7c5b0f837e83423d8edce2c62ffe63e1465d5"
+  },
+  "reproduction": "two clean runs byte-identical"
+}
