@@ -1,0 +1,19 @@
+{
+  "part": "PART-111/54",
+  "input": "PART111_53_DAILY_CUTOFF_METRICS.csv",
+  "input_sha256": "f4c7511eed3ffb573a26671d63e586130c0547b57cf8d7dd9225d2fc4f917332",
+  "script_sha256": "553483b7fa81ae3d1205f2bf96f918e6885f624fd4b7a72d8015de66f6cbfa59",
+  "output_sha256": "aecc583b85ad216a45254184bc45d6bc0dbadc4a0f1d1f43a77fe63777cb3388",
+  "output_rows": 288,
+  "regimes_per_target_horizon": 4,
+  "cutoffs_per_regime": 25,
+  "rules": 8,
+  "targets_horizons": 9,
+  "independent_reproduction": "PASS: two clean runs byte-identical",
+  "predictive_accuracy_improvement": "NOT_PROVEN",
+  "G0": "BLOCKED",
+  "new_collection": false,
+  "backtest_or_replay": false,
+  "production_edit": false,
+  "cost_inr": 0
+}
