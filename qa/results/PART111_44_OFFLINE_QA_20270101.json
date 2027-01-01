@@ -1,0 +1,119 @@
+{
+  "part": "PART-111/44",
+  "date": "2027-01-01 Asia/Kolkata",
+  "impact": 100,
+  "source": {
+    "run_number": 553,
+    "artifact_id": 17138800063,
+    "zip_bytes": 63733200,
+    "zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+    "zip_integrity": "PASS",
+    "processed_rows": 510916,
+    "universe_rows": 259326,
+    "selected_rows": 3000
+  },
+  "feature_window": {
+    "score_null_rows": 332,
+    "exact_cutoff_symbol_matches": 332,
+    "unmatched": 0,
+    "history_depth_distribution": {
+      "20": 332
+    },
+    "required_observations_pct_change_20": 21,
+    "eligibility_gate": "HISTORY_DEPTH_AT_T >= 20",
+    "score_null_rows_in_top30": 0,
+    "regression": "PASS"
+  },
+  "denominator": {
+    "before": 259326,
+    "after_sensitivity": 258994,
+    "excluded": 332,
+    "excluded_pct": 0.12802418577389077
+  },
+  "target_horizon": [
+    {
+      "target_pct": 2,
+      "horizon": "H+1",
+      "valid_before": 259174,
+      "excluded_positive": 144,
+      "valid_after": 258842,
+      "positive_after": 104556
+    },
+    {
+      "target_pct": 3,
+      "horizon": "H+1",
+      "valid_before": 259174,
+      "excluded_positive": 105,
+      "valid_after": 258842,
+      "positive_after": 62048
+    },
+    {
+      "target_pct": 5,
+      "horizon": "H+1",
+      "valid_before": 259174,
+      "excluded_positive": 48,
+      "valid_after": 258842,
+      "positive_after": 23259
+    },
+    {
+      "target_pct": 2,
+      "horizon": "H+3",
+      "valid_before": 259326,
+      "excluded_positive": 250,
+      "valid_after": 258994,
+      "positive_after": 182652
+    },
+    {
+      "target_pct": 3,
+      "horizon": "H+3",
+      "valid_before": 259326,
+      "excluded_positive": 202,
+      "valid_after": 258994,
+      "positive_after": 129534
+    },
+    {
+      "target_pct": 5,
+      "horizon": "H+3",
+      "valid_before": 259326,
+      "excluded_positive": 114,
+      "valid_after": 258994,
+      "positive_after": 59457
+    },
+    {
+      "target_pct": 2,
+      "horizon": "H+5",
+      "valid_before": 259326,
+      "excluded_positive": 282,
+      "valid_after": 258994,
+      "positive_after": 208157
+    },
+    {
+      "target_pct": 3,
+      "horizon": "H+5",
+      "valid_before": 259326,
+      "excluded_positive": 246,
+      "valid_after": 258994,
+      "positive_after": 165769
+    },
+    {
+      "target_pct": 5,
+      "horizon": "H+5",
+      "valid_before": 259326,
+      "excluded_positive": 167,
+      "valid_after": 258994,
+      "positive_after": 94600
+    }
+  ],
+  "decision": {
+    "offline_regression": "PASS",
+    "denominator_impact": "QUANTIFIED_DESCRIPTIVELY",
+    "accuracy_improvement": "NOT_PROVEN",
+    "score_rewrite": "NOT_APPLIED",
+    "production_change": false,
+    "G0": "BLOCKED",
+    "PIT_ISIN": "NOT_ESTABLISHED",
+    "backtest": "NOT_AUTHORIZED_NOT_RUN",
+    "spend_inr": 0
+  },
+  "invariants": "Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56x12), Engines A-E and IPO-PLX V2 unchanged."
+}
