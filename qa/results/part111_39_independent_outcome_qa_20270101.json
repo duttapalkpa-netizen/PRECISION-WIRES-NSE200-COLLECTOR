@@ -1,0 +1,188 @@
+{
+  "part": "PART-111/39",
+  "date": "2027-01-01",
+  "source_file": "PART-110-98_FORWARD_OBSERVATIONS.csv",
+  "source_bytes": 307742,
+  "source_sha256": "2ce3b875451ff529dc30fee6d8dbc601b59b62a97cb1bd971843e695d3522b43",
+  "rows": 1269,
+  "unique_signal_date_symbol_pairs": 423,
+  "unique_symbols": 383,
+  "duplicate_signal_horizon_keys": 0,
+  "complete_rows_by_horizon": {
+    "H+1": 422,
+    "H+3": 414,
+    "H+5": 407
+  },
+  "incomplete_rows_by_horizon": {
+    "H+1": 1,
+    "H+3": 9,
+    "H+5": 16
+  },
+  "threshold_flag_checks": {
+    "high_touch_2pct": {
+      "all_rows_mismatches": 26,
+      "complete_rows_mismatches": 0,
+      "mismatches_confined_to_incomplete_rows": true
+    },
+    "close_capture_2pct": {
+      "all_rows_mismatches": 26,
+      "complete_rows_mismatches": 0,
+      "mismatches_confined_to_incomplete_rows": true
+    },
+    "high_touch_5pct": {
+      "all_rows_mismatches": 26,
+      "complete_rows_mismatches": 0,
+      "mismatches_confined_to_incomplete_rows": true
+    },
+    "close_capture_5pct": {
+      "all_rows_mismatches": 26,
+      "complete_rows_mismatches": 0,
+      "mismatches_confined_to_incomplete_rows": true
+    },
+    "high_touch_10pct": {
+      "all_rows_mismatches": 26,
+      "complete_rows_mismatches": 0,
+      "mismatches_confined_to_incomplete_rows": true
+    },
+    "close_capture_10pct": {
+      "all_rows_mismatches": 26,
+      "complete_rows_mismatches": 0,
+      "mismatches_confined_to_incomplete_rows": true
+    },
+    "high_touch_15pct": {
+      "all_rows_mismatches": 26,
+      "complete_rows_mismatches": 0,
+      "mismatches_confined_to_incomplete_rows": true
+    },
+    "close_capture_15pct": {
+      "all_rows_mismatches": 26,
+      "complete_rows_mismatches": 0,
+      "mismatches_confined_to_incomplete_rows": true
+    },
+    "high_touch_20pct": {
+      "all_rows_mismatches": 26,
+      "complete_rows_mismatches": 0,
+      "mismatches_confined_to_incomplete_rows": true
+    },
+    "close_capture_20pct": {
+      "all_rows_mismatches": 26,
+      "complete_rows_mismatches": 0,
+      "mismatches_confined_to_incomplete_rows": true
+    }
+  },
+  "all_cohort_outcomes": [
+    {
+      "horizon": "H+1",
+      "cohort": "ALL_COHORTS",
+      "complete_n": 422,
+      "incomplete_n": 1,
+      "2pct_high_touch_n": 223,
+      "2pct_high_touch_rate_pct": 52.843602,
+      "2pct_high_touch_wilson95_low_pct": 48.076655,
+      "2pct_high_touch_wilson95_high_pct": 57.559245,
+      "2pct_close_capture_n": 86,
+      "2pct_close_capture_rate_pct": 20.379147,
+      "2pct_close_capture_wilson95_low_pct": 16.81116,
+      "2pct_close_capture_wilson95_high_pct": 24.481545,
+      "2pct_close_non_capture_n": 336,
+      "3pct_high_touch_n": 154,
+      "3pct_high_touch_rate_pct": 36.492891,
+      "3pct_high_touch_wilson95_low_pct": 32.040764,
+      "3pct_high_touch_wilson95_high_pct": 41.18871,
+      "3pct_close_capture_n": 57,
+      "3pct_close_capture_rate_pct": 13.507109,
+      "3pct_close_capture_wilson95_low_pct": 10.573307,
+      "3pct_close_capture_wilson95_high_pct": 17.099306,
+      "3pct_close_non_capture_n": 365,
+      "5pct_high_touch_n": 69,
+      "5pct_high_touch_rate_pct": 16.350711,
+      "5pct_high_touch_wilson95_low_pct": 13.128607,
+      "5pct_high_touch_wilson95_high_pct": 20.179907,
+      "5pct_close_capture_n": 24,
+      "5pct_close_capture_rate_pct": 5.687204,
+      "5pct_close_capture_wilson95_low_pct": 3.85124,
+      "5pct_close_capture_wilson95_high_pct": 8.322647,
+      "5pct_close_non_capture_n": 398,
+      "min_low_median_pct": -1.750611,
+      "min_low_p10_pct": -4.596935,
+      "min_low_worst_pct": -14.950244
+    },
+    {
+      "horizon": "H+3",
+      "cohort": "ALL_COHORTS",
+      "complete_n": 414,
+      "incomplete_n": 9,
+      "2pct_high_touch_n": 292,
+      "2pct_high_touch_rate_pct": 70.531401,
+      "2pct_high_touch_wilson95_low_pct": 65.967243,
+      "2pct_high_touch_wilson95_high_pct": 74.718045,
+      "2pct_close_capture_n": 116,
+      "2pct_close_capture_rate_pct": 28.019324,
+      "2pct_close_capture_wilson95_low_pct": 23.910615,
+      "2pct_close_capture_wilson95_high_pct": 32.532194,
+      "2pct_close_non_capture_n": 298,
+      "3pct_high_touch_n": 220,
+      "3pct_high_touch_rate_pct": 53.140097,
+      "3pct_high_touch_wilson95_low_pct": 48.326447,
+      "3pct_high_touch_wilson95_high_pct": 57.896009,
+      "3pct_close_capture_n": 90,
+      "3pct_close_capture_rate_pct": 21.73913,
+      "3pct_close_capture_wilson95_low_pct": 18.035522,
+      "3pct_close_capture_wilson95_high_pct": 25.962376,
+      "3pct_close_non_capture_n": 324,
+      "5pct_high_touch_n": 134,
+      "5pct_high_touch_rate_pct": 32.36715,
+      "5pct_high_touch_wilson95_low_pct": 28.040185,
+      "5pct_high_touch_wilson95_high_pct": 37.018333,
+      "5pct_close_capture_n": 57,
+      "5pct_close_capture_rate_pct": 13.768116,
+      "5pct_close_capture_wilson95_low_pct": 10.780669,
+      "5pct_close_capture_wilson95_high_pct": 17.421765,
+      "5pct_close_non_capture_n": 357,
+      "min_low_median_pct": -2.7921,
+      "min_low_p10_pct": -6.729658,
+      "min_low_worst_pct": -16.389549
+    },
+    {
+      "horizon": "H+5",
+      "cohort": "ALL_COHORTS",
+      "complete_n": 407,
+      "incomplete_n": 16,
+      "2pct_high_touch_n": 312,
+      "2pct_high_touch_rate_pct": 76.658477,
+      "2pct_high_touch_wilson95_low_pct": 72.311321,
+      "2pct_high_touch_wilson95_high_pct": 80.507107,
+      "2pct_close_capture_n": 128,
+      "2pct_close_capture_rate_pct": 31.449631,
+      "2pct_close_capture_wilson95_low_pct": 27.129967,
+      "2pct_close_capture_wilson95_high_pct": 36.116196,
+      "2pct_close_non_capture_n": 279,
+      "3pct_high_touch_n": 260,
+      "3pct_high_touch_rate_pct": 63.882064,
+      "3pct_high_touch_wilson95_low_pct": 59.105705,
+      "3pct_high_touch_wilson95_high_pct": 68.398822,
+      "3pct_close_capture_n": 107,
+      "3pct_close_capture_rate_pct": 26.289926,
+      "3pct_close_capture_wilson95_low_pct": 22.249191,
+      "3pct_close_capture_wilson95_high_pct": 30.774051,
+      "3pct_close_non_capture_n": 300,
+      "5pct_high_touch_n": 173,
+      "5pct_high_touch_rate_pct": 42.506143,
+      "5pct_high_touch_wilson95_low_pct": 37.795482,
+      "5pct_high_touch_wilson95_high_pct": 47.356941,
+      "5pct_close_capture_n": 75,
+      "5pct_close_capture_rate_pct": 18.427518,
+      "5pct_close_capture_wilson95_low_pct": 14.962116,
+      "5pct_close_capture_wilson95_high_pct": 22.48334,
+      "5pct_close_non_capture_n": 332,
+      "min_low_median_pct": -3.36641,
+      "min_low_p10_pct": -8.623349,
+      "min_low_worst_pct": -17.36456
+    }
+  ],
+  "method": "Independent pandas re-derivation from numeric max_high_return_pct and horizon_close_return_pct; 3% derived directly; complete rows only; two-sided 95% Wilson binomial intervals.",
+  "classification_boundary": "Selected breakout cohorts only. Candidate close non-capture is not a conventional false positive. No frozen selector predictions or complete PIT eligible universe; TP/FP/FN/precision/recall/missed-winner rate NOT_COMPUTABLE.",
+  "g0": "BLOCKED",
+  "new_collection": "PROHIBITED_WHILE_G0_BLOCKED",
+  "cost_inr": 0
+}
