@@ -1,0 +1,84 @@
+{
+  "acceptance": {
+    "G0": "BLOCKED",
+    "PIT_ISIN": "NOT_ESTABLISHED",
+    "accuracy_improvement": "NOT_PROVEN",
+    "cost_inr": 0,
+    "new_reproducible_diagnostic": "PASS",
+    "production_acceptance": "NOT_ACCEPTED"
+  },
+  "confusion_integrity": {
+    "negative_identity": {
+      "fail": 0,
+      "pass": 7200,
+      "total": 7200
+    },
+    "population_identity": {
+      "fail": 0,
+      "pass": 7200,
+      "total": 7200
+    },
+    "positive_identity": {
+      "fail": 0,
+      "pass": 7200,
+      "total": 7200
+    },
+    "signal_identity": {
+      "fail": 0,
+      "pass": 7200,
+      "total": 7200
+    }
+  },
+  "cutoffs": 100,
+  "horizon_label_monotonicity": [
+    {
+      "H1_positive_total": 104556,
+      "H3_positive_total": 182652,
+      "H5_positive_total": 208157,
+      "cutoffs_checked": 100,
+      "nonmonotonic_cutoffs": 0,
+      "target_pct": 2
+    },
+    {
+      "H1_positive_total": 62048,
+      "H3_positive_total": 129534,
+      "H5_positive_total": 165769,
+      "cutoffs_checked": 100,
+      "nonmonotonic_cutoffs": 0,
+      "target_pct": 3
+    },
+    {
+      "H1_positive_total": 23259,
+      "H3_positive_total": 59457,
+      "H5_positive_total": 94600,
+      "cutoffs_checked": 100,
+      "nonmonotonic_cutoffs": 0,
+      "target_pct": 5
+    }
+  ],
+  "horizons": [
+    "H+1",
+    "H+3",
+    "H+5"
+  ],
+  "part": "PART-111/55",
+  "pooled_rule_metric_rows": 72,
+  "rows": 7200,
+  "rules": [
+    "CLOSE_BR",
+    "INTRA_BR",
+    "PRICE",
+    "V12",
+    "V15",
+    "V15_PRICE",
+    "V15_PRICE_CLOSE_BR",
+    "V20"
+  ],
+  "source": "PART111_53_DAILY_CUTOFF_METRICS.csv",
+  "source_sha256": "f4c7511eed3ffb573a26671d63e586130c0547b57cf8d7dd9225d2fc4f917332",
+  "targets": [
+    2,
+    3,
+    5
+  ]
+}
