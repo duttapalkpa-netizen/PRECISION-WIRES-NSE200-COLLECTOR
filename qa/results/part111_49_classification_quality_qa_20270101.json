@@ -1,0 +1,25 @@
+{
+  "part": "PART-111/49",
+  "date": "2027-01-01",
+  "source": "Run #553 retained V11.4 Top-30 confusion counts; PART-111/40,/46,/48",
+  "rows": 9,
+  "formulas": {
+    "precision": "TP/(TP+FP)*100",
+    "specificity": "TN/(TN+FP)*100",
+    "f1": "2*TP/(2*TP+FP+FN)*100",
+    "balanced_accuracy": "0.5*(TP/(TP+FN)+TN/(TN+FP))*100",
+    "fp_per_tp": "FP/TP"
+  },
+  "range_summary": {
+    "precision_pct": [23.1, 99.1333],
+    "specificity_pct": [99.0219, 99.9489],
+    "f1_pct": [2.8131, 8.0644],
+    "balanced_accuracy_pct": [50.5858, 51.9982]
+  },
+  "accuracy_improvement": "NOT_PROVEN",
+  "g0": "BLOCKED",
+  "pit_isin": "NOT_ACCEPTED",
+  "production_edit": false,
+  "backtest_replay": "NOT_AUTHORIZED_NOT_RUN",
+  "cost_inr": 0
+}
