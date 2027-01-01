@@ -27,7 +27,8 @@ Source: `PART-110-98_FORWARD_OBSERVATIONS.csv`
 |---|---:|---:|---:|---:|
 | H+1 | 422 | 223/422 (52.84%) / 86/422 (20.38%) | 154/422 (36.49%) / 57/422 (13.51%) | 69/422 (16.35%) / 24/422 (5.69%) |
 | H+3 | 414 | 292/414 (70.53%) / 116/414 (28.02%) | 220/414 (53.14%) / 90/414 (21.74%) | 134/414 (32.37%) / 57/414 (13.77%) |
-| H+5 | 407 | 312/407 (76.66%) / 128/407 (31.45%) | 260/407 (63.88%) / 107/407 (26.29%) | 173/407 (42.51%) / 75/407 (18.43%) |\n
+| H+5 | 407 | 312/407 (76.66%) / 128/407 (31.45%) | 260/407 (63.88%) / 107/407 (26.29%) | 173/407 (42.51%) / 75/407 (18.43%) |
+
 The cohort-stratified CSV contains exact counts, percentages, Wilson 95% intervals and downside minimum-low distribution (median, p10, worst) for each cohort/horizon/target.
 
 ## 3. New data-quality correction / accuracy boundary
