@@ -1,0 +1,72 @@
+{
+  "part": "PART-111/38",
+  "date": "2027-01-01",
+  "source_signal_date": "2026-12-18",
+  "mode": "retained date-matched confluence/identity audit; no collection/backtest/production change; INR0",
+  "sources": [
+    {
+      "file": "2026-12-18_Full_Bhavcopy.csv",
+      "bytes": 405026,
+      "sha256": "f483a67f0bff49c691be457e2910642993dd1d942a0584563191ac7b1f146ed2",
+      "rows": 3582,
+      "columns": 15
+    },
+    {
+      "file": "part98_18dec_identity_source_reconciliation.csv",
+      "bytes": 278142,
+      "sha256": "e43ca88790d788f4b8bfae883d705fbac83d706f53c85ac0ca48c823b948b3c3",
+      "rows": 2803,
+      "columns": 14
+    },
+    {
+      "file": "PART-111-21_EARLY_BREAKOUT_CONFLUENCE_AUDIT.csv",
+      "bytes": 3277,
+      "sha256": "471d275f89ee6d977d6773503f2d41326e73f52c2c10915d2334aafa671fda70",
+      "rows": 18,
+      "columns": 18
+    }
+  ],
+  "checks": {
+    "candidate_rows": 18,
+    "bhavcopy_exact_symbol_series_date_join": 18,
+    "identity_exact_symbol_series_date_join": 18,
+    "close_price_equal_to_bhavcopy": 18,
+    "delivery_pct_equal_to_bhavcopy": 18,
+    "both_sources_isin_match": 18,
+    "three_way_isin_equal": 18,
+    "two_of_three_confluence": 11,
+    "three_way_confluence": 3,
+    "raw_mii_fields_uniform": {
+      "SctyTpFlg": {
+        "0": 18
+      },
+      "PrtdToTrad": {
+        "0": 18
+      },
+      "SctyStsNrmlMkt": {
+        "6": 18
+      },
+      "ElgbltyNrmlMkt": {
+        "1": 18
+      },
+      "DelFlg": {
+        "N": 18
+      }
+    }
+  },
+  "three_way_symbols": [
+    "MARICO",
+    "NTPC",
+    "BIOCON"
+  ],
+  "limits": {
+    "raw_mii_field_semantics": "not interpreted; retained raw codes only",
+    "selector_prediction_snapshot": "NOT_PRESENT",
+    "forward_outcomes_2_3_5_pct": "NOT_PRESENT_IN_JOINED_SOURCES",
+    "pit_matured_selector_validation": "NOT_ESTABLISHED",
+    "production_eligible_or_current_alert": "NOT_ESTABLISHED",
+    "precision_recall_fp_fn": "NOT_COMPUTABLE",
+    "G0": "BLOCKED"
+  },
+  "decision": "PART111_38_18DEC_18_CANDIDATE_CONFLUENCE_ROWS_JOINED_TO_DATE_MATCHED_BHAVCOPY_AND_TWO_SOURCE_ISIN_IDENTITY__18_OF_18_PRICE_DELIVERY_AND_ISIN_MATCH__11_TWO_OF_THREE__3_THREE_WAY_MARICO_NTPC_BIOCON__RAW_MII_CODES_RETAINED_UNINTERPRETED__NO_FORWARD_OUTCOME_OR_SELECTOR_VALIDATION__G0_BLOCKED__INR0"
+}
