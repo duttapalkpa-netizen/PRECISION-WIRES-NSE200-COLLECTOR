@@ -1,0 +1,53 @@
+{
+  "part": "PART-111/37",
+  "date": "2027-01-01",
+  "mode": "retained Library candidate-gate audit; aggregate/sanitized",
+  "source": {
+    "file": "research_only_2991_official_security_master_exception_resolution_v1.csv",
+    "bytes": 3864950,
+    "sha256": "3347bddc4a825a25e3d6545d4f0b68bbac8a6b26a7e7129b1418eb3de4ec870b",
+    "rows": 2991,
+    "columns": 67
+  },
+  "checks": {
+    "unique_symbols": 2991,
+    "duplicate_symbol_rows": 0,
+    "candidate_date_matches_source_latest_true": 2991,
+    "date_min": "2026-02-02",
+    "date_max": "2026-11-05",
+    "source_latest_date_max": "2026-11-05"
+  },
+  "mii_coverage": {
+    "NO_MII_COVERAGE": 2743,
+    "EXACT_SYMBOL_MATCH": 247,
+    "AMBIGUOUS_ALIAS_COLLISION": 1
+  },
+  "mii_eligibility_class": {
+    "PREOPEN_NOT_ELIGIBLE_NORMAL_MARKET": 194,
+    "PREOPEN_ELIGIBLE_FLAG_NOT_OPEN": 22,
+    "PRICE_DISCOVERY_ELIGIBLE_FLAG_NOT_OPEN": 24,
+    "SUSPENDED_AND_DELETED_FLAG": 7
+  },
+  "combined_research_gate": {
+    "UNKNOWN_HOLD_MII_COVERAGE_ABSENT": 2704,
+    "HOLD_STALE_CANDIDATE": 209,
+    "HOLD_STALE_NO_MII_COVERAGE": 39,
+    "HOLD_MII_NOT_OPEN": 38,
+    "HOLD_STALE_ALIAS_COLLISION": 1
+  },
+  "official_master_resolution": {
+    "EXACT_CURRENT_OFFICIAL_SECURITY_MASTER_MATCH": 2936,
+    "OFFICIAL_SYMBOL_CHANGE_TO_CURRENT_MASTER": 37,
+    "NO_MATCH_IN_PROVIDED_OFFICIAL_MASTER_OR_SYMBOL_CHANGE": 18
+  },
+  "selector_prediction_snapshot": "NOT_PRESENT_IN_SOURCE",
+  "dated_eligible_universe": "NOT_ESTABLISHED",
+  "pit_admission": "NOT_ACCEPTED",
+  "tp_fp_fn_tn_precision_recall": "NOT_COMPUTABLE",
+  "production_eligible_candidate_count": "NOT_ESTABLISHED",
+  "production_changed": false,
+  "new_collection": false,
+  "backtest_or_replay": false,
+  "spend_inr": 0,
+  "decision": "PART111_37_RETAINED_2991_CANDIDATE_GATE_AUDIT_PASS_DESCRIPTIVE__2743_MII_COVERAGE_ABSENT__247_EXACT_MII_ROWS_CLASSIFIED_INELIGIBLE_OR_NOT_OPEN_OR_SUSPENDED_DELETED__1_ALIAS_COLLISION__NO_FROZEN_SELECTOR_PREDICTIONS__NO_PIT_UNIVERSE__SELECTOR_METRICS_NOT_COMPUTABLE__G0_BLOCKED__NO_PRODUCTION_CHANGE__INR0"
+}
