@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01 Asia/Kolkata",
+  "decision": {
+    "G0": "BLOCKED",
+    "accuracy_lift": "NOT_CLAIMED",
+    "backtest": "NOT_AUTHORIZED_NOT_RUN",
+    "production_change": false,
+    "root_cause": "VERIFIED_FOR_ALL_332_ROWS",
+    "safe_correction": "Do not shorten RET20 to 19 intervals or impute. Preserve the 20-period definition; add explicit score-feature completeness QA and label first-eligible-session rows as unscorable pending a 21-observation feature window. Reconcile denominator separately before any future rerun.",
+    "score_rewrite": "NOT_APPLIED",
+    "spend_inr": 0
+  },
+  "examples": [
+    {"cutoff":"2026-07-24","history_depth":20,"symbol":"TURTLEMINT"},
+    {"cutoff":"2026-07-27","history_depth":20,"symbol":"VISL"},
+    {"cutoff":"2026-07-27","history_depth":20,"symbol":"VOGL"},
+    {"cutoff":"2026-07-27","history_depth":20,"symbol":"VEDPOWER"},
+    {"cutoff":"2026-07-27","history_depth":20,"symbol":"VAML"},
+    {"cutoff":"2026-07-28","history_depth":20,"symbol":"VOEPL"},
+    {"cutoff":"2026-07-28","history_depth":20,"symbol":"SICALLOG"},
+    {"cutoff":"2026-07-28","history_depth":20,"symbol":"CORDELIA"}
+  ],
+  "findings": {
+    "20_period_pct_change_requires_21_observations": true,
+    "all_rows_at_first_eligible_depth": true,
+    "history_depth_distribution": {"20":332},
+    "missing_feature_counts": {"ACCEL":332,"RET20":332,"RS20":332}
+  },
+  "impact":100,
+  "join":{"distinct_cutoffs":82,"distinct_symbols":332,"exact_cutoff_symbol_matches":332,"score_null_rows":332,"unmatched":0},
+  "mechanism":{
+    "feature_code":"RET20 = CLOSE_PRICE.pct_change(20) * 100",
+    "gate_code":"HISTORY_DEPTH_AT_T >= 20",
+    "propagation":"RET20 missing => RS20 and ACCEL missing; _hidden_recovery_score uses ACCEL => RECOVERY_SCORE missing; SEPARATION_SCORE and RARE20_SPECIALIST_SCORE use RECOVERY_SCORE; LATENT_WINNER_EVIDENCE uses SEPARATION_SCORE and RECOVERY_SCORE; RANKING_SCORE is then missing."
+  },
+  "part":"PART-111/43",
+  "source":{"artifact_id":17138800063,"processed_rows":510916,"universe_rows":259326,"zip_bytes":63733200,"zip_sha256":"b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd"}
+}
