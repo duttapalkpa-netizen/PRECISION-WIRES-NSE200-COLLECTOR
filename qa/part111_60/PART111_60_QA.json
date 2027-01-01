@@ -1,0 +1,88 @@
+{
+  "part": "PART-111/60",
+  "source_zip_bytes": 63733200,
+  "source_zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "universe_rows": 259326,
+  "history_rows": 510916,
+  "prediction_rows": 3000,
+  "cutoffs": 100,
+  "baseline_top30_rows": 3000,
+  "confluence_first_top30_rows": 3000,
+  "price_first_top30_rows": 3000,
+  "feature_complete_rows": 258994,
+  "feature_incomplete_rows": 332,
+  "ranking_definitions": {
+    "confluence_first": "feature_count descending (V/P/B 0\u20133); feature-complete first; existing RANKING_SCORE descending; existing WINNER_PROBABILITY descending; SYMBOL ascending; fixed 30 per cutoff",
+    "price_first": "PRICE_STRUCTURE then VOLUME_EXPANSION then BREAKOUT_CONFIRMED; feature-complete first; existing RANKING_SCORE descending; existing WINNER_PROBABILITY descending; SYMBOL ascending; fixed 30 per cutoff"
+  },
+  "target_horizon_cells": 9,
+  "metrics_rows": 27,
+  "paired_cutoff_rows": 1800,
+  "churn_rows": 200,
+  "checks": {
+    "zip_integrity": "PASS",
+    "prior_only_features": "PASS",
+    "baseline_exact_30_per_cutoff": "PASS",
+    "alternative_exact_30_per_cutoff": "PASS",
+    "fixed_budget_total_3000_each": "PASS",
+    "paired_100_cutoff_accounting": "PASS",
+    "no_imputation": "PASS",
+    "no_new_collection": "PASS",
+    "accuracy_improvement": "NOT_PROVEN; alternatives underperform baseline in all 9 cells",
+    "production_change": "NONE",
+    "backtest_or_trade_replay": "NOT_PERFORMED",
+    "alternative_rankings_identical": "PASS",
+    "baseline_overlap_with_alternative_total": "14 of 3000"
+  },
+  "artifacts": {
+    "PART111_60_ALTERNATIVE_PATTERN_COMPOSITION.csv": {
+      "bytes": 96,
+      "sha256": "c658794bbe62f42876f29542f443d3e9593fb735bd6499e2d53f08a110c2a60b"
+    },
+    "PART111_60_CUTOFF_PAIRED_DELTAS.csv": {
+      "bytes": 120383,
+      "sha256": "7291b6949dbb1701e454461b92e58f1fc996dcc7dfc426d0ade0da1ab80c64c1"
+    },
+    "PART111_60_FIXED30_RANKING_METRICS.csv": {
+      "bytes": 3717,
+      "sha256": "87cdfee717e9d99304430ac2cd720c20b0d357a522ab0385714c0aa43323b95b"
+    },
+    "PART111_60_SELECTION_CHURN.csv": {
+      "bytes": 10706,
+      "sha256": "5fca90b795c8a07093f7bf2d8145d2a2f7bd942d6d04f99fca6050b2b29b4e91"
+    }
+  },
+  "findings": {
+    "baseline_vs_alternatives_TP_delta_by_cell": {
+      "2% H+1": -323,
+      "2% H+3": -341,
+      "2% H+5": -335,
+      "3% H+1": -325,
+      "3% H+3": -645,
+      "3% H+5": -669,
+      "5% H+1": -88,
+      "5% H+3": -1055,
+      "5% H+5": -1290
+    },
+    "positive_TP_delta_cutoffs": {
+      "CONFLUENCE_FIRST_FIXED30": 73,
+      "PRICE_FIRST_FIXED30": 73
+    },
+    "negative_TP_delta_cutoffs": {
+      "CONFLUENCE_FIRST_FIXED30": 783,
+      "PRICE_FIRST_FIXED30": 783
+    },
+    "unchanged_TP_delta_cutoffs": {
+      "CONFLUENCE_FIRST_FIXED30": 44,
+      "PRICE_FIRST_FIXED30": 44
+    },
+    "sum_TP_delta_across_900_paired_cutoff_cells": {
+      "CONFLUENCE_FIRST_FIXED30": -5071,
+      "PRICE_FIRST_FIXED30": -5071
+    },
+    "alternative_selected_pattern": "110 (VOLUME_EXPANSION + PRICE_STRUCTURE; BREAKOUT_CONFIRMED false)",
+    "alternative_selected_candidates": 3000,
+    "baseline_alternative_overlap": 14,
+    "accuracy_improvement": "NOT_PROVEN; both alternatives have lower TP and higher FP in every target/horizon cell"
+  }
+}
