@@ -6865,3 +6865,13 @@ Decision: PART64_RUN553_ELIGIBLE_UNIVERSE_METRIC_PRODUCER_SHADOW_INTEGRATED__REA
 - No frozen selector prediction snapshot + full dated eligible-universe denominator: conventional TP/FP/FN/TN, precision, recall and missed-winner rate NOT_COMPUTABLE.
 - Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672 (56×12), Engines A–E, IPO-PLX V2 and separate GCR unchanged.
 - ₹0 spend. UNKNOWN is neither PASS nor FAIL.
+
+
+### PART-111/40 — full-universe 2% / 3% / 5% high-touch diagnostic (2027-01-01)
+- Reused GitHub Actions Run #553 / artifact #17138800063; ZIP 63,733,200 bytes; SHA-256 `b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd`.
+- Retained V11.4 walk-forward Top-30 predictions: 3,000 selected rows across 100 cutoffs (2026-07-24 to 2026-12-10); full-universe file 259,326 `CUT_OFF+SYMBOL` rows. Duplicate keys 0; selected keys outside universe 0; selected label mismatches 0; exactly 30 selected per cutoff.
+- Exact CSV decimal-text re-derivation of +2/+3/+5 high-touch labels at H+1/H+3/H+5. Metrics CSV SHA-256 `ca6057492ed6f3bf08de4d3a454d971e98ae350087c55ccce751a9e16fb9e093`; QA JSON SHA-256 `598c579d391a70fa247e1b5356a8751774ca6f0277131a5895b0ace510c66a50`; report SHA-256 `1cc24bcefa5cd1365d6d71cc3480865eea6a25e07f14b7d2d41fbefc9ce3b7a6`.
+- GitHub report commit `f548ff6dd151e03f9f961f8ec3e39b6b1aceca84`, blob `fb09c19fd82fb1ae1a8a0df3e0905f989f91aada`; metrics commit `ed9e6a24772a8005091444cf13ec2ab2206748a1`, blob `101c5457fec39079eb172ffcb3506a7170674172`; QA commit `8fbffffe9e398acd6f9ee6d2c3746d2d808bcef4`, blob `6e5ccabc35a71c43c63e281c42729e44bd57e2ca`. All three exact GitHub read-backs matched their written contents.
+- Scope: V11.4 Historical Winner Separation Engine Top-30 diagnostic only, not V11.3 Production Selector. Underlying source panel retains known 188-unique-session / 12 holiday-duplicate defect; PIT admission remains unaccepted. These counts are descriptive, not deployable V11.3 precision/recall or trade performance.
+- G0 remains BLOCKED / approval provenance UNVERIFIED. No new NSE collection, source probing, workflow dispatch, new backtest, replay, production edit, merge or spend. ₹0. Production Selector, RANKING_SCORE, +1 PRESSURE_FADE, CORE-672, Engines A–E, IPO-PLX V2 and separate GCR unchanged.
+- Decision: `PASS_DESCRIPTIVE_ONLY__2_3_5_H1_H3_H5_FULL_UNIVERSE_DIAGNOSTIC__V11_4_ONLY__PIT_NOT_ACCEPTED__G0_BLOCKED__INR0`.
