@@ -1,0 +1,37 @@
+{
+  "part": "PART-111/59",
+  "source_zip_bytes": 63733200,
+  "source_zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "universe_rows": 259326,
+  "historical_rows": 510916,
+  "prediction_rows": 3000,
+  "cutoffs": 100,
+  "feature_patterns": 8,
+  "target_horizon_cells": 9,
+  "pattern_rows": 72,
+  "individual_feature_rows": 27,
+  "overview_rows": 9,
+  "checks": {
+    "zip_integrity": "PASS",
+    "historical_features_use_prior_20_sessions": "PASS",
+    "confusion_matrix_reconciliation": "PASS",
+    "pattern_rows_9x8": "PASS",
+    "PART111_51_independent_feature_metric_reconciliation": "PASS 45/45 (near-breakout excluded; separate near-high condition)",
+    "no_new_collection": "PASS",
+    "accuracy_improvement": "NOT_PROVEN"
+  },
+  "artifacts": {
+    "PART111_59_FEATURE_PATTERN_BY_ERROR_CLASS.csv": {
+      "bytes": 3393,
+      "sha256": "07971058443db6aebba308818af45ed8b47e0f15334d78e80d9322344a7002d7"
+    },
+    "PART111_59_MISSED_WINNER_COVERAGE.csv": {
+      "bytes": 721,
+      "sha256": "07e22cd4c7ba976b7b7c0070c62c71ca94ef2889e9116b4eeb52aa0cc9555104"
+    },
+    "PART111_59_INDIVIDUAL_FEATURE_ATTRIBUTION.csv": {
+      "bytes": 2140,
+      "sha256": "193fa540891e54458904f00914ad5aaa31b80fe52f1e511e95a0f1868de7b1ad"
+    }
+  }
+}
