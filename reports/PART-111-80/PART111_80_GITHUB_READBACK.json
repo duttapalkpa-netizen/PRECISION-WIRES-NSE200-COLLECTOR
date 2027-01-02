@@ -1,68 +1,33 @@
 {
   "part": "PART-111/80",
   "branch": "qa/part111-80-temporal-holdout-20270102",
-  "branch_head_before_readback": "26d2d8f8b42f677af6440451ceb42be318645578",
+  "branch_head_before_readback": "2029cb30306e124fce918cb9828f914eb02caf1c",
   "files": [
     {
       "path": "reports/PART-111-80/PART111_80_EVIDENCE_REPORT.md",
-      "bytes": 5797,
-      "github_blob_sha1": "fe341ccee23179e7d8b58cb3e107093907fb9fdd",
+      "bytes": 5798,
+      "github_blob_sha1": "d92910a4239dc702f3cc40aea8ce0dc503de26e3",
       "readback": "present"
     },
     {
       "path": "reports/PART-111-80/PART111_80_HASH_MANIFEST.json",
-      "bytes": 1657,
-      "github_blob_sha1": "b148ce02899116d49723919f3604e210e00c464c",
-      "readback": "present"
-    },
-    {
-      "path": "reports/PART-111-80/PART111_80_HOLDOUT_AGGREGATE.csv",
-      "bytes": 1241,
-      "github_blob_sha1": "f15c6cf10264b9ad71754732f9824fc74ffc255c",
-      "readback": "present"
-    },
-    {
-      "path": "reports/PART-111-80/PART111_80_HOLDOUT_REGIME_METRICS.csv",
-      "bytes": 6329,
-      "github_blob_sha1": "dde275d86a67376bf2205e9d41b6a16f2dd792e2",
+      "bytes": 1658,
+      "github_blob_sha1": "4874267ffc401163b2238bbc350ce94f79c1874e",
       "readback": "present"
     },
     {
       "path": "reports/PART-111-80/PART111_80_QA.json",
-      "bytes": 32458,
-      "github_blob_sha1": "d4cfdc483775267ecb3ed3fbdcebca825d4356eb",
-      "readback": "present"
-    },
-    {
-      "path": "reports/PART-111-80/PART111_80_ROBUST_HOLDOUT_AGGREGATE.csv",
-      "bytes": 1236,
-      "github_blob_sha1": "0a54a840b0424fc38068fd2f1f4a3e27acec4ba6",
-      "readback": "present"
-    },
-    {
-      "path": "reports/PART-111-80/PART111_80_ROBUST_HOLDOUT_REGIME_METRICS.csv",
-      "bytes": 5021,
-      "github_blob_sha1": "68ba11b02dc195b729195cee1b8a773f9cae163a",
-      "readback": "present"
-    },
-    {
-      "path": "reports/PART-111-80/PART111_80_ROBUST_TRAIN_FAMILY_BY_REGIME.csv",
-      "bytes": 325,
-      "github_blob_sha1": "c3fdce77aed9007d80818b3b1629af6d0507f16a",
-      "readback": "present"
-    },
-    {
-      "path": "reports/PART-111-80/PART111_80_TRAIN_FAMILY_SELECTION.csv",
-      "bytes": 3515,
-      "github_blob_sha1": "356d25a9dc62f3a344555fffe007522efe9811df",
+      "bytes": 49821,
+      "github_blob_sha1": "084417a756b104522dafa3df06ec3be7cda562b8",
       "readback": "present"
     },
     {
       "path": "reports/PART-111-80/part111_80_temporal_holdout.py",
-      "bytes": 12740,
-      "github_blob_sha1": "16220764d298b3d0ec2c1464ddb6134cc9500e9f",
+      "bytes": 12741,
+      "github_blob_sha1": "0c95b53cfb1cbfad921d631da8c57e0ebf031ec4",
       "readback": "present"
     }
   ],
+  "canonical_csv_files": "Retained byte-exact in Library; omitted from GitHub branch because Files text rendering normalizes CSV bytes. Library manifest retains source SHA-256.",
   "main_ledger_modified": false
 }
