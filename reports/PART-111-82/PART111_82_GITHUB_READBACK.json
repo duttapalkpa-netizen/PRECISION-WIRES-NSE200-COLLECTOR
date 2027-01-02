@@ -1,0 +1,26 @@
+{
+  "part": "PART-111/82",
+  "branch": "qa/part111-82-strict-family-fpr-20270102",
+  "readback": [
+    {
+      "path": "reports/PART-111-82/PART111_82_EVIDENCE_REPORT.md",
+      "blob_sha1": "834e31fcaed750ef82d792dc73ad1ccf011e0485",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/PART-111-82/PART111_82_QA.json",
+      "blob_sha1": "d23ab034e162bc01c774c02df41dab003ff1414d",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/PART-111-82/PART111_82_HASH_MANIFEST.json",
+      "blob_sha1": "b9246dd82bb4d0697939545cd174a7bbe30a72f5",
+      "status": "PASS"
+    }
+  ],
+  "main_ledger_modified": false,
+  "production_modified": false,
+  "library_folder_created": true,
+  "library_artifact_upload": "HOLD_STORAGE_LIMIT",
+  "bundle_sha256": "6a3a747a2b2a73a4417d72df412c3bf26ea1edf17904bffff8fe3116e7e48a29"
+}
