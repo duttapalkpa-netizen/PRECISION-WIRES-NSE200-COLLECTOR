@@ -1,0 +1,46 @@
+{
+  "part": "PART-111/71",
+  "date": "2027-01-02",
+  "matched_prediction_rows": 2997,
+  "results": [
+    {
+      "target_pct": 2,
+      "direct": 1942,
+      "stored": 1942,
+      "disagreements": 0
+    },
+    {
+      "target_pct": 5,
+      "direct": 695,
+      "stored": 692,
+      "disagreements": 3
+    },
+    {
+      "target_pct": 10,
+      "direct": 151,
+      "stored": 151,
+      "disagreements": 0
+    },
+    {
+      "target_pct": 15,
+      "direct": 60,
+      "stored": 60,
+      "disagreements": 0
+    },
+    {
+      "target_pct": 20,
+      "direct": 9,
+      "stored": 9,
+      "disagreements": 0
+    },
+    {
+      "target_pct": 50,
+      "direct": 0,
+      "stored": 0,
+      "disagreements": 0
+    }
+  ],
+  "G0": "BLOCKED",
+  "production": "UNCHANGED",
+  "cost_inr": 0
+}
