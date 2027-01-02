@@ -1,0 +1,6 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: PART111_79_REGIME_OVERLAP.csv>
+index,regime,baseline_candidates,VPS_candidates,overlap,overlap_pct
+0,BROAD_RISK_OFF,1530,1530,0,0.0
+1,BROAD_RISK_ON,870,870,0,0.0
+2,MIXED_BREADTH,600,600,0,0.0
