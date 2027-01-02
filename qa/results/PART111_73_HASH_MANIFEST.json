@@ -1,0 +1,9 @@
+{
+  "part":"PART-111/73",
+  "files":{
+    "PART111_73_VPB_TEMPORAL_STABILITY.csv":{"bytes":12150,"sha256":"508a67c594b69882101b1d4fb244386970519936bc0f34b363c8513224987362"},
+    "PART111_73_QA.json":{"bytes":9192,"sha256":"1d1ba6866dfdaafbf925e33820fcfc8bb0dfb573b3d1a83f3075c1bb325de600"},
+    "PART111_73_EVIDENCE_REPORT.md":{"bytes":6665,"sha256":"a0d8b5416b8d76b6471e5976b6484e78bf7423a1666069eb39f6b72bf115c689"},
+    "part111_73_vpb_temporal_stability.py":{"bytes":5177,"sha256":"217abf2b30b41f1889d590fb119c74f71fba89d71edc88fcc8aedcaf4ddbde27"}
+  }
+}
