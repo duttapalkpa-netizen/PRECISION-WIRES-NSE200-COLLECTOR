@@ -19,7 +19,7 @@ Priority: exact-decimal H+1 +20% boundary and H+1/H+3/H+5 maturity audit.
 - Stored +20% hits (stored percentage text parsed as Decimal): 47.
 - Exact raw-price Decimal +20% hits: 150.
 - Disagreements: 103; stored-only: 0; exact-only: 103.
-- All 103 exceptions are exact-boundary cases: stored FUT1_HIGH_PCT is `19.999999999999996`, while the source close/high decimals satisfy an exact 20% threshold. They are not genuine sub-20% misses. A corrected Decimal label would reclassify all 103 as hits.
+- All 103 exceptions are exact-boundary cases: stored FUT1_HIGH_PCT is `19.999999999999996`, while the source close/high decimals satisfy an exact 20% threshold. They are not genuine sub-20% misses. Correct Decimal boundary treatment removes all 103 H+1 +20% classification disagreements.
 - Other H+1 boundary comparisons: +2% disagreements 2; +3% 0; +5% 30; +10% 28; +50% 0. Exact counts are in the reconciliation CSV.
 
 ## 4. Maturity audit
