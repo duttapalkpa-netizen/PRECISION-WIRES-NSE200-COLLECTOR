@@ -1,0 +1,21 @@
+{
+  "part": "PART-111/67",
+  "source_zip_bytes": 63733200,
+  "source_zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "label_rows": 259326,
+  "feature_join_rows": 259326,
+  "feature_valid_rows": 248239,
+  "feature_invalid_rows": 11087,
+  "cutoff_count": 100,
+  "latest_cutoff": "2026-12-10",
+  "latest_candidate_count": 136,
+  "definitions": {
+    "RVOL20_PREV": "cutoff day volume / mean of prior 20 observed sessions",
+    "PRICE_STRUCTURE": "cutoff close > EMA20 > EMA50, EMAs calculated through cutoff",
+    "BREAKOUT_20D": "cutoff close > max HIGH of prior 20 observed sessions",
+    "PREBREAKOUT": "RVOL20 >=1.2, bullish structure, within 3% below prior 20-session high",
+    "TRIPLE_CONFIRMATION": "RVOL20 >=1.5 AND bullish structure AND 20-session close breakout",
+    "EARLY_ACCUMULATION_PROXY": "RVOL20 >=1.5 AND bullish structure AND no 20-session breakout"
+  },
+  "warning": "offline retrospective diagnostic on retained Run #553; not prospective/live proof; PIT status not proven; G0 blocked"
+}
