@@ -1,0 +1,44 @@
+{
+  "part": "PART-111/80",
+  "date": "2027-01-02",
+  "source_zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "corrected_label_sha256": "9e9076dc2a41cc7d54b93bd423b5fe4ba24e8755deef4ad37b02c4f2efdc5365",
+  "outputs": {
+    "PART111_80_EVIDENCE_REPORT.md": {
+      "bytes": 5798,
+      "sha256": "5eb136da693388b861853c3757fc4c34f890b49ce21a4297857ba65cb298cc58"
+    },
+    "PART111_80_QA.json": {
+      "bytes": 49821,
+      "sha256": "929a02dd3ad389a4723da3cd0e78ca9a921522c67598c2a0e5643d70749f22e0"
+    },
+    "PART111_80_TRAIN_FAMILY_SELECTION.csv": {
+      "bytes": 3389,
+      "sha256": "ae9951b96b5e643ca71ac2a26a12a76ec0977eee7488d036110ae4f1441be580"
+    },
+    "PART111_80_HOLDOUT_REGIME_METRICS.csv": {
+      "bytes": 6393,
+      "sha256": "0e8f8b6bd65e52280dcc5758ace23ba7556dc918139d7ad1c6fd96f78742ddd6"
+    },
+    "PART111_80_HOLDOUT_AGGREGATE.csv": {
+      "bytes": 1154,
+      "sha256": "03bdfeaa6d7514a2b278625b963db36349af636de2fe184e395a9bc87ac78d1e"
+    },
+    "PART111_80_ROBUST_TRAIN_FAMILY_BY_REGIME.csv": {
+      "bytes": 223,
+      "sha256": "e56dea2b5e8f9a945b75f74031e896fd3bc3a7bc14f32af7b1b089f965889144"
+    },
+    "PART111_80_ROBUST_HOLDOUT_REGIME_METRICS.csv": {
+      "bytes": 5026,
+      "sha256": "707de956c626a1e8d348dd5d997ebf4ec788b40370bdc72d7059dbfdbd1d74dd"
+    },
+    "PART111_80_ROBUST_HOLDOUT_AGGREGATE.csv": {
+      "bytes": 1140,
+      "sha256": "f546ff06c829d12fbece67372358df505610a77bf9019ec0078ea2688f313218"
+    },
+    "part111_80_temporal_holdout.py": {
+      "bytes": 12741,
+      "sha256": "0b1f8fa27b486d05df95b1c50cc006b4ced885276ac5c1e6053a8737f1ac5650"
+    }
+  }
+}
