@@ -1,0 +1,25 @@
+{
+  "part": "PART-111/69",
+  "date": "2027-01-02",
+  "cost_inr": 0,
+  "source_flags": "PART111_67_VPB_CANDIDATE_FLAGS.csv",
+  "source_rows": 259326,
+  "unique_cutoff_symbol_keys": 259326,
+  "identity_rows": {
+    "MATCH_UNIQUE": 223926,
+    "MISSING_ISIN": 35400
+  },
+  "identity_missing_share_pct": 13.6507716156498,
+  "identity_status_definition": "MATCH_UNIQUE means static ISIN exists and matches across archive security master and symbol-session coverage register; MISSING_ISIN means one or both sources lacks ISIN. It does not prove historical PIT continuity.",
+  "bridge_symbols": 3089,
+  "bridge_identity_states": {
+    "BOTH_MATCH": 2597,
+    "BOTH_MISSING": 433,
+    "MASTER_ONLY": 59
+  },
+  "latest_cutoff": "2026-12-10",
+  "latest_candidate_rows": 203,
+  "latest_candidate_missing_isin": 45,
+  "latest_candidate_match_unique": 158,
+  "interpretation": "Stratified retrospective VPB metrics quantify identity-missing cohort differences; do not delete or impute missing ISIN rows; no PIT continuity proof."
+}
