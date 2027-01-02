@@ -9,17 +9,50 @@
   "stored_label_hits": 0,
   "boundary_false_negatives": 3,
   "rows": [
-    {"cutoff":"2026-09-23","symbol":"DUCON","close_price":"1.6","next_session_high":"1.68","stored_fut1_high_pct":"4.999999999999982","exact_5pct_threshold":"1.680","exact_decimal_hit":true,"stored_float_label_hit":false,"exact_return_pct":"5.00","diagnosis":"FLOATING_POINT_ROUNDING_BELOW_5_BOUNDARY"},
-    {"cutoff":"2026-08-25","symbol":"RAJMET","close_price":"3.2","next_session_high":"3.36","stored_fut1_high_pct":"4.999999999999982","exact_5pct_threshold":"3.360","exact_decimal_hit":true,"stored_float_label_hit":false,"exact_return_pct":"5.00","diagnosis":"FLOATING_POINT_ROUNDING_BELOW_5_BOUNDARY"},
-    {"cutoff":"2026-09-25","symbol":"SIMPLXREA","close_price":"125.4","next_session_high":"131.67","stored_fut1_high_pct":"4.999999999999982","exact_5pct_threshold":"131.670","exact_decimal_hit":true,"stored_float_label_hit":false,"exact_return_pct":"5.00","diagnosis":"FLOATING_POINT_ROUNDING_BELOW_5_BOUNDARY"}
+    {
+      "cutoff": "2026-09-23",
+      "symbol": "DUCON",
+      "close_price": "1.6",
+      "next_session_high": "1.68",
+      "stored_fut1_high_pct": "4.999999999999982",
+      "exact_5pct_threshold": "1.680",
+      "exact_decimal_hit": true,
+      "stored_float_label_hit": false,
+      "exact_return_pct": "5.00",
+      "diagnosis": "FLOATING_POINT_ROUNDING_BELOW_5_BOUNDARY"
+    },
+    {
+      "cutoff": "2026-08-25",
+      "symbol": "RAJMET",
+      "close_price": "3.2",
+      "next_session_high": "3.36",
+      "stored_fut1_high_pct": "4.999999999999982",
+      "exact_5pct_threshold": "3.360",
+      "exact_decimal_hit": true,
+      "stored_float_label_hit": false,
+      "exact_return_pct": "5.00",
+      "diagnosis": "FLOATING_POINT_ROUNDING_BELOW_5_BOUNDARY"
+    },
+    {
+      "cutoff": "2026-09-25",
+      "symbol": "SIMPLXREA",
+      "close_price": "125.4",
+      "next_session_high": "131.67",
+      "stored_fut1_high_pct": "4.999999999999982",
+      "exact_5pct_threshold": "131.670",
+      "exact_decimal_hit": true,
+      "stored_float_label_hit": false,
+      "exact_return_pct": "5.00",
+      "diagnosis": "FLOATING_POINT_ROUNDING_BELOW_5_BOUNDARY"
+    }
   ],
-  "interpretation":"All three raw price pairs meet the exact 5% threshold; stored percentage text is 4.999999999999982 and fails >=5. This identifies a floating-point boundary classification defect in these retained rows.",
-  "h3_h5":"Corrected forward-label-v2 was previously built and 18/18 reconciliation cells independently matched; original stored H+3/H+5 labels remain rejected as ground truth. This part does not rebuild or claim model repair.",
-  "PIT_identity":"NOT_PROVEN",
-  "G0":"BLOCKED",
-  "production":"UNCHANGED",
-  "cost_inr":0,
-  "new_collection":false,
-  "live_scan":false,
-  "backtest_or_replay":false
+  "interpretation": "All three raw price pairs meet the exact 5% threshold; stored percentage text is 4.999999999999982 and fails >=5. This identifies a floating-point boundary classification defect in these retained rows.",
+  "h3_h5": "Corrected forward-label-v2 was previously built and 18/18 reconciliation cells independently matched; original stored H+3/H+5 labels remain rejected as ground truth. This part does not rebuild or claim model repair.",
+  "PIT_identity": "NOT_PROVEN",
+  "G0": "BLOCKED",
+  "production": "UNCHANGED",
+  "cost_inr": 0,
+  "new_collection": false,
+  "live_scan": false,
+  "backtest_or_replay": false
 }
