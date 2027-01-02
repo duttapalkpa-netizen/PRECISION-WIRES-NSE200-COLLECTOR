@@ -1,0 +1,59 @@
+{
+  "part": "PART-111/79",
+  "source_zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "corrected_label_sha256": "9e9076dc2a41cc7d54b93bd423b5fe4ba24e8755deef4ad37b02c4f2efdc5365",
+  "outputs": {
+    "PART111_79_REGIME_METRICS.csv": {
+      "bytes": 7839,
+      "sha256": "355ee1e15e1a1eaeab3d70ce7faf0e93d99368c9dd4dcbcff6825b47bec67257"
+    },
+    "PART111_79_REGIME_RECOVERY_DELTAS.csv": {
+      "bytes": 4593,
+      "sha256": "f60c9ca3ef3df5ef8e3cbbbf4d892b3db2b1ad944709d5d24f1fab1d82f399f6"
+    },
+    "PART111_79_REGIME_CENSUS.csv": {
+      "bytes": 297,
+      "sha256": "d438ba8ff44642179c210014780a017058db1b452c6baed321705d326998fcd6"
+    },
+    "PART111_79_REGIME_OVERLAP.csv": {
+      "bytes": 164,
+      "sha256": "a6a12bef993fc0992893dbde589724fe789fdbb82a5cef4953bbe4cdb20f218a"
+    },
+    "PART111_79_SIGNAL_FAMILY_REGIME_METRICS.csv": {
+      "bytes": 45885,
+      "sha256": "3366487ab852d83ba1ff0da02cb3f885813d214e9918abd0587618ae2d0fd468"
+    },
+    "PART111_79_SIGNAL_FAMILY_COVERAGE.csv": {
+      "bytes": 2527,
+      "sha256": "f1cebe113d60f384d5921b713f2e30c2c3c78efa7b9456fb5475c1ce0fb675b4"
+    },
+    "PART111_79_PERIOD_REGIME_DELTAS.csv": {
+      "bytes": 4414,
+      "sha256": "5f9beb45352b3dbfd3a7e0bf4da806826129649befdb118690f1c1679eba9c62"
+    },
+    "PART111_79_VPS_TEMPORAL_STABILITY.csv": {
+      "bytes": 1451,
+      "sha256": "37690cd7b260af10ca2847f1bd454372e3edc85812556cc3f3b696147a294ecd"
+    },
+    "PART111_79_SIGNAL_FAMILY_TEMPORAL_STABILITY.csv": {
+      "bytes": 13264,
+      "sha256": "129e5a09aa75d87b17e3c386165a8c67400f3c367e4dc6d3af96a470880fa6fc"
+    },
+    "PART111_79_CANDIDATE_MEMBERSHIP.csv": {
+      "bytes": 24460468,
+      "sha256": "f49f2d5b65cb85c4a4221b5ad3de7d6e4884b84593b4732eae35941715eade41"
+    },
+    "PART111_79_QA.json": {
+      "bytes": 14227,
+      "sha256": "c392dbd1d493f78fa8c447b67b20f37ebe4722a46bf73719aff09bc4d09bc6b1"
+    },
+    "PART111_79_EVIDENCE_REPORT.md": {
+      "bytes": 60192,
+      "sha256": "fab0638e32a669aa8c452ad41e3bb6921204be49d6f3232e5b730d12945f8d34"
+    },
+    "part111_79_regime_audit.py": {
+      "bytes": 21687,
+      "sha256": "6e082fb9b9a6104a54cfdf5a7f8efeea09157efa3560843bd6c9708ee2f294ac"
+    }
+  }
+}
