@@ -1,0 +1,15 @@
+{
+ "part":"PART-111/84",
+ "status":"HOLD",
+ "holdout_cutoffs":30,
+ "panel_rows":510916,
+ "universe_rows":259326,
+ "corrected_label_rows":259326,
+ "methods":{"PREBREAKOUT":{"eligible_cutoffs":27,"total":30},"VOLUME_COMPRESSION":{"eligible_cutoffs":30,"total":30},"EARLY_PRESSURE":{"eligible_cutoffs":25,"total":30}},
+ "primary_matched_cells":18,
+ "positive_cells":1,
+ "negative_cells":17,
+ "mean_precision_delta_pp":-15.131589,
+ "median_precision_delta_pp":-17.5697395,
+ "g0":"BLOCKED","pit_identity":"NOT_PROVEN","prospective_detection":"NOT_PROVEN","production_changed":false
+}
