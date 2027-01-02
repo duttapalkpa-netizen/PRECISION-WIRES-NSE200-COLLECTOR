@@ -1,0 +1,135 @@
+{
+  "source_zip_bytes": 63733200,
+  "source_zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "zip_integrity": "PASS",
+  "raw_rows": 510916,
+  "universe_rows": 259326,
+  "unique_universe_keys": 259326,
+  "duplicate_raw_keys": 0,
+  "duplicate_universe_keys": 0,
+  "global_session_dates": 200,
+  "first_session": "2026-03-13",
+  "last_session": "2026-12-17",
+  "maturity": {
+    "1": {
+      "mature": 258728,
+      "immature": 598
+    },
+    "3": {
+      "mature": 257657,
+      "immature": 1669
+    },
+    "5": {
+      "mature": 256731,
+      "immature": 2595
+    }
+  },
+  "identity_status_counts": {
+    "MATCH_UNIQUE": 223926,
+    "MISSING_ISIN": 35400
+  },
+  "pit_status": "NOT_PROVEN_STATIC_MASTER_NO_EFFECTIVE_DATES",
+  "label_disagreements": {
+    "H1_2": {
+      "matched": 258728,
+      "disagreements": 2,
+      "exact_only": 2
+    },
+    "H1_3": {
+      "matched": 258728
+    },
+    "H1_5": {
+      "matched": 258728,
+      "disagreements": 30,
+      "exact_only": 30
+    },
+    "H1_10": {
+      "matched": 258728,
+      "disagreements": 28,
+      "exact_only": 28
+    },
+    "H1_20": {
+      "matched": 258728,
+      "disagreements": 103,
+      "exact_only": 103
+    },
+    "H1_50": {
+      "matched": 258728
+    },
+    "H3_2": {
+      "matched": 257657,
+      "disagreements": 71429,
+      "exact_only": 21944,
+      "stored_only": 49485
+    },
+    "H3_3": {
+      "matched": 257657,
+      "disagreements": 74869,
+      "exact_only": 28600,
+      "stored_only": 46269
+    },
+    "H3_5": {
+      "matched": 257657,
+      "disagreements": 54715,
+      "stored_only": 27178,
+      "exact_only": 27537
+    },
+    "H3_10": {
+      "matched": 257657,
+      "disagreements": 17130,
+      "exact_only": 11946,
+      "stored_only": 5184
+    },
+    "H3_20": {
+      "matched": 257657,
+      "disagreements": 2851,
+      "exact_only": 2359,
+      "stored_only": 492
+    },
+    "H3_50": {
+      "matched": 257657,
+      "disagreements": 132,
+      "stored_only": 74,
+      "exact_only": 58
+    },
+    "H5_2": {
+      "matched": 256731,
+      "disagreements": 73664,
+      "exact_only": 20436,
+      "stored_only": 53228
+    },
+    "H5_3": {
+      "matched": 256731,
+      "disagreements": 89810,
+      "exact_only": 30195,
+      "stored_only": 59615
+    },
+    "H5_5": {
+      "matched": 256731,
+      "disagreements": 83258,
+      "stored_only": 47458,
+      "exact_only": 35800
+    },
+    "H5_10": {
+      "matched": 256731,
+      "disagreements": 35465,
+      "exact_only": 20995,
+      "stored_only": 14470
+    },
+    "H5_20": {
+      "matched": 256731,
+      "disagreements": 6923,
+      "exact_only": 5075,
+      "stored_only": 1848
+    },
+    "H5_50": {
+      "matched": 256731,
+      "disagreements": 437,
+      "stored_only": 246,
+      "exact_only": 191
+    }
+  },
+  "production_changed": false,
+  "g0": "BLOCKED",
+  "cost_inr": 0
+}
