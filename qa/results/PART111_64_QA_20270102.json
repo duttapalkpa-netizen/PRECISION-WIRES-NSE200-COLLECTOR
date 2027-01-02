@@ -1,0 +1,211 @@
+{
+  "part": "PART-111/64",
+  "source_zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+  "source_rows": 510916,
+  "universe_rows": 259326,
+  "global_sessions": 200,
+  "duplicate_panel_symbol_date": 0,
+  "duplicate_universe_cutoff_symbol": 0,
+  "method": "Reproduced pipeline future_outcomes: group by SYMBOL; shift(-1).rolling(h,min_periods=1).max(). Compared with next h global archive calendar sessions T+1..T+h; every symbol-session row required, no imputation.",
+  "results": [
+    {
+      "horizon": "H+1",
+      "target_pct": 2,
+      "matched_n": 258728,
+      "stored_hits": 104550,
+      "corrected_hits": 104550,
+      "disagreements": 0,
+      "stored_only": 0,
+      "corrected_only": 0,
+      "exact_value_equal_n": 258728
+    },
+    {
+      "horizon": "H+1",
+      "target_pct": 3,
+      "matched_n": 258728,
+      "stored_hits": 62027,
+      "corrected_hits": 62027,
+      "disagreements": 0,
+      "stored_only": 0,
+      "corrected_only": 0,
+      "exact_value_equal_n": 258728
+    },
+    {
+      "horizon": "H+1",
+      "target_pct": 5,
+      "matched_n": 258728,
+      "stored_hits": 23237,
+      "corrected_hits": 23237,
+      "disagreements": 0,
+      "stored_only": 0,
+      "corrected_only": 0,
+      "exact_value_equal_n": 258728
+    },
+    {
+      "horizon": "H+1",
+      "target_pct": 10,
+      "matched_n": 258728,
+      "stored_hits": 4120,
+      "corrected_hits": 4120,
+      "disagreements": 0,
+      "stored_only": 0,
+      "corrected_only": 0,
+      "exact_value_equal_n": 258728
+    },
+    {
+      "horizon": "H+1",
+      "target_pct": 20,
+      "matched_n": 258728,
+      "stored_hits": 150,
+      "corrected_hits": 47,
+      "disagreements": 103,
+      "stored_only": 103,
+      "corrected_only": 0,
+      "exact_value_equal_n": 258728
+    },
+    {
+      "horizon": "H+1",
+      "target_pct": 50,
+      "matched_n": 258728,
+      "stored_hits": 0,
+      "corrected_hits": 0,
+      "disagreements": 0,
+      "stored_only": 0,
+      "corrected_only": 0,
+      "exact_value_equal_n": 258728
+    },
+    {
+      "horizon": "H+3",
+      "target_pct": 2,
+      "matched_n": 257657,
+      "stored_hits": 181733,
+      "corrected_hits": 154190,
+      "disagreements": 71429,
+      "stored_only": 49486,
+      "corrected_only": 21943,
+      "exact_value_equal_n": 42202
+    },
+    {
+      "horizon": "H+3",
+      "target_pct": 3,
+      "matched_n": 257657,
+      "stored_hits": 128707,
+      "corrected_hits": 111038,
+      "disagreements": 74869,
+      "stored_only": 46269,
+      "corrected_only": 28600,
+      "exact_value_equal_n": 42202
+    },
+    {
+      "horizon": "H+3",
+      "target_pct": 5,
+      "matched_n": 257657,
+      "stored_hits": 58912,
+      "corrected_hits": 59251,
+      "disagreements": 54719,
+      "stored_only": 27190,
+      "corrected_only": 27529,
+      "exact_value_equal_n": 42202
+    },
+    {
+      "horizon": "H+3",
+      "target_pct": 10,
+      "matched_n": 257657,
+      "stored_hits": 10024,
+      "corrected_hits": 16765,
+      "disagreements": 17111,
+      "stored_only": 5185,
+      "corrected_only": 11926,
+      "exact_value_equal_n": 42202
+    },
+    {
+      "horizon": "H+3",
+      "target_pct": 20,
+      "matched_n": 257657,
+      "stored_hits": 666,
+      "corrected_hits": 2382,
+      "disagreements": 2782,
+      "stored_only": 533,
+      "corrected_only": 2249,
+      "exact_value_equal_n": 42202
+    },
+    {
+      "horizon": "H+3",
+      "target_pct": 50,
+      "matched_n": 257657,
+      "stored_hits": 74,
+      "corrected_hits": 58,
+      "disagreements": 132,
+      "stored_only": 74,
+      "corrected_only": 58,
+      "exact_value_equal_n": 42202
+    },
+    {
+      "horizon": "H+5",
+      "target_pct": 2,
+      "matched_n": 256731,
+      "stored_hits": 206411,
+      "corrected_hits": 173618,
+      "disagreements": 73663,
+      "stored_only": 53228,
+      "corrected_only": 20435,
+      "exact_value_equal_n": 23572
+    },
+    {
+      "horizon": "H+5",
+      "target_pct": 3,
+      "matched_n": 256731,
+      "stored_hits": 164181,
+      "corrected_hits": 134761,
+      "disagreements": 89810,
+      "stored_only": 59615,
+      "corrected_only": 30195,
+      "exact_value_equal_n": 23572
+    },
+    {
+      "horizon": "H+5",
+      "target_pct": 5,
+      "matched_n": 256731,
+      "stored_hits": 93441,
+      "corrected_hits": 81761,
+      "disagreements": 83266,
+      "stored_only": 47473,
+      "corrected_only": 35793,
+      "exact_value_equal_n": 23572
+    },
+    {
+      "horizon": "H+5",
+      "target_pct": 10,
+      "matched_n": 256731,
+      "stored_hits": 21670,
+      "corrected_hits": 28179,
+      "disagreements": 35457,
+      "stored_only": 14474,
+      "corrected_only": 20983,
+      "exact_value_equal_n": 23572
+    },
+    {
+      "horizon": "H+5",
+      "target_pct": 20,
+      "matched_n": 256731,
+      "stored_hits": 2115,
+      "corrected_hits": 5201,
+      "disagreements": 6854,
+      "stored_only": 1884,
+      "corrected_only": 4970,
+      "exact_value_equal_n": 23572
+    },
+    {
+      "horizon": "H+5",
+      "target_pct": 50,
+      "matched_n": 256731,
+      "stored_hits": 250,
+      "corrected_hits": 195,
+      "disagreements": 437,
+      "stored_only": 246,
+      "corrected_only": 191,
+      "exact_value_equal_n": 23572
+    }
+  ],
+  "interpretation": "source formula is trailing rolling on shifted series; not forward T+1..T+h. Global-calendar corrected outcomes omit incomplete horizons. No model retraining or production edits."
+}
