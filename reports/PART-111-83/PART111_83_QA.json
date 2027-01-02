@@ -1,0 +1,22 @@
+{
+  "part":"PART-111/83",
+  "scope":"last 30 cutoffs; +2%/+5%; H+1/H+3/H+5; 3 regimes",
+  "candidate_rows":5400,
+  "evaluation_cells":18,
+  "pooled_selected_mature":5359,
+  "pooled_TP":3115,
+  "pooled_FP":2244,
+  "pooled_precision_pct":58.12651614107109,
+  "baseline_TP":3163,
+  "baseline_FP":2195,
+  "baseline_precision_pct":59.03322135125047,
+  "delta_precision_pp":-0.9067052101793749,
+  "delta_TP":-48,
+  "delta_FP":49,
+  "g0":"BLOCKED",
+  "pit_identity":"NOT_PROVEN",
+  "prospective_detection":"NOT_PROVEN",
+  "causal_root_cause":"NOT_ESTABLISHED",
+  "production_changed":false,
+  "new_external_data_collected":false
+}
