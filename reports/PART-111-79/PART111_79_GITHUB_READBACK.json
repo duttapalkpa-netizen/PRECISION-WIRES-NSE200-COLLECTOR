@@ -1,0 +1,92 @@
+{
+  "part": "PART-111/79",
+  "branch": "qa/part111-79-regime-aware-candidate-recovery-20270102",
+  "branch_head": "f675f1eb0bcb06d8ca4cd7ac60e9d573a70d93e8",
+  "readback_type": "GitHub branch file inventory and blob SHA-1 read-back",
+  "files": [
+    {
+      "path": "reports/PART-111-79/PART111_79_EVIDENCE_REPORT.md",
+      "bytes": 60191,
+      "github_blob_sha1": "e22d0465e0cf936924d6f9780b9048f20340aa62",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-79/PART111_79_HASH_MANIFEST.json",
+      "bytes": 2243,
+      "github_blob_sha1": "39ac8c773857040618b54c5b8f41c569c803ccb0",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-79/PART111_79_PERIOD_REGIME_DELTAS.csv",
+      "bytes": 4351,
+      "github_blob_sha1": "912e738cdadf9986f53e3f8c2de3b46fa771270e",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-79/PART111_79_QA.json",
+      "bytes": 14227,
+      "github_blob_sha1": "112da1e5be153062d5dcda3224f2276d26f3f340",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-79/PART111_79_REGIME_CENSUS.csv",
+      "bytes": 295,
+      "github_blob_sha1": "ce0036e758e497d1538884c697b48406ed104ffa",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-79/PART111_79_REGIME_METRICS.csv",
+      "bytes": 7738,
+      "github_blob_sha1": "e4bdb3c5fd9c7ec10454b431f927b6cec5738306",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-79/PART111_79_REGIME_OVERLAP.csv",
+      "bytes": 149,
+      "github_blob_sha1": "d07d7fda0b540e940a1eb2be9b48270675394137",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-79/PART111_79_REGIME_RECOVERY_DELTAS.csv",
+      "bytes": 4491,
+      "github_blob_sha1": "88ae2244f70e1ec29519d15bccfe1d51a10e0c90",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-79/PART111_79_SIGNAL_FAMILY_COVERAGE.csv",
+      "bytes": 2356,
+      "github_blob_sha1": "5d89831a912ce91db1cd3689a2f7c30b606f5ab2",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-79/PART111_79_SIGNAL_FAMILY_REGIME_METRICS.csv",
+      "bytes": 45506,
+      "github_blob_sha1": "073013d241e8f48f9ab81133952d766bfa042ed2",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-79/PART111_79_SIGNAL_FAMILY_TEMPORAL_STABILITY.csv",
+      "bytes": 13168,
+      "github_blob_sha1": "97098562b704e9f44497491289315392d6300e63",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-79/PART111_79_VPS_TEMPORAL_STABILITY.csv",
+      "bytes": 1441,
+      "github_blob_sha1": "134967c18f4b56a834ea020277df78bcc5455e72",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-79/part111_79_regime_audit.py",
+      "bytes": 21686,
+      "github_blob_sha1": "743ee4c9a45fd2b9e2b833ad5030aa7550979c3d",
+      "readback": "present"
+    }
+  ],
+  "excluded_artifact": {
+    "path": "PART111_79_CANDIDATE_MEMBERSHIP.csv",
+    "bytes": 24460468,
+    "sha256": "f49f2d5b65cb85c4a4221b5ad3de7d6e4884b84593b4732eae35941715eade41",
+    "status": "local sandbox only; Library upload rejected at storage limit; not committed to GitHub"
+  }
+}
