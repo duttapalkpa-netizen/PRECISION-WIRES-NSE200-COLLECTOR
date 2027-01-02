@@ -1,0 +1,4 @@
+target_pct,cutoff,symbol,close_price,next_session_high,stored_fut1_high_pct,direct_decimal_hit,stored_hit
+5,2026-09-23,DUCON,1.6,1.68,4.999999999999999,True,False
+5,2026-08-25,RAJMET,3.2,3.36,4.999999999999999,True,False
+5,2026-09-25,SIMPLXREA,125.4,131.67,4.999999999999999,True,False
