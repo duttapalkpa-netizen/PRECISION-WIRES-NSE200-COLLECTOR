@@ -1,0 +1,49 @@
+{
+  "part": "PART-111/81",
+  "date": "2027-01-02",
+  "cost_inr": 0,
+  "source": {
+    "run553_zip_bytes": 63733200,
+    "run553_zip_sha256": "b1b9a46ed1c9eee0a93c63fe9f963062b38886ec98aade9e51654d21a806a9bd",
+    "corrected_label_bytes": 78020419,
+    "corrected_label_sha256": "9e9076dc2a41cc7d54b93bd423b5fe4ba24e8755deef4ad37b02c4f2efdc5365"
+  },
+  "artifacts": {
+    "PART111_81_EVIDENCE_REPORT.md": {
+      "bytes": 4408,
+      "sha256": "0f858b860be1ffea2536737851b4a5394eeb0922b13bc86a3da677b6cf281b54"
+    },
+    "PART111_81_QA.json": {
+      "bytes": 0,
+      "sha256": "e2faab89e930891c5fbb9acb30f991041f8f00aae36bd942da5104a5d53993d8"
+    },
+    "PART111_81_FAMILY_ELIGIBILITY_COVERAGE.csv": {
+      "bytes": 0,
+      "sha256": "8aa5780816ae399ab77222b42758ab59a3609b75ba3091dcbb8bd4bb61216309"
+    },
+    "PART111_81_TRAIN_FAMILY_SELECTION.csv": {
+      "bytes": 0,
+      "sha256": "1fa755c062b8661cfc1f50ec64575ace3d4569c84827a47ea53945af54613616"
+    },
+    "PART111_81_SELECTED_FAMILY_HOLDOUT_COVERAGE.csv": {
+      "bytes": 0,
+      "sha256": "ad06b753054c135d705c43c886331e58f527c612f466a8fa98cd650bc73ab6de"
+    },
+    "PART111_81_HOLDOUT_REGIME_METRICS.csv": {
+      "bytes": 0,
+      "sha256": "b8ea00b1589d048bb7df603b77f07de32a7c527b946b238b51c797040a5b1d00"
+    },
+    "PART111_81_HOLDOUT_AGGREGATE.csv": {
+      "bytes": 0,
+      "sha256": "b43d94c0880a9518ca602c16bc522bb93601b0469bd42b27340d24addf77cfbd"
+    },
+    "part111_81_eligibility_audit.py": {
+      "bytes": 10192,
+      "sha256": "a0cfc0bfa9fc99bebff415ae1c2191d009e7807b1282fd88f986c2a8d9877063"
+    },
+    "PART111_81_ARTIFACT_BUNDLE.zip": {
+      "bytes": 12670,
+      "sha256": "86e151b3a175a762a357294d4f39a5ca2bf32fd88f9778b30d003e9c675f874e"
+    }
+  }
+}
