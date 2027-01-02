@@ -1,0 +1,68 @@
+{
+  "part": "PART-111/80",
+  "branch": "qa/part111-80-temporal-holdout-20270102",
+  "branch_head_before_readback": "26d2d8f8b42f677af6440451ceb42be318645578",
+  "files": [
+    {
+      "path": "reports/PART-111-80/PART111_80_EVIDENCE_REPORT.md",
+      "bytes": 5797,
+      "github_blob_sha1": "fe341ccee23179e7d8b58cb3e107093907fb9fdd",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-80/PART111_80_HASH_MANIFEST.json",
+      "bytes": 1657,
+      "github_blob_sha1": "b148ce02899116d49723919f3604e210e00c464c",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-80/PART111_80_HOLDOUT_AGGREGATE.csv",
+      "bytes": 1241,
+      "github_blob_sha1": "f15c6cf10264b9ad71754732f9824fc74ffc255c",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-80/PART111_80_HOLDOUT_REGIME_METRICS.csv",
+      "bytes": 6329,
+      "github_blob_sha1": "dde275d86a67376bf2205e9d41b6a16f2dd792e2",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-80/PART111_80_QA.json",
+      "bytes": 32458,
+      "github_blob_sha1": "d4cfdc483775267ecb3ed3fbdcebca825d4356eb",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-80/PART111_80_ROBUST_HOLDOUT_AGGREGATE.csv",
+      "bytes": 1236,
+      "github_blob_sha1": "0a54a840b0424fc38068fd2f1f4a3e27acec4ba6",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-80/PART111_80_ROBUST_HOLDOUT_REGIME_METRICS.csv",
+      "bytes": 5021,
+      "github_blob_sha1": "68ba11b02dc195b729195cee1b8a773f9cae163a",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-80/PART111_80_ROBUST_TRAIN_FAMILY_BY_REGIME.csv",
+      "bytes": 325,
+      "github_blob_sha1": "c3fdce77aed9007d80818b3b1629af6d0507f16a",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-80/PART111_80_TRAIN_FAMILY_SELECTION.csv",
+      "bytes": 3515,
+      "github_blob_sha1": "356d25a9dc62f3a344555fffe007522efe9811df",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-80/part111_80_temporal_holdout.py",
+      "bytes": 12740,
+      "github_blob_sha1": "16220764d298b3d0ec2c1464ddb6134cc9500e9f",
+      "readback": "present"
+    }
+  ],
+  "main_ledger_modified": false
+}
