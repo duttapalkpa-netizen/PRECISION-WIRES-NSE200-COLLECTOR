@@ -1,0 +1,42 @@
+{
+  "part": "PART-111/82",
+  "bundle": {
+    "file": "PART111_82_ARTIFACT_BUNDLE.zip",
+    "bytes": 918654,
+    "sha256": "6a3a747a2b2a73a4417d72df412c3bf26ea1edf17904bffff8fe3116e7e48a29"
+  },
+  "artifacts": {
+    "PART111_82_EVIDENCE_REPORT.md": {
+      "bytes": 16873,
+      "sha256": "b5cc9518d648de3d79b990abed2358888296e74454a6adfc5febf8e6e7207558"
+    },
+    "PART111_82_QA.json": {
+      "bytes": 840,
+      "sha256": "cdb16f1bfdb4b42374624fae59836ef37b81830ba2d19effba6d810e4fd7ad67"
+    },
+    "PART111_82_FAMILY_ELIGIBILITY.csv": {
+      "bytes": 335,
+      "sha256": "fb6e558ac0f4e1cf49b36520157b19ef72f17dd6eed997596e3fa4e28f03c92d"
+    },
+    "PART111_82_FAMILY_REGIME_METRICS.csv": {
+      "bytes": 38065,
+      "sha256": "2182beba29cf02b013179e395400b929ab69c6c45e91ca9f90931c4cc6ccbd3d"
+    },
+    "PART111_82_FAMILY_SUMMARY.csv": {
+      "bytes": 2285,
+      "sha256": "2e39998296fdd6b6973e28b9e160c58291494320537cee2578c17a97a21e9a70"
+    },
+    "PART111_82_HOLDOUT_METRICS.csv": {
+      "bytes": 5046,
+      "sha256": "f3bfa3046370bf56032e9782046d8356c3c373f5674e3dc608e53b636838e681"
+    },
+    "PART111_82_TRAIN_SELECTION.csv": {
+      "bytes": 2618,
+      "sha256": "166031f8a6fb6cf822b7eab63df2dbccaf03132173107fae346ae68701d68536"
+    },
+    "PART111_82_CANDIDATE_MEMBERSHIP.csv": {
+      "bytes": 2621241,
+      "sha256": "f992b2f0d4c1408d31522ab6f621a975cbcdd48125f5614f58190f2ed706f9ba"
+    }
+  }
+}
