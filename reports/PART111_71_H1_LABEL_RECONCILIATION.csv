@@ -1,0 +1,7 @@
+target_pct,matched_prediction_rows,direct_decimal_hits,stored_float_label_hits,classification_disagreements,disagreement_pct
+2,2997,1942,1942,0,0.0
+5,2997,695,692,3,0.1001
+10,2997,151,151,0,0.0
+15,2997,60,60,0,0.0
+20,2997,9,9,0,0.0
+50,2997,0,0,0,0.0
