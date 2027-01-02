@@ -1,28 +1,36 @@
 {
   "part": "PART-111/81",
   "branch": "qa/part111-81-eligibility-integrity-20270102",
-  "branch_head_before_inventory": "f7ae4ca644a0b03435e43479a42148054482f495",
+  "branch_head_before_readback": "7edb0e52285927b9460b077634f5ff84843d5b69",
   "files": [
     {
       "path": "reports/PART-111-81/PART111_81_EVIDENCE_REPORT.md",
       "bytes": 4425,
-      "github_blob_sha1": "7bf4ea4433e789f886adeaa1e687cf5fdadaf6a5"
+      "github_blob_sha1": "7bf4ea4433e789f886adeaa1e687cf5fdadaf6a5",
+      "readback": "present"
+    },
+    {
+      "path": "reports/PART-111-81/PART111_81_G0_POLICY_ADDENDUM.md",
+      "bytes": 2174,
+      "github_blob_sha1": "b0b10b64f866863bf73d9e951c7fa3624c6218fa",
+      "readback": "present"
     },
     {
       "path": "reports/PART-111-81/PART111_81_HASH_MANIFEST.json",
       "bytes": 1800,
-      "github_blob_sha1": "2e54b5be80ec1b0a02cc7435d252119fa8d24ccc"
+      "github_blob_sha1": "2e54b5be80ec1b0a02cc7435d252119fa8d24ccc",
+      "readback": "present"
     }
   ],
-  "readback": {
-    "report_blob_sha1": "7bf4ea4433e789f886adeaa1e687cf5fdadaf6a5",
-    "report_chars": 4408,
-    "manifest_blob_sha1": "2e54b5be80ec1b0a02cc7435d252119fa8d24ccc",
-    "manifest_chars": 1800
-  },
   "main_ledger_blob_sha1": "92a3862099ed25c23267b5158388dfd802251fec",
   "g0_blob_sha1": "ef9df10bd657a27adca5735e6e30a6572a2a5881",
   "g0_decision": "BLOCKED",
-  "approval_status": "UNVERIFIED",
-  "main_ledger_modified": false
+  "approval_provenance": "UNVERIFIED",
+  "main_ledger_modified": false,
+  "library_saved": [
+    "PART111_81_ARTIFACT_BUNDLE.zip",
+    "PART111_81_EVIDENCE_REPORT.md",
+    "PART111_81_QA.json"
+  ],
+  "library_storage_limit_prevented_saving_other_individual_files": true
 }
